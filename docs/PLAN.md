@@ -1,5 +1,10 @@
 # Plán (schváleno 2026-12-15)
 
+## Tým
+- **Duy**: strategie (pravidla), financování, důkaz že backtest funguje.
+- **Parťák**: automatizace, hledání děr v systému (s Claude), pomoc s backtestem.
+- **Claude**: píše a spouští kód, ověřuje zdroje, vede deník.
+
 ## 1. Základy a data (prosinec–leden)
 - Prop firmy: ověřit všechny renomované firmy, kompletní pravidla od A do Z, vybrat top 5 pro náš projekt.
 - Pravidla strategie order flow + option flow sestavit spolu, jen z ověřených zdrojů.
