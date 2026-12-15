@@ -34,13 +34,19 @@ neotestoval**. Přesně to může být náš důkaz, že AI trading není slop.
 
 - **H1 – Gamma režim** (Baltussen; Glassnode): každý den spočítat gamma expozici dealerů z opcí
   Deribit. Záporná → den pro momentum. Kladná → den pro návrat k průměru.
-- **H2 – Vnitrodenní momentum** (Baltussen): při záporné gammě obchodovat ve směru dosavadního
-  dne v závěru seance. **NAŠE ÚPRAVA:** krypto nemá závěrečný zvon → testujeme konec dne UTC
-  a konec US seance (16:00 New York).
+- **H2 – Vnitrodenní momentum BTC** (Shen, Urquhart, Wang 2022, Financial Review – **doloženo přímo na BTC**):
+  výnos od včerejších 17:00 EST do 30 min po otevření (~9:30 EST) předpovídá směr posledních 30 min
+  před 17:00 EST; předposlední půlhodina působí opačně. Funguje jen ve dnech s **vysokým objemem
+  a volatilitou**. Break-even jen 3–10 bps → **vstup i výstup limitními příkazy** (maker 2 bps).
+  **NAŠE ÚPRAVA:** podmínka záporné gammy z Baltussen (2021) jako zesilovač – to nikdo netestoval.
 - **H3 – Potvrzení order flow** (Silantyev; Albers): vstup jen když nerovnováha agresivních obchodů
   za posledních N minut souhlasí se směrem. **NAŠE ÚPRAVA:** škála minut není ze studií ověřená.
 - **H4 – Gamma zdi** (Glassnode, jen kvalitativně): při kladné gammě obchodovat odraz od strike
   s největší kladnou gammou.
+
+- **H5 – Odchylka perp–spot** (He a kol.): order flow má 3× větší dopad, když je perp daleko od spotu → filtr pro H3.
+
+**Varování (Wu & Pinsky 2026):** BTC pravidla vybraná z mnoha kombinací v holdoutu selhala → málo parametrů, pre-registrace.
 
 ## 4. Jak budeme testovat, aby to nebyl slop
 1. Pravidla a parametry zapíšeme **před** pohledem na výsledky (pre-registrace).

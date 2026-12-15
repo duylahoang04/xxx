@@ -39,4 +39,13 @@ Každý výsledek: **cíl → zdroje → kroky → výsledek → co jsme zamítl
 - **Zvoleno:** OpenAlex (zdarma, indexuje SSRN) → třídění podle citací, přednost přehledovým studiím → plné čtení top ~20 → kartičky.
 - **Blokováno:** prostředí neumí na OpenAlex ani data burz → vytvořeno prostředí `mf-millionaire-trading`, čeká na výběr v Project settings.
 
+### 7. Získávání znalostí přes web (2026-12-16)
+- **Proč:** prostředí zatím blokuje OpenAlex → webové vyhledávání (zdarma).
+- **Kroky:** 5 cílených dotazů (BTC vnitrodenní momentum, přehledy mikrostruktury, VPIN, opční tok, perpetuals) →
+  výběr 10 zdrojů → přečtení → kartičky (`knihovna/karticky/`, celkem 19).
+- **Hlavní zjištění:** Shen, Urquhart, Wang (2022) prokázali vnitrodenní momentum přímo na BTC, ale edge je jen 3–10 bps
+  → nutné limitní příkazy. Order flow na BTC na minutách stále bez důkazu (Jeon 2026). Přehledy ukazují neefektivitu
+  na 5–120 min, ne na 1 min.
+- **Zamítnuto:** Fieberg (týdenní, ne intraday), Atanasova a Cestari (jiný předmět), day/night pravidla (Wu & Pinsky – selhala v holdoutu).
+
 ### Náklady zatím: 0 Kč
