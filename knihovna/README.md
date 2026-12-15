@@ -18,3 +18,13 @@ Každá studie nebo kniha → jedna kartička v `karticky/`. Každá session čt
 - **Po poplatcích?**
 - **Co z toho bereme do pravidel:** konkrétně
 - **Slabiny a rizika:** malý vzorek, jiný trh, look-ahead…
+
+## Automatické získávání znalostí (místo ručního čtení stovek studií)
+1. **Hledání:** `scripts/hledej_studie.py` prohledá OpenAlex (indexuje SSRN, arXiv i časopisy),
+   uloží název, rok, počet citací, abstrakt a odkaz na volné PDF do `knihovna/nalezene.jsonl`.
+2. **Třídění:** podle relevance a citací. Přednost mají přehledové studie (review/survey), které shrnují desítky jiných.
+3. **Rychlé shrnutí:** abstrakty se hromadně zpracují levným modelem (Haiku, Batch API).
+4. **Plné čtení:** jen top ~20 studií → kartičky.
+5. **Hlavní zdroj znalostí jsou naše vlastní data:** backtest na BTC ukáže, co funguje, lépe než jakákoli studie.
+
+Vyžaduje cloudové prostředí `mf-millionaire-trading` (povoluje OpenAlex, Semantic Scholar, arXiv, Binance, Bybit, Deribit).
