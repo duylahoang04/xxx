@@ -10,3 +10,9 @@
 - API klíče jen v `.env` (je v .gitignore). Nikdy je nevypisuj.
 - Nic placeného bez souhlasu uživatele a předem spočítané ceny.
 - Po každé session zapiš záznam do deníku v Notionu.
+
+## Rychlost a tokeny
+- Architektura: kód = motor (každý tick), Claude = mozek (jen v rozhodovacích bodech). Viz `docs/ARCHITEKTURA.md`.
+- Nejdřív čti `docs/` a `config/`, teprve potom hledej na webu. Nové zjištění hned zapiš do `docs/`.
+- Opakované úkoly převeď na skript, nedělej je ručně znovu.
+- Žádní subagenti ani hromadný průzkum bez důvodu.
