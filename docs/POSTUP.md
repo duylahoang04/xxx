@@ -48,4 +48,11 @@ Každý výsledek: **cíl → zdroje → kroky → výsledek → co jsme zamítl
   na 5–120 min, ne na 1 min.
 - **Zamítnuto:** Fieberg (týdenní, ne intraday), Atanasova a Cestari (jiný předmět), day/night pravidla (Wu & Pinsky – selhala v holdoutu).
 
+### 8. Kompletní čtení klíčových studií (2026-12-16)
+- **Proč:** Duy chce čtení celých studií, ne kousků.
+- **Jak:** čtecí nástroj vrací doslova jen ~40k znaků → dlouhé PDF čteno opakovaně s cílenými dotazy na každou sekci a tabulku.
+- **Shen 2022:** 89 % doslova. Nové: SLH (obrácený signál) je silnější než ONFH; **edge slábne – Sharpe 2020 jen 0,21**; zisk na obchod 0,096 %.
+- **Baltussen 2021:** 33 % doslova + všechny tabulky vytaženy. Potvrzeno: β 6,63 při záporné gammě vs 0,82 při kladné; bez poplatků.
+- **Omezení:** 100% doslovné čtení dlouhých PDF jde až v novém prostředí (`scripts/stahni_texty.py` + pdftotext).
+
 ### Náklady zatím: 0 Kč
