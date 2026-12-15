@@ -65,3 +65,14 @@ Každý výsledek: **cíl → zdroje → kroky → výsledek → co jsme zamítl
   (5) přehledy: BTC neefektivní na 5–120 min, ne na 1 min → náš horizont jsou desítky minut.
 
 ### Náklady zatím: 0 Kč
+
+## 10. Vlna 2: 100 studií a výběr strategie (2026-12-15)
+**Zadání:** přečíst 100 studií o order flow / option flow, vybrat nejlepší strategie a kombinaci pro vyšší win rate.
+**Postup:**
+1. Seznam skupin A–N (`knihovna/SEZNAM.md`), pak dohledání dalších přes web (skupiny O–S).
+2. Každá studie čtena po částech (WebFetch vrací ~40k znaků naráz, proto opakované čtení s posunem). U každé kartičky je napsáno, co bylo čteno doslova a co jen výtahem.
+3. Kartičky: `knihovna/karticky/v2A…v2S`.
+**Počet (přibližně):** zpracováno ~106 různých studií (20 z vlny 1 + ~86 z vlny 2). Celé doslova ~69, většinou (60–95 %) ~20, částečně (~40 %) ~17. Nedostupné (zablokované weby): 5, nepočítají se. 1 jen abstrakt (Neo 2026), nepočítá se.
+**Co se zamítlo:** scalping na order flow, VPIN, opční skew jako směr, pinning, klasická TA, čtvrthodinový efekt (důvody v `docs/nejlepsi-strategie.md` sekce 4).
+**Výsledek:** `docs/nejlepsi-strategie.md` – kandidát č. 1 „Večerní momentum s filtry" (Shen 2022 + F1–F11), záložní „Fade po extrémním pohybu" (De Nicola 2021). Realistický cíl win rate 60–65 % (ODHAD), nutný test na datech 2021–2026.
+**Náklady:** 0 Kč.
