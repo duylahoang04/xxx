@@ -55,4 +55,13 @@ Každý výsledek: **cíl → zdroje → kroky → výsledek → co jsme zamítl
 - **Baltussen 2021:** 33 % doslova + všechny tabulky vytaženy. Potvrzeno: β 6,63 při záporné gammě vs 0,82 při kladné; bez poplatků.
 - **Omezení:** 100% doslovné čtení dlouhých PDF jde až v novém prostředí (`scripts/stahni_texty.py` + pdftotext).
 
+### 9. Dočtení zbylých 12 studií (2026-12-16)
+- **Jak:** opakované čtení po sekcích až do konce každého dokumentu.
+- **Výsledek:** celé přečteno 10 z 12; Silantyev 2019 (plný text na stránce není) a tabulky některých článků (jen obrázky) chybí.
+- **Nová zjištění:** (1) opční imbalance na Deribitu **nepředpovídá směr BTC**, jen volatilitu (Alexander 2022) → opce = filtr režimu;
+  (2) tick data opcí Deribit jsou dnes jen placeně (Tardis, CoinAPI) → konflikt s 0 Kč;
+  (3) sekundový order flow na BTC statisticky nevyhrál nad buy-and-hold (Bieganowski 2026, p 0,75);
+  (4) odchylka perp–spot BTC po 2022 klesla na medián 0,08 ročně (He a kol.);
+  (5) přehledy: BTC neefektivní na 5–120 min, ne na 1 min → náš horizont jsou desítky minut.
+
 ### Náklady zatím: 0 Kč
