@@ -23,7 +23,7 @@ Každá studie nebo kniha → jedna kartička v `karticky/`. Každá session čt
 1. **Hledání:** `scripts/hledej_studie.py` prohledá OpenAlex (indexuje SSRN, arXiv i časopisy),
    uloží název, rok, počet citací, abstrakt a odkaz na volné PDF do `knihovna/nalezene.jsonl`.
 2. **Třídění:** podle relevance a citací. Přednost mají přehledové studie (review/survey), které shrnují desítky jiných.
-3. **Rychlé shrnutí:** abstrakty se hromadně zpracují levným modelem (Haiku, Batch API).
+3. **Rychlé shrnutí:** abstrakty zpracuje Claude přímo v session (žádné placené API, 0 Kč).
 4. **Plné čtení:** jen top ~20 studií → kartičky.
 5. **Hlavní zdroj znalostí jsou naše vlastní data:** backtest na BTC ukáže, co funguje, lépe než jakákoli studie.
 

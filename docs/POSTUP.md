@@ -1,0 +1,42 @@
+# Postup: co jsme udělali a jak jsme k tomu došli
+
+Každý výsledek: **cíl → zdroje → kroky → výsledek → co jsme zamítli a proč**.
+
+---
+
+## 2026-12-15/16 – Session 1
+
+### 1. Zadání a plán
+- **Cíl:** pochopit, co má projekt dokázat, a rozplánovat ho.
+- **Kroky:** 2 kola otázek (cíl, publikum, AI, trh, data, spolupráce) → plán o 4 krocích → úpravy podle Duye.
+- **Výsledek:** `docs/PLAN.md`. Start jen s BTC, backtest → paper trading → fundovaný účet do 6 měsíců.
+
+### 2. Repozitář
+- Starý `ai-obchodni-tym` měl pravidlo „systém nikdy neobchoduje" a swing/FTMO zaměření → nehodí se. Nic se v něm neměnilo.
+- Založen nový soukromý `mf-millionaire-trading`.
+
+### 3. Prop firmy → top 5 (`docs/prop-firmy.md`)
+- **Zdroje:** 5 srovnávacích webů (CoinGecko, Kraken Learn, PropFirmMap, CryptoPropFirms, BestPropFirms) jen pro seznam kandidátů (~40 firem); pravidla **jen z oficiálních stránek** firem.
+- **Kroky:** 1) seznam z 5 webů, 2) výběr 10 kandidátů (BTC, renomé, Trustpilot ≥ 4,0 bez skrytého hodnocení),
+  3) 1. kolo čtení oficiálních pravidel, 4) 2. kolo doplnění mezer u nejlepších, 5) seřazení podle kritérií:
+  vlastní bot povolen, účet 200k, shoda cen s burzou (order flow), přesné poplatky, Česko povoleno.
+- **Zamítnuto:** FundedNext (boti zakázáni, pokuta 25k USD), The5ers (zákaz HFT/bulk trading, limit 40k),
+  SizeProp (nová, chybí pravidla), Funding Pips (málo informací), firmy se skrytým Trustpilotem.
+- **Zjištění:** limity na osobu → 10 × 200k u jedné firmy nejde.
+
+### 4. Architektura a tokeny (`docs/ARCHITEKTURA.md`)
+- **Úvaha:** Claude odpovídá v sekundách a stojí tokeny, order flow se mění v milisekundách → kód = motor, Claude = mozek.
+
+### 5. Order flow a option flow (`docs/strategie-zdroje.md`)
+- **Zdroje:** vyhledávání na webu → 6 studií o order flow (arXiv, J. Financial Econometrics, Digital Finance)
+  a 5 zdrojů o option flow (J. Financial Economics, Glassnode, arXiv, pracovní verze).
+- **Kroky:** u každé studie zjištěno: data, definice, čísla, **predikuje vs. jen vysvětluje**, **po poplatcích**.
+- **Výsledek:** order flow predikuje BTC jen 0,1–3 s a po poplatcích prodělává → scalping zamítnut.
+  Gamma dealerů + vnitrodenní momentum doloženo jen na S&P 500 → hlavní hypotéza k testu na BTC (H1–H4).
+
+### 6. Získávání znalostí (`knihovna/README.md`)
+- **Zamítnuto:** ruční čtení stovek SSRN studií (pomalé), placené API pro shrnutí (požadavek 0 Kč).
+- **Zvoleno:** OpenAlex (zdarma, indexuje SSRN) → třídění podle citací, přednost přehledovým studiím → plné čtení top ~20 → kartičky.
+- **Blokováno:** prostředí neumí na OpenAlex ani data burz → vytvořeno prostředí `mf-millionaire-trading`, čeká na výběr v Project settings.
+
+### Náklady zatím: 0 Kč
