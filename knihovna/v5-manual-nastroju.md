@@ -1,0 +1,248 @@
+# Manuál nástrojů order flow a option flow (BTC, Nasdaq, S&P 500)
+
+Samostudium 16. 12. 2026, 12:34–13:01 (Prague). Jde jen o to, jak nástroje fungují a jak se nastavují.
+Strategie se tu netestují.
+
+Značky: **[E]** = doloženo (nastavení, vzorec, číselný příklad v dokumentaci). **[C]** = tvrzení autora bez dat.
+Pozor: skoro všechny praktické zdroje jsou od prodejců softwaru (Bookmap, ATAS, SpotGamma, NinjaTrader).
+Žádný z nich neukazuje backtest. Jsou to návody, ne důkaz, že nástroj vydělává.
+
+---
+
+## A. Order flow (co dělají market a limit příkazy)
+
+### A1. Footprint (cluster) graf
+- **Co měří:** objem v každé cenové úrovni svíčky, rozdělený na nákupy (market buy = agresor kupec) a prodeje.
+- **Režimy (ATAS) [E]:** Volume, Trades, Bid×Ask (nejvíc informací), Delta. Obsah: Volume and Delta, Centered Delta atd.
+- **Nastavení (TradingView) [E]:** výška řádku Auto = 0,2 × ATR(14), nebo ručně (výchozí 100 ticků).
+  Value Area 70 %, POC zapnuto. Výchozí práh imbalance 300 %, stacked imbalance = 3 úrovně po sobě.
+- **Data [E]:** TradingView umí přesnou stranu agresora jen na BINANCE, COINBASE, BITSTAMP, HYPERLIQUID a CME/CBOT.
+  Jinak odhaduje stranu ze směru ceny. U hodně obchodovaných kryptoměn narazí na strop 3 mil. ticků
+  a CVD pak vychází jinak. **Pro nás: BTC data brát přímo z Binance/Bybit s příznakem agresora.**
+- **Pozor [E]:** footprint se přepočítává (repaint). Auto řádky mění výstup alertů.
+
+### A2. Imbalance a stacked imbalance
+- **Vzorec [E]:** porovnává se **diagonála**: bid na úrovni vs. ask o úroveň výš.
+  Imbalance, když max(buy, sell) > (práh/100) × min(buy, sell).
+  ATAS výchozí 150 %, TradingView 300 %. Příklad ATAS: 116 bidů vs. 26 asků = 446 %.
+- **Čtení [C]:** 3 a více imbalance nad sebou (stacked) = silnější. Později fungují jako podpora/odpor.
+- **Znaky otočky [C]:** opačná imbalance na maximu/minimu dne, mizení imbalance po trendu,
+  POC svíčky se posouvá proti trendu. Velký objem bez imbalance = boj, ne signál.
+
+### A3. Delta a CVD (kumulativní delta)
+- Delta = market nákupy − market prodeje ve svíčce. CVD = součet delt v čase.
+- **Kombinace [C]:** CVD má potvrdit průraz (cena roste a CVD roste). Divergence (cena nové maximum, CVD ne) = slabost.
+- **BTC specifikum:** CVD spotu a perpu se může rozcházet. Kdo vede, čtu v dávce B2 (níže).
+
+### A4. Absorpce a icebergy
+- **Absorpce [C]:** hodně market příkazů narazí do limitů a cena se nehne. Icebergy = skrytý objem,
+  který se po vybrání znovu doplňuje na stejné ceně.
+- Bookmap nezveřejňuje, jak icebergy detekuje. Nástroj je placený doplněk (Global+ plán).
+- **Pozor (Bookmap sám) [C]:** „iceberg neznamená vždy otočku“. Může jít o průběžnou akumulaci.
+- **Futures vs. krypto [C]:** futures (ES, NQ) jsou na jedné burze, takže knihu vidíš celou.
+  BTC je rozdrobený přes desítky burz, jedna kniha je jen výsek trhu.
+
+### A5. Heatmapa a DOM
+- DOM = kniha teď. Heatmapa = kniha v čase (Bookmap). Ukazuje, kde limity stály a kde zmizely (spoofing).
+- Žádný zdroj nedává číselné prahy. Vše [C].
+
+### A6. Kontext: VWAP, volume profile, market profile
+- **NinjaTrader postup (6 kroků) [C]:**
+  1. Kontext: VWAP ±1/2 SD a týdenní profil.
+  2. Trh v rovnováze se vrací k VWAP. Trend jede po pásmech.
+  3. HVN (vysoký objem) = přijetí ceny, LVN (nízký objem) = rychlé průchody a otočky.
+  4. CVD potvrzuje průraz.
+  5. Obchoduje se u okrajů (VAH/VAL, pásma), ne uprostřed (POC/VWAP = chop).
+  6. Kontrola zpráv a příběhu dne.
+- **Market Profile (CBOT) [E pro definice]:** Value area 70 %, initial balance = první hodina,
+  trend day = rozšíření > 2× IB. Viz `karticky/v3U-market-profile-likvidita.md`.
+
+---
+
+## B. Option flow (co dělají opce a dealeři)
+
+### B1. GEX, zero gamma, walls
+- **Vzorec [E]:** call Γ·OI·100, put Γ·OI·(−100). Dollar GEX = Γ·pozice·násobitel·spot²·0,01.
+- **Předpoklad [C]:** dealeři jsou long cally a short puty. To nikdo neví jistě. OptionMetrics to upravuje modelem.
+- **Čtení (SpotGamma TRACE) [C]:** „cena rychle projíždí přes neutrální/negativní gamma a zastaví se u silné pozitivní“.
+  Pozitivní gamma = dealeři prodávají růst a kupují pokles = nižší volatilita. Negativní = zesilují pohyb.
+- **Call/Put Wall:** SpotGamma je definuje dvakrát různě (podle celkového OI a podle největší net gamma). **Nejasné.**
+- **Hedge Wall [C]:** nad ní nižší realizovaná volatilita.
+- Čtyři režimy GEX × DOOD (OptionMetrics) viz `karticky/v3T-gex-praxe.md`.
+
+### B2. HIRO (SpotGamma)
+- **Co měří [E jako definice]:** součet delta notional z každého opčního obchodu = odhad, kolik musí dealeři hedgovat.
+  Kladné = tlak nahoru. Výpočet je proprietární a část obchodů se filtruje jako „hedgované“.
+- **Postup (checklist) [C]:** alert → čekat, až tok „utichne“ → hledat otočku. Hlavně 0DTE tok = nestabilita.
+- **Rozpor ve vlastním návodu:** FAQ říká, že cena jde za HIRO (sledovat). Strategie „Basic“ říká
+  fade po utichnutí s úspěšností „70 %“ bez metody. Kdy co platí, návod neříká.
+- Historie jen 5 dní. Jen americké akcie/indexy, pro BTC nic.
+
+### B3. TRACE (SpotGamma)
+- Heatmapa SPX 9:30–16:00 ET, aktualizace po 10 minutách. Pozice dealerů jsou model.
+- **Charm [C]:** ke konci dne (po ~15:00 ET) opce ztrácí hodnotu, dealeři kupují/prodávají futures, cena se „lepí“ (pinning).
+- Chybí převod SPX → ES (basis). Musíme si ho spočítat sami.
+
+### B4. BTC opce (Deribit)
+- **Expirace 08:00 UTC [E].** CME BTC futures se vyrovnávají 15:00 UTC [E].
+- Max pain: „smíšené výsledky“, **žádný zdroj nedal úspěšnost**. Příklad: max pain 76k, spot ~85k (Decrypt).
+- Zdroje se **neshodují ve znaménku** dealerské gammy na BTC. Na Deribitu kupují i prodávají opce hlavně retail a fondy.
+- DVOL = BTC „VIX“, používá se jako filtr volatility.
+
+---
+
+## C. Jak se nástroje kombinují (souhrn)
+
+| Vrstva | Nástroj | Otázka | Zdroj |
+|---|---|---|---|
+| 1. Režim dne | GEX/zero gamma, DVOL/VIX, typ dne (IB) | Bude den klidný (návrat) nebo trendový? | SpotGamma, OptionMetrics, CBOT |
+| 2. Úrovně | VWAP ±SD, VAH/VAL/POC, call/put wall, LVN | Kde má smysl něco dělat? | NinjaTrader, SpotGamma |
+| 3. Spoušť | footprint imbalance, delta/CVD, absorpce | Co dělají agresoři právě teď u úrovně? | ATAS, Bookmap |
+| 4. Čas | Open NY (ES/NQ), 08:00 UTC Deribit, konec dne (charm) | Kdy se tok mění? | SpotGamma, Deribit |
+
+Všechny tyto kombinace jsou [C]. Studie (vlna 2–4) ukázaly, že order flow předpovídá BTC jen na
+sekundy, a po poplatcích to nevydělá. Nástroje proto mají smysl jako **filtr režimu a místa vstupu**,
+ne jako samostatný signál.
+
+## Zdroje (přečteno celé, není-li uvedeno jinak)
+- Bookmap: iceberg orders (blog 10/2025), absorption page, learning-center index (jen názvy lekcí, videa nečtena).
+- ATAS: Footprint settings (help 72000606631), Footprint modes (blog 2024), Imbalance (blog 2019).
+- TradingView: Volume footprint charts – complete guide (support 43000726164).
+- SpotGamma: HIRO User Guide PDF (12/2025), TRACE User Manual PDF (7/2024), HIRO checklist, HIRO how-to,
+  „Using HIRO + SG levels for ES/SPY“ (jen 1 věta, video nečteno).
+- NinjaTrader: order-flow layout (Merritt Black). Decrypt: Deribit expirace. Deribit: čas expirace.
+
+---
+
+## D. BTC deriváty: open interest, funding, likvidace, CVD spot vs. perp
+
+### D1. Open interest (OI)
+- [E] OI = hodnota otevřených pozic. Roste při otevírání, klesá při zavírání i likvidaci.
+- [C] Rostoucí OI = do trhu jde nové riziko, **směr neznámý** (každý long má svůj short).
+- [E] Pozor na jednotky: OI v dolarech roste s cenou, i když se počet kontraktů nemění.
+- [E] CryptoQuant „leverage flush“: denní změna OI pod −2σ (365denní okno). V 12/2026 to bylo zhruba −6,2 % (~1 mld USD).
+
+### D2. Funding
+- [E] Většinou každých 8 h (Coinbase každou hodinu). Kladný = longy platí shortům.
+- [E] CryptoQuant od 2020: medián denního fundingu 0,0059 %, záporný 18 % dní, nad 0,037 % = top 5 %.
+  Pozor: CryptoQuant uvádí denní průměr, BloFin 8h sazbu. **Před použitím prahu ověřit jednotku.**
+- [E] Náklad: 0,05 % třikrát denně ≈ 4,5 % měsíčně z nominálu. Na prop účtu by to sežralo cíl.
+- [C] Pravidla BloFin (bez dat): při ±0,05 % a rostoucím OI zmenšit long o 30–50 %, při ±0,1 % nové pozice neotvírat.
+
+### D3. Cena × OI (4 kvadranty, BloFin) [C]
+| Cena | OI | Význam |
+|---|---|---|
+| ↑ | ↑ | nové páky do longu, hlídat funding |
+| ↑ | ↓ | zavírání shortů / vybírání zisku, slabší přesvědčení |
+| ↓ | ↑ | nové shorty nebo uvěznění longisti, riziko likvidací |
+| ↓ | ↓ | odpákování, možné vyčerpání |
+
+### D4. Data k tomu (CryptoQuant, 30denní medián po události, od 2020) [E, test prodejce]
+| Situace | Počet | Medián 30 d | Kolikrát nahoru |
+|---|---|---|---|
+| všechny dny | 2 412 | +1,5 % | 55 % |
+| flush, jakýkoli funding | 47 | +0,8 % | 53 % |
+| flush po přeplněných longách (7d funding > 0,01 %) | 17 | +3,9 % | 65 % |
+| flush při fundingu ≤ 0,01 % | 30 | −1,3 % | 46 % |
+| nárůst OI nad 2σ | 53 | −2,1 % | 42 % |
+Čtení: flush sám o sobě nic nedává. 17 případů je moc málo na závěr. Horizont 30 dní, ne intraday.
+
+### D5. Likvidace a heatmapy
+- [E] Likvidace se spouští podle **mark price**, ne poslední ceny. Burzy hlásí likvidační příkazy různě,
+  veřejný feed max. 1 update/s na trh, události mohou chybět.
+- [E] Likvidační heatmapa = **model** s předpokládanou pákou, ne záznam skutečných likvidací.
+
+### D6. CVD spotu vs. perpu
+- [E] TradingView skript počítá „CVD“ jen jako objem × směr svíčky (přibližně), normalizuje −1..1.
+  Bez backtestu, bez výchozího okna.
+- **Kdo vede (spot nebo perp), žádný z těchto zdrojů nedokládá.** Musíme ověřit sami na datech Binance
+  (máme 1m data spot i futures).
+
+### D7. Jak to kombinovat (BloFin, iTechGuides) [C]
+Funding a OI jsou **filtry a úprava velikosti pozice**, ne spoušť vstupu. Spoušť dává cenová struktura
+a order flow. Chyby, před kterými zdroje varují: „vysoký funding = jistá otočka“ (neplatí, vydrží týdny),
+short jen kvůli fundingu, data z jedné burzy = celý trh.
+
+---
+
+## E. ES a NQ (S&P 500 a Nasdaq futures): order flow v praxi
+
+### E1. Tvrdá fakta o kontraktech [E] (ATAS ES/NQ)
+| | ES | MES | NQ | MNQ |
+|---|---|---|---|---|
+| Tick | 0,25 b. = 12,50 $ | 1,25 $ | 0,25 b. = 5 $ | 0,50 $ |
+| Bod | 50 $ | 5 $ | 20 $ | 2 $ |
+- Globex: neděle–pátek 18:00 → 17:00 ET, pauza 17–18 ET. NYSE zveřejňuje closing imbalance od 15:50 ET.
+- Příklad rizika: stop 5 bodů na ES = 250 $/kontrakt, stop 20 bodů na NQ = 400 $. Malý účet = mikra (MES, MNQ).
+
+### E2. Nastavení
+- Delta = objem na asku − objem na bidu. Příklad ATAS: 800 − 500 = +300 [E].
+- Imbalance: diagonála jako u BTC. NinjaTrader: „většina používá 3:1 a víc“ [C, netestováno].
+  ATAS příklady z jedné svíčky: 5,3×, 5,9×, 4,1× [E, ale bez prahu].
+- **Kotvy musí sedět dohromady [C]:** začátek CVD, VWAP i profilu buď celý Globex, nebo jen RTH (9:30–16:00 ET).
+  Míchání dává jiná čísla.
+- Velké obchody: filtr podle seance, co sedí v RTH, v noci plete [C].
+- Data: footprint potřebuje ticky s příznakem strany od burzy. CQG ho nepoužívá (Sierra Chart přes Phidias) [C].
+
+### E3. Pravidla čtení [C]
+- Jedna velká hodnota ve footprintu nestačí, vždy objem + reakce ceny (ATAS).
+- Divergence delty „sama o sobě otočku neznamená“ (ATAS).
+- Failed break: počkat, až se znovu získaná zóna udrží, první odraz nestačí.
+- NinjaTrader sám: „žádný nástroj spolehlivě nepředpovídá směr“.
+
+### E4. ES vs. NQ [C]
+NQ má ostřejší švihy a tenčí knihu, mizející offery umí rozjet růst i bez objemu. ES je hladší a hlubší.
+NQ nevybírat jen kvůli nižší hodnotě ticku.
+
+### E5. Příklady obchodních plánů ATAS (jeden den, bez úspěšnosti) [E]
+Absorpce 1,4 : 1, divergence 1,37 : 1, failed auction 5 : 1. Přepočítal jsem, čísla sedí. Nejsou to statistiky.
+
+---
+
+## F. Opce: Nasdaq vs. S&P 500
+
+- **Koncentrace [E, SpotGamma 7/2026]:** top 10 firem = 49 % NDX vs. 39 % S&P 500. Nasdaq tedy víc tahá pár megacapů
+  (jejich výsledky = pohyb celého indexu).
+- **Volatilita [E, SpotGamma 7/2026]:** spread VXN − VIX +11,8 (90. percentil od 2001).
+  Od březnových minim do červnových maxim NDX +35 %, SPX +19 %. Data jsou 5–7 měsíců stará.
+- **Zero gamma [C, FlashAlpha]:** NDX/QQQ přepíná do negativní gammy rychleji než SPX/SPY, když tech vede pokles.
+- **0DTE [C]:** SPX/SPY má výrazně větší podíl 0DTE než QQQ/NDX. Číslo nikdo neuvádí.
+- **Vypořádání [C]:** měsíční NDX opce AM (otevírací cena v pátek), týdenní PM. QQQ fyzicky. Mění, kdy se „pin“ projeví.
+- **Hedging [C]:** gamma QQQ se hedguje hlavně v QQQ a NQ, ne v jednotlivých akciích.
+- **Nejasnost:** FlashAlpha uvádí GEX vzorec jednou s 0,01 (na 1% pohyb) a jinde bez. Jednotky vždy kontrolovat.
+- **Chybí:** převod úrovní SPX → ES a NDX/QQQ → NQ (basis). Medium návod nešel otevřít. Spočítáme sami:
+  ES ≈ SPX + basis (úrok − dividendy do expirace), poměr se dá vzít z živých cen. ODHAD, ověřit na datech.
+
+## Zdroje k E a F
+ATAS: ES order flow trading (blog 9/2026), NQ futures order flow guide (blog 10/2026). NinjaTrader: Footprint charts (5/2026).
+Phidias: Order flow trading (10/2026, prop firma s promo). FlashAlpha: QQQ GEX guide (5/2026), NDX & RUT gamma (6/2026).
+SpotGamma: Why Nasdaq volatility is breaking away (7/2026). Vše od prodejců, vše přečteno celé, obrázky ne.
+CryptoQuant leverage flush (11/2026), BloFin funding+OI (9/2026), iTechGuides OI/funding/likvidace (11/2026),
+TradingView skript BTC spot vs perp CVD (jen popis, kód ne).
+
+---
+
+## G. Kdo vede cenu BTC: spot, nebo futures?
+- [E] Frino a kol., *Journal of Futures Markets* 45(4), 2025 (data po 1 s, information share):
+  „futures obecně vedou spot, ale vedení se den ode dne mění“. Při makro překvapeních a mintování Tetheru roste podíl futures.
+  Výsledek závisí na tom, kterou spotovou burzu vybereš. Čten jen abstrakt.
+- [E] arXiv 2506.08718 (2025): spot vs. CME futures, futures spíš vedou, ve vysoké volatilitě smíšené.
+  BTC kapitoly (3.3–3.5) se nepodařilo přečíst, čteno asi 64 z 92 stran.
+- **Perpy (Binance/Bybit) žádná z těchto studií netestuje.** Že perp CVD vede spot, je zatím jen hypotéza.
+  Ověřit na našich 1m datech spot + futures (Binance), až Duy dovolí testy.
+
+---
+
+## H. BTC opce: jak poznat, na které straně jsou dealeři
+- **Klasický GEX (akcie) předpokládá:** investoři cally prodávají a puty kupují. Glassnode říká, že na kryptu to neplatí [C].
+- **Glassnode „taker-flow GEX“ [prodejce]:** dealer = protistrana takera. Pozice dealera = zrcadlo kumulovaného
+  taker toku po strikech a expiracích, z Deribitu, po 10 min [E jako popis]. Metodika je zamčená, žádný backtest.
+  Placené (Professional plán).
+- **Pro nás použitelné zdarma:** Deribit API dává obchody se stranou agresora → stejný princip si spočítáme sami.
+  ODHAD, zda to bude přesné, nevíme, protože nevidíme, kdo je skutečně market maker.
+- **Studie Alexander a kol. (arXiv 2109.02776) [E]:** Deribit 2017–7/2021, 3,4 mil. obchodů, tlak kupujících
+  (Bollen–Whaley). ATM opce hýbe hlavně obchodování volatility, OTM i směrově informovaní.
+  Podíl krátkých opcí (1–7 dní) vzrostl z 19 % (2018) na 38 % (2021). GEX netestuje. Výsledky čteny jen ze shrnutí.
+- **OPEX u S&P [C, SpotGamma 2021]:** do expirace menší denní rozpětí, týden po ní největší. Jen graf, bez statistiky.
+- **0DTE studie NYU (Dalvi & LaFond 2026) [E]:** zavedení denních expirací SPY/QQQ/IWM zvýšilo podíl 0–1DTE o 3,3–3,6 p.b.
+  a podíl market makerů ~+10 p.b. O OPEX ani o znaménku gammy nic.
