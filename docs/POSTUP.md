@@ -98,7 +98,7 @@ Závěr: intraday edge na BTC po nákladech není nikde doložen; nejlépe podlo
   CryptoQuant, BloFin, Deribit API, Databento, Cboe, CME, Anchorage) + studie (Frino 2025, Alexander 2022, Zotikov 2019,
   Frey & Sandas 2009, Fabre & Challet 2025, Kim & Hansen 2026, MDPI Risks 2025, Dalvi & LaFond 2026).
   Každé tvrzení označeno [E] doloženo / [C] tvrzení. Hloubka čtení uvedena u každého zdroje.
-- Výsledek: `knihovna/v5-manual-nastroju.md` (sekce A–P).
+- Výsledek: `knihovna/v5-manual-nastroju.md` (sekce A–V, ~50 zdrojů v 21 dávkách).
 - Hlavní zjištění: návody prodejců dávají nastavení a pravidla čtení, ale **žádný nedokládá úspěšnost**.
   Studie potvrzují, že nástroje ukazují, co se děje (icebergy, tok, režim volatility, časy aktivity),
   ale vydělat jen na nich po poplatcích nikdo nedoložil. Rozumné použití = filtr režimu + místo vstupu.
