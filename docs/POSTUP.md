@@ -110,3 +110,16 @@ Závěr: intraday edge na BTC po nákladech není nikde doložen; nejlépe podlo
   Vyřadil jsem dvojice, které si podle zdrojů protiřečí. Výsledek: 16 806 kombinací (`knihovna/kombinace.csv`, `scripts/kombinace.py`).
 - Test předregistrován v `knihovna/v6-kombinace.md` §5 (trychtýř, OOS 2024–2026, deflated Sharpe, permutace, Wilson).
 - Testy běží ve vlákně „Najít nejlepší kombinace nástrojů“ (toto vlákno nemá přístup k Binance/Deribit).
+
+## 15. Test 9 208 kombinací nástrojů (16. 12. 13:30–14:15)
+- Zadání Duye: stovky kombinací, nejnižší chybovost a nejvyšší zisk. Plán předregistrovaný v `knihovna/v6-kombinace.md` §5.
+- Postup: stažena data Binance (BTCUSDT perp 1m 2021-01 až 2026-11, OI 5 min, funding) → `scripts/kombinace_data.py`
+  spočítal úrovně (VWAP pásma, profil, IB, naked POC, kulatá čísla…), deltu/CVD a režimy jen z minulosti →
+  `scripts/kombinace_test.py` otestoval všech 9 208 kombinací, které jdou z dat Binance (16 s díky numba) →
+  `scripts/kombinace_vyhodnoceni.py`: výběr top 10 jen na 2021–23, ověření 2024–26, deflated Sharpe, permutace, Monte Carlo challenge.
+- Výsledek: **0 vítězů.** Medián −9,8 bps/obchod po nákladech, −0,9 bps i před náklady. Order flow spouště nejsou lepší než
+  obyčejný dotyk úrovně. Nejlepší kandidát K12487: OOS +4,7 bps, Sharpe 0,16, pravděpodobnost 2-Step 2,9 % (náhoda 1,9 %).
+  Detail: `docs/test-kombinace-2021-2026.md`.
+- Zamítnuto: Deribit (DVOL/GEX) – z prostředí nedostupný; aggTrades (T7) – velký objem dat, bez šance na změnu závěru,
+  protože ani hrubý výsledek spouští není kladný.
+- Chyba během práce: cache numba zapekla nulové náklady → opraveno, viz `journal/chyby.md`.

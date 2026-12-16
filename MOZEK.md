@@ -2,7 +2,7 @@
 
 > **Pro jakoukoli AI, která tento projekt přebírá (Claude, GPT, Gemini…):** přečti tento soubor celý jako první.
 > Pak `CLAUDE.md` (pravidla), `mozek/prepis-chatu.md` (celý rozhovor s Duyem) a soubory, na které tu odkazuji.
-> Stav k 16. 12. 2026, 13:30 (Praha). Aktualizuj ho na konci každé session.
+> Stav k 16. 12. 2026, 14:15 (Praha). Aktualizuj ho na konci každé session.
 
 ---
 
@@ -60,6 +60,12 @@
   nákladech, Sharpe ~−2, ne lepší než náhoda. Detail: `docs/test-shen-2021-2026.md` (větev `claude/project-thread-m518il`).
 - Čekají na Duyovo schválení: S2 fade po pohybu ≥ 3σ (De Nicola 2021), S4 long 21–23 UTC (pre-registrováno),
   samostatné testy filtrů režimu (GEX×DOOD, typ dne, víkend). Kandidáti a filtry F1–F13: `docs/nejlepsi-strategie.md`.
+- **Test 9 208 kombinací nástrojů (16. 12.) – 0 vítězů.** Katalog `knihovna/v6-kombinace.md` (režim × úroveň × spoušť × čas
+  × výstup) na BTC perp 1m 2021–11/2026: medián −9,8 bps/obchod po nákladech a −0,9 bps už PŘED náklady. Order flow spouště
+  (delta divergence, absorpce, failed break, CVD průraz, taker extrém, likvidace) nejsou lepší než obyčejný dotyk úrovně.
+  Nejlepší K12487 OOS +4,7 bps, Sharpe 0,16, šance na 2-Step 2,9 % (náhoda 1,9 %). Detail `docs/test-kombinace-2021-2026.md`,
+  kód `scripts/kombinace_*.py` (celý test běží 16 s). Netestováno: Deribit (DVOL/GEX) a aggTrades.
+  **Závěr: minutové kombinace jako hlavní strategie opustit, jít na delší horizont (hodiny–dny).**
 ### 5.3 Nástroje (16. 12., samostudium)
 - **`knihovna/slovnik-nastroju.md`**: všechny pojmy lidsky (DOM, footprint, delta, CVD, imbalance, absorpce, iceberg,
   VWAP, profil, POC, IB, gamma, GEX, zero gamma, walls, 0DTE, VIX, DVOL, skew, funding, OI, likvidace…).
@@ -73,9 +79,10 @@
 
 ## 6. Data zdarma
 - **Binance** (spot + futures 1m, aggTrades s příznakem agresora `m`: true = prodávající agresor) → vlastní CVD a footprint.
-  Cache: `data/btc_1m_{spot,futures}.parquet` (gitignored, obnovit `scripts/stahni_binance.py`, ten je zatím na větvi `claude/project-thread-m518il`).
-- **Deribit** API: opční obchody se stranou takera → vlastní taker-flow GEX. **Z vestavěného prostředí blokováno (403)**,
-  funguje v prostředí „mf-millionaire-trading“.
+  Cache: `data/btc_1m_*.parquet`, `data/rysy.npz` (gitignored; obnovit `scripts/stahni_binance.py futures 2021-01 2026-11`, `scripts/stahni_metriky.py`, `scripts/kombinace_data.py`).
+  Binance metrics (OI 5 min, long/short poměry) a funding zdarma od 2021-01.
+- **Deribit** API: opční obchody se stranou takera → vlastní taker-flow GEX. 16. 12. v prostředí vlákna povolen jen
+  history.deribit.com (www.deribit.com 403) a ten DVOL nevrací („Bad request“).
 - **Hyperliquid:** obchody i s adresami peněženek, zdarma.
 - **ES/NQ:** Databento dává kredit 125 USD (historie obchodů na roky). **Registrace jen se souhlasem Duye.**
 - **SPX/QQQ GEX:** Cboe zpožděné kotace, free API se zpožděním 15–30 min.
@@ -96,7 +103,8 @@
 - Strategie pro 10 × 200k přes víc prop firem.
 
 ## 9. Další krok k cíli
-1. Postavit z dat Binance vlastní **footprint a CVD** (ověřit, že nástroje umíme nastavit).
+1. Předregistrovat a otestovat **denní trend (MA50, 10denní max.) + žebříček propadu** na BTC, nástroje jen jako filtr
+   (minutové kombinace selhaly, viz 5.2). Stejný motor (`scripts/kombinace_*.py`) + Monte Carlo challenge.
 2. Po schválení: testy S2/S4 a filtrů (s náklady, OOS, permutační test, Monte Carlo).
 3. Vybrat prop firmu a spočítat pravděpodobnost projití challenge simulací.
 4. Paper trading → Free Trial → jeden challenge.
