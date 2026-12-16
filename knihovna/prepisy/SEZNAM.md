@@ -18,6 +18,7 @@ Přepisy zatím nestaženy: YouTube z cloudu vyžaduje přihlášení. Stáhnout
 | oePeTQ3q9jM | Price Action Volume Trader | 23 | Orderflow: Absorption & Reversals |
 | rxE_ZLOW12Q | Trader Dale | 36 | Volume Profile – How to Trade POC |
 | 6Ac38LzXj3A | Fractal Flow | 51 | Master Order Flow Trading |
+| PL7LKUsCgIQ | IQCapital | ? | Trading World Champion Reveals the Orderflow Strategy That Won the Robbins Cup (tip od Duye) |
 
 ## Mikrostruktura (akademické)
 | YYnPUPHDY_I | Rama Cont (Oxford) | 59 | Universal features of intraday price formation |
