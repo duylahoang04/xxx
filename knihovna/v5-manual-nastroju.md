@@ -336,3 +336,15 @@ TradingView skript BTC spot vs perp CVD (jen popis, kód ne).
 - **Hyperliquid [E, Bitquery docs]:** zdarma veřejný stream obchodů **i s adresami peněženek obou stran** a L2 kniha.
   Historie fillů zdarma jako surové soubory v S3 (platí se jen přenos, ODHAD malé částky, nutné ověřit před stažením).
   Celotržní data o příkazech (zadání, zrušení) jsou placená (Bitquery). Jediná burza, kde jde sledovat konkrétní velryby.
+
+---
+
+## P. Data pro S&P 500 a Nasdaq za 0 Kč
+- **GEX pro SPX/QQQ zdarma [E]:** ruční stažení zpožděných kotací z Cboe (skript jensolson/SPX-Gamma-Exposure),
+  nebo bezplatné API se zpožděním 15–30 min (HermesGEX: SPX/SPY/QQQ, 30 min; FlowMonkey: SPY/QQQ/IWM, 15 min).
+  FlashAlpha sám přiznává: „žádná free nabídka nedává živý celý řetězec SPX“. Podmínky Cboe ke stahování ověřit.
+- **Order flow ES/NQ [E, Databento]:** nový účet dostane **kredit 125 USD** (platí 6 měsíců). CME data od 2010,
+  obchody i se stranou agresora, MBO (celá kniha) od 2017. ES obchody ~2 GB/měsíc ≈ 1–4 USD/měsíc dat,
+  MBO ~50 GB/měsíc ≈ 25–100 USD/měsíc (ODHAD z NexusFi, ne ceník). Kreditem by se pokryla
+  **historie obchodů ES/NQ na roky zpět bez placení**. Živá data stojí měsíční plán + poplatek CME.
+  → Než cokoli registrujeme, potřebuji souhlas Duye (je to účet u třetí strany, i když zdarma).
