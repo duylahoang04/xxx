@@ -378,3 +378,13 @@ TradingView skript BTC spot vs perp CVD (jen popis, kód ne).
 - **Seance pro volume profile na BTC [E, skript TradingView, newyorský čas]:** Asie 18:00–03:00, Londýn 03:00–09:30,
   New York 09:30–16:00 ET. V UTC v zimě: Asie 23–08, Londýn 08–14:30, NY 14:30–21:00. Každá seance má vlastní POC, VA 70 %, VWAP.
   Pozor: mezera 16–18 ET, a profil z barů ne z ticků (výsledek závisí na timeframe).
+
+---
+
+## T. Jak si delta, CVD a footprint na BTC spočítáme sami (Binance, zdarma)
+- [E] Binance aggTrades: pole `m` = „byl kupec maker?“. **m = true → agresor byl prodávající**, false → kupující.
+  Futures API vrací jen posledních 48 h, historie je v archivu data.binance.vision (denní/měsíční soubory).
+  Spot časy od 2025 v mikrosekundách, futures v ms. Futures aggTrades nezahrnují ADL a pojistný fond.
+- **Recept:** buy_vol/sell_vol podle `m` → delta za bar = buy − sell → CVD = kumulativní součet.
+  Footprint: koš = floor(cena / velikost koše) × velikost koše, součet buy/sell za (bar, koš), imbalance diagonálou (sekce A2).
+- Tím si postavíme vlastní footprint a CVD bez placeného softwaru (Bookmap/ATAS nepotřebujeme pro výzkum).
