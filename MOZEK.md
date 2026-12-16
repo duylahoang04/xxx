@@ -75,6 +75,15 @@
 - `knihovna/v6-kombinace.md` + `knihovna/kombinace.csv`: 16 806 kombinací Režim × Úroveň × Spoušť × Čas × Výstup, každý kámen se zdrojem.
 - Test (předregistrovaný, s korekcí na počet pokusů) běží ve vlákně „Najít nejlepší kombinace nástrojů“. Výsledky doplnit sem.
 
+### 5.5 Zpravodajský bot (16. 12.)
+- Kód `zpravy/`, popis a rešerše `docs/zpravodajsky-bot.md`, nastavení `config/zpravodajsky_bot.yaml`, kalendář
+  `config/kalendar_udalosti.yaml` (FOMC 2027 úplné, CPI/NFP 2027 NEÚPLNÉ → doplnit z bls.gov), zdroje `config/zdroje_zprav.yaml`.
+- Zdarma: Fed/BLS/BEA/SEC RSS, Coinbase status, Bybit oznámení; hodnocení 0–10 pravidly, AI (Haiku) volitelně, vypnuto
+  (ODHAD ~1,4 USD/měsíc). Upozornění Telegram. Výstup pro strategii `stav/pauza.json`. Běží na Duyově PC, ne v cloudu.
+- HFT/banky nepředběhneme (mikrosekundy, kolokace). CPI/NFP jde od 2020 všem naráz na web BLS. Pro držení hodin stačí.
+- **Zjištění:** pravidlo S5 v1 ±30 min nezablokuje v 2027 žádný vstup (CPI 8:30 a FOMC 14:00 NY jsou mimo okna), ale
+  obchody drží přes zprávu. Návrh S5 v2: nedržet přes CPI/FOMC, zavřít 5 min před. Čeká na Duye.
+
 ## 6. Data zdarma
 - **Binance** (spot + futures 1m, aggTrades s příznakem agresora `m`: true = prodávající agresor) → vlastní CVD a footprint.
   Cache: `data/btc_1m_{spot,futures}.parquet` (gitignored, obnovit `scripts/stahni_binance.py`, ten je zatím na větvi `claude/project-thread-m518il`).
@@ -94,6 +103,7 @@
 - Notion deník: odkaz výše. Paměť projektu (Claude): `/channel_private/` (project-goal, preferences, vysledky-testu).
 
 ## 8. Otevřené otázky na Duye
+- Schválit pravidlo S5 v2 (nedržet přes CPI/FOMC)? Zapnout AI hodnocení zpráv (~1,4 USD/měsíc, ODHAD)? Založit Telegram bota?
 - Umí parťák programovat a jaké má GitHub jméno?
 - Schválit testy S2, S4 a filtrů režimu?
 - Registrace Databento (0 Kč, kredit) pro ES/NQ?

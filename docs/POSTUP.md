@@ -110,3 +110,13 @@ Závěr: intraday edge na BTC po nákladech není nikde doložen; nejlépe podlo
   Vyřadil jsem dvojice, které si podle zdrojů protiřečí. Výsledek: 16 806 kombinací (`knihovna/kombinace.csv`, `scripts/kombinace.py`).
 - Test předregistrován v `knihovna/v6-kombinace.md` §5 (trychtýř, OOS 2024–2026, deflated Sharpe, permutace, Wilson).
 - Testy běží ve vlákně „Najít nejlepší kombinace nástrojů“ (toto vlákno nemá přístup k Binance/Deribit).
+
+## 15. Zpravodajský bot (16. 12. 2026, 14:06–14:40 Praha)
+- Zadání Duye: bot, který přijímá zprávy z prvního zdroje (jako banky a algo tradeři) a AI posoudí, jestli zpráva ohrozí trh.
+- Postup: rešerše (BLS a Fed: jak se data zveřejňují a kdo je má dřív; studie Kurov a kol. 2019 o pohybu před zprávou;
+  Fed FEDS Notes 2020 o HFT kolem FOMC; ceny Bloomberg, Newsquawk, Benzinga, FinancialJuice). Kalendář FOMC 2027 z tiskové
+  zprávy Fedu 12. 11. 2026, CPI/NFP 2027 z kalendáře BLS (neúplný výtah). Pak kód `zpravy/` + 15 testů.
+- Výpočet na kalendáři 2027: pravidlo S5 v1 (±30 min) nezablokuje žádný vstup, ale ve všech 21 případech by obchod
+  držel přes zprávu. Návrh v2 v `docs/zpravodajsky-bot.md` §5 (v botu připraveno, vypnuto).
+- Zamítnuto: placené feedy (0 Kč), Binance oznámení (vyžaduje API klíč), GitHub Actions jako místo běhu (zpoždění).
+- Neověřeno: RSS adresy (cloud blokuje weby úřadů) → ověří `python -m zpravy.bot --test-zdroje` u Duye.

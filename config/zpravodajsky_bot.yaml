@@ -1,0 +1,39 @@
+# Nastavení zpravodajského bota. Měníš ho ty (Duy), program ho jen čte.
+
+# --- Pravidlo pauzy kolem plánovaných zpráv (strategie S5 v1, Duy 16. 12. 2026) ---
+pauza:
+  pred_minut: 30          # žádný nový vstup 30 min před zprávou (Duy)
+  po_minut: 30            # a 30 min po ní (Duy)
+  # S5 v1 drží obchod až do 16:00 NY. Obchod z Londýna by tak "přežil" CPI/NFP v 8:30 NY
+  # a obchod z New Yorku FOMC ve 14:00 NY. Pravidlo 30/30 tohle samo neřeší.
+  #   povolit  = jako v1 (pozice smí držet přes zprávu)
+  #   zakazat  = NÁVRH v2: neotevírat obchod, který by držel přes zprávu, a otevřený zavřít
+  #              `zavrit_minut_pred` minut před zprávou. Změna = nová verze strategie + nový test.
+  drzeni_pres_udalost: povolit
+  zavrit_minut_pred: 5    # ODHAD; FXIFY má zákaz obchodů 5 min před a po zprávě (docs/prop-firmy.md)
+  konec_drzeni_ny: "16:00"  # časový výstup S5
+
+# --- Neplánované zprávy (bot je hodnotí 0–10) ---
+neplanovane:
+  pauza_od_skore: 8       # od tohoto skóre: stop novým vstupům + upozornění (ODHAD, upraví se podle deníku)
+  pauza_minut: 60         # jak dlouho trvá pauza po takové zprávě (ODHAD)
+  upozornit_od_skore: 6   # od tohoto skóre jen upozornění na telefon
+
+# --- AI hodnocení (Claude Haiku). Stojí peníze -> vypnuto, dokud Duy neschválí cenu. ---
+# ODHAD ceny: ~300 zpráv/den × ~900 tokenů vstup + ~120 výstup při 0,10/0,50 USD za 1M tokenů
+#   = 0,027 + 0,018 = ~0,05 USD/den = ~1,4 USD/měsíc (~35 Kč). AI se volá jen u zpráv,
+#   které pravidla ohodnotí aspoň na `ai_od_skore`, takže reálně méně.
+ai:
+  zapnuto: false
+  model: claude-haiku-5-5
+  ai_od_skore: 4
+
+# --- Jak často se ptát zdrojů (sekundy). Fed/BLS/SEC žádají slušné tempo (SEC max 10 dotazů/s). ---
+interval_sekund: 20
+# Kolem plánované zprávy (±2 min) se oficiální zdroj čte častěji:
+interval_kolem_udalosti_sekund: 3
+
+# --- Kam ukládat ---
+denik: journal/zpravy.jsonl
+stav_soubor: stav/pauza.json     # sem bot zapisuje, jestli strategie smí otevírat obchody
+videne_soubor: stav/videne.json
