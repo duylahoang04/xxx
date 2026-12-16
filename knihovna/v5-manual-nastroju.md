@@ -259,3 +259,33 @@ TradingView skript BTC spot vs perp CVD (jen popis, kód ne).
   Dealer = protistrana: gamma dealera ≈ −Σ(znaménko × BS gamma × amount × S² × 0,01). Pozor na combo nohy a duplicity bloků.
 - Hloubka historie dokumentace neuvádí. **Z tohoto vlákna je Deribit blokovaný (403)**, z vlákna na prostředí
   „mf-millionaire-trading“ by měl jít. Ověřit tam.
+
+---
+
+## J. VWAP a volume profile: existují čísla?
+- **Hledal jsem statistiky** (jak často cena dojde na pásmo VWAP, jak často se vrací na „naked POC“, jak se chová HVN/LVN).
+  **Veřejně je nikdo nepublikuje.** Skripty na TradingView mají metodu, ale čísla jen v grafu.
+- [E, s výhradou] EdgeTools (TradingView, 2026): 5,8 mil. konfigurací VWAP mean-reversion na 27 ETF (SPY, QQQ…),
+  Bonferroniho korekce, 101 632 „přežilo“, 91 % z nich návrat k průměru, 3,3× víc shortů než longů.
+  Typické nastavení: VWAP okno ~71 barů, odchylka ~2,75σ, držení ~50 barů. **In-sample, hrubě bez nákladů,
+  korelované signály nemodelované.** Není to důkaz, jen mapa, kde hledat.
+- **Dobrá metoda pro naše vlastní měření** (Market_Logic_India, open-source): u každé úrovně (předchozí POC, VAH/VAL,
+  naked POC, max/min dne, AVWAP, HVN/LVN) počítat dotyky jako „odraz/průraz“ trojitou bariérou v ATR,
+  min. 20 dotyků na typ, Wilsonův 95% interval, náklady 0,10R. „Drží“ jen když dolní mez > 50 %.
+  Přesně takhle budeme úrovně ověřovat na BTC/ES, až budou testy povolené.
+- ATAS NQ případ: nastavení Absorption Ratio 350, Days Look Back 90, Speed of Tape 3 s. Jen 1 obchod.
+
+---
+
+## K. Kdy order flow na BTC číst (časy a burzy)
+- [E, z druhé ruky] Kraken BTC hodinová data 2016–2025 (MDPI Risks): 13:00–21:59 UTC (37,5 % dne) nese **50,6 %**
+  denní realizované variance (2022–25), dříve 38,4 %. Nejvolatilnější hodina = otevření NY (15:00 UTC v zimě, 14:00 v létě).
+  **Řídit se newyorskými hodinami, ne pevným UTC.** Zlom v listopadu 2021, ne při spuštění ETF.
+- [E] Víkend: volatilita ~0,6× a objem ~0,45× pracovního dne (2024–25). Podíl víkendu na objemu 16 % (Kaiko 2024, rekordní minimum).
+  Ve dnech, kdy má NYSE svátek, klesá podíl US hodin z 55,7 % na ~42 %.
+- [E] Kaiko 2024: fixing ETF 15–16 h NY má >6,7 % denního objemu, druhá nejrušnější hodina po 15:00 UTC.
+  Binance má špičku při otevření USA, Coinbase při fixingu.
+- [E, z druhé ruky] Kim & Hansen (UNC, arXiv 2607.09426, 2026): Binance perpy 2021–24, v prvních 10 s každé čtvrthodiny
+  (:00, :15, :30, :45) +26 % obchodů, +32 % objemu. Předpověď směru 56,6 %, ale hrubě jen 0,51 bp vs. taker poplatek 5 bp.
+  Opět: vidět jde, vydělat po poplatcích ne.
+- [E] CME BTC futures: od 29. 5. 2026 obchodování 24/7. OI na CME (~103k BTC) v 8/2026 pod Binance (~148k BTC).
