@@ -289,3 +289,28 @@ TradingView skript BTC spot vs perp CVD (jen popis, kód ne).
   (:00, :15, :30, :45) +26 % obchodů, +32 % objemu. Předpověď směru 56,6 %, ale hrubě jen 0,51 bp vs. taker poplatek 5 bp.
   Opět: vidět jde, vydělat po poplatcích ne.
 - [E] CME BTC futures: od 29. 5. 2026 obchodování 24/7. OI na CME (~103k BTC) v 8/2026 pod Binance (~148k BTC).
+
+---
+
+## L. Initial balance (IB) a anchored VWAP
+- **IB [E]:** standard = první hodina RTH (9:30–10:30 ET). Graf 5–30 min.
+- [E] NinjaTrader (NQ, 8/2024–2/2025, 6 měsíců, N neuvedeno): IB se prorazí **jen jednou stranou v 82,17 %** dní.
+  ES 15min opening range: oboustranný průraz >80 % v Q1 2024, ale 68 % za celý rok 2024. Čísla se mění, počítat max. z posledního roku.
+- Četnost rozšíření 1,5× a 2× IB **nikdo nepublikuje**. Skript „IB Base Rates“ to umí spočítat (0,5× a 1×), čísla nejsou veřejně.
+- **Anchored VWAP [C] (Shannon, TrendSpider):** kotvit na swing low/high, výsledky, průraz, FOMC, začátek roku/kvartálu.
+  Nad AVWAP = kupci mají kontrolu, pod = prodejci. Brát jako pásmo, ne přesnou čáru. Víc kotev = zóna souhlasu.
+  **Žádná čísla úspěšnosti.** Pro BTC (24/7) je kotva na čas otevření NY nebo na událost (expirace 08:00 UTC, FOMC).
+
+---
+
+## M. Volatilita jako nástroj režimu (skew, term structure, VIX)
+- **25Δ risk reversal:** rozdíl IV callu a putu při deltě 25. **Pozor na znaménko:** CME = call − put
+  (záporné = puty dražší), Anchorage = put − call (kladné = puty dražší). Před srovnáním čísel vždy ověřit.
+- [E, CME] 5. 2. 2026: RR −19,34 (nejzápornější od 2022), 25Δ put IV 95 % vs. průměr 2025 46 %. Pak BTC ~60k = dno korekce ~50 %.
+- **Term structure:** contango = delší expirace dražší (klid), backwardation = krátké dražší (strach).
+  [E, Cboe] VIX futures v contangu >80 % času od 2010. [C, Cboe] backwardation **není spolehlivý signál k prodeji**,
+  trh se po ní často rychle vrátil (2008, 2011, 2018, 2020).
+- [E, Anchorage 6/2026] BTC (Deribit) poměr IV 30D/7D pod 1,0 ve 49 % obchodních dní 2026 vs. 19–21 % v předchozích letech.
+  IBIT (ETF opce) měl dražší puty v 77,5 % dní od spuštění.
+- **Jak kombinovat [C]:** skew a term structure jsou filtr režimu (klid / strach), stejně jako GEX. Spoušť ne.
+- Nečteno: DVOL, VIX9D, VIX3M, butterfly (Amberdata článek přesměrovaný). Doplnit.
