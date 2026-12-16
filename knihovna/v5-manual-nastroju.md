@@ -357,3 +357,14 @@ TradingView skript BTC spot vs perp CVD (jen popis, kód ne).
 - [E] Den má tvar U (nejvíc aktivity na otevření a zavření). Posledních 5 min: víc hloubky, menší spread.
 - [E] Kolem makro zpráv v 9:00 CT (10:00 ET): těsně před zprávou lidé stahují příkazy, dopad toku na cenu roste,
   volatilita 9:00–9:05 výrazně vyšší. Prakticky: kolem zpráv menší pozice nebo limitní příkazy. Čteno asi 60 %, R² nenalezeno.
+
+---
+
+## R. BTC a akcie: má BTC trader sledovat ES/NQ?
+- [E] Chicago Fed WP 2026-16 (BTC 2013–3/2026, 30min výnosy v hodinách USA): beta BTC k akciím se zlomila kolem 2020.
+  Po 2020 beta k NASDAQu 0,43, k Dow 1,32. Po očištění o Dow už Nasdaq nic nevysvětluje (BTC jde se širokým trhem).
+- [E] Bitwise (2020–11/2026): ve dnech, kdy se QQQ hne < 1 % (58 % dní), jde BTC stejným směrem jen v 54 %.
+  90denní korelace nikdy nebyla „vysoká“. Při velkých pohybech NDX (≥ 5 %) šel BTC vždy stejně (jen 3 případy).
+- [E/C] Wintermute (11/2025): **nesymetrie**, když akcie padají, BTC padá víc, když rostou, BTC skoro nereaguje.
+- **Pro práci s nástroji:** ES/NQ (a jejich gamma režim) sledovat hlavně ve dnech **výprodeje akcií** a velkých pohybů.
+  V klidné dny je BTC od akcií skoro nezávislý. Vliv otevření USA a gammy NQ na BTC nikdo netestoval → otevřená otázka.
