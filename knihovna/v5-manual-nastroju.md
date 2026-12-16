@@ -314,3 +314,15 @@ TradingView skript BTC spot vs perp CVD (jen popis, kód ne).
   IBIT (ETF opce) měl dražší puty v 77,5 % dní od spuštění.
 - **Jak kombinovat [C]:** skew a term structure jsou filtr režimu (klid / strach), stejně jako GEX. Spoušť ne.
 - Nečteno: DVOL, VIX9D, VIX3M, butterfly (Amberdata článek přesměrovaný). Doplnit.
+
+---
+
+## N. Icebergy a spoofing podle studií (ne podle prodejců)
+- [E] Zotikov & Antonov 2019 (CME ES, 1 týden MBO dat): nativní icebergy jsou 0,06 % příkazů, ale ~4 % objemu.
+  Syntetické (od softwaru) 3–14 % objemu, **víc než polovina se zruší** dřív, než se dobere.
+  Odhad zbývající velikosti: přesnost ~53 %, autoři to sami nazývají „slušné“. Spolehlivě poznat jde jen s MBO daty (ID příkazu).
+- [E] Frey & Sandas (Xetra, DAX 2004): icebergy ~16 % provedených akcií. Detekce trefí 6–9 % případů, plané poplachy ~1 %.
+  Dopad na cenu roste s velikostí, ale je to spíš **nabídka likvidity, ne informovaný obchodník**. Pohyb 0,5–1,5 bp.
+- [E] Fabre & Challet 2025 (krypto L3 data): 31 % velkých příkazů by mohlo trh „spoofnout“. Hlavně záleží na **vzdálenosti od nejlepší ceny**.
+- **Co z toho plyne pro Bookmap/ATAS:** iceberg indikátor jen říká „je tu skrytá velikost“. Kolik zbývá a kam to půjde, neříká.
+  Absorpci žádná studie nedefinuje ani netestuje. Na BTC (víc burz, bez MBO) je detekce ještě slabší.
