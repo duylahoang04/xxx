@@ -90,3 +90,16 @@ Každý výsledek: **cíl → zdroje → kroky → výsledek → co jsme zamítl
 ## 12. Samostudium 20 min (16. 12. 12:34–12:54)
 Cíl: najít ziskovost podloženou daty po pádu S1. Hledání: „BTC OOS po nákladech 2022–2025", trend/volatility targeting, intraday sezónnost. 11 zdrojů (`knihovna/karticky/v4-ziskovost-po-nakladech.md`).
 Závěr: intraday edge na BTC po nákladech není nikde doložen; nejlépe podložený je denní trend (MA50, 10denní max.) + řízení propadu. Kandidáti k testu: S3 denní trend s intraday vstupem, S4 21–23 UTC long (předregistrováno), žebřík propadu jako risk management.
+
+## 13. Samostudium nástrojů, 16. 12. 12:41–13:01 (jen učení, žádné testy strategií)
+- Zadání Duye: učit se celých 20 minut, jak pracovat s nástroji order flow a option flow na BTC, Nasdaqu a S&P 500,
+  a jak se kombinují. Nezkoušet strategie.
+- Postup: 12 dávek čtení (návody Bookmap, ATAS, TradingView, NinjaTrader, SpotGamma HIRO/TRACE, FlashAlpha, Glassnode,
+  CryptoQuant, BloFin, Deribit API, Databento, Cboe, CME, Anchorage) + studie (Frino 2025, Alexander 2022, Zotikov 2019,
+  Frey & Sandas 2009, Fabre & Challet 2025, Kim & Hansen 2026, MDPI Risks 2025, Dalvi & LaFond 2026).
+  Každé tvrzení označeno [E] doloženo / [C] tvrzení. Hloubka čtení uvedena u každého zdroje.
+- Výsledek: `knihovna/v5-manual-nastroju.md` (sekce A–P).
+- Hlavní zjištění: návody prodejců dávají nastavení a pravidla čtení, ale **žádný nedokládá úspěšnost**.
+  Studie potvrzují, že nástroje ukazují, co se děje (icebergy, tok, režim volatility, časy aktivity),
+  ale vydělat jen na nich po poplatcích nikdo nedoložil. Rozumné použití = filtr režimu + místo vstupu.
+- Zamítnuto / nečteno: Medium návod ES/NQ GEX (chyba), Amberdata skew (přesměrováno), Deribit API z tohoto vlákna (403).
