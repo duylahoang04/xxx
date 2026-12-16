@@ -388,3 +388,13 @@ TradingView skript BTC spot vs perp CVD (jen popis, kód ne).
 - **Recept:** buy_vol/sell_vol podle `m` → delta za bar = buy − sell → CVD = kumulativní součet.
   Footprint: koš = floor(cena / velikost koše) × velikost koše, součet buy/sell za (bar, koš), imbalance diagonálou (sekce A2).
 - Tím si postavíme vlastní footprint a CVD bez placeného softwaru (Bookmap/ATAS nepotřebujeme pro výzkum).
+
+---
+
+## U. Bloky opcí na BTC (option flow „velkých hráčů“)
+- [E] Paradigm 2023 (>100 000 vlastních blokových obchodů): kopírovat bloky do expirace ≈ nula. Jen bloky >100 BTC
+  a call spready vypadaly lépe, malé vzorky, bez testu významnosti. Kopírování obchodů s volatilitou nevydělalo.
+- [C] Deribit Option Flows (Tony Stewart): popisují struktury (put spready, call overwriting, risk reversaly)
+  a sami přiznávají: „zda jde o sázku, nebo zajištění, je nejasné“. Jediné číslo: skew 15Δ 1M ~20 % ve prospěch putů (11/2025).
+- [C] Falsifylab: 5 „signálů“ z bloků bez jakéhokoli testu, slibuje 200 % ročně → nedůvěryhodné.
+- **Jak číst bloky:** jako kontext, spolu se skew, IV vs. realizovanou volatilitou a změnou OI. Sám blok směr neřekne.
