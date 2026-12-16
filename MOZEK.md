@@ -2,7 +2,7 @@
 
 > **Pro jakoukoli AI, která tento projekt přebírá (Claude, GPT, Gemini…):** přečti tento soubor celý jako první.
 > Pak `CLAUDE.md` (pravidla), `mozek/prepis-chatu.md` (celý rozhovor s Duyem) a soubory, na které tu odkazuji.
-> Stav k 16. 12. 2026, 14:15 (Praha). Aktualizuj ho na konci každé session.
+> Stav k 16. 12. 2026, 14:30 (Praha). Aktualizuj ho na konci každé session.
 
 ---
 
@@ -66,6 +66,10 @@
   Nejlepší K12487 OOS +4,7 bps, Sharpe 0,16, šance na 2-Step 2,9 % (náhoda 1,9 %). Detail `docs/test-kombinace-2021-2026.md`,
   kód `scripts/kombinace_*.py` (celý test běží 16 s). Netestováno: Deribit (DVOL/GEX) a aggTrades.
   **Závěr: minutové kombinace jako hlavní strategie opustit, jít na delší horizont (hodiny–dny).**
+- **S5 „Odraz na VWAP ve směru trendu“ (Duyova strategie, předregistrace `docs/strategie-duy-v1.md`) NEPROŠLA (16. 12.).**
+  32 variant, vítěz z 2021–23 (P2+P3, 2R) v 2024–26: úspěšnost 34 % (na nulu potřeba 55 %), −0,68 R/obchod, Sharpe −2,1,
+  HyroTrader 2-Step ≈ 0 %. Před poplatky je odraz hod mincí (33 % při 2R = nula); stop ~21 bps je proti nákladům ~13 bps moc blízko.
+  Detail `docs/test-s5-vwap.md`, kód `scripts/test_s5_vwap.py`.
 ### 5.3 Nástroje (16. 12., samostudium)
 - **`knihovna/slovnik-nastroju.md`**: všechny pojmy lidsky (DOM, footprint, delta, CVD, imbalance, absorpce, iceberg,
   VWAP, profil, POC, IB, gamma, GEX, zero gamma, walls, 0DTE, VIX, DVOL, skew, funding, OI, likvidace…).

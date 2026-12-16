@@ -123,3 +123,11 @@ Závěr: intraday edge na BTC po nákladech není nikde doložen; nejlépe podlo
 - Zamítnuto: Deribit (DVOL/GEX) – z prostředí nedostupný; aggTrades (T7) – velký objem dat, bez šance na změnu závěru,
   protože ani hrubý výsledek spouští není kladný.
 - Chyba během práce: cache numba zapekla nulové náklady → opraveno, viz `journal/chyby.md`.
+
+## 16. Test S5 „Odraz na VWAP ve směru trendu“ (16. 12. 14:15–14:30)
+- Zadání: Duyova strategie, předregistrovaná v `docs/strategie-duy-v1.md` (32 variant). Pravidla po výsledcích neměněna.
+- Postup: `scripts/test_s5_vwap.py` na stejných datech jako test kombinací, funding podle skutečných sazeb, výběr na 2021–23,
+  ověření 2024–26, deflated Sharpe N = 32, permutace, Monte Carlo HyroTrader 2-Step a 1-Step.
+- Výsledek: **neprošla**, všechny varianty záporné. Diagnostika bez nákladů: úspěšnost ~33 % při 2R = nulová hrubá výhoda.
+  Medián stopu 21 bps, náklady ~13 bps na ztrátový obchod. Detail `docs/test-s5-vwap.md`.
+- Chyby během práce: časy převedené přes `asi8` byly v sekundách místo nanosekund (pandas 2.x) → 0 obchodů. Opraveno převodem na datetime64[m].
