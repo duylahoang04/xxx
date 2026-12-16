@@ -1,5 +1,7 @@
 # Nejlepší strategie z order flow a option flow + jak zvednout win rate
 
+**AKTUALIZACE 2026-12-16: test na datech 2021–2026 ukázal, že edge kandidáta č. 1 zmizel (`docs/test-shen-2021-2026.md`). Kandidát č. 1 v této podobě končí.**
+
 Stav: 2026-12-15. Podklad: ~100 studií v `knihovna/karticky/` (seznam a hloubka čtení dole).
 Vše níže je **hypotéza k otestování**, ne ověřená strategie. Každé pravidlo má zdroj.
 

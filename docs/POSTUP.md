@@ -76,3 +76,18 @@ Každý výsledek: **cíl → zdroje → kroky → výsledek → co jsme zamítl
 **Co se zamítlo:** scalping na order flow, VPIN, opční skew jako směr, pinning, klasická TA, čtvrthodinový efekt (důvody v `docs/nejlepsi-strategie.md` sekce 4).
 **Výsledek:** `docs/nejlepsi-strategie.md` – kandidát č. 1 „Večerní momentum s filtry" (Shen 2022 + F1–F11), záložní „Fade po extrémním pohybu" (De Nicola 2021). Realistický cíl win rate 60–65 % (ODHAD), nutný test na datech 2021–2026.
 **Náklady:** 0 Kč.
+
+## 11. Test strategie č. 1 na datech 2021–2026 (2026-12-16)
+**Zadání:** ověřit, jestli Shenův edge přežil po roce 2020 (pre-registrovaný krok 6.3).
+**Postup:** stažení Binance 1min spot i futures 2021-01–2026-11 (`scripts/stahni_binance.py`, checksumy) →
+pravidla přesně podle studie → maker/taker náklady, odmocninová slippage, maker plnění jen při průchodu cenou →
+IS 2021–23 / OOS 2024–26, regrese, náhodný směr, Deflated Sharpe (72 zkoušek).
+**Výsledek:** edge zmizel (hrubě 0–1,3 bps vs 9,6 bps ve studii; po nákladech −7 až −8 bps, Sharpe −1,9 až −2,4). Detail `docs/test-shen-2021-2026.md`.
+**Zamítnuto:** ladit časy/prahy, dokud to nevyjde (přeladění). Druhý výklad „EST" přidán, ale započten do zkoušek.
+
+## 12. YouTube přepisy (2026-12-16)
+**Zadání:** stáhnout titulky videí o order flow a GEX a naučit se z nich praxi.
+**Postup:** vyhledávání na YouTube funguje (seznam 25 videí: `knihovna/prepisy/SEZNAM.md`), ale stažení titulků
+YouTube z cloudu odmítá („Sign in to confirm you're not a bot"). Obcházení ochrany jsme nezkoušeli.
+**Další krok:** stáhnout přepisy z počítače uživatele (`scripts/stahni_prepisy.py`) nebo je vložit ručně.
+**Náklady:** 0 Kč.

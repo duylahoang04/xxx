@@ -1,0 +1,904 @@
+{
+ "trh": "futures",
+ "casove_pasmo": "America/New_York",
+ "data": {
+  "od": "2021-01-01 00:00:00+00:00",
+  "do": "2026-11-30 23:59:00+00:00",
+  "svicek": 3110400,
+  "chybejicich_minut": 0,
+  "podil_chybejicich": 0.0
+ },
+ "cele_2021_2026": {
+  "regrese_jako_shen": {
+   "beta_onfh": 0.0054,
+   "t_onfh": 0.93,
+   "beta_slh": -0.0035,
+   "t_slh": -0.1,
+   "r2_pct": 0.082
+  },
+  "kombinace": {
+   "zadne": {
+    "obchodu": 1138,
+    "podil_dnu": 0.527,
+    "zisk_na_obchod_bps": 0.01,
+    "uspesnost_pct": 54.39,
+    "rocni_vynos_pct": 0.02,
+    "sharpe": 0.003,
+    "t_stat": 0.01,
+    "max_dd_pct": -14.54,
+    "skew": -0.44,
+    "kurt": 12.87
+   },
+   "maker": {
+    "obchodu": 1074,
+    "podil_dnu": 0.497,
+    "zisk_na_obchod_bps": -7.02,
+    "uspesnost_pct": 41.25,
+    "rocni_vynos_pct": -12.74,
+    "sharpe": -1.91,
+    "t_stat": -4.67,
+    "max_dd_pct": -53.7,
+    "skew": -0.42,
+    "kurt": 12.27
+   },
+   "taker": {
+    "obchodu": 1138,
+    "podil_dnu": 0.527,
+    "zisk_na_obchod_bps": -12.41,
+    "uspesnost_pct": 30.93,
+    "rocni_vynos_pct": -23.88,
+    "sharpe": -3.524,
+    "t_stat": -8.7,
+    "max_dd_pct": -76.02,
+    "skew": -0.45,
+    "kurt": 12.87
+   },
+   "p_nahoda_hrube": 0.5155
+  },
+  "kombinace+F2": {
+   "zadne": {
+    "obchodu": 278,
+    "podil_dnu": 0.129,
+    "zisk_na_obchod_bps": 1.94,
+    "uspesnost_pct": 58.63,
+    "rocni_vynos_pct": 0.91,
+    "sharpe": 0.218,
+    "t_stat": 0.53,
+    "max_dd_pct": -7.16,
+    "skew": -0.51,
+    "kurt": 6.88
+   },
+   "maker": {
+    "obchodu": 270,
+    "podil_dnu": 0.125,
+    "zisk_na_obchod_bps": -5.2,
+    "uspesnost_pct": 49.26,
+    "rocni_vynos_pct": -2.37,
+    "sharpe": -0.568,
+    "t_stat": -1.38,
+    "max_dd_pct": -16.69,
+    "skew": -0.49,
+    "kurt": 6.78
+   },
+   "taker": {
+    "obchodu": 278,
+    "podil_dnu": 0.129,
+    "zisk_na_obchod_bps": -10.52,
+    "uspesnost_pct": 41.01,
+    "rocni_vynos_pct": -4.94,
+    "sharpe": -1.166,
+    "t_stat": -2.87,
+    "max_dd_pct": -27.33,
+    "skew": -0.52,
+    "kurt": 6.9
+   },
+   "p_nahoda_hrube": 0.293
+  },
+  "slh": {
+   "zadne": {
+    "obchodu": 2158,
+    "podil_dnu": 1.0,
+    "zisk_na_obchod_bps": -0.21,
+    "uspesnost_pct": 53.01,
+    "rocni_vynos_pct": -0.75,
+    "sharpe": -0.086,
+    "t_stat": -0.21,
+    "max_dd_pct": -17.22,
+    "skew": -0.5,
+    "kurt": 12.35
+   },
+   "maker": {
+    "obchodu": 2038,
+    "podil_dnu": 0.944,
+    "zisk_na_obchod_bps": -7.36,
+    "uspesnost_pct": 40.24,
+    "rocni_vynos_pct": -25.36,
+    "sharpe": -2.954,
+    "t_stat": -7.19,
+    "max_dd_pct": -78.46,
+    "skew": -0.5,
+    "kurt": 11.95
+   },
+   "taker": {
+    "obchodu": 2158,
+    "podil_dnu": 1.0,
+    "zisk_na_obchod_bps": -12.62,
+    "uspesnost_pct": 30.77,
+    "rocni_vynos_pct": -46.05,
+    "sharpe": -5.314,
+    "t_stat": -12.92,
+    "max_dd_pct": -93.63,
+    "skew": -0.51,
+    "kurt": 12.35
+   },
+   "p_nahoda_hrube": 0.58
+  },
+  "slh+F2": {
+   "zadne": {
+    "obchodu": 547,
+    "podil_dnu": 0.253,
+    "zisk_na_obchod_bps": 0.29,
+    "uspesnost_pct": 55.21,
+    "rocni_vynos_pct": 0.27,
+    "sharpe": 0.046,
+    "t_stat": 0.11,
+    "max_dd_pct": -9.27,
+    "skew": -0.6,
+    "kurt": 7.36
+   },
+   "maker": {
+    "obchodu": 523,
+    "podil_dnu": 0.242,
+    "zisk_na_obchod_bps": -7.21,
+    "uspesnost_pct": 46.08,
+    "rocni_vynos_pct": -6.38,
+    "sharpe": -1.119,
+    "t_stat": -2.73,
+    "max_dd_pct": -33.89,
+    "skew": -0.62,
+    "kurt": 7.29
+   },
+   "taker": {
+    "obchodu": 547,
+    "podil_dnu": 0.253,
+    "zisk_na_obchod_bps": -12.14,
+    "uspesnost_pct": 38.21,
+    "rocni_vynos_pct": -11.23,
+    "sharpe": -1.925,
+    "t_stat": -4.75,
+    "max_dd_pct": -50.0,
+    "skew": -0.61,
+    "kurt": 7.37
+   },
+   "p_nahoda_hrube": 0.4565
+  },
+  "onfh": {
+   "zadne": {
+    "obchodu": 2159,
+    "podil_dnu": 1.0,
+    "zisk_na_obchod_bps": 0.22,
+    "uspesnost_pct": 51.6,
+    "rocni_vynos_pct": 0.79,
+    "sharpe": 0.091,
+    "t_stat": 0.22,
+    "max_dd_pct": -16.3,
+    "skew": -0.06,
+    "kurt": 12.36
+   },
+   "maker": {
+    "obchodu": 2036,
+    "podil_dnu": 0.943,
+    "zisk_na_obchod_bps": -6.81,
+    "uspesnost_pct": 39.59,
+    "rocni_vynos_pct": -23.43,
+    "sharpe": -2.736,
+    "t_stat": -6.66,
+    "max_dd_pct": -75.63,
+    "skew": -0.09,
+    "kurt": 11.98
+   },
+   "taker": {
+    "obchodu": 2159,
+    "podil_dnu": 1.0,
+    "zisk_na_obchod_bps": -12.2,
+    "uspesnost_pct": 30.62,
+    "rocni_vynos_pct": -44.54,
+    "sharpe": -5.137,
+    "t_stat": -12.49,
+    "max_dd_pct": -93.0,
+    "skew": -0.07,
+    "kurt": 12.35
+   },
+   "p_nahoda_hrube": 0.421
+  },
+  "onfh+F2": {
+   "zadne": {
+    "obchodu": 547,
+    "podil_dnu": 0.253,
+    "zisk_na_obchod_bps": 1.69,
+    "uspesnost_pct": 53.56,
+    "rocni_vynos_pct": 1.56,
+    "sharpe": 0.272,
+    "t_stat": 0.66,
+    "max_dd_pct": -10.38,
+    "skew": 0.05,
+    "kurt": 7.35
+   },
+   "maker": {
+    "obchodu": 526,
+    "podil_dnu": 0.244,
+    "zisk_na_obchod_bps": -5.38,
+    "uspesnost_pct": 45.44,
+    "rocni_vynos_pct": -4.78,
+    "sharpe": -0.837,
+    "t_stat": -2.04,
+    "max_dd_pct": -30.06,
+    "skew": 0.06,
+    "kurt": 7.24
+   },
+   "taker": {
+    "obchodu": 547,
+    "podil_dnu": 0.253,
+    "zisk_na_obchod_bps": -10.74,
+    "uspesnost_pct": 38.76,
+    "rocni_vynos_pct": -9.93,
+    "sharpe": -1.709,
+    "t_stat": -4.2,
+    "max_dd_pct": -47.92,
+    "skew": 0.05,
+    "kurt": 7.36
+   },
+   "p_nahoda_hrube": 0.251
+  }
+ },
+ "po_letech_kombinace": {
+  "2021": {
+   "hrube": {
+    "obchodu": 198,
+    "podil_dnu": 0.544,
+    "zisk_na_obchod_bps": -3.42,
+    "uspesnost_pct": 53.03,
+    "rocni_vynos_pct": -6.78,
+    "sharpe": -0.673,
+    "t_stat": -0.67,
+    "max_dd_pct": -9.65,
+    "skew": -0.04,
+    "kurt": 4.95
+   },
+   "maker": {
+    "obchodu": 193,
+    "podil_dnu": 0.53,
+    "zisk_na_obchod_bps": -10.5,
+    "uspesnost_pct": 44.56,
+    "rocni_vynos_pct": -20.33,
+    "sharpe": -2.012,
+    "t_stat": -2.02,
+    "max_dd_pct": -19.02,
+    "skew": -0.02,
+    "kurt": 4.79
+   }
+  },
+  "2022": {
+   "hrube": {
+    "obchodu": 186,
+    "podil_dnu": 0.51,
+    "zisk_na_obchod_bps": 2.8,
+    "uspesnost_pct": 60.22,
+    "rocni_vynos_pct": 5.2,
+    "sharpe": 0.625,
+    "t_stat": 0.62,
+    "max_dd_pct": -5.75,
+    "skew": -0.9,
+    "kurt": 9.09
+   },
+   "maker": {
+    "obchodu": 176,
+    "podil_dnu": 0.482,
+    "zisk_na_obchod_bps": -4.94,
+    "uspesnost_pct": 50.0,
+    "rocni_vynos_pct": -8.69,
+    "sharpe": -1.052,
+    "t_stat": -1.05,
+    "max_dd_pct": -9.42,
+    "skew": -0.88,
+    "kurt": 8.8
+   }
+  },
+  "2023": {
+   "hrube": {
+    "obchodu": 196,
+    "podil_dnu": 0.537,
+    "zisk_na_obchod_bps": 1.07,
+    "uspesnost_pct": 55.61,
+    "rocni_vynos_pct": 2.1,
+    "sharpe": 0.316,
+    "t_stat": 0.32,
+    "max_dd_pct": -5.17,
+    "skew": -0.13,
+    "kurt": 19.29
+   },
+   "maker": {
+    "obchodu": 189,
+    "podil_dnu": 0.518,
+    "zisk_na_obchod_bps": -5.5,
+    "uspesnost_pct": 36.51,
+    "rocni_vynos_pct": -10.4,
+    "sharpe": -1.563,
+    "t_stat": -1.57,
+    "max_dd_pct": -11.91,
+    "skew": -0.12,
+    "kurt": 18.65
+   }
+  },
+  "2024": {
+   "hrube": {
+    "obchodu": 196,
+    "podil_dnu": 0.536,
+    "zisk_na_obchod_bps": -1.65,
+    "uspesnost_pct": 47.45,
+    "rocni_vynos_pct": -3.23,
+    "sharpe": -0.786,
+    "t_stat": -0.79,
+    "max_dd_pct": -6.71,
+    "skew": -0.25,
+    "kurt": 0.96
+   },
+   "maker": {
+    "obchodu": 187,
+    "podil_dnu": 0.511,
+    "zisk_na_obchod_bps": -8.54,
+    "uspesnost_pct": 36.36,
+    "rocni_vynos_pct": -15.93,
+    "sharpe": -3.837,
+    "t_stat": -3.91,
+    "max_dd_pct": -15.31,
+    "skew": -0.2,
+    "kurt": 0.87
+   }
+  },
+  "2025": {
+   "hrube": {
+    "obchodu": 186,
+    "podil_dnu": 0.51,
+    "zisk_na_obchod_bps": 0.21,
+    "uspesnost_pct": 52.69,
+    "rocni_vynos_pct": 0.39,
+    "sharpe": 0.099,
+    "t_stat": 0.1,
+    "max_dd_pct": -3.67,
+    "skew": 1.08,
+    "kurt": 4.71
+   },
+   "maker": {
+    "obchodu": 167,
+    "podil_dnu": 0.458,
+    "zisk_na_obchod_bps": -6.85,
+    "uspesnost_pct": 40.72,
+    "rocni_vynos_pct": -11.43,
+    "sharpe": -2.917,
+    "t_stat": -2.95,
+    "max_dd_pct": -11.04,
+    "skew": 1.15,
+    "kurt": 4.62
+   }
+  },
+  "2026": {
+   "hrube": {
+    "obchodu": 176,
+    "podil_dnu": 0.527,
+    "zisk_na_obchod_bps": 1.38,
+    "uspesnost_pct": 57.95,
+    "rocni_vynos_pct": 2.65,
+    "sharpe": 0.622,
+    "t_stat": 0.59,
+    "max_dd_pct": -3.49,
+    "skew": -2.6,
+    "kurt": 18.44
+   },
+   "maker": {
+    "obchodu": 162,
+    "podil_dnu": 0.485,
+    "zisk_na_obchod_bps": -5.31,
+    "uspesnost_pct": 39.51,
+    "rocni_vynos_pct": -9.39,
+    "sharpe": -2.206,
+    "t_stat": -2.12,
+    "max_dd_pct": -9.74,
+    "skew": -2.51,
+    "kurt": 17.14
+   }
+  }
+ },
+ "in_sample_2021_2023": {
+  "regrese_jako_shen": {
+   "beta_onfh": 0.0089,
+   "t_onfh": 1.17,
+   "beta_slh": 0.003,
+   "t_slh": 0.06,
+   "r2_pct": 0.202
+  },
+  "kombinace": {
+   "zadne": {
+    "obchodu": 580,
+    "podil_dnu": 0.53,
+    "zisk_na_obchod_bps": 0.09,
+    "uspesnost_pct": 56.21,
+    "rocni_vynos_pct": 0.18,
+    "sharpe": 0.021,
+    "t_stat": 0.04,
+    "max_dd_pct": -14.54,
+    "skew": -0.36,
+    "kurt": 8.65
+   },
+   "maker": {
+    "obchodu": 558,
+    "podil_dnu": 0.51,
+    "zisk_na_obchod_bps": -7.05,
+    "uspesnost_pct": 43.55,
+    "rocni_vynos_pct": -13.13,
+    "sharpe": -1.554,
+    "t_stat": -2.7,
+    "max_dd_pct": -33.71,
+    "skew": -0.34,
+    "kurt": 8.37
+   },
+   "taker": {
+    "obchodu": 580,
+    "podil_dnu": 0.53,
+    "zisk_na_obchod_bps": -12.57,
+    "uspesnost_pct": 33.79,
+    "rocni_vynos_pct": -24.32,
+    "sharpe": -2.847,
+    "t_stat": -4.98,
+    "max_dd_pct": -52.46,
+    "skew": -0.36,
+    "kurt": 8.64
+   },
+   "p_nahoda_hrube": 0.4805
+  },
+  "kombinace+F2": {
+   "zadne": {
+    "obchodu": 140,
+    "podil_dnu": 0.128,
+    "zisk_na_obchod_bps": 1.01,
+    "uspesnost_pct": 62.14,
+    "rocni_vynos_pct": 0.47,
+    "sharpe": 0.09,
+    "t_stat": 0.15,
+    "max_dd_pct": -7.16,
+    "skew": -0.53,
+    "kurt": 4.57
+   },
+   "maker": {
+    "obchodu": 136,
+    "podil_dnu": 0.124,
+    "zisk_na_obchod_bps": -6.47,
+    "uspesnost_pct": 52.94,
+    "rocni_vynos_pct": -2.94,
+    "sharpe": -0.56,
+    "t_stat": -0.97,
+    "max_dd_pct": -12.31,
+    "skew": -0.51,
+    "kurt": 4.5
+   },
+   "taker": {
+    "obchodu": 140,
+    "podil_dnu": 0.128,
+    "zisk_na_obchod_bps": -11.68,
+    "uspesnost_pct": 42.14,
+    "rocni_vynos_pct": -5.45,
+    "sharpe": -1.028,
+    "t_stat": -1.79,
+    "max_dd_pct": -17.36,
+    "skew": -0.53,
+    "kurt": 4.58
+   },
+   "p_nahoda_hrube": 0.462
+  },
+  "slh": {
+   "zadne": {
+    "obchodu": 1094,
+    "podil_dnu": 1.0,
+    "zisk_na_obchod_bps": 0.47,
+    "uspesnost_pct": 55.21,
+    "rocni_vynos_pct": 1.7,
+    "sharpe": 0.161,
+    "t_stat": 0.28,
+    "max_dd_pct": -17.22,
+    "skew": -0.48,
+    "kurt": 9.46
+   },
+   "maker": {
+    "obchodu": 1046,
+    "podil_dnu": 0.956,
+    "zisk_na_obchod_bps": -6.88,
+    "uspesnost_pct": 42.73,
+    "rocni_vynos_pct": -24.01,
+    "sharpe": -2.298,
+    "t_stat": -3.98,
+    "max_dd_pct": -53.11,
+    "skew": -0.48,
+    "kurt": 9.23
+   },
+   "taker": {
+    "obchodu": 1094,
+    "podil_dnu": 1.0,
+    "zisk_na_obchod_bps": -12.18,
+    "uspesnost_pct": 34.37,
+    "rocni_vynos_pct": -44.44,
+    "sharpe": -4.216,
+    "t_stat": -7.3,
+    "max_dd_pct": -74.32,
+    "skew": -0.48,
+    "kurt": 9.45
+   },
+   "p_nahoda_hrube": 0.403
+  },
+  "slh+F2": {
+   "zadne": {
+    "obchodu": 266,
+    "podil_dnu": 0.243,
+    "zisk_na_obchod_bps": 1.47,
+    "uspesnost_pct": 59.77,
+    "rocni_vynos_pct": 1.31,
+    "sharpe": 0.193,
+    "t_stat": 0.33,
+    "max_dd_pct": -9.27,
+    "skew": -0.8,
+    "kurt": 6.08
+   },
+   "maker": {
+    "obchodu": 254,
+    "podil_dnu": 0.232,
+    "zisk_na_obchod_bps": -6.75,
+    "uspesnost_pct": 50.39,
+    "rocni_vynos_pct": -5.72,
+    "sharpe": -0.858,
+    "t_stat": -1.49,
+    "max_dd_pct": -20.55,
+    "skew": -0.82,
+    "kurt": 6.06
+   },
+   "taker": {
+    "obchodu": 266,
+    "podil_dnu": 0.243,
+    "zisk_na_obchod_bps": -11.19,
+    "uspesnost_pct": 41.35,
+    "rocni_vynos_pct": -9.93,
+    "sharpe": -1.456,
+    "t_stat": -2.54,
+    "max_dd_pct": -28.15,
+    "skew": -0.8,
+    "kurt": 6.08
+   },
+   "p_nahoda_hrube": 0.368
+  },
+  "onfh": {
+   "zadne": {
+    "obchodu": 1094,
+    "podil_dnu": 1.0,
+    "zisk_na_obchod_bps": -0.37,
+    "uspesnost_pct": 51.37,
+    "rocni_vynos_pct": -1.34,
+    "sharpe": -0.127,
+    "t_stat": -0.22,
+    "max_dd_pct": -16.3,
+    "skew": -0.04,
+    "kurt": 9.44
+   },
+   "maker": {
+    "obchodu": 1058,
+    "podil_dnu": 0.967,
+    "zisk_na_obchod_bps": -7.51,
+    "uspesnost_pct": 40.17,
+    "rocni_vynos_pct": -26.51,
+    "sharpe": -2.535,
+    "t_stat": -4.39,
+    "max_dd_pct": -55.74,
+    "skew": -0.04,
+    "kurt": 9.36
+   },
+   "taker": {
+    "obchodu": 1094,
+    "podil_dnu": 1.0,
+    "zisk_na_obchod_bps": -13.01,
+    "uspesnost_pct": 32.18,
+    "rocni_vynos_pct": -47.48,
+    "sharpe": -4.504,
+    "t_stat": -7.8,
+    "max_dd_pct": -76.34,
+    "skew": -0.04,
+    "kurt": 9.44
+   },
+   "p_nahoda_hrube": 0.593
+  },
+  "onfh+F2": {
+   "zadne": {
+    "obchodu": 266,
+    "podil_dnu": 0.243,
+    "zisk_na_obchod_bps": -0.41,
+    "uspesnost_pct": 53.01,
+    "rocni_vynos_pct": -0.36,
+    "sharpe": -0.054,
+    "t_stat": -0.09,
+    "max_dd_pct": -10.38,
+    "skew": 0.12,
+    "kurt": 6.01
+   },
+   "maker": {
+    "obchodu": 256,
+    "podil_dnu": 0.234,
+    "zisk_na_obchod_bps": -7.97,
+    "uspesnost_pct": 44.14,
+    "rocni_vynos_pct": -6.8,
+    "sharpe": -1.012,
+    "t_stat": -1.76,
+    "max_dd_pct": -21.77,
+    "skew": 0.12,
+    "kurt": 6.0
+   },
+   "taker": {
+    "obchodu": 266,
+    "podil_dnu": 0.243,
+    "zisk_na_obchod_bps": -13.07,
+    "uspesnost_pct": 36.47,
+    "rocni_vynos_pct": -11.6,
+    "sharpe": -1.694,
+    "t_stat": -2.97,
+    "max_dd_pct": -32.09,
+    "skew": 0.11,
+    "kurt": 6.02
+   },
+   "p_nahoda_hrube": 0.538
+  }
+ },
+ "out_of_sample_2024_2026": {
+  "regrese_jako_shen": {
+   "beta_onfh": -0.0027,
+   "t_onfh": -0.41,
+   "beta_slh": -0.0134,
+   "t_slh": -0.31,
+   "r2_pct": 0.047
+  },
+  "kombinace": {
+   "zadne": {
+    "obchodu": 558,
+    "podil_dnu": 0.524,
+    "zisk_na_obchod_bps": -0.07,
+    "uspesnost_pct": 52.51,
+    "rocni_vynos_pct": -0.14,
+    "sharpe": -0.035,
+    "t_stat": -0.06,
+    "max_dd_pct": -7.74,
+    "skew": -0.65,
+    "kurt": 8.1
+   },
+   "maker": {
+    "obchodu": 516,
+    "podil_dnu": 0.485,
+    "zisk_na_obchod_bps": -6.98,
+    "uspesnost_pct": 38.76,
+    "rocni_vynos_pct": -12.34,
+    "sharpe": -3.005,
+    "t_stat": -5.2,
+    "max_dd_pct": -30.32,
+    "skew": -0.6,
+    "kurt": 7.65
+   },
+   "taker": {
+    "obchodu": 558,
+    "podil_dnu": 0.524,
+    "zisk_na_obchod_bps": -12.25,
+    "uspesnost_pct": 27.96,
+    "rocni_vynos_pct": -23.43,
+    "sharpe": -5.498,
+    "t_stat": -9.76,
+    "max_dd_pct": -49.58,
+    "skew": -0.65,
+    "kurt": 8.09
+   },
+   "p_nahoda_hrube": 0.529
+  },
+  "kombinace+F2": {
+   "zadne": {
+    "obchodu": 138,
+    "podil_dnu": 0.13,
+    "zisk_na_obchod_bps": 2.89,
+    "uspesnost_pct": 55.07,
+    "rocni_vynos_pct": 1.37,
+    "sharpe": 0.51,
+    "t_stat": 0.87,
+    "max_dd_pct": -3.11,
+    "skew": 0.39,
+    "kurt": 1.83
+   },
+   "maker": {
+    "obchodu": 134,
+    "podil_dnu": 0.126,
+    "zisk_na_obchod_bps": -3.91,
+    "uspesnost_pct": 45.52,
+    "rocni_vynos_pct": -1.8,
+    "sharpe": -0.67,
+    "t_stat": -1.15,
+    "max_dd_pct": -6.93,
+    "skew": 0.43,
+    "kurt": 1.78
+   },
+   "taker": {
+    "obchodu": 138,
+    "podil_dnu": 0.13,
+    "zisk_na_obchod_bps": -9.34,
+    "uspesnost_pct": 39.86,
+    "rocni_vynos_pct": -4.42,
+    "sharpe": -1.61,
+    "t_stat": -2.81,
+    "max_dd_pct": -12.19,
+    "skew": 0.39,
+    "kurt": 1.83
+   },
+   "p_nahoda_hrube": 0.202
+  },
+  "slh": {
+   "zadne": {
+    "obchodu": 1064,
+    "podil_dnu": 0.999,
+    "zisk_na_obchod_bps": -0.9,
+    "uspesnost_pct": 50.75,
+    "rocni_vynos_pct": -3.26,
+    "sharpe": -0.528,
+    "t_stat": -0.9,
+    "max_dd_pct": -14.02,
+    "skew": -0.49,
+    "kurt": 9.56
+   },
+   "maker": {
+    "obchodu": 992,
+    "podil_dnu": 0.931,
+    "zisk_na_obchod_bps": -7.87,
+    "uspesnost_pct": 37.6,
+    "rocni_vynos_pct": -26.74,
+    "sharpe": -4.376,
+    "t_stat": -7.49,
+    "max_dd_pct": -54.37,
+    "skew": -0.44,
+    "kurt": 9.27
+   },
+   "taker": {
+    "obchodu": 1064,
+    "podil_dnu": 0.999,
+    "zisk_na_obchod_bps": -13.08,
+    "uspesnost_pct": 27.07,
+    "rocni_vynos_pct": -47.71,
+    "sharpe": -7.723,
+    "t_stat": -13.19,
+    "max_dd_pct": -75.26,
+    "skew": -0.49,
+    "kurt": 9.57
+   },
+   "p_nahoda_hrube": 0.807
+  },
+  "slh+F2": {
+   "zadne": {
+    "obchodu": 281,
+    "podil_dnu": 0.264,
+    "zisk_na_obchod_bps": -0.83,
+    "uspesnost_pct": 50.89,
+    "rocni_vynos_pct": -0.8,
+    "sharpe": -0.179,
+    "t_stat": -0.31,
+    "max_dd_pct": -8.09,
+    "skew": 0.19,
+    "kurt": 4.59
+   },
+   "maker": {
+    "obchodu": 269,
+    "podil_dnu": 0.253,
+    "zisk_na_obchod_bps": -7.64,
+    "uspesnost_pct": 42.01,
+    "rocni_vynos_pct": -7.05,
+    "sharpe": -1.57,
+    "t_stat": -2.71,
+    "max_dd_pct": -18.96,
+    "skew": 0.23,
+    "kurt": 4.49
+   },
+   "taker": {
+    "obchodu": 281,
+    "podil_dnu": 0.264,
+    "zisk_na_obchod_bps": -13.05,
+    "uspesnost_pct": 35.23,
+    "rocni_vynos_pct": -12.56,
+    "sharpe": -2.728,
+    "t_stat": -4.79,
+    "max_dd_pct": -30.91,
+    "skew": 0.2,
+    "kurt": 4.59
+   },
+   "p_nahoda_hrube": 0.6185
+  },
+  "onfh": {
+   "zadne": {
+    "obchodu": 1065,
+    "podil_dnu": 1.0,
+    "zisk_na_obchod_bps": 0.82,
+    "uspesnost_pct": 51.83,
+    "rocni_vynos_pct": 2.98,
+    "sharpe": 0.482,
+    "t_stat": 0.82,
+    "max_dd_pct": -8.75,
+    "skew": -0.03,
+    "kurt": 9.62
+   },
+   "maker": {
+    "obchodu": 978,
+    "podil_dnu": 0.918,
+    "zisk_na_obchod_bps": -6.05,
+    "uspesnost_pct": 38.96,
+    "rocni_vynos_pct": -20.27,
+    "sharpe": -3.363,
+    "t_stat": -5.75,
+    "max_dd_pct": -45.41,
+    "skew": -0.21,
+    "kurt": 8.45
+   },
+   "taker": {
+    "obchodu": 1065,
+    "podil_dnu": 1.0,
+    "zisk_na_obchod_bps": -11.37,
+    "uspesnost_pct": 29.01,
+    "rocni_vynos_pct": -41.51,
+    "sharpe": -6.717,
+    "t_stat": -11.47,
+    "max_dd_pct": -70.51,
+    "skew": -0.03,
+    "kurt": 9.61
+   },
+   "p_nahoda_hrube": 0.193
+  },
+  "onfh+F2": {
+   "zadne": {
+    "obchodu": 281,
+    "podil_dnu": 0.264,
+    "zisk_na_obchod_bps": 3.67,
+    "uspesnost_pct": 54.09,
+    "rocni_vynos_pct": 3.54,
+    "sharpe": 0.791,
+    "t_stat": 1.35,
+    "max_dd_pct": -4.85,
+    "skew": -0.0,
+    "kurt": 4.63
+   },
+   "maker": {
+    "obchodu": 270,
+    "podil_dnu": 0.254,
+    "zisk_na_obchod_bps": -2.93,
+    "uspesnost_pct": 46.67,
+    "rocni_vynos_pct": -2.71,
+    "sharpe": -0.608,
+    "t_stat": -1.04,
+    "max_dd_pct": -11.22,
+    "skew": 0.02,
+    "kurt": 4.41
+   },
+   "taker": {
+    "obchodu": 281,
+    "podil_dnu": 0.264,
+    "zisk_na_obchod_bps": -8.54,
+    "uspesnost_pct": 40.93,
+    "rocni_vynos_pct": -8.23,
+    "sharpe": -1.821,
+    "t_stat": -3.15,
+    "max_dd_pct": -23.74,
+    "skew": 0.0,
+    "kurt": 4.62
+   },
+   "p_nahoda_hrube": 0.0825
+  }
+ },
+ "deflated_sharpe_oos_kombinace_maker": {
+  "sharpe_denni": -0.1573,
+  "prah_sr0_denni": 0.0928,
+  "pst_skutecne_kladny": 0.0,
+  "pocet_zkousek": 72
+ }
+}

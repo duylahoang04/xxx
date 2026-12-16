@@ -1,6 +1,6 @@
 # Jak se pracuje s nástroji order flow a option flow (praxe)
 Stav 2026-12-16. Zdroje: průvodci traderů a prodejců (Mind Math Money, SpotGamma, Optimus, TradingView), Bouchaud (Collège de France), kurz Institut Louis Bachelier.
-**Důležité:** žádný z praktických zdrojů neukazuje backtest ani úspěšnost svých pravidel. Pravidla níže jsou **tvrzení traderů** → u nás jen hypotézy k otestování. Videa (TradingView, Optimus, kurz ILB) zatím nečtena – YouTube je zablokovaný.
+**Důležité:** žádný z praktických zdrojů neukazuje backtest ani úspěšnost svých pravidel. Pravidla níže jsou **tvrzení traderů** → u nás jen hypotézy k otestování. Videa zatím nečtena: YouTube z cloudu vyžaduje přihlášení (2026-12-16). Vybraných 25 videí a skript ke stažení z vlastního počítače: `knihovna/prepisy/SEZNAM.md`.
 
 ## Order flow
 
