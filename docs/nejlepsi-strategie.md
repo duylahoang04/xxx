@@ -48,6 +48,11 @@ Vše níže je **hypotéza k otestování**, ne ověřená strategie. Každé pr
 | F10 | Ne přesně na :00/:15/:30 | limit klást s posunem 1–2 min | Hansen 2021; Kim & Hansen 2026 | plnění |
 | F11 | Neplněný limit = žádný obchod | když se limit nevyplní do 5 min, obchod vynechat (ne taker); v backtestu −1 bp po plnění | Albers 2025 (živý test Binance BTC); Fabre & Ragel 2023 | realismus |
 
+**Kandidáti na další filtry (vlna 3, jen k testu, přidají se jen pokud zlepší OOS výsledek):**
+- F4b: místo znaménka GEX 4 režimy dealerů GEX × DOOD (OptionMetrics 2022); z Deribitu zdarma (obchody mají stranu).
+- F12: typ dne podle market profile – momentum jen v trendových dnech (rozšíření > 2× initial balance; CBOT 1996).
+- F13: víkend poloviční velikost (Kaiko 2024/2026: víkend ~½ objemu).
+
 **Velikost pozice:** podle jistoty meta-modelu (zlomkový Kelly, max. dle pravidel prop firmy)
 – Yarbakhsh 2023; Nousiainen 2021 (velikost místo tvrdého filtru).
 
