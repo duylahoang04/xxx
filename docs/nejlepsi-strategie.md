@@ -24,7 +24,11 @@ Vše níže je **hypotéza k otestování**, ne ověřená strategie. Každé pr
 6. Klasická technická analýza na BTC **mimo vzorek selhává** (Hudson & Urquhart 2019: nejlepší pravidlo
    v roce 2018 −0,1 %; Wei 2024: po korekci přežije jen 1 z 7 851 pravidel).
 
-## 2. Hlavní strategie (kandidát č. 1): „Večerní momentum s filtry"
+## ⚠️ Aktualizace 2026-12-16: kandidát č. 1 NEPROŠEL
+Test na BTC 2021–11/2026 (vlákno „Naučit se nástroje z videí a otestovat strategii", `docs/test-shen-2021-2026.md` na větvi claude/project-thread-m518il): −7 až −8 bps na obchod po maker nákladech, Sharpe ~ −2, ne lepší než náhoda; filtr aktivních dnů nepomohl. Podle pre-registrace S1 končí.
+**Další v pořadí:** kandidát č. 2 (fade po extrémním pohybu, De Nicola 2021) a samostatný test, zda filtry režimu (GEX 4 režimy, typ dne, víkend) mají vlastní hodnotu – už ne jako doplněk S1.
+
+## 2. (ZAMÍTNUTO) Hlavní strategie (kandidát č. 1): „Večerní momentum s filtry"
 
 **Základ (Shen 2022, pravidla přesně podle studie):**
 - ONFH = výnos od 17:00 EST předchozího dne do 30 min po otevření s nárůstem objemu (~9:30–10:00 EST).
