@@ -103,3 +103,10 @@ Závěr: intraday edge na BTC po nákladech není nikde doložen; nejlépe podlo
   Studie potvrzují, že nástroje ukazují, co se děje (icebergy, tok, režim volatility, časy aktivity),
   ale vydělat jen na nich po poplatcích nikdo nedoložil. Rozumné použití = filtr režimu + místo vstupu.
 - Zamítnuto / nečteno: Medium návod ES/NQ GEX (chyba), Amberdata skew (přesměrováno), Deribit API z tohoto vlákna (403).
+
+## 14. Katalog kombinací nástrojů (16. 12. 13:30)
+- Zadání Duye: stovky kombinací, najít nejnižší chybovost a nejvyšší zisk.
+- Postup: z manuálu v5 jsem každé pravidlo převedl na stavební kámen se zdrojem: 15 režimů, 11 úrovní, 8 spouští, 5 časových oken, 4 výstupy.
+  Vyřadil jsem dvojice, které si podle zdrojů protiřečí. Výsledek: 16 806 kombinací (`knihovna/kombinace.csv`, `scripts/kombinace.py`).
+- Test předregistrován v `knihovna/v6-kombinace.md` §5 (trychtýř, OOS 2024–2026, deflated Sharpe, permutace, Wilson).
+- Testy běží ve vlákně „Najít nejlepší kombinace nástrojů“ (toto vlákno nemá přístup k Binance/Deribit).
