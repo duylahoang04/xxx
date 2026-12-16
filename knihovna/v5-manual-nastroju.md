@@ -348,3 +348,12 @@ TradingView skript BTC spot vs perp CVD (jen popis, kód ne).
   MBO ~50 GB/měsíc ≈ 25–100 USD/měsíc (ODHAD z NexusFi, ne ceník). Kreditem by se pokryla
   **historie obchodů ES/NQ na roky zpět bez placení**. Živá data stojí měsíční plán + poplatek CME.
   → Než cokoli registrujeme, potřebuji souhlas Duye (je to účet u třetí strany, i když zdarma).
+
+---
+
+## Q. OFI na ES a makro zprávy (Takahashi, arXiv 2508.06788)
+- [E] ES 2008–2013, 1 490 dní, data CME po sekundách, OFI podle Cont 2014. Vliv toku na cenu je významný na horizontu
+  1 s a **šok skoro celý odezní do sekundy**. Potvrzuje, co víme z BTC: OFI je nástroj na provedení příkazu, ne na směr na minuty.
+- [E] Den má tvar U (nejvíc aktivity na otevření a zavření). Posledních 5 min: víc hloubky, menší spread.
+- [E] Kolem makro zpráv v 9:00 CT (10:00 ET): těsně před zprávou lidé stahují příkazy, dopad toku na cenu roste,
+  volatilita 9:00–9:05 výrazně vyšší. Prakticky: kolem zpráv menší pozice nebo limitní příkazy. Čteno asi 60 %, R² nenalezeno.
