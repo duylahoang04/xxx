@@ -86,3 +86,7 @@ Každý výsledek: **cíl → zdroje → kroky → výsledek → co jsme zamítl
 - **Materiály profíků (vlna 3):** GEX white paper, Gamma Gravity, CBOT Market Profile, Kaiko. Kandidáti filtrů F4b, F12, F13 (`knihovna/karticky/v3T`, `v3U`).
 - **Test S1 (jiné vlákno): NEPROŠLA** – BTC 2021–11/2026 −7 až −8 bps/obchod po nákladech, Sharpe ~ −2. Další v pořadí S2 (fade po ≥3σ).
 - **Zamítnuto:** pirátské stahování placených knih (nelegální); místo toho knihovna nebo nákup se souhlasem.
+
+## 12. Samostudium 20 min (16. 12. 12:34–12:54)
+Cíl: najít ziskovost podloženou daty po pádu S1. Hledání: „BTC OOS po nákladech 2022–2025", trend/volatility targeting, intraday sezónnost. 11 zdrojů (`knihovna/karticky/v4-ziskovost-po-nakladech.md`).
+Závěr: intraday edge na BTC po nákladech není nikde doložen; nejlépe podložený je denní trend (MA50, 10denní max.) + řízení propadu. Kandidáti k testu: S3 denní trend s intraday vstupem, S4 21–23 UTC long (předregistrováno), žebřík propadu jako risk management.
