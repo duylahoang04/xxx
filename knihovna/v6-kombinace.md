@@ -92,3 +92,31 @@ Generátor: `scripts/kombinace.py` → `knihovna/kombinace.csv`: **16 806 povole
 - R1–R4, R12, L11 potřebují Deribit (z prostředí „mf-millionaire-trading“ jde, z vestavěného ne).
 - T7 potřebuje aggTrades (velká data, zdarma z data.binance.vision).
 - Akciové filtry (ES/NQ) potřebují Databento (kredit 125 USD), **jen se souhlasem Duye**.
+
+## 7. Jak díly spolu fungují (vysvětlení pro Duye)
+Kombinace je jako kontrolní seznam pilota: obchod jen když **všech 5 dílů řekne ano**. Každý díl odpovídá na jinou otázku:
+1. **Režim** – jaký je dnes trh? (klidný → obchoduju odrazy; trendový → obchoduju průrazy)
+2. **Úroveň** – kde? (jen u míst, kde se velcí rozhodují: VWAP pásmo, POC, max/min včera, IB, gamma zeď)
+3. **Spoušť** – teď? (order flow ukáže, kdo u úrovně vyhrává: divergence delty, absorpce, failed break, CVD potvrzení)
+4. **Čas** – je v trhu dost lidí? (otevření NY, ne víkend, ne 5 min kolem zpráv)
+5. **Výstup** – kdy ven? (cíl a stop dané předem)
+
+### Příklad A: odraz v klidném dni (fade)
+R1 DVOL nízko + R3 kladná gamma → dealeři tlumí pohyby, cena se vrací k průměru.
+L2 cena dojde na VWAP +2 SD. T1 cena udělá nové maximum, ale CVD už ne (kupci docházejí).
+C2 otevření NY. X1 short limitem, cíl VWAP, stop nad maximum + 0,25 ATR.
+
+### Příklad B: průraz v neklidném dni (pokračování)
+R4 záporná gamma + R13 cena opustila IB o víc než 1× → dealeři pohyb zesilují.
+L8 cena prorazí včerejší maximum. T4 CVD dělá nové maximum spolu s cenou (průraz tlačí skuteční kupci).
+C2. X2 long, stop 1 ATR, cíl 1,5R.
+
+### Příklad C: po vyčištění páky
+R7 OI flush (pozice s pákou se zavřely) + R6 funding byl přehřátý (data CryptoQuant: po takovém flushi 65 % nahoru, ale jen 17 případů).
+L4 cena u včerejšího VAL. T6 likvidační kaskáda a obrat svíčky. X3 časový stop 60 min.
+
+### Proč některé kombinace vyřazujeme
+Odraz (fade) v trendovém dni nebo průraz v klidném dni jde proti tomu, co zdroje o režimu říkají. LVN je místo, kde cena projíždí, ne kde se odráží.
+
+### Kontrolní skupina
+T8 = stejné úrovně bez order flow. Když kombinace s order flow nebude lepší než T8, order flow nepřidává nic.
