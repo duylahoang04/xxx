@@ -77,6 +77,10 @@
   **spoušť** (delta, imbalance, absorpce) → **čas** (otevření NY, expirace 08:00 UTC Deribit, zprávy).
 - BTC: ~50 % denní volatility v hodinách USA (13–22 UTC), víkend ~0,5× objem. BTC jde s akciemi hlavně při výprodejích.
 
+### 5.4 Kombinace nástrojů (16. 12.)
+- `knihovna/v6-kombinace.md` + `knihovna/kombinace.csv`: 16 806 kombinací Režim × Úroveň × Spoušť × Čas × Výstup, každý kámen se zdrojem.
+- Test (předregistrovaný, s korekcí na počet pokusů) běží ve vlákně „Najít nejlepší kombinace nástrojů“. Výsledky doplnit sem.
+
 ## 6. Data zdarma
 - **Binance** (spot + futures 1m, aggTrades s příznakem agresora `m`: true = prodávající agresor) → vlastní CVD a footprint.
   Cache: `data/btc_1m_*.parquet`, `data/rysy.npz` (gitignored; obnovit `scripts/stahni_binance.py futures 2021-01 2026-11`, `scripts/stahni_metriky.py`, `scripts/kombinace_data.py`).
