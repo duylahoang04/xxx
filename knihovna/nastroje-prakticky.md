@@ -29,3 +29,12 @@ Stav 2026-12-16. Zdroje: průvodci traderů a prodejců (Mind Math Money, SpotGa
 1. Delta/CVD a absorpce dávají smysl jako **potvrzení** v našem okně, ne jako hlavní signál.
 2. GEX režim (kladný/záporný) je nejlépe podložený (akademicky), zdi a magnety ne.
 3. Prahy, které tradeři neuvádějí, musíme stanovit **před** testem (pre-registrace), jinak hrozí přeladění.
+
+## Známí order flow / option flow tradeři (ověření 2026-12-16)
+Ověřený výsledek (audit) nemá skoro nikdo; níže stav důkazu.
+- **Fabio Valentini** (NQ scalper, order flow + auction market theory): Robbins World Cup, čtvrtletní soutěže: Q4 2023 2. místo 68,6 %, Q1 2024 3. 89,5 %, Q4 2024 2. 218,3 %, Q1 2025 3. 169,7 % (citováno FuturesHive, oficiální tabulky neověřeny). Pravidla z rozhovoru (neověřeno): riziko ~0,25 %/obchod, velikost A/B/C (1 / ½ / ¼), po 3 ztrátách v řadě 30 min pauza, část zisku na +1R, posun stopu po +1,5R, stop 1–2 ticky za absorpcí; jen první 2–3 h po otevření NY; 15m směr, 1m příprava, 15s vstup.
+- **Andrea Unger** (automatizovaný, 4× vítěz World Cup dle vlastních slov, 2012 doloženo brokerem): pravidla nezveřejňuje.
+- **Axia Futures** (Londýn, market profile + order flow): „sedmi- až osmimístné" výsledky jen tvrzené.
+- **Noel Smith / Kai (Cem Karsan)**: opce/volatilita, CAGR „přes 16 %" od 2017, volatilita ~10 % (vlastní údaj).
+- **QVR (Benn Eifert)**: volatilitní fond 1,6 mld. $, 2026 ztráta ~30 % a ukončení → i špičky v opcích prodělávají.
+**Pro nás:** soutěže odměňují nejvyšší % výnos (riziko, přežívající vítězové), prop challenge odměňuje přežití. Bereme risk management (0,25 %/obchod, stop po 3 ztrátách, velikost podle kvality setupu), ne scalping na 15 s (studie: automatizovaně po poplatcích nevychází).
