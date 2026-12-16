@@ -368,3 +368,13 @@ TradingView skript BTC spot vs perp CVD (jen popis, kód ne).
 - [E/C] Wintermute (11/2025): **nesymetrie**, když akcie padají, BTC padá víc, když rostou, BTC skoro nereaguje.
 - **Pro práci s nástroji:** ES/NQ (a jejich gamma režim) sledovat hlavně ve dnech **výprodeje akcií** a velkých pohybů.
   V klidné dny je BTC od akcií skoro nezávislý. Vliv otevření USA a gammy NQ na BTC nikdo netestoval → otevřená otázka.
+
+---
+
+## S. VIX1D a seance pro profil na BTC
+- [E, Cboe] VIX1D = očekávaná volatilita S&P 500 **na dnešní den** z SPX opcí 0DTE a 1DTE, jen v RTH, anualizovaná.
+  Den před CPI/FOMC vzrostl v průměru o 61,4 % (VIX jen 1,9 %). Při SVB (backtest) 15,3 → 40,2.
+- [C] Očekávaný denní pohyb ≈ VIX1D / √252 (VIX 16 ≈ ±1 % za den, toto pravidlo Cboe uvádí pro VIX). Jen pro ES. Pro NQ je VXN.
+- **Seance pro volume profile na BTC [E, skript TradingView, newyorský čas]:** Asie 18:00–03:00, Londýn 03:00–09:30,
+  New York 09:30–16:00 ET. V UTC v zimě: Asie 23–08, Londýn 08–14:30, NY 14:30–21:00. Každá seance má vlastní POC, VA 70 %, VWAP.
+  Pozor: mezera 16–18 ET, a profil z barů ne z ticků (výsledek závisí na timeframe).
