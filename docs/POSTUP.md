@@ -131,3 +131,8 @@ Závěr: intraday edge na BTC po nákladech není nikde doložen; nejlépe podlo
 - Výsledek: **neprošla**, všechny varianty záporné. Diagnostika bez nákladů: úspěšnost ~33 % při 2R = nulová hrubá výhoda.
   Medián stopu 21 bps, náklady ~13 bps na ztrátový obchod. Detail `docs/test-s5-vwap.md`.
 - Chyby během práce: časy převedené přes `asi8` byly v sekundách místo nanosekund (pandas 2.x) → 0 obchodů. Opraveno převodem na datetime64[m].
+
+## 17. Test Hull Suite (TradingView) na BTC denních svíčkách (16. 12. 15:45)
+- Zadání: čísla pro „Hull Suite Strategy“ (HMA 55, jen long / long-short) s náklady a fundingem, srovnání s buy & hold a MA50.
+- Postup: `scripts/test_hull_suite.py`, perp 2021–11/2026 + spot 1d od 2017 (staženo z data.binance.vision), IS/OOS, citlivost délky, MC HyroTrader.
+- Výsledek: Hull55-A IS −22,48 % CAGR, OOS +17,93 %. MA50-A je stejně dobrý nebo lepší. 2-Step ~17 % při páce 1×. Detail `docs/test-hull-suite.md`.

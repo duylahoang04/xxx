@@ -70,6 +70,9 @@
   32 variant, vítěz z 2021–23 (P2+P3, 2R) v 2024–26: úspěšnost 34 % (na nulu potřeba 55 %), −0,68 R/obchod, Sharpe −2,1,
   HyroTrader 2-Step ≈ 0 %. Před poplatky je odraz hod mincí (33 % při 2R = nula); stop ~21 bps je proti nákladům ~13 bps moc blízko.
   Detail `docs/test-s5-vwap.md`, kód `scripts/test_s5_vwap.py`.
+- **Hull Suite (TradingView, HMA 55) na BTC denně (16. 12.):** jen long perp IS 2021–23 −22,48 % CAGR, OOS 2024–26 +17,93 %
+  (Sharpe 0,68, DD 34,7 %). MA50 cross je stejně dobrý nebo lepší. HyroTrader 2-Step ~17 % (páka 1×, kvůli denním propadům > 5 %).
+  TradingView bez nákladů nadhodnocuje o 1–6 p.b. CAGR (hlavně funding). Detail `docs/test-hull-suite.md`.
 ### 5.3 Nástroje (16. 12., samostudium)
 - **`knihovna/slovnik-nastroju.md`**: všechny pojmy lidsky (DOM, footprint, delta, CVD, imbalance, absorpce, iceberg,
   VWAP, profil, POC, IB, gamma, GEX, zero gamma, walls, 0DTE, VIX, DVOL, skew, funding, OI, likvidace…).
