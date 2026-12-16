@@ -1,5 +1,8 @@
 # MF Millionaire – AI daytrading
 
+> Začni tady: [MOZEK.md](MOZEK.md) = všechno, co AI o projektu ví (předávací dokument pro jakoukoli AI).
+
+
 Cíl: do června 2027 ověřit, jestli AI (Claude) dokáže obchodovat daytrading podle
 order flow a option flow tak, aby prošla certifikací fundovaného účtu a vydělávala ~1 % měsíčně.
 
