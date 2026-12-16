@@ -76,3 +76,13 @@ Každý výsledek: **cíl → zdroje → kroky → výsledek → co jsme zamítl
 **Co se zamítlo:** scalping na order flow, VPIN, opční skew jako směr, pinning, klasická TA, čtvrthodinový efekt (důvody v `docs/nejlepsi-strategie.md` sekce 4).
 **Výsledek:** `docs/nejlepsi-strategie.md` – kandidát č. 1 „Večerní momentum s filtry" (Shen 2022 + F1–F11), záložní „Fade po extrémním pohybu" (De Nicola 2021). Realistický cíl win rate 60–65 % (ODHAD), nutný test na datech 2021–2026.
 **Náklady:** 0 Kč.
+
+## 11. Den 2026-12-16 dopoledne: nástroje, tradeři, materiály profíků
+- **Rekapitulace** noci: 106 studií, S1 vybrána (Shen + filtry).
+- **Nástroje order flow / option flow** ze studií vypsány (OFI, nerovnováha fronty, taker flow, VPIN zamítnut, GEX, VWKS, skew, risk reversal, VRP).
+- **Prostředí:** Duy přidal www.youtube.com do prostředí „mf-millionaire-trading" (výchozí). Nové vlákno stahuje přepisy videí a BTC data.
+- **Praxe nástrojů** (`knihovna/nastroje-prakticky.md`): praktické zdroje nemají backtesty, pravidla traderů = jen hypotézy.
+- **Tradeři:** ověřitelný jen Valentini (Robbins Cup umístění, citováno), Unger (automat, 4× vítěz dle sebe); QVR −30 % 2026 jako varování. Bereme risk management (0,25 %/obchod, stop po 3 ztrátách).
+- **Materiály profíků (vlna 3):** GEX white paper, Gamma Gravity, CBOT Market Profile, Kaiko. Kandidáti filtrů F4b, F12, F13 (`knihovna/karticky/v3T`, `v3U`).
+- **Test S1 (jiné vlákno): NEPROŠLA** – BTC 2021–11/2026 −7 až −8 bps/obchod po nákladech, Sharpe ~ −2. Další v pořadí S2 (fade po ≥3σ).
+- **Zamítnuto:** pirátské stahování placených knih (nelegální); místo toho knihovna nebo nákup se souhlasem.
