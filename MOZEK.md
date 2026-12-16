@@ -73,7 +73,7 @@
 
 ## 6. Data zdarma
 - **Binance** (spot + futures 1m, aggTrades s příznakem agresora `m`: true = prodávající agresor) → vlastní CVD a footprint.
-  Cache: `data/btc_1m_{spot,futures}.parquet` (gitignored, obnovit `scripts/stahni_binance.py`).
+  Cache: `data/btc_1m_{spot,futures}.parquet` (gitignored, obnovit `scripts/stahni_binance.py`, ten je zatím na větvi `claude/project-thread-m518il`).
 - **Deribit** API: opční obchody se stranou takera → vlastní taker-flow GEX. **Z vestavěného prostředí blokováno (403)**,
   funguje v prostředí „mf-millionaire-trading“.
 - **Hyperliquid:** obchody i s adresami peněženek, zdarma.
@@ -81,7 +81,7 @@
 - **SPX/QQQ GEX:** Cboe zpožděné kotace, free API se zpožděním 15–30 min.
 - **Studie:** OpenAlex, arXiv, Semantic Scholar (`scripts/hledej_studie.py`).
 - **YouTube:** z cloudu přepisy odmítá („nejsi bot?“). Jde jen na Duyově počítači nebo ručním vložením.
-  Seznam 25 videí: `knihovna/prepisy/SEZNAM.md`.
+  Seznam 25 videí: `knihovna/prepisy/SEZNAM.md` (na větvi `claude/project-thread-m518il`).
 
 ## 7. Prostředí a nástroje
 - Repo: `duylahoang04/mf-millionaire-trading` (soukromý), větev `main`.
