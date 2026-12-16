@@ -326,3 +326,13 @@ TradingView skript BTC spot vs perp CVD (jen popis, kód ne).
 - [E] Fabre & Challet 2025 (krypto L3 data): 31 % velkých příkazů by mohlo trh „spoofnout“. Hlavně záleží na **vzdálenosti od nejlepší ceny**.
 - **Co z toho plyne pro Bookmap/ATAS:** iceberg indikátor jen říká „je tu skrytá velikost“. Kolik zbývá a kam to půjde, neříká.
   Absorpci žádná studie nedefinuje ani netestuje. Na BTC (víc burz, bez MBO) je detekce ještě slabší.
+
+---
+
+## O. DVOL a Hyperliquid (nové zdroje dat zdarma)
+- **DVOL [E, Deribit 2021]:** 30denní implikovaná volatilita BTC z opcí, vzorec jako VIX (variance swap), počítá se každou sekundu,
+  vyhlazená (IQM 120 bodů + EMA). **Převod na očekávaný denní pohyb: DVOL / √365 ≈ DVOL / 19,1.**
+  DVOL 60 ≈ 3,1 % za den (1σ), DVOL 90 ≈ 4,7 %. Použití: velikost stopu a cíle podle režimu, ne podle pocitu.
+- **Hyperliquid [E, Bitquery docs]:** zdarma veřejný stream obchodů **i s adresami peněženek obou stran** a L2 kniha.
+  Historie fillů zdarma jako surové soubory v S3 (platí se jen přenos, ODHAD malé částky, nutné ověřit před stažením).
+  Celotržní data o příkazech (zadání, zrušení) jsou placená (Bitquery). Jediná burza, kde jde sledovat konkrétní velryby.
