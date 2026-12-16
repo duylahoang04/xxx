@@ -246,3 +246,16 @@ TradingView skript BTC spot vs perp CVD (jen popis, kód ne).
 - **OPEX u S&P [C, SpotGamma 2021]:** do expirace menší denní rozpětí, týden po ní největší. Jen graf, bez statistiky.
 - **0DTE studie NYU (Dalvi & LaFond 2026) [E]:** zavedení denních expirací SPY/QQQ/IWM zvýšilo podíl 0–1DTE o 3,3–3,6 p.b.
   a podíl market makerů ~+10 p.b. O OPEX ani o znaménku gammy nic.
+
+---
+
+## I. Jak si option flow BTC spočítat zdarma (Deribit API)
+- [E] `public/get_last_trades_by_currency` (kind=option, max 1000 obchodů na dotaz, stránkování přes has_more).
+  Bez přihlášení. Pole `direction` = **strana takera** (buy = taker koupil), dále `iv`, `index_price`, `amount` (v BTC),
+  `block_trade_id`, `liquidation`, `combo_id`. Strike, expirace a typ se čtou z názvu (např. BTC-24APR26-72000-C).
+- [E] Varianta „_and_time“ má v dokumentaci rozpor (Public vs. scope trade:read). Ověřit.
+- [E] Bloky: `public/get_block_rfq_trades`, mohou být publikovány se zpožděním, takže starší data se doplňují.
+- Jak stavět taker-flow GEX (náš postup, ODHAD): znaménko +1/−1 podle takera × velikost → součet po strikech.
+  Dealer = protistrana: gamma dealera ≈ −Σ(znaménko × BS gamma × amount × S² × 0,01). Pozor na combo nohy a duplicity bloků.
+- Hloubka historie dokumentace neuvádí. **Z tohoto vlákna je Deribit blokovaný (403)**, z vlákna na prostředí
+  „mf-millionaire-trading“ by měl jít. Ověřit tam.
