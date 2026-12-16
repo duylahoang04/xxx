@@ -398,3 +398,13 @@ TradingView skript BTC spot vs perp CVD (jen popis, kód ne).
   a sami přiznávají: „zda jde o sázku, nebo zajištění, je nejasné“. Jediné číslo: skew 15Δ 1M ~20 % ve prospěch putů (11/2025).
 - [C] Falsifylab: 5 „signálů“ z bloků bez jakéhokoli testu, slibuje 200 % ročně → nedůvěryhodné.
 - **Jak číst bloky:** jako kontext, spolu se skew, IV vs. realizovanou volatilitou a změnou OI. Sám blok směr neřekne.
+
+---
+
+## V. Hloubka knihy BTC (DOM) podle burz
+- [E, Kaiko přes CryptoSlate, 2025–4/2026] 1% hloubka BTC: Binance ~30 mil. USD, Coinbase 16–20 mil., Bybit/OKX/Gemini 10–15 mil.
+- [E, Kaiko 2023] Binance měl 30,7 % světové hloubky, ale 64,3 % objemu. Top 8 burz = 92 % hloubky.
+- [C] Víkend a noc = tenčí kniha, 1. 2. 2026 (sobota) pád pod 78k a likvidace ~2,2 mld USD.
+  Rozdíl cen mezi Binance a Bybit při výprodeji 10/2025 až 643 USD po minuty.
+- **Prakticky:** DOM jedné burzy ukazuje jen část trhu. Pro BTC sledovat Binance (perp + spot) a Coinbase (US tok).
+  Článek o „toxických hodinách“ nešel otevřít.
