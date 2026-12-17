@@ -2,7 +2,7 @@
 
 > **Pro jakoukoli AI, která tento projekt přebírá (Claude, GPT, Gemini…):** přečti tento soubor celý jako první.
 > Pak `CLAUDE.md` (pravidla), `mozek/prepis-chatu.md` (celý rozhovor s Duyem) a soubory, na které tu odkazuji.
-> Stav k 16. 12. 2026, 14:30 (Praha). Aktualizuj ho na konci každé session.
+> Stav k 16. 12. 2026, 13:30 (Praha). Aktualizuj ho na konci každé session.
 
 ---
 
@@ -55,28 +55,16 @@
 - Nejlépe podložené: **denní trend** (MA50, MAX(10)) a **žebříček drawdownu** (Talyxion: −20 % expozice při −2 %,
   −40 % při −4 %, flat při −6 %, den pauza). Filtr nákladů (Bysik): obchodovat jen když předpověď > 2× náklady.
 - Po vyplnění limitu je průměrně −1 bp nepříznivý výběr (Albers 2025).
-### 5.2 Testy
-- **Kandidát S1 = večerní momentum (Shen 2022) NEPROŠEL** na BTC 2021–11/2026: −7 až −8 bp/obchod po maker
-  nákladech, Sharpe ~−2, ne lepší než náhoda. Detail: `docs/test-shen-2021-2026.md` (větev `claude/project-thread-m518il`).
-- Čekají na Duyovo schválení: S2 fade po pohybu ≥ 3σ (De Nicola 2021), S4 long 21–23 UTC (pre-registrováno),
-  samostatné testy filtrů režimu (GEX×DOOD, typ dne, víkend). Kandidáti a filtry F1–F13: `docs/nejlepsi-strategie.md`.
-- **Test 9 208 kombinací nástrojů (16. 12.) – 0 vítězů.** Katalog `knihovna/v6-kombinace.md` (režim × úroveň × spoušť × čas
-  × výstup) na BTC perp 1m 2021–11/2026: medián −9,8 bps/obchod po nákladech a −0,9 bps už PŘED náklady. Order flow spouště
-  (delta divergence, absorpce, failed break, CVD průraz, taker extrém, likvidace) nejsou lepší než obyčejný dotyk úrovně.
-  Nejlepší K12487 OOS +4,7 bps, Sharpe 0,16, šance na 2-Step 2,9 % (náhoda 1,9 %). Detail `docs/test-kombinace-2021-2026.md`,
-  kód `scripts/kombinace_*.py` (celý test běží 16 s). Netestováno: Deribit (DVOL/GEX) a aggTrades.
-  **Závěr: minutové kombinace jako hlavní strategie opustit, jít na delší horizont (hodiny–dny).**
-- **S5 „Odraz na VWAP ve směru trendu“ (Duyova strategie, předregistrace `docs/strategie-duy-v1.md`) NEPROŠLA (16. 12.).**
-  32 variant, vítěz z 2021–23 (P2+P3, 2R) v 2024–26: úspěšnost 34 % (na nulu potřeba 55 %), −0,68 R/obchod, Sharpe −2,1,
-  HyroTrader 2-Step ≈ 0 %. Před poplatky je odraz hod mincí (33 % při 2R = nula); stop ~21 bps je proti nákladům ~13 bps moc blízko.
-  Detail `docs/test-s5-vwap.md`, kód `scripts/test_s5_vwap.py`.
-- **Hull Suite (TradingView, HMA 55) na BTC denně (16. 12.):** jen long perp IS 2021–23 −22,48 % CAGR, OOS 2024–26 +17,93 %
-  (Sharpe 0,68, DD 34,7 %). MA50 cross je stejně dobrý nebo lepší. HyroTrader 2-Step ~17 % (páka 1×, kvůli denním propadům > 5 %).
-  TradingView bez nákladů nadhodnocuje o 1–6 p.b. CAGR (hlavně funding). Detail `docs/test-hull-suite.md`.
-- **S6 denní trend + Duyovo riziko (17. 12.) NEPROŠLA (2 z 5 kritérií).** Vítěz MA50 long/short, stop 2×ATR20:
-  BTC OOS 2024–26 Sharpe 0,67, DD 4,71 %, CAGR 3,41 %; čisté ETH 2021–26 Sharpe 0,68, DD 6,03 %. Ale DSR 0,57, permutace p 0,10 (ETH 0,04)
-  a HyroTrader 2-Step ≈ 0 %: zabíjí ho pravidlo „30 dní bez uzavřeného obchodu“ (12 mezer > 30 dní) a nízký výnos.
-  První strategie kladná po nákladech na BTC i ETH. Detail `docs/test-s6-denni-trend.md`.
+### 5.2 Testy (stav 17. 12.)
+Všechny s náklady, funding, OOS a Monte Carlo podle pravidel HyroTrader. Detail v `vysledky-testu` a `docs/test-*.md`.
+| Strategie | Výsledek |
+|---|---|
+| S1 Shen večerní momentum (1 min) | NEPROŠLA: −7 až −8 bp/obchod, Sharpe ~−2 |
+| 9 208 kombinací nástrojů (1 min) | NEPROŠLO: 0 vítězů, nejlepší jako náhoda (2,9 % vs 1,9 %) |
+| S5 Duyův VWAP odraz | NEPROŠLA: −0,68 R/obchod, Sharpe −2,1 |
+| Hull Suite (denní) | nepřidává nic proti MA50 |
+| **S6 denní trend MA50 long/short, stop 2×ATR** | NEPROŠLA (3/6 kritérií), ale **nejlepší dosud**: Sharpe ~0,67 BTC i ETH, DD < 6 %. Challenge 0 % kvůli pravidlu „30 dní bez uzavřeného obchodu“ |
+**Závěr:** intradenní order flow 3× selhal. Směr = **denní trend** na více trzích. Další: S6 v2 (viz sekce 9).
 ### 5.3 Nástroje (16. 12., samostudium)
 - **`knihovna/slovnik-nastroju.md`**: všechny pojmy lidsky (DOM, footprint, delta, CVD, imbalance, absorpce, iceberg,
   VWAP, profil, POC, IB, gamma, GEX, zero gamma, walls, 0DTE, VIX, DVOL, skew, funding, OI, likvidace…).
@@ -89,15 +77,30 @@
 - BTC: ~50 % denní volatility v hodinách USA (13–22 UTC), víkend ~0,5× objem. BTC jde s akciemi hlavně při výprodejích.
 
 ### 5.4 Kombinace nástrojů (16. 12.)
-- `knihovna/v6-kombinace.md` + `knihovna/kombinace.csv`: 16 806 kombinací Režim × Úroveň × Spoušť × Čas × Výstup, každý kámen se zdrojem.
-- Test (předregistrovaný, s korekcí na počet pokusů) běží ve vlákně „Najít nejlepší kombinace nástrojů“. Výsledky doplnit sem.
+- `knihovna/v6-kombinace.md`: 16 806 kombinací, z toho 9 208 otestováno → 0 vítězů (viz 5.2).
+
+### 5.5 Neověřené zdroje (TikTok @zscored aj.) → `knihovna/v7-poznatky-zscored.md`
+Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprve pak použijeme. 16 převzatých zásad, hlavní:
+- Order flow a heatmapa jen jako kontext. „Zdi“ v knize nejsou závazek (rušení, víc burz).
+- Výhodu hledat u **nucených účastníků** (likvidace, funding, expirace, ETF toky) a v tom, co velké firmy nechtějí:
+  **držet riziko delší dobu**. Rychlostí nikdy nevyhrajeme.
+- Prop účet = pohlcující hranice → optimalizovat **přežití**. Každá simulace se srovnává se **strategií bez výhody**.
+- **Počítat všechny pokusy v projektu** (zatím > 9 250) pro opravený Sharpe. Hezká křivka nic nedokazuje.
+- **Šíře:** stejná pravidla na více trzích. ML jen na volatilitu a režim, ne na předpověď dalšího ticku.
+- Stres test skluzu stopek 5/20/50 bp (likvidita mizí při prudkém pohybu).
+
+### 5.6 Mozek vs. reflexy (rychlost)
+- Claude (jazykový model) **nikdy nebude obchodovat v mikro- ani milisekundách**: síť + výpočet = stovky ms až sekundy.
+- Proto (`docs/ARCHITEKTURA.md`): **kód = reflexy** (vstup, stop, limity prop firmy, ms), **Claude = mozek**
+  (píše a testuje kód, ráno nastaví režim, večer rozebere chyby). HFT dělají malé ML modely v C++/FPGA u burzy, to není naše hra.
+- Na denním grafu rychlost nehraje roli. „Zrychlení“ pro nás = **rychlejší výzkum** (skripty, automatické testy, hotový
+  motor backtestu, který přijme nové pravidlo a za minuty vrátí verdikt), ne rychlejší obchody.
 
 ## 6. Data zdarma
 - **Binance** (spot + futures 1m, aggTrades s příznakem agresora `m`: true = prodávající agresor) → vlastní CVD a footprint.
-  Cache: `data/btc_1m_*.parquet`, `data/rysy.npz` (gitignored; obnovit `scripts/stahni_binance.py futures 2021-01 2026-11`, `scripts/stahni_metriky.py`, `scripts/kombinace_data.py`).
-  Binance metrics (OI 5 min, long/short poměry) a funding zdarma od 2021-01.
-- **Deribit** API: opční obchody se stranou takera → vlastní taker-flow GEX. 16. 12. v prostředí vlákna povolen jen
-  history.deribit.com (www.deribit.com 403) a ten DVOL nevrací („Bad request“).
+  Cache: `data/btc_1m_{spot,futures}.parquet` (gitignored, obnovit `scripts/stahni_binance.py`, ten je zatím na větvi `claude/project-thread-m518il`).
+- **Deribit** API: opční obchody se stranou takera → vlastní taker-flow GEX. **Z vestavěného prostředí blokováno (403)**,
+  funguje v prostředí „mf-millionaire-trading“.
 - **Hyperliquid:** obchody i s adresami peněženek, zdarma.
 - **ES/NQ:** Databento dává kredit 125 USD (historie obchodů na roky). **Registrace jen se souhlasem Duye.**
 - **SPX/QQQ GEX:** Cboe zpožděné kotace, free API se zpožděním 15–30 min.
@@ -112,17 +115,16 @@
 - Notion deník: odkaz výše. Paměť projektu (Claude): `/channel_private/` (project-goal, preferences, vysledky-testu).
 
 ## 8. Otevřené otázky na Duye
-- Umí parťák programovat a jaké má GitHub jméno?
-- Schválit testy S2, S4 a filtrů režimu?
-- Registrace Databento (0 Kč, kredit) pro ES/NQ?
-- Strategie pro 10 × 200k přes víc prop firem.
+- Riziko pro S6 v2 (karta: porovnat 1 / 1,5 / 2 %) a pokyn „testuj“.
+- Ověřit u podpory HyroTrader pravidlo 30 dní (stačí částečné uzavření?).
+- GitHub jméno parťáka; registrace Databento (0 Kč) pro ES/NQ.
 
 ## 9. Další krok k cíli
-1. Předregistrovat a otestovat **denní trend (MA50, 10denní max.) + žebříček propadu** na BTC, nástroje jen jako filtr
-   (minutové kombinace selhaly, viz 5.2). Stejný motor (`scripts/kombinace_*.py`) + Monte Carlo challenge.
-2. Po schválení: testy S2/S4 a filtrů (s náklady, OOS, permutační test, Monte Carlo).
-3. Vybrat prop firmu a spočítat pravděpodobnost projití challenge simulací.
-4. Paper trading → Free Trial → jeden challenge.
+1. **S6 v2** (až Duy řekne „testuj“): BTC + ETH, uzavření pozice cca po 25 dnech, velikost podle EWMA volatility,
+   přežití nejhorší hodiny, stres dny (12. 3. 2020, 5/2021, FTX 11/2022), skluz stopek 5/20/50 bp, srovnání se strategií
+   bez výhody, opravený Sharpe přes všechny pokusy, simulace pro HyroTrader, Propr i FTMO.
+2. Neověřené zdroje řešit v samostatném vlákně (ověřit původ → otestovat → zapsat chyby a poznatky).
+3. Paper trading → Free Trial → jeden challenge.
 
 ## 10. Jak tohle „vědomí“ přenést do jiné AI
 1. Dej jí přístup k repu (nebo nahraj ZIP repa).
