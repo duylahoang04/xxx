@@ -41,3 +41,18 @@ Co si bereme:
 11. Zdi v heatmapě nejsou závazek. Stejnou barvu má skutečná poptávka i jeden účastník, který příkaz ruší a znovu zadává. BTC se obchoduje na mnoha burzách, takže žádná jedna kniha nevidí celý trh. Heatmapu jako vstupní signál nepoužijeme.
 12. Market maker je „krátký volatilitu": když roste volatilita, likvidita mizí. Pro nás to znamená vyšší skluz u stopek právě při prudkých pohybech. V S6 v2 proto stres test se skluzem u stopek 5 / 20 / 50 bp.
 13. Rychlostí nikdy nevyhrajeme (mikrosekundy proti ~250 ms člověka). Proto denní časový rámec, kde rychlost nehraje roli.
+
+## Dodatek 17.12. 12:50: strojové učení a falešné objevy
+Zdroj: stejná série, neověřeno. Odkazované studie (známé, dohledatelné):
+- Bailey, Borwein, López de Prado, Zhu 2014, "Pseudo-mathematics and financial charlatanism" (náhodná data → Sharpe 1,27; při 5 letech dat stačí ~45 pokusů na Sharpe ~1 jen náhodou).
+- Harvey, Liu, Zhu 2016, "...and the Cross-Section of Expected Returns" (316 faktorů, laťka t > 3).
+- Hou, Xue, Zhang 2020, "Replicating Anomalies" (452 anomálií, ~65 % neprojde ani t 1,96).
+- Zhang, Zohren, Roberts 2019, DeepLOB (zisk ukázán bez nákladů, při středové ceně).
+- Sirignano & Cont 2019, "Universal features of price formation".
+- Kelly, Malamud, Zhou 2024, "The Virtue of Complexity in Return Prediction".
+- Grinold: základní zákon aktivní správy, IR ≈ IC × √(počet nezávislých sázek).
+
+Co si bereme:
+14. **Počítat VŠECHNY pokusy v celém projektu**, ne jen v jednom testu. Dosud: Shen (několik variant), 9 208 kombinací, S5 32, Hull, S6 8 (+1). Deflated Sharpe u dalších strategií počítat s celkovým počtem pokusů. Vedeme si počítadlo v docs/POSTUP.md.
+15. **Šíře:** malá výhoda funguje jen při mnoha nezávislých sázkách. Jedna strategie na BTC = málo sázek. Proto stejná pravidla na více trhů (BTC, ETH, později indexy), ne ladění jednoho grafu.
+16. **ML jen tam, kde nesoupeříme s HFT:** odhad volatility pro velikost pozice, rozpoznání změny režimu, delší horizonty. Žádná predikce dalšího ticku.
