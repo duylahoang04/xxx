@@ -3,6 +3,7 @@ kapitola: 07
 tema: Fronty, priorita a stavově závislé modely knihy (queue-reactive, Cont–de Larrard, hodnota pozice, velký tick, mikrocena)
 cyklus: 2
 datum: 2026-12-17
+overeno: cyklus 4 (2026-12-17)
 navazuje_na: 01 (Cont–Stoikov–Talreja 2010 a jeho omezení)
 ---
 
@@ -42,7 +43,7 @@ $$Q_{q,q+e_i}=f_i(q),\quad Q_{q,q-e_i}=g_i(q),\quad Q_{q,q}=-\sum_{p\neq q}Q_{q,
 **Model I:** $f_i(q)=\lambda^L_i(q_i)$ (vložení), $g_i(q)=\lambda^C_i(q_i)+\lambda^M_i(q_i)$ (zrušení + tržní příkaz);
 symetrie $\lambda_i=\lambda_{-i}$. **Model II$^a$:** $\lambda^L_{\pm2},\lambda^C_{\pm2}$ závisejí navíc na $\mathbf 1_{q_{\pm1}>0}$.
 **Model II$^b$:** $\lambda^L_{\pm1},\lambda^C_{\pm1}$ závisejí na $q_{\pm1}$ a na funkci $S_{m,l}(q_{\mp1})$ (protější fronta
-kategorizovaná prahy $m=4\,\mathrm{AES}_1$, $l=9\,\mathrm{AES}_1$).
+kategorizovaná prahy $m=4\,\mathrm{AES}_1$, $l=9\,\mathrm{AES}_1$ [OVĚŘENO cyklus 4: HLR Sec. 2.4, Fig. 6]).
 
 **Ergodicita (Thm 2.1):** platí při Předp. 1 (záporný drift pro velké $q_i$) a Předp. 2 (celková příchozí intenzita omezena
 konstantou $H$) → existuje invariantní rozdělení, které se porovnává s empirickými rozděleními front.
@@ -50,16 +51,16 @@ konstantou $H$) → existuje invariantní rozdělení, které se porovnává s e
 **Referenční cena $p_{ref}$:** požadavek $p_{ref}=(p_1+p_{-1})/2$. Lichý spread (v tickách): $p_{ref}=$ mid. Sudý spread:
 mid $\pm$ tick/2, podle toho, který je blíž předchozí $p_{ref}$. **Model III:** když nastane cenově relevantní událost
 při $q_{\pm1}=0$, posune se $p_{ref}$ o $\delta$ s pravděpodobností $\theta$; po posunu se kniha s pravděpodobností
-$\theta^{reinit}$ znovu vylosuje z invariantního rozdělení. Kalibrace: $\theta=0{,}7$, $\theta^{reinit}=0{,}85$.
+$\theta^{reinit}$ znovu vylosuje z invariantního rozdělení. Kalibrace: $\theta=0{,}7$, $\theta^{reinit}=0{,}85$ [OVĚŘENO cyklus 4: HLR Sec. 3.1 a 4.1].
 
 **Odhad.** Události = změny velikosti fronty; zaznamenává se čekací doba $\Delta t$, typ události a velikost fronty před ní.
 $$\hat\Lambda_i(n)=\big(\overline{\Delta t\mid q_i=n}\big)^{-1},$$
 násobeno empirickým podílem typů událostí při $q_i=n$ (MLE, intervaly spolehlivosti z CLT).
 
 **Data.** France Telecom (FT) a Alcatel-Lucent, Euronext Paris, leden 2010 – březen 2012, 5 úrovní, bez první a poslední
-hodiny. Tab. 1: příkazů/den 159 250 (FT) a 129 400 (ALU); obchodů/den 7 282 a 8 626; průměrný spread 1,43 a 1,99 tiku.
+hodiny [OVĚŘENO cyklus 4: HLR Sec. 2.2.1; $K=3$ viz Sec. 2.3.2]. Tab. 1: příkazů/den 159 250 (FT) a 129 400 (ALU); obchodů/den 7 282 a 8 626; průměrný spread 1,43 a 1,99 tiku.
 Tab. 2: pro FT ATS = 637 akcií, $\mathrm{AES}_1=836$, $\mathrm{AES}_2=1068$, $\mathrm{AES}_3=1069$ akcií. Velký tick = průměrný
-spread pod ≈ 2,5 tiku. Invariantní rozdělení vzorkováno po 30 s.
+spread pod ≈ 2,5 tiku [OVĚŘENO cyklus 4: HLR, pozn. pod čarou 1; Tab. 1–2 sedí včetně ATS 637 a AES 836/1068/1069]. Invariantní rozdělení vzorkováno po 30 s.
 
 **Odhadnutý tvar intenzit (kvalitativně):**
 - vložení na $q_{\pm1}$: zhruba konstantní ve velikosti fronty, nižší v 0;
@@ -71,7 +72,7 @@ spread pod ≈ 2,5 tiku. Invariantní rozdělení vzorkováno po 30 s.
 **Výsledky a omezení (autoři):**
 - Model I reprodukuje empirická rozdělení front (Fig. 3); II$^a$ dobře popisuje společné rozdělení $(q_1,q_2)$ (Fig. 5).
 - II$^b$ bez pohybu $p_{ref}$ postrádá hmotu ve stavech, kdy jsou obě první fronty malé; přidání pohybu $p_{ref}$ (model III) to opravuje.
-- **Mechanická volatilita:** maximálně 5 bps vs. 14 bps empiricky (FT); poměr návratu k průměru $\eta$ je 0,08 čistě z knihy vs. 0,39 empiricky → kniha sama nevysvětlí volatilitu, pomáhá až stochastický posun $p_{ref}$.
+- **Mechanická volatilita:** maximálně 5 bps vs. 14 bps empiricky (FT); poměr návratu k průměru $\eta$ je 0,08 čistě z knihy vs. 0,39 empiricky [OVĚŘENO cyklus 4: HLR 2015, Sec. 3.1.2, str. 10; platí pro $\theta=1$, $\theta^{reinit}=0$, tj. maximum čistě knižního modelu] → kniha sama nevysvětlí volatilitu, pomáhá až stochastický posun $p_{ref}$.
 - Pravděpodobnosti plnění mohou být mírně nadhodnoceny (Předp. 3–4 ignorují prioritu ve frontě).
 - Jen dvě akcie (v textu jen FT); **žádná historická autokorelace toku příkazů** (tedy žádná dlouhá paměť, viz kap. 02).
 - Simulační příklad: $n_{total}=60\,\mathrm{AES}_1$, 20 intervalů po 10 min, 2000 běhů.
@@ -94,34 +95,35 @@ nebo $\tilde f$ (dolů), $\tilde f(x,y)=f(y,x)$. Cena se mění, když řetězec
 **Výsledky (rovnice přepsané ze shrnutí čtené stránky):**
 
 *Doba do změny ceny (Prop. 1):*
-$$\mathbb P[\tau>t\mid q^a_0=a,q^b_0=b]=r^{a+b}\,\psi_a(t)\,\psi_b(t),\quad r=\frac{\mu+\theta}{\lambda},\quad
-\psi_n(t)=\int_t^\infty \frac nu\, I_n\!\big(2\sqrt{\lambda(\theta+\mu)u}\big)\,e^{-u(\lambda+\theta+\mu)}\,du,$$
-$I_n$ = modifikovaná Besselova funkce. Chvost doby: index 2 pro $\lambda<\mu+\theta$, index 1 pro $\lambda=\mu+\theta$.
-**Pozor:** tato rovnice je v přepisu pravděpodobně chybná (viz Nesrovnalosti).
+$$\mathbb P[\tau>t\mid q^a_0=a,q^b_0=b]=\sqrt{r^{\,a+b}}\;\psi_a(t)\,\psi_b(t)=r^{(a+b)/2}\psi_a(t)\psi_b(t),\quad r=\frac{\mu+\theta}{\lambda},\quad
+\psi_n(t)=\int_t^\infty \frac nu\, I_n\!\big(2\sqrt{\lambda(\theta+\mu)}\,u\big)\,e^{-u(\lambda+\theta+\mu)}\,du,$$
+**[OPRAVENO cyklus 4: bylo $r^{a+b}$ a $I_n(2\sqrt{\lambda(\theta+\mu)u})$; originál Cont–de Larrard 2013, rce (3)–(4), str. 8 (zkontrolováno na obrázku stránky): $\sqrt{(\frac{\mu+\theta}{\lambda})^{a+b}}$ a $I_n(2\sqrt{\lambda(\theta+\mu)}\,u)$, $u$ je mimo odmocninu]**.
+$I_n$ = modifikovaná Besselova funkce. Chvost doby: index 2 pro $\lambda<\mu+\theta$, index 1 pro $\lambda=\mu+\theta$ [OVĚŘENO cyklus 4: Prop. 1, str. 8; pro $\lambda=\mu+\theta$ je navíc $E[\tau]=\infty$].
+[OVĚŘENO cyklus 4: tvar odpovídá mému nezávislému odvození hitting time pro birth–death proces; paper je v tomto správně.]
 
 *Pravděpodobnost pohybu nahoru, vyvážený případ $\lambda=\mu+\theta$ (Prop. 2):*
 $$\varphi(n,p)=\frac1\pi\int_0^\pi\Big(2-\cos t-\sqrt{(2-\cos t)^2-1}\Big)^{p}\,\frac{\sin(nt)\cos(t/2)}{\sin(t/2)}\,dt,$$
-okrajové podmínky $\varphi(0,p)=0$, $\varphi(n,0)=1$; výsledek **nezávisí na parametrech toku**.
+okrajové podmínky $\varphi(0,p)=0$, $\varphi(n,0)=1$; výsledek **nezávisí na parametrech toku** [OVĚŘENO cyklus 4: Prop. 2, rce (7)–(8), str. 11].
 
-*Přírůstky ceny (Prop. 3):* $\mathrm{Cov}(X_1,X_k)=(2p_{cont}-1)^{k-1}$, kde $p_{cont}=\mathbb P[X_2=\delta\mid X_1=\delta]$.
+*Přírůstky ceny (Prop. 3)* [OVĚŘENO cyklus 4: CdL str. 11–13; jmenovatel $p_n$ je v originále 2]: $\mathrm{Cov}(X_1,X_k)=(2p_{cont}-1)^{k-1}$, kde $p_{cont}=\mathbb P[X_2=\delta\mid X_1=\delta]$.
 Podmíněná pravděpodobnost: $p_n(x,y)=\tfrac12\big[1+(2p_{cont}-1)^{n-1}(2p_1(x,y)-1)\big]$. První autokorelace je záporná právě když
 $p_{cont}<1/2$ (autoři to vážou na $\sum_i\sum_{j\ge i}f(i,j)>1/2$). Tj. u velkého ticku vzniká **bid-ask bounce / mean reversion** čistě z mechaniky front.
 
 *Difuzní limita.* Předpoklady: $f$ symetrická, hloubka $D(f)=\sum_i\sum_j ij\,f(i,j)<\infty$.
 - **Věta 1 (vyvážený případ $\lambda=\mu+\theta$):**
 $$\frac{s_{\,n\log n\cdot t}}{\sqrt n}\ \Longrightarrow\ \delta\sqrt{\frac{\pi\lambda}{D(f)}}\;W_t,$$
-$W$ standardní Brownův pohyb. Cena je tedy difuze s $\sigma=\delta\sqrt{\pi\lambda/D(f)}$ v přeškálovaném čase (škála $n\log n$ kvůli těžkému chvostu doby mezi pohyby).
+$W$ standardní Brownův pohyb [OVĚŘENO cyklus 4: CdL Thm 1, str. 14; $D(f)=\sum_i\sum_j ij f(i,j)$ rce (9)]. Cena je tedy difuze s $\sigma=\delta\sqrt{\pi\lambda/D(f)}$ v přeškálovaném čase (škála $n\log n$ kvůli těžkému chvostu doby mezi pohyby).
 - **Věta 2 ($\lambda<\mu+\theta$):**
 $$\frac{s_{nt}}{\sqrt n}\ \Longrightarrow\ \frac{\delta}{\sqrt m}\,W_t,\qquad m=\sum_i\sum_j m(i,j)f(i,j),\quad
 m(x,y)=\int_0^\infty\!dt\Big[\int_t^\infty\!\psi_x(u)du\Big]\Big[\int_t^\infty\!\psi_y(u)du\Big],$$
-kde $m$ je očekávaná doba do zasažení osy.
+kde $m$ je očekávaná doba do zasažení osy [OVĚŘENO cyklus 4: CdL Thm 2, str. 16].
 - **Praktické vzorce volatility:** (13) $\sigma=\delta\sqrt{n\pi\lambda/D(f)}$, $n$ = počet příkazů v okně $\tau_2$;
 (14) $\sigma^2=(\tau/\tau_0)(\pi\lambda/m)\delta^2$. (Faktor $\pi\lambda$ ve (14) patří k Větě 1, ne 2: viz Nesrovnalosti.)
 - Intuice: volatilita roste s $\sqrt{\lambda/D(f)}$ – rychlostí příchodů limitních příkazů a klesá s hloubkou knihy za best.
 Stacionární rozdělení $q_t$ není explicitně dáno; používá se jen $f$ (rozdělení po pohybu).
 
-**Empirie.** Citigroup, General Electric, General Motors, 26. 6. 2008 (jeden den). Podíl času se spreadem 1 tik: 98,82 %, 98,80 %, 98,71 %.
-Odhady $\hat\lambda$ vs. $\hat\mu+\hat\theta$ (dávky po 100 akciích za sekundu): Citi 2204 vs. 2331; GE 317 vs. 325; GM 102 vs. 104
+**Empirie.** Citigroup, General Electric, General Motors, 26. 6. 2008 (jeden den). Podíl času se spreadem 1 tik: 98,82 %, 98,80 %, 98,71 % [OVĚŘENO cyklus 4: CdL Tab. 2].
+Odhady $\hat\lambda$ vs. $\hat\mu+\hat\theta$ (dávky po 100 akciích za sekundu): Citi 2204 vs. 2331; GE 317 vs. 325; GM 102 vs. 104 [OVĚŘENO cyklus 4: CdL Tab. 3]
 (tj. $\lambda<\mu+\theta$, ale těsně). Porovnání 10min volatility s $\sqrt{\lambda/D(f)}$ pro akcie Dow Jones: hrubá shoda (číselná hodnota $\delta$ a koeficientu ve shrnutí není).
 
 **Omezení (autoři).** Konstantní Poisson intenzity, spread 1 tik, jednotkové objemy, žádné mezery v knize, aproximace „rezervoáru“ pro fronty za best,
@@ -165,16 +167,16 @@ Praktický závěr: pozice ve frontě stojí zlomek tiku; u malého příkazu na
 - H1: efektivní cena $X_t=X_0+\int_0^t a_u\,du+\int_0^t\sigma_{u-}\,dW_u$.
 - H2: poslední obchodní cena se posune o tick ($P\pm\alpha$, $\alpha$ = hodnota ticku) teprve když $X_t$ opustí zónu šířky $2\eta\alpha$ okolo půlticku, tedy na úrovních $P\pm(\alpha/2+\eta\alpha)$.
 - H3: spread je konstantní $=\alpha$.
-- Odhad: $\hat\eta=N^{(c)}/(2N^{(a)})$ ($N^{(a)}$ = počet jednotickových alternací, $N^{(c)}$ = pokračování). Rekonstrukce efektivní ceny: $X_{t_i}=P_{t_i}-\mathrm{sign}(P_{t_i}-P_{t_{i-1}})(\tfrac12-\eta)\alpha$.
+- Odhad: $\hat\eta=N^{(c)}/(2N^{(a)})$ ($N^{(a)}$ = počet jednotickových alternací, $N^{(c)}$ = pokračování) [OVĚŘENO cyklus 4: DR, Sec. 2; v originále je to konzistentní odhad jen pro tick $\alpha\to0$ (odkaz na Robert–Rosenbaum 2011), čemuž chybí zmínka v kapitole]. Rekonstrukce efektivní ceny: $X_{t_i}=P_{t_i}-\mathrm{sign}(P_{t_i}-P_{t_{i-1}})(\tfrac12-\eta)\alpha$.
 - **Implicitní spread** $=2\eta\alpha$ (šířka zóny kupuj/prodej; $0<\eta\le1$). Pro malé $\eta$ je tick „příliš velký“ (mnoho alternací → bounce, kupující platí víc než by odpovídalo).
 
 **Empirický vztah (Sec. 3.4):** $\eta\alpha\sim\sigma/\sqrt M+\phi$ ($\sigma$ denní volatilita efektivní ceny, $M$ obchodů/den); regrese
-$\sigma=p_1\eta\alpha\sqrt M+p_2S\sqrt M+p_3$ (rce 4), tab. 2: $p_1\approx0{,}67$–$1{,}67$, $p_2\approx0{,}02$–$0{,}13$, $R^2$ 0,73–0,97.
+$\sigma=p_1\eta\alpha\sqrt M+p_2S\sqrt M+p_3$ (rce 4), tab. 2: $p_1\approx0{,}67$–$1{,}67$, $p_2\approx0{,}02$–$0{,}13$, $R^2$ 0,73–0,97 [OVĚŘENO cyklus 4: DR 2015, rce (4), Tab. 2; $p_1$ nejméně 0,67 (BUS5), nejvíce 1,67 (SP); $p_2$ 0,02 (EURO) až 0,13 (ESX)].
 **Argument rovnováhy (Sec. 4):** očekávaný ex-post zisk/ztráta tržního příkazu $\alpha/2-\eta\alpha$; zisk market makera $\alpha/2-\sigma/\sqrt M$ ⇒ $\eta\alpha\sim\sigma/\sqrt M$.
-**Optimální tick (Sec. 5.2):** $\eta=1/2$ (spread stále ≈ 1 tick), údajně stejné pro všechna aktiva. Predikce změny ticku: $\eta\sim\eta_0(\alpha_0/\alpha)^{1-\beta/2}$ (rce 7, zjednodušená; plná rce 5 viz zdroj), optimální hodnota ticku $\alpha\sim\alpha_0(2\eta_0)^{1/(1-\beta/2)}$ (rce 10); $\beta$ souvisí s latentní likviditou.
-**Data:** 10 futures (BUS5, DJ, EURO, SP, Bobl, Bund, DAX, ESX, Schatz, CL; CBOT, CME, EUREX, NYMEX), 15. 5. – 31. 12. 2009, ms časové značky (QuantHouse). Podíl obchodů se spreadem 1 tik: 72,7 % (DAX) až 99,6 % (SP).
+**Optimální tick (Sec. 5.2)** [OVĚŘENO cyklus 4: DR rce (7), (10)]: $\eta=1/2$ (spread stále ≈ 1 tick), údajně stejné pro všechna aktiva. Predikce změny ticku: $\eta\sim\eta_0(\alpha_0/\alpha)^{1-\beta/2}$ (rce 7, zjednodušená; plná rce 5 viz zdroj), optimální hodnota ticku $\alpha\sim\alpha_0(2\eta_0)^{1/(1-\beta/2)}$ (rce 10); $\beta$ souvisí s latentní likviditou.
+**Data:** 10 futures (BUS5, DJ, EURO, SP, Bobl, Bund, DAX, ESX, Schatz, CL; CBOT, CME, EUREX, NYMEX), 15. 5. – 31. 12. 2009, ms časové značky (QuantHouse). Podíl obchodů se spreadem 1 tik: 72,7 % (DAX) až 99,6 % (SP) [OVĚŘENO cyklus 4: DR Tab. 1; nejnižší hodnota je 72,7 % (DAX), CL 75,7 %; období 15. 5.–31. 12. 2009, QuantHouse].
 **Omezení:** jen ≈ 7 měsíců 2009 a 10 futures; „optimální“ je diskutabilní; předpovědi závisí na stabilitě $p_1,p_2$ a $\beta$; metoda neplatí přímo pro **malý tick**; některé výsledky jen asymptoticky.
-**Malý tick:** spread je několik ticků, fronty na best jsou krátké, cenu určuje spíše vložení/zrušení uvnitř spreadu než vyčerpání; model CdL (spread = 1) se nehodí, QR s více úrovněmi a $p_{ref}$ je vhodnější. Podrobnosti Robert–Rosenbaum jsem **nečetl** (jen přes D&R a abstrakt/metadata) **[Z PAMĚTI – ověřit]**: konkrétní asymptotické vlastnosti odhadu $\eta$.
+**Malý tick:** spread je několik ticků, fronty na best jsou krátké, cenu určuje spíše vložení/zrušení uvnitř spreadu než vyčerpání; model CdL (spread = 1) se nehodí, QR s více úrovněmi a $p_{ref}$ je vhodnější. Podrobnosti Robert–Rosenbaum jsem **nečetl** (jen přes D&R a abstrakt/metadata) **[Z PAMĚTI – ověřit]**: konkrétní asymptotické vlastnosti odhadu $\eta$ [cyklus 4: částečně potvrzeno z DR: odhad je konzistentní pro $\alpha\to0$; ostatní vlastnosti NEOVĚŘITELNÉ, protože R–R 2011 nebyl stažen (oup.com/RePEc, host blokován/placený)].
 
 ---
 
@@ -198,16 +200,16 @@ Každé $P^i$ je martingal (věž podmíněných střední hodnot); mikrocena je
 ## Nesrovnalosti a chyby ve zdrojích
 (Z textu shrnutí; každá položka je podezření, nikoli ověřená oprava, protože nemám doslovné PDF.)
 **Cont–de Larrard 2013**
-- Rce (3) / Prop. 1: exponent u $r$. Z Besselova tvaru by plynulo $r^{(a+b)/2}$ s $r=(\mu+\theta)/\lambda$ (ekvivalentně $r^{a+b}$ s $r=\sqrt{(\mu+\theta)/\lambda}$). Moje vlastní úvaha: hitting time pro náhodnou procházku s „narozením“ $\lambda$ a „úmrtím“ $\nu=\mu+\theta$ má hustotu $\tfrac nt(\nu/\lambda)^{n/2}I_n(2\sqrt{\lambda\nu}\,t)e^{-(\lambda+\nu)t}$ **[Z PAMĚTI – ověřit]**; také argument Besselovy funkce v přepisu ($u$ uvnitř odmocniny) vypadá nekonzistentně.
-- Sekce 4: „$\lambda+\theta\le\mu$“ je zjevně míněno $\lambda\le\mu+\theta$ (jinak odporuje vyváženému případu).
-- Rce (14) obsahuje $\pi\lambda$, které patří k Větě 1 (vyvážený případ), ne k Větě 2.
-- Prop. 3: pro $p_n$ shrnutí uvádí $n\ge1$, důkaz používá $n\ge2$; vzorec pro $p_n$ je zkomolený (jmenovatel má být 2).
+- **[VYŘEŠENO cyklus 4: chyba byla ve výtahu, ne v paperu; viz oprava v §2]** Rce (3) / Prop. 1: exponent u $r$. Z Besselova tvaru plyne $r^{(a+b)/2}$ s $r=(\mu+\theta)/\lambda$ (ekvivalentně $r^{a+b}$ s $r=\sqrt{(\mu+\theta)/\lambda}$); originál to tak má. Moje vlastní úvaha: hitting time pro náhodnou procházku s „narozením“ $\lambda$ a „úmrtím“ $\nu=\mu+\theta$ má hustotu $\tfrac nt(\nu/\lambda)^{n/2}I_n(2\sqrt{\lambda\nu}\,t)e^{-(\lambda+\nu)t}$ **[Z PAMĚTI – ověřit]**; také argument Besselovy funkce v přepisu ($u$ uvnitř odmocniny) vypadá nekonzistentně.
+- Sekce 4: „$\lambda+\theta\le\mu$“ je zjevně míněno $\lambda\le\mu+\theta$ (jinak odporuje vyváženému případu) [OVĚŘENO cyklus 4: překlep je v originále, str. 13].
+- Rce (14) obsahuje $\pi\lambda$, které patří k Větě 1 (vyvážený případ), ne k Větě 2 [OVĚŘENO cyklus 4: překlep je v originále, str. 17; Věta 2 má pouze $1/m$].
+- Prop. 3: pro $p_n$ důkaz používá $n\ge2$. **[OPRAVENO cyklus 4: bylo „vzorec pro $p_n$ je zkomolený (jmenovatel má být 2)“; originál má jmenovatel 2 správně, chyba byla výtahu.]**
 - Pořadí $(q^a,q^b)$ vs. $(q^b,q^a)$ v Sec. 2.3; číslování tabulek („Table 2.2/2.1“ místo 3/2); „$V^a_i$ (resp. $V^a_i$)“ má být $V^b_i$; různé pravopisné chyby.
 - Empirie: $\lambda<\mu+\theta$ v Tab. 3 platí jen o 1–6 % (např. 2204 vs. 2331) – blízko vyváženého případu, takže „která věta platí“ závisí na šumu odhadu; navíc jediný den (26. 6. 2008).
 **Huang–Lehalle–Rosenbaum 2015**
-- Sec. 2.1: normalizační součet pro $Q_{q,q}$ zapsán jako $\sum_{q\in\Omega,p\ne q}$ (duplicitní $q$), má být $\sum_{p\ne q}$.
+- Sec. 2.1: normalizační součet pro $Q_{q,q}$ zapsán jako $\sum_{q\in\Omega,p\ne q}$ (duplicitní $q$), má být $\sum_{p\ne q}$ [OVĚŘENO cyklus 4: překlep v originále, str. 4].
 - Stav měřen v jednotkách události, ale vzorec používá celočíselné $q_i$ (AES až při odhadu).
-- „Model H$^a$“ místo II$^a$; „Table 5.5“ místo Table 2; ve Sec. 2.4.5–2.4.6 nejednoznačný popis „II$^b$“ vs. „Model III“ ve Fig. 8.
+- „Model H$^a$“ místo II$^a$; „Table 5.5“ místo Table 2 [OVĚŘENO cyklus 4: v textu Sec. 5.5 „Table 5.5“, popisek „Table 2“]; ve Sec. 2.4.5–2.4.6 nejednoznačný popis „II$^b$“ vs. „Model III“ ve Fig. 8.
 - Věcně: mechanická volatilita 5 bps vs. 14 bps empiricky; $\eta=0{,}08$ vs. 0,39 → model čistě z knihy podhodnocuje volatilitu i mean reversion; to autoři přiznávají.
 **Moallemi–Yuan 2017**
 - Thm 3: konstanta $b$ definována jinak ve znění ($(\gamma+\zeta)\theta/(\mu/2+\gamma)$) a v důkazu ($\gamma\theta/(\gamma+\mu/2)$); koeficient $\mu/(\mu/2+\gamma)$ v rce 10 vs. $\mu/(\mu+2\gamma)$ v rce 25 se liší faktorem 2.
@@ -241,12 +243,12 @@ modely CdL/QR jsou relevantnější než pro akcie s malým tickem; **nic netest
 ## Prostudované zdroje
 | Zdroj | URL | Hloubka čtení |
 |---|---|---|
-| Huang, Lehalle, Rosenbaum (2015) *Simulating and analyzing order book data: the queue-reactive model*, JASA 110(509) **[Z PAMĚTI – ověřit: časopis a ročník]** | https://arxiv.org/pdf/1312.0563 | celé, ale jen WebFetch-shrnutí (rovnice 2.1–2.3, Tab. 1–2, výsledky); doslovné PDF nečteno |
-| Cont, de Larrard (2013) *Price dynamics in a Markovian limit order market*, SIAM J. Financial Math. 4(1) **[Z PAMĚTI – ověřit: časopis]** | https://arxiv.org/pdf/1104.4596 | celé, ale jen WebFetch-shrnutí (Prop. 1–3, Věty 1–2, Tab. 1–3); rovnice (3) a (14) podezřelé |
-| Moallemi, Yuan (2017) *A model for queue position valuation in a limit order book* | https://drupalgsb-test.paas.cc.columbia.edu/sites/default/files-efs/pubfiles/25461/queue-value-2016.pdf (zrcadlo Columbia GSB); SSRN verze neotevřena | celé, WebFetch-shrnutí (Lemma 1, Věty 1–3, Tab. 3); rce 6–8 explicitně nečteny |
-| Dayri, Rosenbaum (2015) *Large tick assets: implicit spread and optimal tick size*, Market Microstructure and Liquidity 1(1) **[Z PAMĚTI – ověřit: časopis]** | https://arxiv.org/pdf/1207.6325 | celé, WebFetch-shrnutí (model, rce 4–10, Tab. 1–3) |
-| Robert, Rosenbaum (2011) *A new approach for the dynamics of ultra-high-frequency data: the model with uncertainty zones*, J. Financial Econometrics 9(2):344–366 | https://ideas.repec.org/a/oup/jfinec/v9y2011i2p344-366.html | jen bibliografie/výsledek vyhledávání; obsah převzat z Dayri–Rosenbaum |
-| Stoikov (2018) *The micro-price*, Quantitative Finance 18(12):1959–1966, DOI 10.1080/14697688.2018.1489139 | https://ideas.repec.org/a/taf/quantf/v18y2018i12p1959-1966.html; slidy: https://www.ma.imperial.ac.uk/~ajacquie/Gatheral60/Slides/Gatheral60%20-%20Stoikov.pdf | jen abstrakt (RePEc) + slidy autora (Gatheral60); článek ani SSRN 2970694 nečteny |
+| Huang, Lehalle, Rosenbaum (2015) *Simulating and analyzing order book data: the queue-reactive model*, JASA 110(509) **[Z PAMĚTI – ověřit: časopis a ročník; cyklus 4: arXiv PDF údaj o časopisu neobsahuje, ponecháno]** | https://arxiv.org/pdf/1312.0563 | celé, ale jen WebFetch-shrnutí (rovnice 2.1–2.3, Tab. 1–2, výsledky); **cyklus 4: čísla (Tab. 1–2, 5/14 bps, 0,08/0,39, $\theta$, $\theta^{reinit}$, $K$, prahy) a generátor ověřeny proti originálnímu arXiv PDF; důkazy (Sec. 5) nečteny** |
+| Cont, de Larrard (2013) *Price dynamics in a Markovian limit order market*, SIAM J. Financial Math. 4(1) **[Z PAMĚTI – ověřit: časopis]** | https://arxiv.org/pdf/1104.4596 | celé, ale jen WebFetch-shrnutí (Prop. 1–3, Věty 1–2, Tab. 1–3); rovnice (3) a (14) podezřelé; **cyklus 4: Prop. 1–3, Věty 1–2, rce (3), (4), (7), (9), (13), (14), Tab. 2–3 ověřeny proti originálnímu arXiv PDF; rce (3) a (4) opraveny; důkazy čteny jen zběžně** |
+| Moallemi, Yuan (2017) *A model for queue position valuation in a limit order book* | https://drupalgsb-test.paas.cc.columbia.edu/sites/default/files-efs/pubfiles/25461/queue-value-2016.pdf (zrcadlo Columbia GSB); SSRN verze neotevřena | celé, WebFetch-shrnutí (Lemma 1, Věty 1–3, Tab. 3); rce 6–8 explicitně nečteny; **cyklus 4: NEOVĚŘITELNÉ proti PDF (host Columbia GSB blokován sítí sandboxu; arXiv verze není), čísla i nesrovnalosti zůstávají z výtahu** |
+| Dayri, Rosenbaum (2015) *Large tick assets: implicit spread and optimal tick size*, Market Microstructure and Liquidity 1(1) **[Z PAMĚTI – ověřit: časopis]** | https://arxiv.org/pdf/1207.6325 | celé, WebFetch-shrnutí (model, rce 4–10, Tab. 1–3); **cyklus 4: rce (4), (5)–(10), Tab. 1–2 a odhad $\eta$ ověřeny proti originálnímu arXiv PDF** |
+| Robert, Rosenbaum (2011) *A new approach for the dynamics of ultra-high-frequency data: the model with uncertainty zones*, J. Financial Econometrics 9(2):344–366 | https://ideas.repec.org/a/oup/jfinec/v9y2011i2p344-366.html | jen bibliografie/výsledek vyhledávání; obsah převzat z Dayri–Rosenbaum; **cyklus 4: shoda s DR potvrzena (H1–H3, odhad $\eta$); originál nestažen** |
+| Stoikov (2018) *The micro-price*, Quantitative Finance 18(12):1959–1966, DOI 10.1080/14697688.2018.1489139 | https://ideas.repec.org/a/taf/quantf/v18y2018i12p1959-1966.html; slidy: https://www.ma.imperial.ac.uk/~ajacquie/Gatheral60/Slides/Gatheral60%20-%20Stoikov.pdf | jen abstrakt (RePEc) + slidy autora (Gatheral60); článek ani SSRN 2970694 nečteny; **cyklus 4: NEOVĚŘITELNÉ proti PDF (ideas.repec.org, ma.imperial.ac.uk, SSRN nejsou dostupné)** |
 
 ## Otevřené otázky → další cyklus
 1. Přečíst doslovně Cont & de Larrard (2013) a ověřit rce (3), (14) a konstantu v Větě 1; porovnat s Cont & de Larrard (2010) / Cont–Kukanov–Stoikov (2014).

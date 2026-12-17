@@ -6,7 +6,7 @@ Uživatel je ekonom a trader; chce maximální hloubku a poctivost. NIC netestuj
 
 ## Zdroje
 - Jen legální a zdarma: arXiv (q-fin), SSRN, PhD práce (CORE, BASE, univerzitní repozitáře), open-access skripta, autorské stránky.
-- curl na arxiv.org je v tomto prostředí blokovaný (403). Používej nástroj WebFetch (na arxiv.org/abs/..., arxiv.org/pdf/..., ar5iv.labs.arxiv.org/html/...) a WebSearch (mode "standard") k nalezení URL. Nepoužívej pirátské zdroje (sci-hub, libgen apod.).
+- Od 17. 12. 2026 (cyklus 4) funguje přímo `curl -sL https://arxiv.org/pdf/<ID> -o <scratch>/<ID>.pdf` a `pdftotext -layout`. Originální PDF čti tímto způsobem (doslovný text, `grep` na rovnice a tabulky), ne přes WebFetch výtahy. WebFetch/WebSearch jen pro zdroje mimo arXiv (SSRN, autorské stránky) a k nalezení URL; u takových zdrojů uveď, že jde o výtah. Nepoužívej pirátské zdroje (sci-hub, libgen apod.).
 - Čti cíleně: abstrakt, sekce s modelem, rovnice, empirické tabulky, závěr/omezení. Nečti celé dlouhé PDF, pokud není potřeba.
 - Max. ~6 hlavních zdrojů; drž se rozpočtu, ať nespálíš zbytečně tokeny.
 
@@ -21,7 +21,7 @@ Uživatel je ekonom a trader; chce maximální hloubku a poctivost. NIC netestuj
 ---
 kapitola: NN
 tema: ...
-cyklus: 2
+cyklus: 4
 datum: 2026-12-17
 navazuje_na: ...
 ---
@@ -34,7 +34,7 @@ navazuje_na: ...
 ## Prostudované zdroje (tabulka: zdroj s autory/rokem/časopisem | URL | hloubka čtení)
 ## Otevřené otázky → další cyklus (konkrétní studie s autory)
 ```
-Vzor stylu: /home/claude/mf-millionaire-trading/knihovna/kvant/01-lob-tvorba-ceny.md (přečti jen prvních ~60 řádků pro styl, ne celé).
+Vzor stylu: /home/user/mf-millionaire-trading/knihovna/kvant/01-lob-tvorba-ceny.md (přečti jen prvních ~60 řádků pro styl, ne celé).
 
 ## Výstup
 - Zapiš soubor přesně na cestu, kterou dostaneš. Nic jiného v repu neměň, NEcommituj, NEpushuj.
