@@ -28,7 +28,7 @@ Zdroje: jen legální a zdarma (arXiv q-fin, SSRN, disertace přes CORE/BASE, op
 |---|---|---|---|---|
 | 10 | Rozhodování, pravděpodobnost, teorie her | Bayes, EV, Kelly, optimal stopping, aukční teorie, Kyle a Glosten–Milgrom jako hry | MIT OCW, Stanford skripta, arXiv | rozpracováno |
 | 11 | Stochastický počet a statistický aparát | Brownův pohyb, Itôovo lemma, martingaly, Girsanov, modely volatility, statistické učení bez přeučení | Stanford/MIT poznámky, *The Elements of Statistical Learning* (oficiální volné PDF autorů) | rozpracováno |
-| 12 | Architektura nízkolatenčních systémů | paměť, cache locality, lock-free struktury, síťové protokoly, proč OCaml (Jane Street) a C++ (Citadel) | *Real World OCaml* (dev.realworldocaml.org), blog.janestreet.com, veřejné materiály o výkonu C++ a Linuxu | rozpracováno |
+| 12 | [Architektura nízkolatenčních systémů](12-nizkolatencni-architektura.md) | paměť, cache locality, lock-free struktury, síťové protokoly, proč OCaml (Jane Street) a C++ (Citadel) | *Real World OCaml* (dev.realworldocaml.org), blog.janestreet.com, veřejné materiály o výkonu C++ a Linuxu | hotovo (cyklus 3) |
 | 13 | [Pokročilé opce a market making](13-opce-vol-surface.md) | dynamika implied vol, volatility surface (SABR, SVI), Řekové v reálném hedgingu, inventářové riziko | arXiv q-fin.PR/TR, univerzitní přednášky | hotovo (cyklus 3) |
 
 ## Související dříve (nepřepisovat, jen odkazovat)
