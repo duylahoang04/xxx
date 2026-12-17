@@ -125,3 +125,12 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
   web-fetch (arxiv.org je v prostředí vlákna blokovaný pro curl) → zápis rovnic, předpokladů, čísel a hloubky čtení.
 - Co se nepovedlo: Glosten–Milgrom, Roll a propagátor z BFL za limitem čtení → označeno [Z PAMĚTI – ověřit], přesunuto do kap. 02–03.
 - Nalezen překlep ve Wyart 2008 (b' 0,53 vs. 1,80) a nesoulad R_ℓ v MRR mezi BFL a Wyart.
+
+## 17. Vlákno pro neověřené zdroje (17. 12. 2026)
+- Zadání Duye: jedno vlákno, kam posílá obsah z TikToku a od jiných lidí; brát jako neověřené, ověřit původ,
+  otestovat, omyly brát jako učení, dobré převzít. Aktualizovat „mozek“ (MOZEK.md).
+- Postup: sepsal jsem pravidla `knihovna/neoverene/POSTUP-OVERENI.md` (kroky 1–6, známky A–E, varovné znaky)
+  a registr `knihovna/neoverene/REGISTR.md`. N1 = série @zscored (rozbor v7), N2 = text od Gemini o rychlosti.
+- N2 ověřeno webem: fyzika vlákna (CommScope, TeleGeography, arXiv 1811.10737) a měření Claude Haiku 4.5
+  (Artificial Analysis, DEV Community). Gemini má v jádru pravdu, jen podcenil dobu do prvního slova (ve skutečnosti cca 0,7–1 s).
+- Nic se netestovalo na datech (testy jen na výslovný pokyn).
