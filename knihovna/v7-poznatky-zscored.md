@@ -30,3 +30,14 @@ Citované práce:
 8. **Po propadu roste volatilita víc** (GJR). Volatilitu měřit rychleji (EWMA). Stres test: 12. 3. 2020, květen 2021, FTX 11/2022.
 9. **Skryté riziko v chvostu.** Vysoká úspěšnost s drobnými zisky může být skrytý prodej pojištění. U každé strategie ukázat nejhorší den a stav trhu, ve kterém prodělává.
 10. **Motivace prodejců.** Žádné placené kurzy, signály ani resety (pravidlo 0 Kč). Poplatek prop firmě až po papírovém obchodování.
+
+## Dodatek 17.12. 12:45: heatmapy (Bookmap) a market maker
+Zdroj: stejná TikTok série (@zscored), neověřeno. Ověřitelné odkazy z ní:
+- Donier & Bouchaud 2015, "Why do markets crash? Bitcoin data offers unprecedented insights", PLoS ONE (graf „support price" před pádem BTC v dubnu 2013).
+- Nanex: příklad s 20 000 akciemi Fordu (likvidita zrušena na 6 burzách během ~3 ms).
+- Podíl obchodů mimo burzu v USA 50,6 % v roce 2025: ODHAD, neověřeno.
+
+Co si bereme:
+11. Zdi v heatmapě nejsou závazek. Stejnou barvu má skutečná poptávka i jeden účastník, který příkaz ruší a znovu zadává. BTC se obchoduje na mnoha burzách, takže žádná jedna kniha nevidí celý trh. Heatmapu jako vstupní signál nepoužijeme.
+12. Market maker je „krátký volatilitu": když roste volatilita, likvidita mizí. Pro nás to znamená vyšší skluz u stopek právě při prudkých pohybech. V S6 v2 proto stres test se skluzem u stopek 5 / 20 / 50 bp.
+13. Rychlostí nikdy nevyhrajeme (mikrosekundy proti ~250 ms člověka). Proto denní časový rámec, kde rychlost nehraje roli.
