@@ -116,3 +116,12 @@ Hull Suite test (16. 12., větev h53hpo) ukázal, že denní trend je zatím nej
 S6 = MA50 / MAX(10) denně + velikost podle ATR stopu + Duyovo riziko 1 % → 0,5 % → pauza. 8 variant + žebřík propadu na vítězi.
 BTC OOS 2024–26 je už „vypálený“ (MA50 viděn v Hull testu), proto je čistý vzorek ETHUSDT perp. Detail: docs/strategie-s6-denni-trend.md.
 Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI, Wyart) potvrzuje náš nález, že order flow vysvětluje současný pohyb, ne další → order flow jen jako filtr režimu.
+
+## 16. Vlákno pro neověřené zdroje (17. 12. 2026)
+- Zadání Duye: jedno vlákno, kam posílá obsah z TikToku a od jiných lidí; brát jako neověřené, ověřit původ,
+  otestovat, omyly brát jako učení, dobré převzít. Aktualizovat „mozek“ (MOZEK.md).
+- Postup: sepsal jsem pravidla `knihovna/neoverene/POSTUP-OVERENI.md` (kroky 1–6, známky A–E, varovné znaky)
+  a registr `knihovna/neoverene/REGISTR.md`. N1 = série @zscored (rozbor v7), N2 = text od Gemini o rychlosti.
+- N2 ověřeno webem: fyzika vlákna (CommScope, TeleGeography, arXiv 1811.10737) a měření Claude Haiku 4.5
+  (Artificial Analysis, DEV Community). Gemini má v jádru pravdu, jen podcenil dobu do prvního slova (ve skutečnosti cca 0,7–1 s).
+- Nic se netestovalo na datech (testy jen na výslovný pokyn).
