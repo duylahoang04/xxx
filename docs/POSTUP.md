@@ -146,3 +146,12 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
 ## 19. Test S6 denní trend (17. 12.)
 - Podle předregistrace `docs/strategie-s6-denni-trend.md`: 8 variant + žebřík, BTC i čisté ETH perp (staženo nově), MC HyroTrader s blokovým bootstrapem a pravidlem 30 dní.
 - Výsledek: neprošla (2 z 5). Kladný Sharpe ~0,7 a DD do 6 % na obou trzích, ale 2-Step ≈ 0 % kvůli pravidlu 30 dní a nízkému výnosu. Detail `docs/test-s6-denni-trend.md`.
+
+## 16. Kvantová znalostní báze, cyklus 1 (17. 12. 2026)
+- Zadání Duye: jen studium (žádné testy), úroveň quant/market maker, jen volné legální zdroje.
+- Založeno `knihovna/kvant/` (README = obsah a pravidla zápisu). Kapitola 01: anatomie LOB a tvorba ceny.
+- Postup: kontrola existujících karet (cont-2014, v2A, v2B, aby se neopakovaly) → výběr 5 základních prací
+  (Gould 2013, Bouchaud–Farmer–Lillo 2009, Wyart 2008, Cont–Stoikov–Talreja 2010, Tóth 2011) → čtení přes
+  web-fetch (arxiv.org je v prostředí vlákna blokovaný pro curl) → zápis rovnic, předpokladů, čísel a hloubky čtení.
+- Co se nepovedlo: Glosten–Milgrom, Roll a propagátor z BFL za limitem čtení → označeno [Z PAMĚTI – ověřit], přesunuto do kap. 02–03.
+- Nalezen překlep ve Wyart 2008 (b' 0,53 vs. 1,80) a nesoulad R_ℓ v MRR mezi BFL a Wyart.
