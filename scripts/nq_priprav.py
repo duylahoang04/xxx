@@ -8,7 +8,7 @@ from pathlib import Path
 import numpy as np, pandas as pd
 K = Path(__file__).resolve().parent.parent
 d = pd.read_parquet(K / "data" / "nq_1m.parquet")
-roll = d.instrument_id.ne(d.instrument_id.shift()).values; roll[0] = False
+roll = d.instrument_id.ne(d.instrument_id.shift()).to_numpy().copy(); roll[0] = False
 f = np.ones(len(d)); idx = np.flatnonzero(roll)
 pomery = d.open.values[idx] / d.close.values[idx - 1]
 # kumulativní faktor pro všechny svíčky PŘED každým rolem
