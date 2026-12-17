@@ -91,7 +91,8 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 
 ### 5.5b Kvantová znalostní báze (`knihovna/kvant/`)
 - Studijní cykly na pokyn „Pokračuj“ / „Uč se dál“: navázat na „Otevřené otázky“ poslední kapitoly, jen volné zdroje, žádné testy.
-- Hotovo: 01 LOB a tvorba ceny. Další: 02 propagátor, 03 Kyle/Glosten–Milgrom/PIN.
+- Hotovo 17. 12.: kapitoly 01–13 (LOB, propagátor, Kyle/GM/PIN/VPIN, market making, exekuce, Hawkes, fronty, HFT a latence, statistika přeučení, rozhodování a Kelly, stochastický počet, nízkolatenční architektura, opce a vol surface). Kap. 02–13 čteny přes výtahy → další cyklus = ověření rovnic proti originálům (kap. 14), pak 15+ podle README.
+- Klíčové pro projekt: při ~9 250 pokusech je laťka Sharpe z náhody ~1,7 (5 let) – kap. 09. Kelly je horní mez, u prop účtu s bariérou menší sázka – kap. 10.
 
 ### 5.6 Mozek vs. reflexy (rychlost)
 - Claude (jazykový model) **nikdy nebude obchodovat v mikro- ani milisekundách**: síť + výpočet = stovky ms až sekundy.
