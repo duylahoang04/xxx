@@ -111,7 +111,13 @@ Závěr: intraday edge na BTC po nákladech není nikde doložen; nejlépe podlo
 - Test předregistrován v `knihovna/v6-kombinace.md` §5 (trychtýř, OOS 2024–2026, deflated Sharpe, permutace, Wilson).
 - Testy běží ve vlákně „Najít nejlepší kombinace nástrojů“ (toto vlákno nemá přístup k Binance/Deribit).
 
-## 15. Zpravodajský bot (16. 12. 2026, 14:06–14:40 Praha)
+## 15. Předregistrace S6 (17. 12. 2026)
+Hull Suite test (16. 12., větev h53hpo) ukázal, že denní trend je zatím nejlepší, ale obchod celým kapitálem neprojde 5% denním limitem.
+S6 = MA50 / MAX(10) denně + velikost podle ATR stopu + Duyovo riziko 1 % → 0,5 % → pauza. 8 variant + žebřík propadu na vítězi.
+BTC OOS 2024–26 je už „vypálený“ (MA50 viděn v Hull testu), proto je čistý vzorek ETHUSDT perp. Detail: docs/strategie-s6-denni-trend.md.
+Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI, Wyart) potvrzuje náš nález, že order flow vysvětluje současný pohyb, ne další → order flow jen jako filtr režimu.
+
+## 16. Zpravodajský bot (16. 12. 2026, 14:06–14:40 Praha)
 - Zadání Duye: bot, který přijímá zprávy z prvního zdroje (jako banky a algo tradeři) a AI posoudí, jestli zpráva ohrozí trh.
 - Postup: rešerše (BLS a Fed: jak se data zveřejňují a kdo je má dřív; studie Kurov a kol. 2019 o pohybu před zprávou;
   Fed FEDS Notes 2020 o HFT kolem FOMC; ceny Bloomberg, Newsquawk, Benzinga, FinancialJuice). Kalendář FOMC 2027 z tiskové
