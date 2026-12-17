@@ -64,6 +64,7 @@ Všechny s náklady, funding, OOS a Monte Carlo podle pravidel HyroTrader. Detai
 | S5 Duyův VWAP odraz | NEPROŠLA: −0,68 R/obchod, Sharpe −2,1 |
 | Hull Suite (denní) | nepřidává nic proti MA50 |
 | **S6 denní trend MA50 long/short, stop 2×ATR** | NEPROŠLA (3/6 kritérií), ale **nejlepší dosud**: Sharpe ~0,67 BTC i ETH, DD < 6 %. Challenge 0 % kvůli pravidlu „30 dní bez uzavřeného obchodu“ |
+| S7 trend + carry, cílová volatilita (17. 12., 1 080 variant, ~55 mil. scénářů) | NEPROŠLA (1/9): OOS Sharpe 0,26–0,37, PBO 0,90, challenge max 15,6 % vs 5,7 % bez výhody; pravidlo 30 dní vyřešeno, ale výnos 1–1,7 %/rok. `docs/test-s7.md` |
 **Závěr:** intradenní order flow 3× selhal. Směr = **denní trend** na více trzích. Další: S6 v2 (viz sekce 9).
 ### 5.3 Nástroje (16. 12., samostudium)
 - **`knihovna/slovnik-nastroju.md`**: všechny pojmy lidsky (DOM, footprint, delta, CVD, imbalance, absorpce, iceberg,

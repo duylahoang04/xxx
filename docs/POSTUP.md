@@ -155,3 +155,9 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
   web-fetch (arxiv.org je v prostředí vlákna blokovaný pro curl) → zápis rovnic, předpokladů, čísel a hloubky čtení.
 - Co se nepovedlo: Glosten–Milgrom, Roll a propagátor z BFL za limitem čtení → označeno [Z PAMĚTI – ověřit], přesunuto do kap. 02–03.
 - Nalezen překlep ve Wyart 2008 (b' 0,53 vs. 1,80) a nesoulad R_ℓ v MRR mezi BFL a Wyart.
+
+## 20. Test S7 trend + carry, miliony scénářů (17. 12. 21:40–22:15)
+- Podle `docs/strategie-s7-prereg.md`: fáze A (S7 1/1,5/2 %), B (1 080 variant, PBO CSCV, DSR s efektivním N, plató), C (1 000 000 cest
+  na firmu × riziko × typ, bez výhody, stres dny, bloky 10/40, kontrola vzorcem bariéry). `scripts/test_s7.py`.
+- Výsledek: neprošla (1 z 9). OOS Sharpe 0,26–0,37, DD 6–7 %, PBO 0,90, DSR 0,33, permutace p 0,18, projití max 15,6 % vs 5,7 % bez výhody.
+- Rozdíl vzorec vs MC (77 vs 16 %) vysvětlen časovým limitem 730 dní (ověřeno simulací Brownova pohybu), ne chybou.
