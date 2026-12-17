@@ -95,3 +95,10 @@ Hyro nemá časový limit, což nám hraje do karet; hlavní riziko je pravidlo 
 2. Test S7 = S6 v2 + šíře + velikost podle volatility, ve vlákně s daty („Najít nejlepší kombinace nástrojů“).
 3. Pokud projde: 4–8 týdnů paper trading, pak Free Trial.
 4. Pokud neprojde: nevylepšovat parametry. Další hypotéza s jiným mechanismem (nucený tok: likvidační kaskády, expirace).
+
+---
+## Rozhodnutí Duye 17. 12. 2026 21:30: laťka Sharpe = „portfolio cesta k 2“
+- Každá složka musí mít OOS Sharpe ≥ 0,7 po nákladech (plus DSR s efektivním N, permutace, holdout trh).
+- Cíl portfolia Sharpe 1,5–2 se hledá **skládáním nekorelovaných složek**, ne laděním jedné: $SR_p \approx SR\sqrt{N/(1+(N-1)\rho)}$.
+- Pořadí složek k testu: (1) S7 trend+carry BTC, ETH; (2) stejné pravidlo na SOL a další likvidní perp; (3) indexy (Nasdaq, S&P 500) po vyřešení dat; (4) druhý typ edge: nucený tok (likvidační kaskády, expirace).
+- Korelace mezi složkami se měří na OOS datech a do vzorce se dosazuje průměrná párová korelace.
