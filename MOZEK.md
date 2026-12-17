@@ -132,8 +132,10 @@ Data NQ.c.0 mají chybu rolování (oprava před dalším testem na NQ).
 1. **S9 = stejný trend na mnoha trzích** (Duy schválil směr 17. 12.): plán `docs/plan-s9-mnoho-trhu.md`. Nejdřív ověřit
    seznam trhů FTMO, cenu denních dat Databento (`get_cost`, souhlas Duye), zamknout předregistraci, pak výpočet (4 agenti souběžně
    + Auditor). Verdikt dělá portfolio, ne vybraný trh.
-2. Neověřené zdroje řešit v samostatném vlákně.
-3. Paper trading → Free Trial → jeden challenge.
+2. **Kandidáti strategií a seznam „co nám chybí“:** `docs/kandidati-strategii.md` (6 kandidátů s důvodem a zdrojem, netestováno;
+   doporučeno začít intradenním momentem poslední půlhodiny na NQ + ES, Baltussen 2021). Testy až na pokyn Duye.
+3. Neověřené zdroje řešit v samostatném vlákně.
+4. Paper trading → Free Trial → jeden challenge.
 
 ## 10. Jak tohle „vědomí“ přenést do jiné AI
 1. Dej jí přístup k repu (nebo nahraj ZIP repa).
