@@ -73,6 +73,10 @@
 - **Hull Suite (TradingView, HMA 55) na BTC denně (16. 12.):** jen long perp IS 2021–23 −22,48 % CAGR, OOS 2024–26 +17,93 %
   (Sharpe 0,68, DD 34,7 %). MA50 cross je stejně dobrý nebo lepší. HyroTrader 2-Step ~17 % (páka 1×, kvůli denním propadům > 5 %).
   TradingView bez nákladů nadhodnocuje o 1–6 p.b. CAGR (hlavně funding). Detail `docs/test-hull-suite.md`.
+- **S6 denní trend + Duyovo riziko (17. 12.) NEPROŠLA (2 z 5 kritérií).** Vítěz MA50 long/short, stop 2×ATR20:
+  BTC OOS 2024–26 Sharpe 0,67, DD 4,71 %, CAGR 3,41 %; čisté ETH 2021–26 Sharpe 0,68, DD 6,03 %. Ale DSR 0,57, permutace p 0,10 (ETH 0,04)
+  a HyroTrader 2-Step ≈ 0 %: zabíjí ho pravidlo „30 dní bez uzavřeného obchodu“ (12 mezer > 30 dní) a nízký výnos.
+  První strategie kladná po nákladech na BTC i ETH. Detail `docs/test-s6-denni-trend.md`.
 ### 5.3 Nástroje (16. 12., samostudium)
 - **`knihovna/slovnik-nastroju.md`**: všechny pojmy lidsky (DOM, footprint, delta, CVD, imbalance, absorpce, iceberg,
   VWAP, profil, POC, IB, gamma, GEX, zero gamma, walls, 0DTE, VIX, DVOL, skew, funding, OI, likvidace…).

@@ -142,3 +142,7 @@ Hull Suite test (16. 12., větev h53hpo) ukázal, že denní trend je zatím nej
 S6 = MA50 / MAX(10) denně + velikost podle ATR stopu + Duyovo riziko 1 % → 0,5 % → pauza. 8 variant + žebřík propadu na vítězi.
 BTC OOS 2024–26 je už „vypálený“ (MA50 viděn v Hull testu), proto je čistý vzorek ETHUSDT perp. Detail: docs/strategie-s6-denni-trend.md.
 Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI, Wyart) potvrzuje náš nález, že order flow vysvětluje současný pohyb, ne další → order flow jen jako filtr režimu.
+
+## 19. Test S6 denní trend (17. 12.)
+- Podle předregistrace `docs/strategie-s6-denni-trend.md`: 8 variant + žebřík, BTC i čisté ETH perp (staženo nově), MC HyroTrader s blokovým bootstrapem a pravidlem 30 dní.
+- Výsledek: neprošla (2 z 5). Kladný Sharpe ~0,7 a DD do 6 % na obou trzích, ale 2-Step ≈ 0 % kvůli pravidlu 30 dní a nízkému výnosu. Detail `docs/test-s6-denni-trend.md`.
