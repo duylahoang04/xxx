@@ -32,3 +32,10 @@ Každá chyba: datum, co se stalo, proč, co jsme změnili, jak jsme to ověřil
 - **Co:** S6 (Sharpe 0,67 BTC/ETH) beze změny na NQ 2010–2026 = Sharpe −0,10, permutace p 0,72.
 - **Proč:** 3 roky dat = chyba Sharpe ±0,6; krypto výsledek byl nejspíš šum nebo vlastnost kryptu.
 - **Co jsme změnili:** každý kandidát musí projít i na jiném trhu s dlouhou historií, než se o něm uvažuje pro challenge.
+
+## 2026-12-17 – rolování NQ.c.0 na expiraci (data Nasdaq)
+- **Co:** audit S8 zjistil, že kontinuální `NQ.c.0` přechází na nový kontrakt až po expiraci: pátek 9:29 NY → neděle 18:00.
+  Poměrová úprava v `scripts/nq_priprav.py` tento skok vynuluje, takže pohyb trhu za tu dobu chybí (66 rolování, nejhorší −10,3 %).
+- **Dopad:** S8 ≈ +0,04 Sharpe, verdikt beze změny. Pro minutové a stopové testy na NQ je to ale chyba.
+- **Co změníme:** před dalším testem na NQ rolovat ~8 dní před expirací (oba kontrakty v datech), nebo stáhnout `NQ.v.0` (podle objemu)
+  jen se souhlasem Duye a s cenou z `get_cost`.

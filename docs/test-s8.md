@@ -50,3 +50,17 @@ jen long 0,85, držení 0,92. Motor se stopy a náklady dává 0,02 (futures), t
 2. Pozor na zpětný pohled: Nasdaq byl nejlepší index těchto 16 let. Dlouhodobě mají akciové indexy Sharpe spíš 0,3–0,4
    (ODHAD z literatury, neověřeno v tomto repu). Strategii „být long NQ“ proto nelze brát jako ověřenou výhodu.
 3. Denní trend na jednom trhu tímto končí (podle předregistrace). Další krok je v `docs/diagnoza-backtestu.md`.
+
+## Nezávislý audit (agent Auditor backtestu, 17. 12.)
+Verdikt drží. Ověřeno: žádný look-ahead (test useknutím dat, equity do řezu shodná na bit), náklady, denní výnosy a minima,
+MC FTMO přepočítané nezávislou verzí (riziko 3 %: 1,08 % vs 1,15 % do 126 seancí, 25,46 % vs 25,69 % do 1 260), vzorec
+minima Brownova mostu v `challenge_matematika.py`.
+Nálezy:
+1. **Důležité pro další testy na NQ:** `NQ.c.0` roluje až na expiraci. Starý kontrakt končí v pátek 9:29 NY, nový začíná
+   v neděli 18:00 a poměrová úprava tuto mezeru „vyhladí“ na nulu. Pohyb pátek–neděle (sm. odch. 1,76 %, nejhorší −10,3 %
+   v březnu 2020) se ztratí z P&L, stop se v pátek nekontroluje a close expirační seance je cena z 9:29. Odhad dopadu na S8
+   +0,04 Sharpe, verdikt nemění. **Data je nutné před dalším testem na NQ opravit** (rolovat dřív, kdy obchodují oba kontrakty).
+2. Drobné: svátkové půlseance jako samostatné seance (258 místo 252 ročně), denní limit FTMO z equity místo zůstatku,
+   letní čas USA/EU (3 týdny ročně 23:00 místo 00:00 Praha), benchmark B&H bez stejné páky, minimální 4 dny v laťce
+   se nevynucují, když cíl padne dřív. Nic z toho verdikt nemění.
+3. Průměrná expozice S8 je jen 0,16× equity, takže +10 % je strukturálně pomalé bez ohledu na výhodu.
