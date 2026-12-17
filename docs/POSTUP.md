@@ -125,3 +125,13 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
   web-fetch (arxiv.org je v prostředí vlákna blokovaný pro curl) → zápis rovnic, předpokladů, čísel a hloubky čtení.
 - Co se nepovedlo: Glosten–Milgrom, Roll a propagátor z BFL za limitem čtení → označeno [Z PAMĚTI – ověřit], přesunuto do kap. 02–03.
 - Nalezen překlep ve Wyart 2008 (b' 0,53 vs. 1,80) a nesoulad R_ℓ v MRR mezi BFL a Wyart.
+
+## 17. Zpravodajský bot (16. 12. 2026, 14:06–14:40 Praha)
+- Zadání Duye: bot, který přijímá zprávy z prvního zdroje (jako banky a algo tradeři) a AI posoudí, jestli zpráva ohrozí trh.
+- Postup: rešerše (BLS a Fed: jak se data zveřejňují a kdo je má dřív; studie Kurov a kol. 2019 o pohybu před zprávou;
+  Fed FEDS Notes 2020 o HFT kolem FOMC; ceny Bloomberg, Newsquawk, Benzinga, FinancialJuice). Kalendář FOMC 2027 z tiskové
+  zprávy Fedu 12. 11. 2026, CPI/NFP 2027 z kalendáře BLS (neúplný výtah). Pak kód `zpravy/` + 15 testů.
+- Výpočet na kalendáři 2027: pravidlo S5 v1 (±30 min) nezablokuje žádný vstup, ale ve všech 21 případech by obchod
+  držel přes zprávu. Návrh v2 v `docs/zpravodajsky-bot.md` §5 (v botu připraveno, vypnuto).
+- Zamítnuto: placené feedy (0 Kč), Binance oznámení (vyžaduje API klíč), GitHub Actions jako místo běhu (zpoždění).
+- Neověřeno: RSS adresy (cloud blokuje weby úřadů) → ověří `python -m zpravy.bot --test-zdroje` u Duye.

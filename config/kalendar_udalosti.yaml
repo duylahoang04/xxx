@@ -1,0 +1,47 @@
+# Plánované zprávy, kolem kterých strategie S5 neotevírá obchody.
+# Zdroj dat MUSÍ být oficiální kalendář (BLS, Fed). Datum ověření u každého bloku.
+# Časy jsou v časové zóně America/New_York (letní čas řeší program sám).
+#
+# POZOR: BLS seznam pro 2027 je zatím NEÚPLNÝ (doplněno jen to, co šlo ověřit 16. 12. 2026
+# z výtahu stránky bls.gov/schedule/2027). Před spuštěním bota doplň chybějící měsíce
+# z https://www.bls.gov/schedule/2027/home.htm . Bot při startu vypíše měsíce bez CPI/NFP.
+
+casova_zona: America/New_York
+
+udalosti:
+  # --- FOMC: rozhodnutí o sazbách, prohlášení ve 14:00 ET druhý den zasedání ---
+  # Zdroj: Fed, tisková zpráva 12. 11. 2026 (revize kalendáře 2027)
+  # https://www.federalreserve.gov/newsevents/pressreleases/monetary20261112a.htm
+  # Čas 14:00 ET: Fed FEDS Notes 31. 12. 2020 (obchodování kolem prohlášení ve 2:00 p.m.)
+  # Ověřeno: 2026-12-16
+  - {typ: FOMC, datum: 2027-01-27, cas: "14:00"}
+  - {typ: FOMC, datum: 2027-03-17, cas: "14:00"}
+  - {typ: FOMC, datum: 2027-04-28, cas: "14:00"}
+  - {typ: FOMC, datum: 2027-06-09, cas: "14:00"}
+  - {typ: FOMC, datum: 2027-07-28, cas: "14:00"}
+  - {typ: FOMC, datum: 2027-09-15, cas: "14:00"}
+  # 26.–27. 10. 2027 = jen strategická diskuse, bez rozhodnutí o sazbách (Fed 12. 11. 2026) -> neblokuje
+  - {typ: FOMC, datum: 2027-11-17, cas: "14:00"}
+
+  # --- CPI (inflace), 08:30 ET ---
+  # Zdroj: BLS kalendář 2027 https://www.bls.gov/schedule/2027/home.htm  Ověřeno: 2026-12-16 (výtah, neúplné)
+  - {typ: CPI, datum: 2027-01-13, cas: "08:30"}
+  - {typ: CPI, datum: 2027-02-11, cas: "08:30"}
+  - {typ: CPI, datum: 2027-03-10, cas: "08:30"}
+  - {typ: CPI, datum: 2027-04-13, cas: "08:30"}
+  - {typ: CPI, datum: 2027-05-12, cas: "08:30"}
+  - {typ: CPI, datum: 2027-07-14, cas: "08:30"}
+  - {typ: CPI, datum: 2027-09-14, cas: "08:30"}
+  - {typ: CPI, datum: 2027-11-10, cas: "08:30"}
+  - {typ: CPI, datum: 2027-12-10, cas: "08:30"}
+
+  # --- NFP (Employment Situation, zaměstnanost USA), 08:30 ET ---
+  # Zdroj: BLS kalendář 2027  Ověřeno: 2026-12-16 (výtah, neúplné)
+  - {typ: NFP, datum: 2027-02-05, cas: "08:30"}
+  - {typ: NFP, datum: 2027-04-02, cas: "08:30"}
+  - {typ: NFP, datum: 2027-07-02, cas: "08:30"}
+  - {typ: NFP, datum: 2027-10-08, cas: "08:30"}
+  - {typ: NFP, datum: 2027-12-03, cas: "08:30"}
+
+# Typy, které musí mít záznam v každém měsíci (bot jinak varuje).
+kontrola_uplnosti: [CPI, NFP]
