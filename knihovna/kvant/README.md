@@ -27,7 +27,7 @@ Zdroje: jen legální a zdarma (arXiv q-fin, SSRN, disertace přes CORE/BASE, op
 | # | Modul | Obsah | Volné zdroje | Stav |
 |---|---|---|---|---|
 | 10 | Rozhodování, pravděpodobnost, teorie her | Bayes, EV, Kelly, optimal stopping, aukční teorie, Kyle a Glosten–Milgrom jako hry | MIT OCW, Stanford skripta, arXiv | rozpracováno |
-| 11 | Stochastický počet a statistický aparát | Brownův pohyb, Itôovo lemma, martingaly, Girsanov, modely volatility, statistické učení bez přeučení | Stanford/MIT poznámky, *The Elements of Statistical Learning* (oficiální volné PDF autorů) | rozpracováno |
+| 11 | [Stochastický počet a statistický aparát](11-stochasticky-pocet.md) | Brownův pohyb, Itôovo lemma, martingaly, Girsanov, modely volatility, statistické učení bez přeučení | Stanford/MIT poznámky, *The Elements of Statistical Learning* (oficiální volné PDF autorů) | hotovo (cyklus 3; ESL nečteno, server nedostupný) |
 | 12 | [Architektura nízkolatenčních systémů](12-nizkolatencni-architektura.md) | paměť, cache locality, lock-free struktury, síťové protokoly, proč OCaml (Jane Street) a C++ (Citadel) | *Real World OCaml* (dev.realworldocaml.org), blog.janestreet.com, veřejné materiály o výkonu C++ a Linuxu | hotovo (cyklus 3) |
 | 13 | [Pokročilé opce a market making](13-opce-vol-surface.md) | dynamika implied vol, volatility surface (SABR, SVI), Řekové v reálném hedgingu, inventářové riziko | arXiv q-fin.PR/TR, univerzitní přednášky | hotovo (cyklus 3) |
 
