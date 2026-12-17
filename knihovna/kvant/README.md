@@ -14,14 +14,22 @@ Zdroje: jen legální a zdarma (arXiv q-fin, SSRN, disertace přes CORE/BASE, op
 | # | Kapitola | Stav | Datum |
 |---|---|---|---|
 | 01 | [Anatomie LOB a mechanismy tvorby ceny](01-lob-tvorba-ceny.md) | hotovo (cyklus 1) | 2026-12-17 |
-| 02 | Propagátor, dlouhá paměť toku, efektivita (Bouchaud 2004, Lillo–Farmer 2004, Taranto 2018) | plán | |
-| 03 | Asymetrická informace: Kyle 1985, Glosten–Milgrom 1985, PIN/VPIN, adverse selection | plán | |
-| 04 | Market making: Avellaneda–Stoikov 2008, Guéant–Lehalle–Fernandez-Tapia 2013 | plán | |
-| 05 | Optimální exekuce: Almgren–Chriss 2000, Obizhaeva–Wang 2013, metaordery | plán | |
-| 06 | Hawkesovy procesy v toku příkazů (Bacry–Mastromatteo–Muzy 2015) | plán | |
-| 07 | Fronty a priorita: Cont–de Larrard, hodnota pozice ve frontě (Moallemi–Yuan) | plán | |
-| 08 | Fragmentace, latence, HFT závody (Budish–Cramton–Shim 2015, Aquilina 2022) | plán | |
-| 09 | Statistika a přeučení: López de Prado (DSR, PBO, CPCV) | plán | |
+| 02 | [Propagátor, dlouhá paměť toku, efektivita](02-propagator-pamet.md) | hotovo (cyklus 2) | 2026-12-17 |
+| 03 | [Asymetrická informace: Kyle, Glosten–Milgrom, PIN/VPIN](03-asymetricka-informace.md) | hotovo (cyklus 2) | 2026-12-17 |
+| 04 | [Market making: Avellaneda–Stoikov, GLFT, Cartea–Jaimungal](04-market-making.md) | hotovo (cyklus 2) | 2026-12-17 |
+| 05 | [Optimální exekuce: Almgren–Chriss, Obizhaeva–Wang, metapříkazy](05-optimalni-exekuce.md) | hotovo (cyklus 2) | 2026-12-17 |
+| 06 | [Hawkesovy procesy v toku příkazů](06-hawkes.md) | hotovo (cyklus 2) | 2026-12-17 |
+| 07 | [Fronty a priorita: queue-reactive, Cont–de Larrard, mikrocena](07-fronty-priorita.md) | hotovo (cyklus 2) | 2026-12-17 |
+| 08 | [Fragmentace, latence, HFT závody](08-latence-hft.md) | hotovo (cyklus 2) | 2026-12-17 |
+| 09 | [Statistika backtestů a přeučení](09-statistika-preuceni.md) | hotovo (cyklus 2) | 2026-12-17 |
+
+### Rozšíření (Duy 17. 12. 2026): moduly ve stylu Citadel / Jane Street
+| # | Modul | Obsah | Volné zdroje | Stav |
+|---|---|---|---|---|
+| 10 | Rozhodování, pravděpodobnost, teorie her | Bayes, EV, Kelly, optimal stopping, aukční teorie, Kyle a Glosten–Milgrom jako hry | MIT OCW, Stanford skripta, arXiv | rozpracováno |
+| 11 | Stochastický počet a statistický aparát | Brownův pohyb, Itôovo lemma, martingaly, Girsanov, modely volatility, statistické učení bez přeučení | Stanford/MIT poznámky, *The Elements of Statistical Learning* (oficiální volné PDF autorů) | rozpracováno |
+| 12 | Architektura nízkolatenčních systémů | paměť, cache locality, lock-free struktury, síťové protokoly, proč OCaml (Jane Street) a C++ (Citadel) | *Real World OCaml* (dev.realworldocaml.org), blog.janestreet.com, veřejné materiály o výkonu C++ a Linuxu | rozpracováno |
+| 13 | Pokročilé opce a market making | dynamika implied vol, volatility surface (SABR, SVI), Řekové v reálném hedgingu, inventářové riziko | arXiv q-fin.PR/TR, univerzitní přednášky | rozpracováno |
 
 ## Související dříve (nepřepisovat, jen odkazovat)
 - `../karticky/cont-2014.md` (OFI, Cont–Kukanov–Stoikov 2014)
