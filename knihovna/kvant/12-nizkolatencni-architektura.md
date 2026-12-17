@@ -3,10 +3,13 @@ kapitola: 12
 tema: Architektura nízkolatenčních obchodních systémů (paměť, lock-free, síť, jádro OS, jazyk)
 cyklus: 2
 datum: 2026-12-17
+overeno: cyklus 4 (2026-12-17)
 navazuje_na: 08 latence a HFT, 07 fronty a priorita
 ---
 
 # 12 Architektura nízkolatenčních obchodních systémů
+
+> **Cyklus 4 (2026-12-17), rozsah ověření:** z relace šel stáhnout jen arXiv. Všechny zdroje této kapitoly (LMAX, LWN/Drepper, Chips and Cheese, Cook, Real World OCaml, Jane Street, Nasdaq ITCH, Solarflare, Cloudflare) leží mimo povolené domény, takže **čísla latencí, tabulky a citace z nich se v cyklu 4 nepodařilo ověřit proti originálu** a zůstávají na úrovni výtahu. Ověřena byla jen aritmetika a identity (vlastním výpočtem), viz značky níže. K latencím jsem na arXiv primární zdroj nehledal, protože nejde o akademická měření.
 
 Poznámka k poctivosti: kapitola je o architektuře, ne o matematice. Místo odvozování rovnic uvádí **měřená čísla se zdrojem,
 datem a hardwarem** a mechanismy. Co jsem skutečně četl, je označeno; co znám jen z paměti, nese
@@ -20,15 +23,15 @@ Systém, který reaguje na tržní událost (tick) odesláním příkazu (trade)
 $$T_{t2t} = T_{\text{propagace}} + T_{\text{serializace}} + T_{\text{zpracování}} + T_{\text{fronty}}$$
 (tvar rozkladu je obecný inženýrský; složky přiřazuji sám).
 - **Propagace:** čas šíření signálem. Cook (CppCon 2017, sl. 13) uvádí řádově „1 stopa na 1 ns“ (světlo ve vakuu). Ve vláknu
-  je signál pomalejší [Z PAMĚTI – ověřit: ≈ 5 ns/m]. Proto kolokace.
+  je signál pomalejší [OVĚŘENO cyklus 4: vlastní výpočet $n_g/c$ s grupovým indexem lomu ≈ 1,468, tj. ≈ 4,9 ns/m; samotný index lomu je z paměti, bez zdroje]; Cookova „1 stopa na 1 ns“ je v souladu: $c=0{,}984$ ft/ns. Proto kolokace.
 - **Serializace:** čas vložení bitů na drát $= \text{bity}/\text{rychlost linky}$. Příklad z přečtených čísel: ITCH zpráva Add Order má
   36 B (Nasdaq spec 5.0) = 288 bitů, na lince 10 Gb/s ≈ 28,8 ns (jen payload; hlavičky Ethernet/IP/UDP/MoldUDP64
   nejsou ve čteném výtahu, počítáno bez nich → ODHAD).
 - **Zpracování:** paměť, jádro OS, kód aplikace. To je předmět většiny kapitoly.
-- **Fronty:** čekání, když příchozí tok překročí propustnost. **Littleův zákon** [Z PAMĚTI – ověřit, standardní výsledek teorie front]:
+- **Fronty:** čekání, když příchozí tok překročí propustnost. **Littleův zákon** [OVĚŘENO cyklus 4: vlastní odvození, plocha pod křivkou počtu položek $N(t)$ = součet dob pobytu, tedy $L=\lambda W$; původní Littleův článek není na arXiv]:
   $L=\lambda W$ (průměrný počet položek v systému = intenzita příchodů × průměrná doba v systému). Důsledek: při
   mikroburstu (λ krátce vysoké) roste $L$ i $W$; proto se řeší i propustnost, ne jen latence jedné zprávy.
-- **Amdahlův zákon** [Z PAMĚTI – ověřit]: zrychlení $S=1/\big((1-p)+p/n\big)$; sériová část (např. sekvenční zpracování
+- **Amdahlův zákon** [OVĚŘENO cyklus 4: vlastní odvození $T(n)=T[(1-p)+p/n]$, $S=T/T(n)$]: zrychlení $S=1/\big((1-p)+p/n\big)$; sériová část (např. sekvenční zpracování
   jedné knihy příkazů) omezuje přínos paralelizace. Proto se v HFT jedna kniha zpracovává jedním vláknem a paralelizuje
   se po instrumentech (viz 8).
 
@@ -56,8 +59,8 @@ zastaralá kotace stojí víc než průměrná rychlost (kap. 07, 08).
   Jde o **cloudové stroje, ne o obchodní hardware**; hodnoty ukazují řád.
 - **Nesouměřitelnost zdrojů:** Drepper je v cyklech starého CPU, Chips and Cheese v ns/cyklech nové architektury. Přímé srovnání je jen hrubé.
   ODHAD: 107 ns při ~3 GHz ≈ 320 cyklů, tedy DRAM v cyklech **nezlevnila** (latence DRAM v ns se za ~20 let téměř nezměnila, zatímco
-  jádro zrychlilo). Pozor: takt DRAM testu není ve výtahu výslovně uveden, takže výpočet je jen orientační.
-- Chybí mi primární měření L1 pro SPR (zdroj ho neuvádí). Číslo L1 ≈ 4–5 cyklů pro moderní jádra je [Z PAMĚTI – ověřit].
+  jádro zrychlilo). Pozor: takt DRAM testu není ve výtahu výslovně uveden, takže výpočet je jen orientační. **Cyklus 4, kontrola aritmetiky [OVĚŘENO: vlastní výpočet]:** 107 ns × 3 GHz = 321 cyklů; L3 125 cyklů při 3,8 GHz = 32,9 ns (sedí na „kolem 33 ns“) a 88 cyklů při 3,0 GHz = 29,3 ns (rozdíl cyklů je tedy z velké části takt); poměry Cook 14/7 = 2,0 a 24/9 = 2,7; ITCH 288 b / 10 Gb/s = 28,8 ns; 1/1,4 M pps = 714 ns. Samotná vstupní čísla jsou stále z výtahů.
+- Chybí mi primární měření L1 pro SPR (zdroj ho neuvádí). Číslo L1 ≈ 4–5 cyklů pro moderní jádra je [Z PAMĚTI – ověřit; v cyklu 4 neověřitelné, zdroje (Chips and Cheese, Intel, Agner Fog) nejsou na arXiv].
 - Velikost cache linky: dnes 64 B (Drepper/LWN: „now the norm is 64 bytes“; Disruptor paper: linky 32–256 B, nejčastěji 64 B).
 
 ### 1.2 Mechanismy
@@ -101,10 +104,10 @@ bariéry paměti, kolize na cache lince.
 - Předalokované, omezené pole (žádná alokace za běhu → žádný tlak na GC).
 - Velikost mocnina 2: zbytek po dělení nahradí bitová maska, tj. $\text{index}= \text{seq}\ \&\ (N-1)$ (paper: mocnina 2 snižuje cenu výpočtu zbytku).
 - Sekvenční čísla rostou monotónně; producent čeká, dokud kurzor neodpovídá očekávané sekvenci (`while (cursor != expectedSequence)` pro více producentů).
-- Každý spotřebitel má vlastní sekvenci; producent nesmí předběhnout nejpomalejšího o více než $N$. Plnost: $\text{volné}=N-(\text{head}-\text{tail})$ [Z PAMĚTI – ověřit,
+- Každý spotřebitel má vlastní sekvenci; producent nesmí předběhnout nejpomalejšího o více než $N$. Plnost: $\text{volné}=N-(\text{head}-\text{tail})$ [OVĚŘENO cyklus 4: vlastní odvození, triviální identita pro monotónní sekvence;
   obecný tvar SPSC fronty; v paperu v této podobě nečteno].
 - **SPSC** (single-producer single-consumer): nejjednodušší případ, nepotřebuje CAS, jen dvě sekvence, každá s jediným zapisovatelem (idea z Lamportova
-  článku z 1977 [Z PAMĚTI – ověřit]). Disruptor jej zobecňuje na více spotřebitelů a závislé stupně (pipeline).
+  článku z 1977 [Z PAMĚTI – ověřit; v cyklu 4 neověřitelné, přesná citace Lamporta (CACM 1977 vs. pozdější práce) mi není jistá]). Disruptor jej zobecňuje na více spotřebitelů a závislé stupně (pipeline).
 
 ### 2.4 Empirie z paperu (Tab. 4: tříkroková pipeline, ns)
 | Metrika | ArrayBlockingQueue | Disruptor |
@@ -157,7 +160,7 @@ Přímý přístup do paměti vzdáleného stroje bez zásahu CPU/jádra; v HFT 
   desetinnou čárkou, **časové razítko 6 B = nanosekundy od půlnoci**. Délky zpráv (spočteno z offsetů specifikace): Add Order (A) 36 B,
   Add Order s MPID (F) 40 B, Order Executed (E) 31 B, Executed With Price (C) 36 B, Cancel (X) 23 B, Delete (D) 19 B, Replace (U) 35 B,
   Trade (P) 44 B, Cross Trade (Q) 40 B, Broken Trade (B) 19 B, System Event (S) 12 B. Zprávy jsou pevné podle typu, bez parsování textu
-  → dekódování je v podstatě přetypování ukazatele (ten výklad je můj).
+  → dekódování je v podstatě přetypování ukazatele (ten výklad je můj). Cyklus 4: součty polí z paměti (typ 1 + locate 2 + tracking 2 + časové razítko 6 + zbytek) dávají stejné délky 36/40/31/36/23/19/35/44/40/19/12 B; je to jen vnitřní konzistence, ne kontrola proti specifikaci (Nasdaq nedostupný).
 - **OUCH** (vstup příkazů u Nasdaq, binární): [Z PAMĚTI – ověřit], specifikaci jsem nečetl.
 - **FIX:** textový tag=value formát [Z PAMĚTI – ověřit]; parsování textu a alokace stojí řádově víc než přetypování binární zprávy. Číselné srovnání nemám.
 - **SBE (Simple Binary Encoding, FIX Trading Community):** binární kódování s pevnými offsety pro nízkou latenci [Z PAMĚTI – ověřit], nečteno.

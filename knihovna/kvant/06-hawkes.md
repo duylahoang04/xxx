@@ -3,6 +3,7 @@ kapitola: 06
 tema: Hawkesovy procesy v toku příkazů – větvící poměr, endogenita, kritičnost, limit k hrubé volatilitě
 cyklus: 2
 datum: 2026-12-17
+overeno: cyklus 4 (2026-12-17)
 navazuje_na: 01 anatomie LOB; karta karticky/v2L-hawkes-likvidace.md
 dalsi: –
 ---
@@ -70,15 +71,15 @@ Mocninné jádro se v HBB a v Mark–Sila–Weber (2022) **aproximuje součtem e
 (HBB: $m=5$, $M=15$; Mark a kol.: $m=2$, $M=10$).
 
 **Co mocninné jádro znamená:** čítací proces má dlouhou paměť, Hurstův exponent počtů $H=\tfrac12+\varepsilon$ (HBB, DFA).
-Pro $\gamma\in(0,\tfrac12)$ (BMM) je blízkokritické chování netriviální; pro $\gamma<2$ BMM zdůrazňují, že jsou mimo
-předpoklady Jaisson–Rosenbaum (viz §4).
+Pro $\gamma\in(0,\tfrac12)$ (BMM, Jaisson 2015 cit.) je blízkokritické chování netriviální; pro exponent chvostu $1+\gamma<2$ (tj. $\gamma<1$) BMM zdůrazňují, že jsou mimo
+předpoklady Jaisson–Rosenbaum (viz §4) **[OPRAVENO cyklus 4: bylo „$\gamma<2$“; originál BMM 2015, §2.3.6, str. 18: „do not allow for φ to have a power-law decay with an exponent strictly smaller than 2“, tj. exponent $1+\gamma<2$]**.
 
 ---
 
 ## 2. Odhad
 ### 2.1 Maximální věrohodnost (MLE)
-$$\ln L(\theta)=\sum_i\ln\lambda(t_i|\theta)-\int_0^T\lambda(t|\theta)\,dt\quad\text{[Z PAMĚTI – ověřit; standardní tvar, v četbě explicitně nebyl]}.$$
-Pro exponenciální jádro je to O(N) rekurzí (Ogata 1978; Ozaki 1979 – citováno v FS 2012, **nečteno**).
+$$\ln L(\theta)=\sum_i\ln\lambda(t_i|\theta)-\int_0^T\lambda(t|\theta)\,dt\quad\text{[OVĚŘENO cyklus 4: BMM 2015, rce (70), str. 40; FS 2015, rce (9)]}.$$
+Pro exponenciální jádro je to O(N) rekurzí [OVĚŘENO cyklus 4: BMM 2015, App. C.1, str. 40–41; FS 2015 u rce (9): O(N) i pro aproximované mocninné jádro; Ogata 1978 / Ozaki 1979 jen jako citace, **nečteno**].
 HBB maximalizují věrohodnost (jejich rov. 14) přes $\theta=\{\mu,n,\varepsilon,\tau_0\}$ v **dvouměsíčních oknech** 1998–2011.
 FS 2012: okna 10/20/30 minut, krok 5 minut, uvnitř regulérní obchodní doby; simulační směrodatné chyby: $\mu$ 1,4 %, $n$ 0,6 %, $\beta$ 3,5 %.
 Mark a kol.: MLE s 500 počátečními odhady (kvůli lokálním maximům).
@@ -90,9 +91,9 @@ $g=\chi+\chi*g$ (čteno ve výtahu; $g$ je podmíněná intenzita/kovariance, $\
 Výhoda: nepředpokládá tvar jádra. HBB jej používají jako kontrolu parametrického odhadu (škály kroku $h$: 0,001 s pro 2009, 0,01 s pro 2005/06, 0,1 s pro 1998).
 
 ### 2.3 Jednoduchý neparametrický odhad $n$ pro 1-D (BMM 2015)
-V extrahovaném textu: $\|\Phi\|\approx 1-\big(V[N_T]/E[N_T]\big)^{1/2}$. **Tato podoba je podezřelá**: pro $n<1$ je $V/E\ge1$, pravá strana by byla záporná.
+V extrahovaném textu: $\|\Phi\|\approx 1-\big(V[N_T]/E[N_T]\big)^{1/2}$ **[OVĚŘENO cyklus 4: takto doslova v BMM 2015, rce (64), str. 23 (vizuálně zkontrolováno na obrázku stránky), tedy nejde o chybu výtahu, ale o překlep paperu]**. **Tato podoba je chybná**: pro $n<1$ je $V/E\ge1$, pravá strana by byla záporná.
 **[ODVOZENO/ověřit]**: asymptoticky pro velké $T$ je $V[N_T]/E[N_T]\to(1-n)^{-2}$ (standardní výsledek pro Hawkesův proces s $L^1$-jádrem
-s konečným druhým momentem, **[Z PAMĚTI – ověřit]**), tedy $n\approx1-\big(E[N_T]/V[N_T]\big)^{1/2}$. Buď jde o chybu výtahu, nebo o překlep v paperu – viz Nesrovnalosti.
+s konečným druhým momentem; **[OVĚŘENO cyklus 4: z BMM 2015, rce (23) při $z=0$: $\hat c(0)=\Lambda/(1-\|\Phi\|)^2$ a $\hat c(0)\simeq V[N_T]/T$ (text pod rce 64)]**), tedy $n\approx1-\big(E[N_T]/V[N_T]\big)^{1/2}$. Jde o překlep paperu (cyklus 4) – viz Nesrovnalosti.
 Praktický význam: odhad bez jádra, ale funguje jen pro velké $T$ a pro stacionární data (jinak sezónnost zvyšuje $V$ a tedy $n$).
 
 ---
@@ -117,7 +118,7 @@ Autoři FS 2015 uvádějí, že odhad $n\approx1$ lze vyrobit ze skutečně podk
 - **Chybná specifikace jádra:** je-li pravdivé jádro Omoriho a fituje se aproximované mocninné, $n$ je nadhodnoceno o ≥ 0,2 (pro $n>0{,}3$); opačně je podhodnoceno o <0,07.
 - **Okrajové efekty:** pro malé $\varepsilon\le0{,}2$ je odhad podhodnocen; pro $\varepsilon\ge0{,}5$ a $n=0{,}99$ vychází $\ge0{,}9$.
 - **Více lokálních maxim věrohodnosti:** příklad globální $n=0{,}0751$ (S=2,09·10⁵) vs. lokální $n=1{,}1054$ (S=2,85·10⁵).
-- **Svazkování časových razítek:** náhodné rozprostření v $\Delta=1$ ms u dat zaokrouhlených na sekundu dává **falešné $n\approx0{,}856$ i pro čistý Poissonův proces** ($n=0$).
+- **Svazkování časových razítek:** náhodné rozprostření v $\Delta=1$ ms u dat zaokrouhlených na sekundu dává **falešné $n\approx0{,}856$ i pro čistý Poissonův proces** ($n=0$). [OVĚŘENO cyklus 4: FS 2015, Sec. 4.5 / Fig. 12–13; podmínka z originálu: hodnota 0,856 platí pro data seskupená do balíčků po 1 s s průměrně ≈6,8 událostí na balíček a závisí na této velikosti balíčku; stejnou hodnotu dá i Hawkes s $n=0{,}5$.]
 - **Nestacionarita / spojování režimů:** spojení $n_1=0{,}5$ a $n_2=0{,}2$ dá odhad $n=1$; rozdíl 40 % v $\mu$ dává ≈ 0,9 při pravdě 0,5; 60 % dává 1. Spojené čisté Poissonovy řady (pravda $n=0$) dávají $\approx1$ za 1998–2012. Intradenní U-sezónnost, vynechání noci a kolísání intenzity z dne na den (faktor 2–5 uvnitř dvouměsíčního okna) $n$ nadhodnocují.
 - **Doporučení FS 2015:** testovat kalibraci na syntetice se známým $n$; kontrolovat robustnost vůči $\Delta$; hledat globální maximum; nesdružovat režimy; krátká okna (desítky minut); testy reziduí samy nestačí (mohou nezamítnout špatný model).
 
@@ -148,8 +149,8 @@ $dC_t=(2\mu/\lambda-C_t)\tfrac\lambda m\,dt+\tfrac1m\sqrt{C_t}\,dB^1_t$, $dP_t=\
 **Pozn.:** v paperu **nevystupuje Hurstův exponent** (výtah to potvrzuje).
 
 ### 4.2 Navazující práce (jen abstrakt)
-El Euch–Fukasawa–Rosenbaum (arXiv 1609.05177, preprint, v1; **čten pouze abstrakt**): mikroskopický Hawkesův model s třemi stylizovanými fakty (vysoká endogenita, nepřítomnost arbitráže, asymetrie nákup/prodej) → v dlouhém horizontu Hestonův model s leverage efektem; přidání meta-příkazů → **hrubý Heston** (leverage + hrubá volatilita).
-Konkrétní vztah mezi chvostem jádra $\alpha$ a Hurstovým exponentem ($H=\alpha-\tfrac12$ pro $\alpha\in(\tfrac12,1)$) **[Z PAMĚTI – ověřit]**; v četbě není.
+El Euch–Fukasawa–Rosenbaum (arXiv 1609.05177, preprint, v1; cyklus 4: čten abstrakt, Ass. 3.1 a Thm 3.1, důkazy nečteny): mikroskopický Hawkesův model s třemi stylizovanými fakty (vysoká endogenita, nepřítomnost arbitráže, asymetrie nákup/prodej) → v dlouhém horizontu Hestonův model s leverage efektem; přidání meta-příkazů → **hrubý Heston** (leverage + hrubá volatilita).
+Konkrétní vztah mezi chvostem jádra $\alpha$ a Hurstovým exponentem ($H=\alpha-\tfrac12$ pro $\alpha\in(\tfrac12,1)$) **[OVĚŘENO cyklus 4: El Euch–Fukasawa–Rosenbaum 2016, Ass. 3.1, Thm 3.1 a text pod rce (8): „the tail exponent α corresponds to a Hurst parameter α−1/2“; trajektorie $Y$ má Hölderovu regularitu $\alpha-\tfrac12-\varepsilon$; v praxi prý $\alpha$ blízko 1/2, odkaz na BM 2012 a HBB 2013]**. Pozn.: HBB naměřili $\varepsilon\approx0{,}15$ (krátké lagy), tedy mimo $(\tfrac12,1)$; blíže $\tfrac12$ je jen $\varepsilon\approx0{,}45$ z dlouhých lagů – tvrzení „$\alpha$ blízko 1/2“ v EFR tak platí jen pro dlouhé lagy.
 
 **Implikace pro čtení empirie:** HBB naměřili $\varepsilon\approx0{,}15$ (a $\varepsilon\approx0{,}45$ v dlouhých lazích přes DFA), BMM $\gamma\approx0$. To je **mimo** režim Jaisson–Rosenbaum, který vyžaduje $m<\infty$ (tj. chvost těžší než $x^{-2}$); BMM 2015 tuto neslučitelnost sami zmiňují (jádra s $\gamma<2$ mimo škálovací podmínky JR). Spojení „empirické jádro → hrubá volatilita“ tak **není** v čtených zdrojích rigorózně uzavřeno.
 
@@ -173,15 +174,15 @@ Zadání uvádí; ve fázi čtení jsem se k němu nedostal. Obsah ani čísla n
 ## Nesrovnalosti a chyby ve zdrojích
 1. **Hodnota $n$: ≈0,7–0,8 (FS 2012, FS 2015) vs. ≈1 (HBB 2013, BMM 2015 pro Bund/S&P).** Stejná data (E-mini S&P 500, 1998–2011), jiný odhad – viz §3. Příčiny podle obou stran: HBB: exp. jádro na krátkých oknech dává podle jejich simulací zdánlivě rostoucí podkritické $n$ i při skutečně kritickém procesu; FS 2015: mocninné jádro + outliery + nestacionarita vychýlí $n$ nahoru. **Nerozhodnuto.** (BMM 2015 uznávají oba mechanismy.)
 2. **Trend endogenity:** FS 2012 – $n$ roste 0,3 → 0,8 (1998–2010). HBB 2013 – $n\approx1$ bez trendu; mění se $\tau_0$. Tj. opačné závěry o „rostoucí reflexivitě“.
-3. **FS 2012 – abstrakt vs. tělo:** abstrakt (podle výtahu) píše, že „jen 70 % v roce 1998 a méně než 30 % od 2007“ je **exogenní**; tělo říká, že od 2007 je **více než 70 % endogenních** a $n$ rostlo. Tvrdím jen to, co říká tělo; abstrakt je buď špatně formulovaný, nebo výtah chybný (jen výtah, doslovný abstrakt jsem nečetl).
+3. **FS 2012 – abstrakt vs. tělo:** **[OPRAVENO cyklus 4: bylo „abstrakt a tělo si odporují“]**. Doslovný abstrakt: „only 70% in 1998 to less than 30% since 2007 of the price changes resulting from some revealed exogenous information“, tj. exogenní podíl klesl z 70 % na <30 %, což je **v souladu** s tělem ($n\approx0{,}3$ v 1998, 0,7–0,8 od 2007, „více než 70 % endogenních“). Nesrovnalost neexistuje; šlo o špatné pochopení výtahu. Formulace abstraktu je jen nešťastná.
 4. **FS 2012 – truncation bias** (autoři sami): krátká okna ignorují dřívější události → $n$ podhodnoceno, $\mu$ nadhodnoceno. Takže 0,7–0,8 může být **spodní odhad**. To je částečně v souladu s HBB.
-5. **HBB 2013 – crossover:** abstrakt „asi 5 minut“, sekce DFA „10–20 minut (≈1000 s)“; u prací o volatilitě „≈ 1 den“ (vysvětleno tlustými chvosty 5minutových výnosů). Vnitřní nekonzistence časové škály.
-6. **HBB 2013 – hodnoty $n$** v textu nejsou číselně uvedeny, jen z grafu (výtah). Tvrzení „$n\approx1$“ je tedy čtené z obrázku, ne z tabulky.
-7. **BMM 2015 – odhad $\|\Phi\|\approx1-(V/E)^{1/2}$:** viz §2.3, výraz dává pro $V>E$ záporné $n$. Pravděpodobně má být $(E/V)^{1/2}$ – překlep paperu nebo chyba výtahu, **ověřit v PDF**.
+5. **HBB 2013 – crossover:** úvod „asi pět minut“, sekce DFA „10–20 minut“ ($L\approx1000$ s); u prací o volatilitě „≈ 1 den“ (vysvětleno tlustými chvosty 5minutových výnosů) [OVĚŘENO cyklus 4: HBB 2013, Sec. I a Sec. III.C; $H\approx0{,}63$ pod 1000 s, $H\approx0{,}95$ nad]. Vnitřní nekonzistence časové škály potvrzena.
+6. **HBB 2013 – hodnoty $n$** v textu nejsou číselně uvedeny, jen z grafu (Fig. 1 a popisek: „fluctuates around the critical value n = 1“) [potvrzeno cyklus 4]. Tvrzení „$n\approx1$“ je tedy čtené z obrázku, ne z tabulky.
+7. **BMM 2015 – odhad $\|\Phi\|\approx1-(V/E)^{1/2}$:** viz §2.3, výraz dává pro $V>E$ záporné $n$. **[OVĚŘENO cyklus 4: překlep je v originálu, rce (64), str. 23; správně $(E/V)^{1/2}$.]** Totéž: BMM rce (8) uvádí $d\lambda_t=-\beta\lambda_t\,dt+\alpha\beta\,dN_t$ bez $\mu$, ačkoli $\lambda_t=\mu+\Phi*dN$ (rce 2–3); správně $d\lambda_t=-\beta(\lambda_t-\mu)dt+\alpha\beta\,dN_t$ (původ Markov. vlastnosti, Prop. 2).
 8. **BMM 2015 – parametrizace exponenciálního jádra** používá $\alpha\beta e^{-\beta t}$ (takže $n=\alpha$), kdežto FS 2012/HBB $\alpha e^{-\beta t}$ ($n=\alpha/\beta$). Symboly $\alpha,\beta$ nejsou mezi pracemi zaměnitelné. Pozor při porovnání (BMM citují Da Fonseca–Zaatour s $\alpha\ge0{,}9$: je to $n$, ne původní $\alpha$).
 9. **Mark–Sila–Weber 2022:** délka okna (60 min) zvolena simulací při $\bar n=0{,}8$; tedy hodnota $0{,}8$ je částečně vstupem do výběru okna (oni sami upozorňují). Navíc: jen 1 burza, 2 měsíce, 1 kontrakt.
 10. **Jaisson–Rosenbaum vs. empirie:** teorie vyžaduje $m=\int s\varphi<\infty$; empirická jádra mají $\gamma\approx0$–0,15 (viz §4.2). Heuristika pro těžké chvosty je nedokázaná.
-11. **El Euch a kol. 1609.05177:** na arXiv uveden jako preprint v1, bez časopisu (stav ověřen na arXiv stránce k datu načtení výtahu). Neuvádím tedy publikační údaje.
+11. **El Euch a kol. 1609.05177:** v PDF je uvedeno „arXiv:1609.05177v1 [q-fin.TR] 16 Sep 2016“, bez časopisu (cyklus 4). Neuvádím tedy publikační údaje.
 
 ## Syntéza
 1. $n=\|\varphi\|_1$ je podíl „potomků“ mezi událostmi; $1/(1-n)$ je střední velikost shluku. Při $n=0{,}8$ je shluk v průměru 5 událostí, při $n=0{,}95$ 20 [ODVOZENO].
@@ -201,13 +202,13 @@ Zadání uvádí; ve fázi čtení jsem se k němu nedostal. Obsah ani čísla n
 ## Prostudované zdroje
 | Zdroj | URL | Hloubka čtení |
 |---|---|---|
-| Bacry, Mastromatteo, Muzy (2015): *Hawkes processes in finance*, Market Microstructure and Liquidity 1(1) [časopis: **Z PAMĚTI – ověřit**] | https://arxiv.org/abs/1502.04592 | výtah z PDF (znaky 0–100 000 z 120 000, tj. do §7.3; přílohy a závěr nečteny); definice, kernely, odhad, empirie, omezení |
-| Hardiman, Bercot, Bouchaud (2013): *Critical reflexivity in financial markets: a Hawkes process analysis*, Eur. Phys. J. B 86 [časopis: **Z PAMĚTI – ověřit**] | https://arxiv.org/abs/1302.1405 | výtah z PDF (model, odhad, výsledky, závěr, omezení); čísla z grafů nejsou |
-| Filimonov, Sornette (2012): *Quantifying reflexivity in financial markets: towards a prediction of flash crashes*, Phys. Rev. E 85 [časopis: **Z PAMĚTI – ověřit**] | https://arxiv.org/abs/1201.3572 | výtah z PDF (model, data, výsledky, omezení); abstrakt jen přes výtah |
-| Filimonov, Sornette (2015): *Apparent criticality and calibration issues in the Hawkes self-excited point process model: application to high-frequency financial data*, Quantitative Finance [časopis: **Z PAMĚTI – ověřit**] | https://arxiv.org/abs/1308.6756 | výtah z PDF (znaky 0–100 000 z 108 687; závěrečných ≈ 8 700 znaků nečteno) |
-| Jaisson, Rosenbaum (2015): *Limit theorems for nearly unstable Hawkes processes*, Ann. Appl. Probab. 25(2) | https://arxiv.org/abs/1310.2033 | výtah z PDF (abstrakt, model, Věty 2.1–2.2, 3.1, Návrh 2.3, omezení); důkazy nečteny |
-| El Euch, Fukasawa, Rosenbaum (2016): *The microstructural foundations of leverage effect and rough volatility* | https://arxiv.org/abs/1609.05177 | jen abstrakt |
-| Mark, Sila, Weber (2022): *Quantifying endogeneity of cryptocurrency markets*, Eur. J. Finance 28(7) | https://infoscience.epfl.ch/record/278329/files/Mark-Sila-Weber-EJoF-2022.pdf | výtah z PDF (celý text čitelný, čísla z obr. 9–10 nejsou) |
+| Bacry, Mastromatteo, Muzy (2015): *Hawkes processes in finance*, Market Microstructure and Liquidity 1(1) [časopis: **Z PAMĚTI – ověřit**] | https://arxiv.org/abs/1502.04592 | výtah z PDF (znaky 0–100 000 z 120 000, tj. do §7.3; přílohy a závěr nečteny); definice, kernely, odhad, empirie, omezení; **cyklus 4: rce (8), (21), (30)–(32), (63), (64), (70) a §3 ověřeny proti originálnímu PDF** |
+| Hardiman, Bercot, Bouchaud (2013): *Critical reflexivity in financial markets: a Hawkes process analysis*, Eur. Phys. J. B 86 [časopis: **Z PAMĚTI – ověřit**] | https://arxiv.org/abs/1302.1405 | výtah z PDF (model, odhad, výsledky, závěr, omezení); čísla z grafů nejsou; **cyklus 4: jádro, $n$, $\varepsilon$, $m=5,M=15$, $w(t)=1/R(t)$, $h$, DFA ověřeny proti originálnímu PDF** |
+| Filimonov, Sornette (2012): *Quantifying reflexivity in financial markets: towards a prediction of flash crashes*, Phys. Rev. E 85 [časopis: **Z PAMĚTI – ověřit**] | https://arxiv.org/abs/1201.3572 | výtah z PDF (model, data, výsledky, omezení); **cyklus 4: abstrakt, data, okna, regimy $n$, flash crash ověřeny proti originálnímu PDF** |
+| Filimonov, Sornette (2015): *Apparent criticality and calibration issues in the Hawkes self-excited point process model: application to high-frequency financial data*, Quantitative Finance [časopis: **Z PAMĚTI – ověřit**] | https://arxiv.org/abs/1308.6756 | výtah z PDF (znaky 0–100 000 z 108 687; závěrečných ≈ 8 700 znaků nečteno); **cyklus 4: všechna čísla v §3.2 ověřena proti originálnímu PDF** |
+| Jaisson, Rosenbaum (2015): *Limit theorems for nearly unstable Hawkes processes*, Ann. Appl. Probab. 25(2) | https://arxiv.org/abs/1310.2033 | výtah z PDF (abstrakt, model, Věty 2.1–2.2, 3.1, Návrh 2.3, omezení); důkazy nečteny; **cyklus 4: rovnice Věty 2.2, 3.1, Prop. 2.3 ověřeny proti originálnímu PDF** |
+| El Euch, Fukasawa, Rosenbaum (2016): *The microstructural foundations of leverage effect and rough volatility* | https://arxiv.org/abs/1609.05177 | abstrakt; **cyklus 4: + Ass. 3.1, Thm 3.1, text o Hurstově exponentu (originální PDF)** |
+| Mark, Sila, Weber (2022): *Quantifying endogeneity of cryptocurrency markets*, Eur. J. Finance 28(7) | https://infoscience.epfl.ch/record/278329/files/Mark-Sila-Weber-EJoF-2022.pdf | výtah z PDF (celý text čitelný, čísla z obr. 9–10 nejsou)  **cyklus 4: NEOVĚŘITELNÉ proti PDF (host infoscience.epfl.ch blokován sítí sandboxu); čísla v §3.1 a Nesrovnalosti 9 zůstávají z výtahu**|
 | Bacry, Jaisson, Muzy (2016): *Estimation of slowly decreasing Hawkes kernels: application to high-frequency order book dynamics*, Quantitative Finance | – | **nečteno** |
 | Navazující karta v2L (Çağlar a kol. 2026: BTC kniha, $n\approx0{,}75$ na Coinbase, 12 dní 2021 – podle karty) | knihovna/karticky/v2L-hawkes-likvidace.md | jen číslo z karty; primární zdroj **nečten** (sekundární informace) |
 
