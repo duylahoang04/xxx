@@ -110,3 +110,9 @@ Závěr: intraday edge na BTC po nákladech není nikde doložen; nejlépe podlo
   Vyřadil jsem dvojice, které si podle zdrojů protiřečí. Výsledek: 16 806 kombinací (`knihovna/kombinace.csv`, `scripts/kombinace.py`).
 - Test předregistrován v `knihovna/v6-kombinace.md` §5 (trychtýř, OOS 2024–2026, deflated Sharpe, permutace, Wilson).
 - Testy běží ve vlákně „Najít nejlepší kombinace nástrojů“ (toto vlákno nemá přístup k Binance/Deribit).
+
+## 15. Předregistrace S6 (17. 12. 2026)
+Hull Suite test (16. 12., větev h53hpo) ukázal, že denní trend je zatím nejlepší, ale obchod celým kapitálem neprojde 5% denním limitem.
+S6 = MA50 / MAX(10) denně + velikost podle ATR stopu + Duyovo riziko 1 % → 0,5 % → pauza. 8 variant + žebřík propadu na vítězi.
+BTC OOS 2024–26 je už „vypálený“ (MA50 viděn v Hull testu), proto je čistý vzorek ETHUSDT perp. Detail: docs/strategie-s6-denni-trend.md.
+Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI, Wyart) potvrzuje náš nález, že order flow vysvětluje současný pohyb, ne další → order flow jen jako filtr režimu.
