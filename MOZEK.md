@@ -89,6 +89,10 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - **Šíře:** stejná pravidla na více trzích. ML jen na volatilitu a režim, ne na předpověď dalšího ticku.
 - Stres test skluzu stopek 5/20/50 bp (likvidita mizí při prudkém pohybu).
 
+### 5.5b Kvantová znalostní báze (`knihovna/kvant/`)
+- Studijní cykly na pokyn „Pokračuj“ / „Uč se dál“: navázat na „Otevřené otázky“ poslední kapitoly, jen volné zdroje, žádné testy.
+- Hotovo: 01 LOB a tvorba ceny. Další: 02 propagátor, 03 Kyle/Glosten–Milgrom/PIN.
+
 ### 5.6 Mozek vs. reflexy (rychlost)
 - Claude (jazykový model) **nikdy nebude obchodovat v mikro- ani milisekundách**: síť + výpočet = stovky ms až sekundy.
 - Proto (`docs/ARCHITEKTURA.md`): **kód = reflexy** (vstup, stop, limity prop firmy, ms), **Claude = mozek**
