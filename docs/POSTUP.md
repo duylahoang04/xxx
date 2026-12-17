@@ -116,3 +116,12 @@ Hull Suite test (16. 12., větev h53hpo) ukázal, že denní trend je zatím nej
 S6 = MA50 / MAX(10) denně + velikost podle ATR stopu + Duyovo riziko 1 % → 0,5 % → pauza. 8 variant + žebřík propadu na vítězi.
 BTC OOS 2024–26 je už „vypálený“ (MA50 viděn v Hull testu), proto je čistý vzorek ETHUSDT perp. Detail: docs/strategie-s6-denni-trend.md.
 Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI, Wyart) potvrzuje náš nález, že order flow vysvětluje současný pohyb, ne další → order flow jen jako filtr režimu.
+
+## 16. Kvantová znalostní báze, cyklus 1 (17. 12. 2026)
+- Zadání Duye: jen studium (žádné testy), úroveň quant/market maker, jen volné legální zdroje.
+- Založeno `knihovna/kvant/` (README = obsah a pravidla zápisu). Kapitola 01: anatomie LOB a tvorba ceny.
+- Postup: kontrola existujících karet (cont-2014, v2A, v2B, aby se neopakovaly) → výběr 5 základních prací
+  (Gould 2013, Bouchaud–Farmer–Lillo 2009, Wyart 2008, Cont–Stoikov–Talreja 2010, Tóth 2011) → čtení přes
+  web-fetch (arxiv.org je v prostředí vlákna blokovaný pro curl) → zápis rovnic, předpokladů, čísel a hloubky čtení.
+- Co se nepovedlo: Glosten–Milgrom, Roll a propagátor z BFL za limitem čtení → označeno [Z PAMĚTI – ověřit], přesunuto do kap. 02–03.
+- Nalezen překlep ve Wyart 2008 (b' 0,53 vs. 1,80) a nesoulad R_ℓ v MRR mezi BFL a Wyart.
