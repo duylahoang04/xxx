@@ -139,3 +139,7 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
 - Zamítnuto: ~225 skills mimo cíl (investiční bankovnictví, poradenství, compliance USA), protože by každá session
   platila tokeny za jejich popisy. Jsou v katalogu v `docs/skills-prehled.md`.
 - Testy cizí knihovny quantdesk zatím nespuštěny.
+
+## 18. 12. 2026 – rešerše 5 témat a 4 hrubé kontroly na NQ
+- 5 agentů quant-researcher (sonnet, ≤ 8 hledání) → `knihovna/vyzkum/2026-12-18-*.md`, přehled `…-prehled-5-temat.md`. Jen abstrakty.
+- Kontroly `scripts/rychle_kontroly_nq.py` → `docs/rychle-kontroly-nq.md`: přelom měsíce bez výhody nad drift; převažování a návrat po −2σ fungovaly do 2019 (t 2,3 / 2,2), po 2020 zmizely. Poslední rok zamčený. +15 pokusů.
