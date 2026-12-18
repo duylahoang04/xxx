@@ -35,3 +35,12 @@ Rozhodovací strom (přeučený) krokem 2 neprošel.
 Přímo ne: nenachází výhodu, jen rychleji a levněji odhalí, že výhoda není. Nepřímo ano: méně spálených
 dat a méně falešných nadějí. Návrh: dát MCPT krok 2 jako povinné síto do společného testovacího enginu
 pro každý další nápad (např. momentum poslední půlhodiny NQ+ES). Spustit jen se souhlasem Duye.
+
+## Související video: „4 pravidla backtestu“ (přepis vložil Duy 18. 12. 2026, autor neuveden)
+Hodnocení C: reklama na placený kurz, tvrzení „18 % za minulý měsíc“ a odkaz na Renaissance bez důkazu.
+Obsah: citlivost parametrů (heatmapa), walk-forward, zátěžové testy (2× poplatky, 3× slippage, 2008/2020),
+Monte Carlo přeházením pořadí obchodů. Vše už děláme (S6–S9, pravidla v7) kromě jedné věci:
+- **Test zpoždění vstupu** (signál proveden o 1 bar / 1–5 dní později). Pokud výsledek zpoždění nepřežije,
+  výhoda je křehká. Levné, přidat do enginu jako povinný řádek.
+Pozor: přeházení pořadí obchodů nemění celkový výsledek, jen rozptyl propadu, a ignoruje závislosti mezi
+obchody → u FTMO (denní limit) lepší blokový bootstrap denních výnosů, jak už děláme.
