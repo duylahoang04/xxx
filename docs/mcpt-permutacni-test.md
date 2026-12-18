@@ -3,7 +3,7 @@
 Zdroj: video neurotrader888 „4 kroky vývoje strategie“ (přepis vložil Duy 18. 12. 2026), repo
 https://github.com/neurotrader888/mcpt (MIT, převzato do `vendor/mcpt/`), kniha T. Masters (2020).
 Stav: **neověřený zdroj, nic netestováno.** Hodnocení podle protokolu neověřených zdrojů: B (originál
-existuje, metoda je z recenzované knihy statistika, naše test zatím ne).
+existuje, metoda je z recenzované knihy statistika, náš test zatím ne).
 
 ## Co video říká (4 kroky)
 1. **In-sample excelence** – strategie musí být na trénovacích datech výborná a ne zjevně přeučená.
