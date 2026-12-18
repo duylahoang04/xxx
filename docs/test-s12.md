@@ -26,3 +26,14 @@ by vyšel výrazně lépe (replikace: čistě ~0,93 s 1 bp/noha), ale **FTMO CFD
 1. **FTMO Futures** (na ftmo.com je samostatný produkt „Futures“): ES/MES a ZN přímo, bez swapu. Ověřit pravidla, poplatky a
    jestli jde držet přes noc; pak S12 jako futures (nový test, N+1, holdout stále zamčený).
 2. Swap ověřit v MT5 Free Trial: když je skutečný swap výrazně nižší než náš odhad, výsledek se změní (break-even 1,25×).
+
+## Námitky Gemini (neověřený zdroj, 18. 12. 23:15) – kontroly `scripts/kontroly_s12_gemini.py` → `vysledky/s12_kontroly_gemini.txt`
+Futures bez swapu, 1 bp/noha, známá data 2010–11/2025.
+| Námitka | Výsledek |
+|---|---|
+| Zisk stojí na pár krizových měsících | Top 5 měsíců = 33 % zisku (3/2020, 8/2011, 6/2011, 9/2020, 4/2020); bez nich Sharpe 0,75 (ES−ZN) / 0,70 (ES). Kladný Sharpe 15 z 16 let (jen 2019 −0,7). **Nepotvrzeno.** |
+| Rolování vyrábí falešnou výhodu | Bez dnů rolování ES/ZN ±1 den (9 % dní): 0,89 / 0,82. **Nepotvrzeno.** |
+| Front-running posouvá zisk dřív | 2010–19 zisk ve dnech −1 až −3 před koncem; 03/2023–11/2025 spíš poslední den (+16 bp, t 1,2), dny −4 až −6 kolem nuly. Posun dřív **nevidíme** (malý vzorek). |
+| Look-ahead času uzávěrky | **Platí, otevřené.** Denní bar = UTC den; signál i vstup na stejném close. Zpoždění o den výhodu ruší. Ověřit jde jen s ES 1m (signál ~15 min před close). |
+| CFD swap / FTMO do 6 měsíců | **Shoda s naším testem** (čistě 0,15, FTMO 5 % vs. 4 %). |
+| „~12 obchodů ročně“, „9 260 pokusů“ | Fakticky chybně: Threshold část obchoduje skoro denně; DSR počítáme s efektivním N 127. |
