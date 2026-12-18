@@ -118,6 +118,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - Cloudové prostředí projektu: „mf-millionaire-trading“ (env_0137xpGY7LwKmpMsAK174LSa), povoleno: OpenAlex, arXiv,
   Binance, Bybit, Deribit, YouTube. Navíc nepoužívané „Obchodní výzkum (data + YouTube)“ (Duy ho může smazat).
 - Notion deník: odkaz výše. Paměť projektu (Claude): `/channel_private/` (project-goal, preferences, vysledky-testu).
+- Skills (18. 12.): 15 aktivních v `.claude/skills/` (vzorce quantdesk, riziko, Sharpe, Kelly, Monte Carlo, video). Přehled a katalog dalších: `docs/skills-prehled.md`.
 
 ## 8. Otevřené otázky na Duye
 - Riziko pro S6 v2 (karta: porovnat 1 / 1,5 / 2 %) a pokyn „testuj“.
