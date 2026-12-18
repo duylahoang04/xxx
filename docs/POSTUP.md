@@ -161,3 +161,14 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
   na firmu × riziko × typ, bez výhody, stres dny, bloky 10/40, kontrola vzorcem bariéry). `scripts/test_s7.py`.
 - Výsledek: neprošla (1 z 9). OOS Sharpe 0,26–0,37, DD 6–7 %, PBO 0,90, DSR 0,33, permutace p 0,18, projití max 15,6 % vs 5,7 % bez výhody.
 - Rozdíl vzorec vs MC (77 vs 16 %) vysvětlen časovým limitem 730 dní (ověřeno simulací Brownova pohybu), ne chybou.
+
+## 21. Diagnóza backtestů a test S8 (17. 12. 22:05–22:45)
+- Zadání Duye: „co děláme špatně, co zlepšit, naprav to“. Prošel jsem kód S6/S7 a výsledky S1–S7.
+- Spočítal jsem laťku: `scripts/challenge_matematika.py` (MC FTMO 2-Step, Sharpe × volatilita × okno 6 m / 1 rok / 5 let,
+  i nová pravidla 10/6 % a 3 % denně). Výsledek: do 6 měsíců s šancí ≥ 40 % je potřeba Sharpe ~1,0; štěstí projde v ~21 %.
+- Předregistrace S8 (commit 07b76a3) → test S6 beze změny na NQ 2010–11/2026 (`scripts/test_s8_nq_trend.py`): Sharpe −0,10, 0 z 6 kritérií.
+  Kontrola motoru jednoduchým výpočtem close-to-close (L+S 0,18, long 0,85, držení 0,92) potvrdila směr.
+- Nalezené chyby: S6 denní výnos jako rozdíl equity (< 5 % vliv), MC limit 730 dní, malá velikost pozic vůči cíli. `journal/chyby.md`.
+- Nezávislý audit S8 dělal agent Auditor backtestu (souběžně).
+- Doporučení: šíře (trend na 15–25 trzích FTMO, denní data z Databento kreditu se souhlasem), rozhodnout časový rámec,
+  zamknout poslední rok dat jako finální kontrolu. `docs/diagnoza-backtestu.md`.

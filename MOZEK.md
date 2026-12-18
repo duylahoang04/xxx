@@ -125,12 +125,17 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - Ověřit u podpory HyroTrader pravidlo 30 dní (stačí částečné uzavření?).
 - GitHub jméno parťáka; registrace Databento (0 Kč) pro ES/NQ.
 
-## 9. Další krok k cíli
-1. **S6 v2** (až Duy řekne „testuj“): BTC + ETH, uzavření pozice cca po 25 dnech, velikost podle EWMA volatility,
-   přežití nejhorší hodiny, stres dny (12. 3. 2020, 5/2021, FTX 11/2022), skluz stopek 5/20/50 bp, srovnání se strategií
-   bez výhody, opravený Sharpe přes všechny pokusy, simulace pro HyroTrader, Propr i FTMO.
-2. Neověřené zdroje řešit v samostatném vlákně (ověřit původ → otestovat → zapsat chyby a poznatky).
-3. Paper trading → Free Trial → jeden challenge.
+## 9. Další krok k cíli (stav 17. 12. 2026 22:20)
+**Diagnóza** (`docs/diagnoza-backtestu.md`, PR #5): do 6 měsíců s šancí ≥ 40 % potřebuje FTMO 2-Step Sharpe ~1,0, štěstí projde
+v ~21 %. Bez časového limitu stačí Sharpe ~0,5. S6 beze změny na Nasdaqu 2010–2026 (S8) = Sharpe −0,10, neprošla.
+Data NQ.c.0 mají chybu rolování (oprava před dalším testem na NQ).
+1. **S9 = stejný trend na mnoha trzích** (Duy schválil směr 17. 12.): plán `docs/plan-s9-mnoho-trhu.md`. Nejdřív ověřit
+   seznam trhů FTMO, cenu denních dat Databento (`get_cost`, souhlas Duye), zamknout předregistraci, pak výpočet (4 agenti souběžně
+   + Auditor). Verdikt dělá portfolio, ne vybraný trh.
+2. **Kandidáti strategií a seznam „co nám chybí“:** `docs/kandidati-strategii.md` (6 kandidátů s důvodem a zdrojem, netestováno;
+   doporučeno začít intradenním momentem poslední půlhodiny na NQ + ES, Baltussen 2021). Testy až na pokyn Duye.
+3. Neověřené zdroje řešit v samostatném vlákně.
+4. Paper trading → Free Trial → jeden challenge.
 
 ## 10. Jak tohle „vědomí“ přenést do jiné AI
 1. Dej jí přístup k repu (nebo nahraj ZIP repa).
