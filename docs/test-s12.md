@@ -37,3 +37,16 @@ Futures bez swapu, 1 bp/noha, známá data 2010–11/2025.
 | Look-ahead času uzávěrky | **Platí, otevřené.** Denní bar = UTC den; signál i vstup na stejném close. Zpoždění o den výhodu ruší. Ověřit jde jen s ES 1m (signál ~15 min před close). |
 | CFD swap / FTMO do 6 měsíců | **Shoda s naším testem** (čistě 0,15, FTMO 5 % vs. 4 %). |
 | „~12 obchodů ročně“, „9 260 pokusů“ | Fakticky chybně: Threshold část obchoduje skoro denně; DSR počítáme s efektivním N 127. |
+
+## Den vs. noc (diagnostika zdarma, 18. 12. 23:25) – `scripts/s12_den_vs_noc_nq.py` → `vysledky/s12_den_vs_noc_nq.txt`
+Váha S12 z denních ES/ZN (UTC close ≈ 19:00 ET dne t) → výnos NQ 1m (proxy za ES) v seanci 9:30–16:00 ET dne t+1.
+Bez look-ahead (váha je známá ~14 h před vstupem). Náklad ODHAD 2 bp za den (vstup + výstup).
+| Období | Celý den hrubě | Jen seance hrubě | Jen seance čistě | Noc hrubě |
+|---|---|---|---|---|
+| 2010–19 | 0,98 | 0,86 | 0,59 | 0,50 |
+| 2020–11/2025 | 0,63 | 0,82 | 0,64 | −0,01 |
+| 03/2023–11/2025 | 0,12 | 1,26 | 1,02 | −1,44 |
+| Celé | 0,80 | 0,83 | **0,60** | 0,26 |
+**Většina výhody vzniká během seance** (80 % zisku), po roce 2020 skoro celá. To je obchodovatelné na FTMO Futures (bez držení přes noc)
+i na CFD bez swapu. Je to ale **nová varianta zjištěná po prohlédnutí dat** (N + 1) → potřebuje vlastní předregistraci (S13), ES místo NQ
+(hodinová data ES/ZN 1,94 USD) a holdout 12/2025–11/2026 (zatím zamčený).
