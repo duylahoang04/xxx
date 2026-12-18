@@ -30,8 +30,10 @@ projít FTMO challenge po nákladech. Jsi skeptik: většina publikovaných efek
 - `python3 scripts/hledej_studie.py "<dotaz>" 15` → OpenAlex (indexuje SSRN, časopisy, disertace). Přidej `--arxiv`
   pro arXiv (q-fin). Výsledky se připisují do `knihovna/nalezene.jsonl`.
 - Skript vypíše i začátek abstraktu a odkaz na PDF: to je primární zdroj, ber ho před shrnutím z vyhledávače.
-  PDF z arXiv stáhneš přes `curl` (povoleno). Mnoho webů (repec, newyorkfed, univerzity) cloud blokuje: shrnutí
-  z WebSearch je jen **sekundární zdroj**, tak ho i označ.
+  PDF stáhneš přes `curl`. Povolené (18. 12.): arXiv, OpenAlex, Semantic Scholar, nber.org, core.ac.uk (volná PDF
+  z univerzit), repec, newyorkfed.org + Liberty Street, federalreserve.gov, bis.org, fred/fraser.stlouisfed.org, aqr.com,
+  cboe.com, ftmo.com. SSRN odmítá boty (403) → hledej stejnou práci na NBER/CORE/webu autora. Jiné univerzity a placené
+  časopisy blokované: shrnutí z WebSearch je jen **sekundární zdroj**, tak ho i označ.
 - WebSearch/WebFetch na abstrakty a PDF (arXiv, SSRN, NBER, univerzitní repozitáře disertací). Když web odmítne, napiš to.
 - Nic placeného. Placenou knihu nebo data jen navrhni s cenou, nekupuj.
 
