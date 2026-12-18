@@ -131,3 +131,11 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
 - Z videa převzato do metody: problém, který stojí za to A je řešitelný; kritické čtení předpokladů a „future work“; disertace (nedávné nebo zakladatelské); základy před módou (žádné LSTM předpovědi); rozumět, ne přepisovat.
 - Vytvořeno: `.claude/agents/quant-researcher.md`, `.claude/skills/quant/SKILL.md`, `scripts/hledej_studie.py --arxiv` (+ výpis abstraktu a odkazu).
 - Zkušební běh: `knihovna/vyzkum/2026-12-18-swing-kalendarni-efekty-nq.md` (kalendářní efekty NQ/ES). Pre-FOMC a overnight drift zahozeny (po zveřejnění zmizely, sekundární zdroje), TOM = jediný kandidát na rychlou kontrolu hrubý zisk vs. náklady. Poučení: cloud blokuje repec/newyorkfed/univerzity → agent má brát abstrakty z OpenAlex/arXiv jako primární zdroj.
+
+## 17. Instalace skills (18. 12. 2026)
+- Zadání Duye: stáhnout skills ze 7 GitHub repozitářů do repa a říct, co který dělá a jak pomůže.
+- Postup: klon všech 7 → kontrola licencí (vše MIT / Apache 2.0) → přečtení SKILL.md a hledání podezřelých
+  příkazů ve skriptech → výběr 15 skills pro cíl (riziko, backtest, prop firma) do `.claude/skills/`.
+- Zamítnuto: ~225 skills mimo cíl (investiční bankovnictví, poradenství, compliance USA), protože by každá session
+  platila tokeny za jejich popisy. Jsou v katalogu v `docs/skills-prehled.md`.
+- Testy cizí knihovny quantdesk zatím nespuštěny.

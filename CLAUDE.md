@@ -16,4 +16,24 @@
 - Architektura: kód = motor (každý tick), Claude = mozek (jen v rozhodovacích bodech). Viz `docs/ARCHITEKTURA.md`.
 - Nejdřív čti `docs/` a `config/`, teprve potom hledej na webu. Nové zjištění hned zapiš do `docs/`.
 - Opakované úkoly převeď na skript, nedělej je ručně znovu.
-- Žádní subagenti ani hromadný průzkum bez důvodu.
+- Subagenti: viz sekce Skills níže (Duy je povolil pro velkou práci).
+
+## Skills: u každé odpovědi (Duy 18. 12. 2026)
+- Před každou odpovědí vyber **všechny** skills, které se k Duyově zprávě hodí, a rovnou je použij (bez ptaní).
+  Jednou větou řekni, které jsi použil. Když se žádný nehodí, nenačítej žádný naslepo.
+- Využij maximum svých schopností. Když je práce velká (víc nezávislých částí, např. víc trhů, víc studií,
+  víc strategií), sám spusť agenty (subagenty) paralelně, každý na jednu část, a výsledky spoj. Pro každou část
+  použij obecného agenta (general-purpose). Do zadání agenta předej pravidla tohoto souboru.
+- Výběr (skills v `.claude/skills/`, přehled `docs/skills-prehled.md`):
+  - výsledek backtestu, Sharpe/Sortino/Calmar → `performance-metrics` + `quant-formulas-trading` (deflated Sharpe)
+  - propad, délka propadu, historické VaR → `historical-risk`
+  - Monte Carlo, „co nejhoršího se stane“, zátěžové scénáře → `forward-risk`
+  - velikost pozice, riziko na obchod, Kelly → `bet-sizing`
+  - je to náhoda? bootstrap, testy, korelace → `statistics-fundamentals`
+  - volatilita, GARCH, VIX, implikovaná vol → `volatility-modeling`
+  - YouTube/video → `watch`; krypto/BTC základy → `digital-assets`; emoce, chyby v deníku → `finance-psychology`
+  - korelace mezi trhy → `stock-correlation`; opční pozice → `options-payoff`
+  - web bez API → `reverse-api-engineer`; chybí schopnost → `find-skills`
+  - text pro lidi (shrnutí, README, zpráva) → `humanizer`
+- Šetři tokeny tam, kde to výsledek nezhorší: žádné skills ani agenti „pro jistotu“ u malých úkolů; nejdřív `docs/`, `MOZEK.md`, `config/`, pak web;
+  krátké odpovědi; opakovanou práci převést na skript.
