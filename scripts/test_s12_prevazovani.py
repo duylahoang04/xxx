@@ -11,10 +11,10 @@ VOL, STROP, SPREAD_B, SWAP_L_PT, SWAP_S_PT, SWAP_B = 0.10, 15.0, 0.6, 1.5918, 0.
 RNG = np.random.default_rng(12)
 
 d = pd.read_parquet(CESTA)
-P = {k: d.pivot(index="date", columns="trh", values=k) for k in ["r", "o", "h", "l", "c_raw", "roll"]}
+P = {k: d.pivot(index="date", columns="trh", values=k) for k in ["r", "o", "h", "l", "c", "c_raw", "roll"]}
 ok = P["r"].dropna().index
 r = P["r"].loc[ok]; rE, rB = r.ES.values, r.ZN.values
-cE = P["c_raw"].ES.loc[ok].values; hE = P["h"].ES.loc[ok].values; lE = P["l"].ES.loc[ok].values
+cA = P["c"].ES.loc[ok].values if "c" in P else None; cE = P["c_raw"].ES.loc[ok].values; hE = P["h"].ES.loc[ok].values; lE = P["l"].ES.loc[ok].values
 rollE = P["roll"].ES.loc[ok].fillna(False).values.astype(bool)
 dat = pd.DatetimeIndex(ok); n = len(dat)
 assert dat.max() < pd.Timestamp("2025-12-01")
@@ -58,7 +58,7 @@ def simul(w, zpozdeni=0, nasobek=1.0, vol=VOL):
     swap = np.where(N > 0, N * sw_l, -N * sw_s) * noci
     swap = np.r_[0, swap[:-1]]
     ci = hr - nasobek * (spread + swap)
-    cprev = np.r_[np.nan, cE[:-1]]
+    cprev = np.r_[np.nan, cA[:-1]]                                    # h/l jsou zpětně upravené jako c
     mae = np.where(Nh > 0, Nh * (lE / cprev - 1), Nh * (hE / cprev - 1))
     mae = np.where(rollE | ~np.isfinite(mae), np.minimum(hr, 0), mae)
     mae = np.minimum(mae, 0) - nasobek * (spread + swap)
@@ -73,7 +73,7 @@ def vyrez(s, k): a, b = OBD[k]; return s[(s.index >= a) & (s.index < b)]
 w = vahy(); H = simul(w)
 V = {"hlavní": H, "zpoždění 1 den": simul(w, 1), "2× náklady": simul(w, nasobek=2.0),
      "jen Threshold": simul(vahy(("thr",))), "jen Calendar": simul(vahy(("cal",))), "Calendar+den1": simul(vahy(("cal", "d1")))}
-vys = {"sharpe": {v: {k: round(sharpe(vyrez(s.ci, k)), 3) for k in OBD} for v, s in V.items()}}
+vys = {"sharpe_hrube": {v: round(sharpe(s.hr), 3) for v, s in V.items()}, "sharpe": {v: {k: round(sharpe(vyrez(s.ci, k)), 3) for k in OBD} for v, s in V.items()}}
 for v, x in vys["sharpe"].items(): print(f"{v:16}", "  ".join(f"{k}: {y:+.2f}" for k, y in x.items()))
 
 c = H.ci

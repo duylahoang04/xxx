@@ -144,3 +144,4 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
 - 5 agentů quant-researcher (sonnet, ≤ 8 hledání) → `knihovna/vyzkum/2026-12-18-*.md`, přehled `…-prehled-5-temat.md`. Jen abstrakty.
 - Kontroly `scripts/rychle_kontroly_nq.py` → `docs/rychle-kontroly-nq.md`: přelom měsíce bez výhody nad drift; převažování a návrat po −2σ fungovaly do 2019 (t 2,3 / 2,2), po 2020 zmizely. Poslední rok zamčený. +15 pokusů.
 - 18. 12. 23:05 Replikace NBER w33554 (PDF nahrál Duy, agent přečetl celé) na ES+ZN 2010–11/2025: čistý Sharpe 0,99, po zveřejnění 0,43–0,50, korelace s ES 0,06 → `docs/replikace-nber-prevazovani.md`. Zatím ne plný backtest.
+- 18. 12. 23:25 S12 (převažování na US500 CFD): předregistrace → soud (1 kolo + soudce, 10 úprav) → zamčeno → test. NEPROŠLA 1/10: hrubý Sharpe 0,89, čistý 0,15 – swap CFD za noc sní výhodu. Holdout neotevřen. Další: FTMO Futures (bez swapu). `docs/test-s12.md`.
