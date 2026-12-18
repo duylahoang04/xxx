@@ -126,6 +126,12 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
 - Co se nepovedlo: Glosten–Milgrom, Roll a propagátor z BFL za limitem čtení → označeno [Z PAMĚTI – ověřit], přesunuto do kap. 02–03.
 - Nalezen překlep ve Wyart 2008 (b' 0,53 vs. 1,80) a nesoulad R_ℓ v MRR mezi BFL a Wyart.
 
+## 18. 12. 2026 – agent Quant researcher (`/quant`)
+- Zadání: Duy poslal přepis videa „jak se stát quant researcherem“ a chtěl agenta, který bude dělat quant researchera a hledat na internetu.
+- Z videa převzato do metody: problém, který stojí za to A je řešitelný; kritické čtení předpokladů a „future work“; disertace (nedávné nebo zakladatelské); základy před módou (žádné LSTM předpovědi); rozumět, ne přepisovat.
+- Vytvořeno: `.claude/agents/quant-researcher.md`, `.claude/skills/quant/SKILL.md`, `scripts/hledej_studie.py --arxiv` (+ výpis abstraktu a odkazu).
+- Zkušební běh: `knihovna/vyzkum/2026-12-18-swing-kalendarni-efekty-nq.md` (kalendářní efekty NQ/ES). Pre-FOMC a overnight drift zahozeny (po zveřejnění zmizely, sekundární zdroje), TOM = jediný kandidát na rychlou kontrolu hrubý zisk vs. náklady. Poučení: cloud blokuje repec/newyorkfed/univerzity → agent má brát abstrakty z OpenAlex/arXiv jako primární zdroj.
+
 ## 17. Instalace skills (18. 12. 2026)
 - Zadání Duye: stáhnout skills ze 7 GitHub repozitářů do repa a říct, co který dělá a jak pomůže.
 - Postup: klon všech 7 → kontrola licencí (vše MIT / Apache 2.0) → přečtení SKILL.md a hledání podezřelých
@@ -133,3 +139,10 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
 - Zamítnuto: ~225 skills mimo cíl (investiční bankovnictví, poradenství, compliance USA), protože by každá session
   platila tokeny za jejich popisy. Jsou v katalogu v `docs/skills-prehled.md`.
 - Testy cizí knihovny quantdesk zatím nespuštěny.
+
+## 18. 12. 2026 – rešerše 5 témat a 4 hrubé kontroly na NQ
+- 5 agentů quant-researcher (sonnet, ≤ 8 hledání) → `knihovna/vyzkum/2026-12-18-*.md`, přehled `…-prehled-5-temat.md`. Jen abstrakty.
+- Kontroly `scripts/rychle_kontroly_nq.py` → `docs/rychle-kontroly-nq.md`: přelom měsíce bez výhody nad drift; převažování a návrat po −2σ fungovaly do 2019 (t 2,3 / 2,2), po 2020 zmizely. Poslední rok zamčený. +15 pokusů.
+- 18. 12. 23:05 Replikace NBER w33554 (PDF nahrál Duy, agent přečetl celé) na ES+ZN 2010–11/2025: čistý Sharpe 0,99, po zveřejnění 0,43–0,50, korelace s ES 0,06 → `docs/replikace-nber-prevazovani.md`. Zatím ne plný backtest.
+- 18. 12. 23:25 S12 (převažování na US500 CFD): předregistrace → soud (1 kolo + soudce, 10 úprav) → zamčeno → test. NEPROŠLA 1/10: hrubý Sharpe 0,89, čistý 0,15 – swap CFD za noc sní výhodu. Holdout neotevřen. Další: FTMO Futures (bez swapu). `docs/test-s12.md`.
+- 18. 12. 23:30 S13 (převažování jen během seance, ES konfirmačně) NEPROŠLA 1/7, čistý Sharpe 0,16. `docs/test-s13.md`.
