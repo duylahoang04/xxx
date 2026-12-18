@@ -126,7 +126,15 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
 - Co se nepovedlo: Glosten–Milgrom, Roll a propagátor z BFL za limitem čtení → označeno [Z PAMĚTI – ověřit], přesunuto do kap. 02–03.
 - Nalezen překlep ve Wyart 2008 (b' 0,53 vs. 1,80) a nesoulad R_ℓ v MRR mezi BFL a Wyart.
 
-## 17. MCPT – permutační test celé optimalizace (18. 12. 2026)
+## 17. Instalace skills (18. 12. 2026)
+- Zadání Duye: stáhnout skills ze 7 GitHub repozitářů do repa a říct, co který dělá a jak pomůže.
+- Postup: klon všech 7 → kontrola licencí (vše MIT / Apache 2.0) → přečtení SKILL.md a hledání podezřelých
+  příkazů ve skriptech → výběr 15 skills pro cíl (riziko, backtest, prop firma) do `.claude/skills/`.
+- Zamítnuto: ~225 skills mimo cíl (investiční bankovnictví, poradenství, compliance USA), protože by každá session
+  platila tokeny za jejich popisy. Jsou v katalogu v `docs/skills-prehled.md`.
+- Testy cizí knihovny quantdesk zatím nespuštěny.
+
+## 18. MCPT – permutační test celé optimalizace (18. 12. 2026)
 - Zdroj: přepis videa neurotrader888 (vložil Duy) + repo neurotrader888/mcpt (MIT) → `vendor/mcpt/`.
 - Postup: přečten celý přepis a `bar_permute.py`, porovnáno s naší permutací (posun signálu v S6/S7), DSR a PBO.
 - Závěr: nové je opakování optimalizace na permutovaných cenách; slabina = ničí shluky volatility. Detail
