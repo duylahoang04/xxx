@@ -39,3 +39,9 @@ Každá chyba: datum, co se stalo, proč, co jsme změnili, jak jsme to ověřil
 - **Dopad:** S8 ≈ +0,04 Sharpe, verdikt beze změny. Pro minutové a stopové testy na NQ je to ale chyba.
 - **Co změníme:** před dalším testem na NQ rolovat ~8 dní před expirací (oba kontrakty v datech), nebo stáhnout `NQ.v.0` (podle objemu)
   jen se souhlasem Duye a s cenou z `get_cost`.
+
+## 2026-12-18 – přirážka CFD na trzích s nízkou volatilitou (test S9)
+- **Co:** TSMOM (S9 B) má hrubě Sharpe 0,42, s přirážkou financování 2,5 % ročně z notional −0,54.
+- **Proč:** cílová volatilita dává u klidných trhů (2leté dluhopisy, měny) vysokou páku, a přirážka se platí z notional, ne z rizika.
+- **Co jsme změnili:** u každého testu pro CFD prop firmu počítat náklad financování vůči riziku pozice a klidné trhy buď vynechat
+  předem, nebo použít skutečné swapy firmy (FTMO swapy ověřit v MT5). Verdikt S9 se tím nemění (laťka ~1,0).
