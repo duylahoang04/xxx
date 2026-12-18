@@ -133,3 +133,4 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
   `docs/mcpt-permutacni-test.md`. Nic nespuštěno. Původně zadané video (Aman Manazir, kariéra quanta)
   z cloudu nejde stáhnout, přínos odhadem malý.
 - 18. 12. (doplněk): 7 přepisů videí QuantPad/OFI → `docs/videa-quantpad.md`. Nový kandidát ORB + velký overnight gap (NQ), čeká na OK.
+- 18. 12. S10 (ORB + velký gap, NQ): předregistrace → test 8 s → NEPROŠLA 2/6 (docs/test-s10.md). Holdout neotevřen.
