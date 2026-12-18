@@ -125,3 +125,9 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
   web-fetch (arxiv.org je v prostředí vlákna blokovaný pro curl) → zápis rovnic, předpokladů, čísel a hloubky čtení.
 - Co se nepovedlo: Glosten–Milgrom, Roll a propagátor z BFL za limitem čtení → označeno [Z PAMĚTI – ověřit], přesunuto do kap. 02–03.
 - Nalezen překlep ve Wyart 2008 (b' 0,53 vs. 1,80) a nesoulad R_ℓ v MRR mezi BFL a Wyart.
+
+## 18. 12. 2026 – agent Quant researcher (`/quant`)
+- Zadání: Duy poslal přepis videa „jak se stát quant researcherem“ a chtěl agenta, který bude dělat quant researchera a hledat na internetu.
+- Z videa převzato do metody: problém, který stojí za to A je řešitelný; kritické čtení předpokladů a „future work“; disertace (nedávné nebo zakladatelské); základy před módou (žádné LSTM předpovědi); rozumět, ne přepisovat.
+- Vytvořeno: `.claude/agents/quant-researcher.md`, `.claude/skills/quant/SKILL.md`, `scripts/hledej_studie.py --arxiv` (+ výpis abstraktu a odkazu).
+- Zkušební běh: `knihovna/vyzkum/2026-12-18-swing-kalendarni-efekty-nq.md` (kalendářní efekty NQ/ES). Pre-FOMC a overnight drift zahozeny (po zveřejnění zmizely, sekundární zdroje), TOM = jediný kandidát na rychlou kontrolu hrubý zisk vs. náklady. Poučení: cloud blokuje repec/newyorkfed/univerzity → agent má brát abstrakty z OpenAlex/arXiv jako primární zdroj.
