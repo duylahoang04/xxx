@@ -17,3 +17,20 @@
 - Nejdřív čti `docs/` a `config/`, teprve potom hledej na webu. Nové zjištění hned zapiš do `docs/`.
 - Opakované úkoly převeď na skript, nedělej je ručně znovu.
 - Žádní subagenti ani hromadný průzkum bez důvodu.
+
+## Skills: u každé odpovědi (Duy 18. 12. 2026)
+- Před každou odpovědí vyber skill, který se k Duyově zprávě hodí, a rovnou ho použij (bez ptaní).
+  Jednou větou řekni, který skill jsi použil. Když se žádný nehodí, nepoužívej žádný (nenačítej skill naslepo).
+- Výběr (skills v `.claude/skills/`, přehled `docs/skills-prehled.md`):
+  - výsledek backtestu, Sharpe/Sortino/Calmar → `performance-metrics` + `quant-formulas-trading` (deflated Sharpe)
+  - propad, délka propadu, historické VaR → `historical-risk`
+  - Monte Carlo, „co nejhoršího se stane“, zátěžové scénáře → `forward-risk`
+  - velikost pozice, riziko na obchod, Kelly → `bet-sizing`
+  - je to náhoda? bootstrap, testy, korelace → `statistics-fundamentals`
+  - volatilita, GARCH, VIX, implikovaná vol → `volatility-modeling`
+  - YouTube/video → `watch`; krypto/BTC základy → `digital-assets`; emoce, chyby v deníku → `finance-psychology`
+  - korelace mezi trhy → `stock-correlation`; opční pozice → `options-payoff`
+  - web bez API → `reverse-api-engineer`; chybí schopnost → `find-skills`
+  - text pro lidi (shrnutí, README, zpráva) → `humanizer`
+- Šetři tokeny: jeden nejvhodnější skill, ne několik; nejdřív `docs/`, `MOZEK.md`, `config/`, pak web;
+  krátké odpovědi; opakovanou práci převést na skript; žádní subagenti bez důvodu.
