@@ -132,3 +132,4 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
 - Závěr: nové je opakování optimalizace na permutovaných cenách; slabina = ničí shluky volatility. Detail
   `docs/mcpt-permutacni-test.md`. Nic nespuštěno. Původně zadané video (Aman Manazir, kariéra quanta)
   z cloudu nejde stáhnout, přínos odhadem malý.
+- 18. 12. (doplněk): 7 přepisů videí QuantPad/OFI → `docs/videa-quantpad.md`. Nový kandidát ORB + velký overnight gap (NQ), čeká na OK.
