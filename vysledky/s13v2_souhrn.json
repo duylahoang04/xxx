@@ -1,0 +1,90 @@
+{
+ "naklad_bp_prumer": {
+  "E1": 2.62,
+  "E2": 2.62,
+  "E3": 2.62,
+  "E4": 2.62
+ },
+ "IS": {
+  "E1": {
+   "hruby": 0.866,
+   "cisty": 0.187,
+   "dni": 1574
+  },
+  "E2": {
+   "hruby": 0.925,
+   "cisty": 0.306,
+   "dni": 1574
+  },
+  "E3": {
+   "hruby": 0.874,
+   "cisty": 0.05,
+   "dni": 1574
+  },
+  "E4": {
+   "hruby": 0.939,
+   "cisty": 0.225,
+   "dni": 1574
+  }
+ },
+ "K0_okno": "E2",
+ "wf_volba": {
+  "2017": "E2",
+  "2018": "E2",
+  "2019": "E2",
+  "2020": "E2",
+  "2021": "E2",
+  "2022": "E2",
+  "2023": "E2",
+  "2024": "E2",
+  "2025": "E2"
+ },
+ "oos_cisty": 0.072,
+ "oos_hruby": 0.363,
+ "oos_2017_19": -0.012,
+ "oos_2020_25": 0.112,
+ "rocne_pct": 0.833,
+ "vol_pct": 11.641,
+ "alfa_t": 0.153,
+ "long_only_sharpe": 0.327,
+ "pbo": 0.323,
+ "dsr_N141": 0.007,
+ "sr0_N141": 0.892,
+ "rho_prumer": 0.839,
+ "N_eff_nove": 2.13,
+ "dsr_Neff": 0.008,
+ "obraceny": -0.654,
+ "posun5": -0.025,
+ "zpozdeni": -0.002,
+ "naklady2x": -0.22,
+ "bez_nejl_mesice": 0.006,
+ "roky_pct": {
+  "2017": 3.98,
+  "2018": 13.64,
+  "2019": -18.01,
+  "2020": -1.09,
+  "2021": -22.28,
+  "2022": 4.32,
+  "2023": 1.32,
+  "2024": 6.84,
+  "2025": 18.64
+ },
+ "ftmo_strategie": 0.163,
+ "ftmo_nula": 0.16,
+ "nq_cisty": 0.341,
+ "stabilita_max_let": 9,
+ "kriteria": {
+  "K0": true,
+  "K1": false,
+  "K2": false,
+  "K3": false,
+  "K4": false,
+  "K5": false,
+  "K6": false,
+  "K7": false,
+  "K8": true,
+  "K9": true
+ },
+ "splneno": "3/10 (z 10)",
+ "verdikt": "NEPROŠLA → S13 uzavřena"
+}

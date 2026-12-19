@@ -146,3 +146,8 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
 - 18. 12. 23:05 Replikace NBER w33554 (PDF nahrál Duy, agent přečetl celé) na ES+ZN 2010–11/2025: čistý Sharpe 0,99, po zveřejnění 0,43–0,50, korelace s ES 0,06 → `docs/replikace-nber-prevazovani.md`. Zatím ne plný backtest.
 - 18. 12. 23:25 S12 (převažování na US500 CFD): předregistrace → soud (1 kolo + soudce, 10 úprav) → zamčeno → test. NEPROŠLA 1/10: hrubý Sharpe 0,89, čistý 0,15 – swap CFD za noc sní výhodu. Holdout neotevřen. Další: FTMO Futures (bez swapu). `docs/test-s12.md`.
 - 18. 12. 23:30 S13 (převažování jen během seance, ES konfirmačně) NEPROŠLA 1/7, čistý Sharpe 0,16. `docs/test-s13.md`.
+
+## 19. 12. 2026 – S13 v2 (soud + walk-forward optimalizace) NEPROŠLA 3/10
+Soud runs/S13v2/ (obhájce, žalobce, 2 kola, soudce opus) → povolen úzký test: 4 okna ES, výběr IS 2010–16, kotvený WF 2017–11/2025,
+PBO 16 bloků, DSR N 141, NQ potvrzení, náklad s tickem. Zamčeno (3789b67), pak běh. Čistý OOS Sharpe 0,07, hrubý 0,36, FTMO = nula.
+Poplatek FTMO Futures na ftmo.com nenalezen → ODHAD 5 USD/RT. Detail docs/test-s13v2.md. Převažování fondů pro FTMO definitivně uzavřeno.
