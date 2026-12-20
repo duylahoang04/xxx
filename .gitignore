@@ -6,3 +6,5 @@ data/raw/
 knihovna/texty/*.pdf
 stav/
 journal/zpravy.jsonl
+data/*.parquet
+vysledky/*.parquet

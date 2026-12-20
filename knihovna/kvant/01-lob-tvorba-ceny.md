@@ -128,7 +128,7 @@ p_{i+1}-p_i=\xi_i+\theta\,[\varepsilon_i-\rho\,\varepsilon_{i-1}],\qquad \langle
   $\sigma_1^2=\Sigma^2+\theta^2(1-\rho)^2$.
 - Klíčová myšlenka: cenu hýbe jen **nepředvídatelná část** toku ($\varepsilon_i-\rho\varepsilon_{i-1}$).
   Tak se dá skloubit předvídatelný tok s nepředvídatelnou cenou.
-- Pozn.: BFL rov. 6.10 ve výtahu uvádí $R_\ell=\theta(1-\rho^2)$ – nesouhlasí s Wyart; pravděpodobně chyba extrakce. Ověřit.
+- Pozn.: BFL rov. 6.10 uvádí $R_\ell=\theta(1-\rho^2)$. **Vyřešeno v kap. 02:** obě formule platí, ale pro jiné veličiny – Wyart pro mid, BFL pro cenu obchodu (BFL v rov. 6.8 značí cenu $m$, ale vzorec odpovídá $p$).
 
 ### 3.3 Statistický pohled: dlouhá paměť a přechodný dopad (Bouchaud, Farmer, Lillo 2009)
 **Empirie:** znaménka tržních příkazů mají dlouhou paměť

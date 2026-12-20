@@ -1,0 +1,91 @@
+{
+ "IS": {
+  "n": 1571,
+  "cisty_bp_ceny": -1.72,
+  "hruby_bp": 0.389,
+  "naklad_bp": 2.109,
+  "prum_r_pct": -0.1056,
+  "t": -3.485,
+  "win": 0.4322,
+  "sharpe": -1.189,
+  "cagr": -0.1867
+ },
+ "A": {
+  "n": 260,
+  "cisty_bp_ceny": 1.357,
+  "hruby_bp": 2.307,
+  "naklad_bp": 0.95,
+  "prum_r_pct": 0.0341,
+  "t": 0.483,
+  "win": 0.5,
+  "sharpe": 0.404,
+  "cagr": 0.0518
+ },
+ "B": {
+  "n": 1045,
+  "cisty_bp_ceny": -0.618,
+  "hruby_bp": -0.119,
+  "naklad_bp": 0.499,
+  "prum_r_pct": -0.0318,
+  "t": -0.959,
+  "win": 0.49,
+  "sharpe": -0.407,
+  "cagr": -0.0684
+ },
+ "B_ci95_r_pct": [
+  -0.0969,
+  0.0319
+ ],
+ "B_poloviny_prum_r_pct": [
+  0.0377,
+  -0.1012
+ ],
+ "OOS_bez_brezen2020_t": -0.754,
+ "B_sharpe_2x": -0.626,
+ "B_cfd_prum_r_pct": -0.049,
+ "B_breakeven_naklad_bp": -0.119,
+ "zpozdeni_vst1531": {
+  "prum_r_pct": -0.0236,
+  "t": -0.727
+ },
+ "zpozdeni_vst1535": {
+  "prum_r_pct": -0.0167,
+  "t": -0.555
+ },
+ "zpozdeni_vyst1558": {
+  "prum_r_pct": -0.0336,
+  "t": -1.07
+ },
+ "zpozdeni_vyst1600": {
+  "prum_r_pct": -0.0546,
+  "t": -1.617
+ },
+ "perm_p_B": 0.6351364863513649,
+ "ftmo_6m_limit5": {
+  "pass_": 0.05952,
+  "pass_bez_vyhody": 0.09822
+ },
+ "ftmo_6m_limit3": {
+  "pass_": 0.04616,
+  "pass_bez_vyhody": 0.07556
+ },
+ "nejhorsi_obchod_pct": -6.837,
+ "mae_p99_pct": -3.544,
+ "dsr_B": 0.0002,
+ "diag_beta_IS": {
+  "beta": 0.014,
+  "t": 2.03
+ },
+ "diag_vzdy_long_B_hruby_bp": -0.618,
+ "diag_s_patky_B": {
+  "n": 1293,
+  "cisty_bp_ceny": -0.567,
+  "hruby_bp": -0.068,
+  "naklad_bp": 0.499,
+  "prum_r_pct": -0.0325,
+  "t": -1.105,
+  "win": 0.4865,
+  "sharpe": -0.469,
+  "cagr": -0.0851
+ }
+}
