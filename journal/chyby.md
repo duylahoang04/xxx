@@ -2,6 +2,11 @@
 
 Každá chyba: datum, co se stalo, proč, co jsme změnili, jak jsme to ověřili.
 
+## 17. 12. 2026: Čísla od jiné AI bez zdroje (registr N2)
+- **Co:** Gemini uvedl, že Claude Haiku potřebuje „minimálně 200–500 ms“ na první slovo.
+- **Proč chyba:** měření ukazují cca 0,7–1,0 s (Artificial Analysis, 17. 12. 2026). Číslo bez zdroje a bez data.
+- **Co měníme:** čísla od jiných AI bereme stejně jako TikTok: známka C/D, dokud nemáme originál.
+- **Ověření:** `knihovna/neoverene/REGISTR.md`, N2.
 ## 18. 12. 2026 – S12: MAE z nesourodých cen
 - Co: v prvním běhu S12 se denní propad (MAE) počítal z upravených high/low a neupravené close → falešně obří propady, FTMO MC 0 % i pro nulovou výhodu.
 - Proč: S9 data mají o/h/l/c zpětně upravené a c_raw surové; smíchal jsem je.
@@ -34,3 +39,8 @@ Každá chyba: datum, co se stalo, proč, co jsme změnili, jak jsme to ověřil
 ## 20. 12. 2026 – Video ER + logistická regrese
 - Co: zdroj ukazuje „OOS“ zlepšení Sharpe 0,87 → 1,24 na 384 seancích, ale za celé období jen +0,01. Lekce: hodnotit vždy celé období a SE Sharpe (~0,8 na 1,5 roku); krátké OOS je šum.
 - Zdroj bez kódu, dat, nákladů a popisu strategie → nelze ověřit; jeho OOS 2025–26 se kryje s naším holdoutem.
+## 2026-12-20 – fixní náklad v ticích zkresluje levnější období (S14b, ES)
+- **Co:** ES IS 2010–18 vyšlo po nákladech Sharpe −1,10, i když hrubě +0,81.
+- **Proč:** 1,5 ticku na stranu je při ceně ES 1 100–2 000 až 6,8 bp na obchod; skutečný spread ES je ~1 tick (ODHAD, neověřeno).
+- **Co změníme:** další předregistrace určí náklady podle ověřeného spreadu/komise v bp. Verdikt S14b se nemění (IS nerozhoduje).
+- **Také:** permutace po obchodech míchá korelované trhy; příště permutovat po dnech (audit: verdikt stejný).

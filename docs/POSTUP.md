@@ -126,6 +126,14 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
 - Co se nepovedlo: Glosten–Milgrom, Roll a propagátor z BFL za limitem čtení → označeno [Z PAMĚTI – ověřit], přesunuto do kap. 02–03.
 - Nalezen překlep ve Wyart 2008 (b' 0,53 vs. 1,80) a nesoulad R_ℓ v MRR mezi BFL a Wyart.
 
+## 17. Vlákno pro neověřené zdroje (17. 12. 2026)
+- Zadání Duye: jedno vlákno, kam posílá obsah z TikToku a od jiných lidí; brát jako neověřené, ověřit původ,
+  otestovat, omyly brát jako učení, dobré převzít. Aktualizovat „mozek“ (MOZEK.md).
+- Postup: sepsal jsem pravidla `knihovna/neoverene/POSTUP-OVERENI.md` (kroky 1–6, známky A–E, varovné znaky)
+  a registr `knihovna/neoverene/REGISTR.md`. N1 = série @zscored (rozbor v7), N2 = text od Gemini o rychlosti.
+- N2 ověřeno webem: fyzika vlákna (CommScope, TeleGeography, arXiv 1811.10737) a měření Claude Haiku 4.5
+  (Artificial Analysis, DEV Community). Gemini má v jádru pravdu, jen podcenil dobu do prvního slova (ve skutečnosti cca 0,7–1 s).
+- Nic se netestovalo na datech (testy jen na výslovný pokyn).
 ## 18. 12. 2026 – agent Quant researcher (`/quant`)
 - Zadání: Duy poslal přepis videa „jak se stát quant researcherem“ a chtěl agenta, který bude dělat quant researchera a hledat na internetu.
 - Z videa převzato do metody: problém, který stojí za to A je řešitelný; kritické čtení předpokladů a „future work“; disertace (nedávné nebo zakladatelské); základy před módou (žádné LSTM předpovědi); rozumět, ne přepisovat.
@@ -178,6 +186,13 @@ Poplatek FTMO Futures na ftmo.com nenalezen → ODHAD 5 USD/RT. Detail docs/test
 - 18. 12. Soud strategií: agenti `.claude/agents/obhajce|zalobce|soudce.md`, postup `.claude/skills/soud/`. První soud nad návrhem S11 → „upravit a pak testovat“, 11 úprav zapracováno.
 - 18. 12. S11 (momentum poslední půlhodiny NQ): NEPROŠLA 0/9 (docs/test-s11.md). Počítadlo pokusů N = 107.
 - 20. 12. Kanál Václav Kuchryk: 31 videí přes Gemini → docs/videa-kuchryk.md + knihovna/videa/kuchryk/. Hlavní nové: portfolio nekorelovaných strategií, krypto universe top 50, stop dle typu strategie.
+
+## S14b pásmo šumu NQ + ES, velikost FTMO (20. 12. 2026)
+- Předregistrace → soud (obhájce, žalobce, soudce; 1 kolo kvůli tokenům) → 7 povinných úprav (korelace NQ/ES 0,92, laťka DSR ≈ Sharpe 1,6,
+  test mechanismu, bez 10 nejlepších dnů, rolování ES, pásmo vol FTMO, URL pravidel) → zamčeno acf28a0.
+- ES.v.0 1m z Databento za 21,04 USD (Duy schválil kartou), holdout oddělen do zvláštního souboru před analýzou.
+- `scripts/test_s14b.py`: NQ část ověřena proti S14 (Sharpe 1,21 shodně). Výsledek 7/10, neprošla (ES t 1,96, DSR 0,59, mechanismus a).
+- Audit agentem Auditor: bez chyby měnící verdikt. `docs/test-s14b.md`.
 
 ## 20. 12. 2026 – 6 studií z fotek (RL, LOB, LLM agenti)
 Duy poslal fotky 6 studií. Nalezeny přes OpenAlex, staženy z arXiv/ACL (zdarma), každou celou přečetl agent (sonnet).

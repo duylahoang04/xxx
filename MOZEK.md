@@ -98,7 +98,10 @@ Další: **S14b** (sekce 9).
 - `knihovna/v6-kombinace.md`: 16 806 kombinací, z toho 9 208 otestováno → 0 vítězů (viz 5.2).
 
 ### 5.5 Neověřené zdroje (TikTok @zscored aj.) → `knihovna/v7-poznatky-zscored.md`
-Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprve pak použijeme. 16 převzatých zásad, hlavní:
+Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprve pak použijeme.
+**Postup a známky A–E:** `knihovna/neoverene/POSTUP-OVERENI.md`, **registr všech kusů:** `knihovna/neoverene/REGISTR.md`
+(vlastní vlákno „Ověřovat neověřené zdroje z TikToku“). Omyly jdou do `journal/chyby.md` jako poučení.
+16 převzatých zásad ze série @zscored, hlavní:
 - Order flow a heatmapa jen jako kontext. „Zdi“ v knize nejsou závazek (rušení, víc burz).
 - Výhodu hledat u **nucených účastníků** (likvidace, funding, expirace, ETF toky) a v tom, co velké firmy nechtějí:
   **držet riziko delší dobu**. Rychlostí nikdy nevyhrajeme.
@@ -114,6 +117,9 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 
 ### 5.6 Mozek vs. reflexy (rychlost)
 - Claude (jazykový model) **nikdy nebude obchodovat v mikro- ani milisekundách**: síť + výpočet = stovky ms až sekundy.
+  Ověřeno 17. 12. (registr N2): světlo ve vlákně 5 µs/km, Praha–USA tam a zpět ≥ 70–90 ms (ODHAD vzdálenosti),
+  Claude Haiku 4.5 cca 0,7–1,0 s do prvního slova (Artificial Analysis), s přemýšlením 10–19 s.
+  Claude tedy smí rozhodovat jen tam, kde jedno rozhodnutí platí hodiny až dny.
 - Proto (`docs/ARCHITEKTURA.md`): **kód = reflexy** (vstup, stop, limity prop firmy, ms), **Claude = mozek**
   (píše a testuje kód, ráno nastaví režim, večer rozebere chyby). HFT dělají malé ML modely v C++/FPGA u burzy, to není naše hra.
 - Na denním grafu rychlost nehraje roli. „Zrychlení“ pro nás = **rychlejší výzkum** (skripty, automatické testy, hotový
