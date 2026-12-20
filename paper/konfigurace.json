@@ -1,0 +1,10 @@
+{
+ "k_ftmo": 0.4011,
+ "k_poznamka": "měřítko tak, aby denní vol S14 NQ v IS 2010–2018 byla 0,40 % (stejně jako S14b, jen NQ)",
+ "backtest": {
+  "ciste_bp_obchod": 4.4,
+  "win_pct": 40.5,
+  "zdroj": "vysledky/s14_obchody.csv, OOS 2019-01..2025-11, 1 555 obchodů"
+ },
+ "naklad": "1,5 ticku NQ na stranu (ODHAD do změření spreadu FTMO)"
+}
