@@ -4,6 +4,11 @@ Postup a známky A–E: `POSTUP-OVERENI.md`. Nejnovější nahoře.
 
 | # | Datum | Odkud | Tvrzení | Známka | Kde je rozbor |
 |---|---|---|---|---|---|
+| N15 | 20. 12. 2026 | Instagram Bryan Liu (reel 11. 10. 2026) | 5 datových zdrojů zdarma pro quant projekty | **B** (zdroje existují); pro nás jen FRED, ostatní makro/krypto | tento soubor, N11–N15 |
+| N14 | 20. 12. 2026 | Instagram „After Hours Quant“ (Liam, reel 30. 11. 2026) | 6 typů strategií se vzorci | **B** (vzorce správné, sám píše „not backtested“); vše kromě párů a market makingu už máme otestované | tento soubor, N11–N15 |
+| N13 | 20. 12. 2026 | Instagram @sorhan.hq (reel 24. 11. 2026) | quant předpovídá denní výnosy, korelace ~5 % stačí, plat 100–200 tis. USD | **B** pojem (IC), **D** plat | tento soubor, N11–N15 |
+| N12 | 20. 12. 2026 | Instagram @mirkovicdev (reel 23. 10. 2026) | 4 knihovny „výzkumu hedge fondu“ | **B** (PySR, arch, MAPIE existují), 4. knihovna (Hawkes) nečitelná → ODHAD tick | tento soubor, N11–N15 |
+| N11 | 20. 12. 2026 | Instagram @graduate_ml (reel 23. 10. 2026) | gradient descent a backpropagation | **B** (matematika správně), pro FTMO bez užitku | tento soubor, N11–N15 |
 | N10 | 20. 12. 2026 | Instagram @jantje.algo (reel 10. 12. 2026) | 5 chyb backtestu: pohled do budoucnosti, fill přes gap, výběr podle dnešního close, stop i cíl v jedné svíčce, špatná data | **B** (věcně správně, naše testy 1–4 už ošetřují) | tento soubor, N10 |
 | N9 | 20. 12. 2026 | Instagram @danielbuilds.ai (reel „Comment algo“, 4 strategie) | IBS S&P, TT DAX, kanál zlato, rozsah USD/JPY; win 46–62 %, 10 z 11 let ziskových | IBS a TT na NQ: **čísla sedí (A/B)**, ale FTMO neprojde (S15); zlato a USD/JPY **C** (S16: PF 1,00 a 1,08, ziskové roky 4/10 a 6/10, tvrzení přehnané) | `../../docs/test-s15.md`, `../../docs/test-s16.md` |
 | N8 | 20. 12. 2026 | TikTok @kovaalpha, celý účet (57 příspěvků) | studie o strategiích + vzdělávací matematika | většinou **B** (zdroje sedí), titulky **C** (výběr nejlepších čísel), několik **D** | `kovaalpha-ucet.md` |
@@ -11,6 +16,16 @@ Postup a známky A–E: `POSTUP-OVERENI.md`. Nejnovější nahoře.
 | N3 | 17. 12. 2026 | TikTok „Bryan“ (video z 2. 10., „learn these concepts for quant finance“) | 28 studijních zdrojů v 7 tématech | B (zdroje existují), pro náš cíl většinou nepodstatné | tento soubor, N3 |
 | N2 | 17. 12. 2026 | Gemini (text, který Duy poslal) | Claude nejde provozovat v mikrosekundách; mozek oddělit od reflexů | B (viz níže) | tento soubor, N2 |
 | N1 | 17. 12. 2026 | TikTok @zscored (série o mikrostruktuře a matematice prop firem) | 16 zásad | většinou B/D: studie existují, čísla jsem znovu neověřoval | `../v7-poznatky-zscored.md` |
+
+## N11–N15: další Instagram reely (20. 12. 2026)
+
+Oficiální zdroje k reelu N10 (@jantje.algo): TradingView podpora „Strategy produces unrealistically good results by peeking into the future“ https://www.tradingview.com/support/solutions/43000614705 a Pine dokumentace Repainting https://tradingview.com/pine-script-docs/concepts/repainting (`request.security` s `lookahead_on` bez posunu `[1]` = pohled do budoucnosti). Přeučení backtestu: Bailey, Borwein, López de Prado, Zhu (2014) „Pseudo-mathematics and financial charlatanism“, Notices AMS; Harvey & Liu (2015) „Backtesting“, JPM; Harvey, Liu & Zhu (2016) RFS.
+
+- **N11 @graduate_ml:** ŷ=f(x;W), L=Σ(ŷ−y)², δ^ℓ=(W^{ℓ+1})ᵀδ^{ℓ+1}⊙σ'(z^ℓ), w←w−η∇L. Správně. Zdroj: Rumelhart, Hinton, Williams (1986) Nature 323:533–536. Pro FTMO nic.
+- **N12 @mirkovicdev („Comment REPOS“):** PySR https://github.com/MilesCranmer/PySR (symbolická regrese, arXiv 2305.01582); arch https://github.com/bashtage/arch (K. Sheppard; GARCH, bootstrap, test SPA Hansen 2005 JBES, StepM); MAPIE https://github.com/scikit-learn-contrib/MAPIE (konformní intervaly); 4. „Hawkes, jak jeden příkaz spouští další“ – název nečitelný, ODHAD tick https://github.com/X-DataInitiative/tick (JMLR 18, 2018). Užitečné pro nás: arch (SPA/StepM = test „je nejlepší ze N strategií jen štěstí“, doplněk DSR). PySR = stroj na přeučení, nepoužívat bez zámku OOS.
+- **N13 @sorhan.hq:** „přesnost ~5 %“ = informační koeficient (korelace předpovědi a výsledku). Grinold (1989) „The Fundamental Law of Active Management“, JPM 15(3); Grinold & Kahn, Active Portfolio Management. IC 0,05 denně je dobrý signál jen díky tisícům akcií (IR ≈ IC·√breadth). Pro nás: na 1–2 trzích (NQ) je breadth malá, takže IC 0,05 nestačí. Plat = D.
+- **N14 After Hours Quant:** momentum Jegadeesh & Titman (1993) JF, časové Moskowitz, Ooi, Pedersen (2012) JFE; mean reversion z-skóre; trend MA křížení; páry Gatev, Goetzmann, Rouwenhorst (2006) RFS; breakout (Donchian); market making r = s − qγσ²(T−t) = Avellaneda & Stoikov (2008) Quantitative Finance 8(3). U nás: trend S6/S8/S9, momentum S9/S11/S14, breakout S10/S16, mean reversion S15 – nic kromě S14 neprošlo blízko. Páry netestovány (FTMO má málo párových CFD), market making na FTMO nejde.
+- **N15 Bryan Liu (pravděpodobně týž „Bryan“ jako N3):** Alpha Vantage https://www.alphavantage.co, FRED https://fred.stlouisfed.org, CoinGecko https://www.coingecko.com/en/api, EIA https://www.eia.gov/opendata, BLS https://www.bls.gov/developers. Pro nás: FRED (sazby, makro filtr) zdarma; intradenní futures máme lepší z Databento.
 
 ## N10: Instagram @jantje.algo, 5 chyb backtestu (20. 12. 2026)
 Staženo bez přihlášení (yt-dlp). Tvrzení: 1 989 nápadů, 247 „zemřelo“ na chybu v kódu; jediný řádek s `lookahead_on` dal PF 90.
