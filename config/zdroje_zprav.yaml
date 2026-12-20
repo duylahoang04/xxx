@@ -1,0 +1,41 @@
+# Bezplatné PRIMÁRNÍ zdroje (přímo od úřadu nebo burzy, ne přes média).
+# Adresy nešlo z cloudu otestovat (síť je tam blokovaná). Při prvním spuštění na tvém počítači
+# spusť:  python -m zpravy.bot --test-zdroje   a vypíše, který zdroj funguje.
+# vaha = jak moc je zdroj sám o sobě důležitý pro BTC (0–3), přičítá se ke skóre.
+
+zdroje:
+  - id: fed_menova_politika
+    nazev: Fed – měnová politika (FOMC prohlášení, mimořádné kroky)
+    url: https://www.federalreserve.gov/feeds/press_monetary.xml
+    typ: rss
+    vaha: 3
+  - id: fed_vse
+    nazev: Fed – všechny tiskové zprávy
+    url: https://www.federalreserve.gov/feeds/press_all.xml
+    typ: rss
+    vaha: 1
+  - id: bls
+    nazev: BLS – nejnovější zprávy (CPI, NFP, PPI)
+    url: https://www.bls.gov/feed/bls_latest.rss
+    typ: rss
+    vaha: 2
+  - id: bea
+    nazev: BEA – HDP, PCE
+    url: https://apps.bea.gov/rss/rss.xml
+    typ: rss
+    vaha: 1
+  - id: sec_tiskove
+    nazev: SEC – tiskové zprávy (krypto ETF, žaloby na burzy)
+    url: https://www.sec.gov/news/pressreleases.rss
+    typ: rss
+    vaha: 2
+  - id: coinbase_status
+    nazev: Coinbase – výpadky a pozastavení
+    url: https://status.coinbase.com/history.rss
+    typ: rss
+    vaha: 1
+  - id: bybit_oznameni
+    nazev: Bybit – oficiální oznámení (API v5, zdarma)
+    url: https://api.bybit.com/v5/announcements/index?locale=en-US&limit=20
+    typ: bybit_json
+    vaha: 2

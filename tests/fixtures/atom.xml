@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="utf-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom"><title>Status</title>
+<entry><title>Withdrawals suspended for BTC network</title><link href="https://status.example.com/1"/><id>tag:1</id><updated>2027-01-27T19:00:05Z</updated><summary>We have halted BTC withdrawals while we investigate.</summary></entry>
+</feed>
