@@ -1,0 +1,174 @@
+{
+ "IS": {
+  "dnu": 2031,
+  "aktivnich": 1220,
+  "obchodu": 1918,
+  "win": 0.3535,
+  "bp_obchod_hrube": 3.3,
+  "bp_obchod_ciste": 1.15,
+  "sharpe_hrube": 1.039,
+  "sharpe_ciste": 0.245,
+  "t_ciste": 0.69,
+  "cagr": 0.0267,
+  "max_dd": 0.3627,
+  "prumerna_paka": 2.39,
+  "sharpe_bez_paky": 0.377
+ },
+ "OOS": {
+  "dnu": 1666,
+  "aktivnich": 982,
+  "obchodu": 1555,
+  "win": 0.4051,
+  "bp_obchod_hrube": 5.03,
+  "bp_obchod_ciste": 4.44,
+  "sharpe_hrube": 1.393,
+  "sharpe_ciste": 1.207,
+  "t_ciste": 3.1,
+  "cagr": 0.176,
+  "max_dd": 0.1506,
+  "prumerna_paka": 1.84,
+  "sharpe_bez_paky": 1.142
+ },
+ "OOS_1": {
+  "dnu": 843,
+  "aktivnich": 499,
+  "obchodu": 787,
+  "win": 0.3901,
+  "bp_obchod_hrube": 4.29,
+  "bp_obchod_ciste": 3.57,
+  "sharpe_hrube": 1.1,
+  "sharpe_ciste": 0.865,
+  "t_ciste": 1.58,
+  "cagr": 0.1202,
+  "max_dd": 0.1051,
+  "prumerna_paka": 1.87,
+  "sharpe_bez_paky": 0.9
+ },
+ "OOS_2": {
+  "dnu": 823,
+  "aktivnich": 483,
+  "obchodu": 768,
+  "win": 0.4206,
+  "bp_obchod_hrube": 5.79,
+  "bp_obchod_ciste": 5.34,
+  "sharpe_hrube": 1.692,
+  "sharpe_ciste": 1.557,
+  "t_ciste": 2.81,
+  "cagr": 0.2361,
+  "max_dd": 0.1506,
+  "prumerna_paka": 1.8,
+  "sharpe_bez_paky": 1.399
+ },
+ "naklady_2x": {
+  "sharpe_ciste": 1.021,
+  "t": 2.63
+ },
+ "cfd": {
+  "sharpe_ciste": 1.021,
+  "t": 2.63
+ },
+ "zpozdeni_1": {
+  "sharpe_ciste": 1.026,
+  "t": 2.64
+ },
+ "zpozdeni_5": {
+  "sharpe_ciste": 0.876,
+  "t": 2.25
+ },
+ "perm_p": 0.0007999200079992001,
+ "dsr": {
+  "dsr": 0.7251,
+  "lat_nahody_sharpe": 0.993
+ },
+ "ftmo_6m": {
+  "pass_": 0.0,
+  "pass_bez_vyhody": 0.0,
+  "denni_vol": 0.00228,
+  "nejhorsi_den": -0.0136
+ },
+ "ftmo_bez_limitu_5let": {
+  "pass_": 0.85096,
+  "pass_bez_vyhody": 0.00972
+ },
+ "po_zverejneni": {
+  "dnu": 358,
+  "sharpe_ciste": 1.124
+ },
+ "roky": {
+  "2010": {
+   "sharpe": -4.35,
+   "vynos": -0.2543
+  },
+  "2011": {
+   "sharpe": 0.3,
+   "vynos": 0.0344
+  },
+  "2012": {
+   "sharpe": 0.65,
+   "vynos": 0.0836
+  },
+  "2013": {
+   "sharpe": -0.44,
+   "vynos": -0.0725
+  },
+  "2014": {
+   "sharpe": -0.46,
+   "vynos": -0.0758
+  },
+  "2015": {
+   "sharpe": 1.24,
+   "vynos": 0.1744
+  },
+  "2016": {
+   "sharpe": -0.34,
+   "vynos": -0.0627
+  },
+  "2017": {
+   "sharpe": 0.44,
+   "vynos": 0.0599
+  },
+  "2018": {
+   "sharpe": 2.5,
+   "vynos": 0.4791
+  },
+  "2019": {
+   "sharpe": -0.18,
+   "vynos": -0.0276
+  },
+  "2020": {
+   "sharpe": 1.13,
+   "vynos": 0.1728
+  },
+  "2021": {
+   "sharpe": 0.75,
+   "vynos": 0.0999
+  },
+  "2022": {
+   "sharpe": 2.03,
+   "vynos": 0.2717
+  },
+  "2023": {
+   "sharpe": 2.56,
+   "vynos": 0.3336
+  },
+  "2024": {
+   "sharpe": 1.96,
+   "vynos": 0.273
+  },
+  "2025": {
+   "sharpe": 0.56,
+   "vynos": 0.0786
+  }
+ },
+ "kriteria": {
+  "1 OOS Sharpe>=1 a t>=2": true,
+  "2 2x naklady a CFD >0": true,
+  "3 obe poloviny >0": true,
+  "4 slabnuti >=50 %": true,
+  "5 zpozdeni 1 a 5 >0": true,
+  "6 permutace p<0,05": true,
+  "7 DSR>=0,95": false,
+  "8 FTMO +10 p.b.": false
+ },
+ "proslo": "6/8"
+}

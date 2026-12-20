@@ -147,6 +147,22 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
 - 18. 12. 23:25 S12 (převažování na US500 CFD): předregistrace → soud (1 kolo + soudce, 10 úprav) → zamčeno → test. NEPROŠLA 1/10: hrubý Sharpe 0,89, čistý 0,15 – swap CFD za noc sní výhodu. Holdout neotevřen. Další: FTMO Futures (bez swapu). `docs/test-s12.md`.
 - 18. 12. 23:30 S13 (převažování jen během seance, ES konfirmačně) NEPROŠLA 1/7, čistý Sharpe 0,16. `docs/test-s13.md`.
 
+## 20. 12. 2026 – N7: TikTok @kovaalpha, ORB na akciích ve hře
+- Snímky od Duye → strategie = Zarattini, Barbon, Aziz 2024 (SSRN 4729284). Abstrakt přes RePEc potvrdil 1 600 %+, Sharpe 2,81, S&P 198 %.
+- Plný text nedostupný (SSRN 403, St. Gallen mimo síť) → detaily jen ze sekundárních zdrojů (CXO, QuantConnect), označeno D.
+- Rozbor slabin (páka, skluz vs. stop 10 % ATR, survivorship, FTMO páka 1:1 na akcie, denní limit 3 %) a odhad ceny dat
+  v `knihovna/neoverene/REGISTR.md` (N7). Nic netestováno, nic nezaplaceno.
+- N8: celý účet @kovaalpha stažen (yt-dlp seznam + obrázky z dat stránky, Duy povolil hosty TikToku), 333 slidů přečetli 4 agenti,
+  výsledek `knihovna/neoverene/kovaalpha-ucet.md`. Nejlepší nový kandidát: noise-area intradenní momentum US100/US500. Netestováno.
+
+## 20. 12. 2026 – S14: noise-area intradenní momentum na NQ (z TikToku @kovaalpha → Zarattini, Aziz, Barbon 2024)
+- Předregistrace zamčena (860a14b), test 19 s. OOS 2019–11/2025 čistý Sharpe 1,21 (t 3,1), 2× náklady 1,02, permutace p 0,0008.
+- NEPROŠLA 6/8: DSR 0,73 (N 107) a FTMO 6 měs. (chybně malá velikost, zapsáno v journal/chyby.md). Bez časového limitu 85 % vs 1 %.
+- IS 2010–18 jen 0,25 → riziko režimu. Další krok: S14b (ES + NQ, velikost pro FTMO, audit kódu), holdout zamčený. Soud se tentokrát nekonal (šetření tokenů).
+- S15 (20. 12.): Instagram @danielbuilds.ai, IBS a Turnaround Tuesday na NQ (náhrada S&P/DAX). Obě NEPROŠLY (3/7, 4/7):
+  čísla z reelu sedí, ale IBS = hlavně beta, TT malý výnos; FTMO 6 m ~0 %. Zlato, USD/JPY, DAX netestovány (chybí data/klíč).
+- S16 (20. 12.): zlato kanál 175 h a USD/JPY denní rozsah (Instagram), hodinová data Databento 1,28 USD. Obě NEPROŠLY (1/7, 3/7);
+  tvrzení „10 z 11 let ziskových“ nesedí (4/10, 6/10). Zápis i do journal/chyby.md.
 ## 18. MCPT – permutační test celé optimalizace (18. 12. 2026)
 - Zdroj: přepis videa neurotrader888 (vložil Duy) + repo neurotrader888/mcpt (MIT) → `vendor/mcpt/`.
 - Postup: přečten celý přepis a `bar_permute.py`, porovnáno s naší permutací (posun signálu v S6/S7), DSR a PBO.
