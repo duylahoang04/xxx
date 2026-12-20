@@ -178,3 +178,7 @@ Poplatek FTMO Futures na ftmo.com nenalezen → ODHAD 5 USD/RT. Detail docs/test
 - 18. 12. Soud strategií: agenti `.claude/agents/obhajce|zalobce|soudce.md`, postup `.claude/skills/soud/`. První soud nad návrhem S11 → „upravit a pak testovat“, 11 úprav zapracováno.
 - 18. 12. S11 (momentum poslední půlhodiny NQ): NEPROŠLA 0/9 (docs/test-s11.md). Počítadlo pokusů N = 107.
 - 20. 12. Kanál Václav Kuchryk: 31 videí přes Gemini → docs/videa-kuchryk.md + knihovna/videa/kuchryk/. Hlavní nové: portfolio nekorelovaných strategií, krypto universe top 50, stop dle typu strategie.
+
+## 20. 12. 2026 – 6 studií z fotek (RL, LOB, LLM agenti)
+Duy poslal fotky 6 studií. Nalezeny přes OpenAlex, staženy z arXiv/ACL (zdarma), každou celou přečetl agent (sonnet).
+Karty + souhrn: knihovna/studie-2026-12-20/. Žádná strategie; převzaty metody (pásmo bez obchodování, skluz dle velikosti, N pro LLM kandidáty).
