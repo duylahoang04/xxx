@@ -219,3 +219,8 @@ Karty + souhrn: knihovna/studie-2026-12-20/. Žádná strategie; převzaty metod
 - Zamítnuto: bls.gov (blokuje automatický přístup), FRED kalendář (načítá se jen v prohlížeči), FRASER (jiná struktura stránek).
 - Kontrola: 12 CPI a 12 NFP ročně (2025 jen 11 kvůli zastavení vlády), FOMC 8 ročně + mimořádná 2020; 5 nepolitických prohlášení Fedu označeno FED_jine.
 - Výsledky S14 ve dny zpráv záměrně nepočítány před předregistrací S14c.
+
+## 21. 12. 2026 – bod 4 a 5: stínový paper trading S14 + deník
+- `paper/s14_papir.py`: Yahoo 1m NQ=F → stejná funkce jako backtest → deník `/mnt/project-files/paper/denik.md` + CSV, srovnání s backtestem.
+- Ověření shody: 107 dní 2024 na Databento datech, rozdíl ≤ 0,15 bp. Prvních 3 dny (16.–18. 12. 2026): 3 obchody, účet +0,67 % (malý vzorek, nic neznamená).
+- Zamítnuto: yfinance knihovna (stačí přímé JSON API), MT5 v cloudu (běží jen na Windows) → MT5 až na Duyově počítači.
