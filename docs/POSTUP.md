@@ -147,6 +147,10 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
 - 18. 12. 23:25 S12 (převažování na US500 CFD): předregistrace → soud (1 kolo + soudce, 10 úprav) → zamčeno → test. NEPROŠLA 1/10: hrubý Sharpe 0,89, čistý 0,15 – swap CFD za noc sní výhodu. Holdout neotevřen. Další: FTMO Futures (bez swapu). `docs/test-s12.md`.
 - 18. 12. 23:30 S13 (převažování jen během seance, ES konfirmačně) NEPROŠLA 1/7, čistý Sharpe 0,16. `docs/test-s13.md`.
 
+## 19. 12. 2026 – S13 v2 (soud + walk-forward optimalizace) NEPROŠLA 3/10
+Soud runs/S13v2/ (obhájce, žalobce, 2 kola, soudce opus) → povolen úzký test: 4 okna ES, výběr IS 2010–16, kotvený WF 2017–11/2025,
+PBO 16 bloků, DSR N 141, NQ potvrzení, náklad s tickem. Zamčeno (3789b67), pak běh. Čistý OOS Sharpe 0,07, hrubý 0,36, FTMO = nula.
+Poplatek FTMO Futures na ftmo.com nenalezen → ODHAD 5 USD/RT. Detail docs/test-s13v2.md. Převažování fondů pro FTMO definitivně uzavřeno.
 ## 20. 12. 2026 – N7: TikTok @kovaalpha, ORB na akciích ve hře
 - Snímky od Duye → strategie = Zarattini, Barbon, Aziz 2024 (SSRN 4729284). Abstrakt přes RePEc potvrdil 1 600 %+, Sharpe 2,81, S&P 198 %.
 - Plný text nedostupný (SSRN 403, St. Gallen mimo síť) → detaily jen ze sekundárních zdrojů (CXO, QuantConnect), označeno D.
@@ -174,3 +178,7 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
 - 18. 12. Soud strategií: agenti `.claude/agents/obhajce|zalobce|soudce.md`, postup `.claude/skills/soud/`. První soud nad návrhem S11 → „upravit a pak testovat“, 11 úprav zapracováno.
 - 18. 12. S11 (momentum poslední půlhodiny NQ): NEPROŠLA 0/9 (docs/test-s11.md). Počítadlo pokusů N = 107.
 - 20. 12. Kanál Václav Kuchryk: 31 videí přes Gemini → docs/videa-kuchryk.md + knihovna/videa/kuchryk/. Hlavní nové: portfolio nekorelovaných strategií, krypto universe top 50, stop dle typu strategie.
+
+## 20. 12. 2026 – 6 studií z fotek (RL, LOB, LLM agenti)
+Duy poslal fotky 6 studií. Nalezeny přes OpenAlex, staženy z arXiv/ACL (zdarma), každou celou přečetl agent (sonnet).
+Karty + souhrn: knihovna/studie-2026-12-20/. Žádná strategie; převzaty metody (pásmo bez obchodování, skluz dle velikosti, N pro LLM kandidáty).
