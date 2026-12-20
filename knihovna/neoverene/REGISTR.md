@@ -1,0 +1,143 @@
+# Registr neověřených zdrojů
+
+Postup a známky A–E: `POSTUP-OVERENI.md`. Nejnovější nahoře.
+
+| # | Datum | Odkud | Tvrzení | Známka | Kde je rozbor |
+|---|---|---|---|---|---|
+| N15 | 20. 12. 2026 | Instagram Bryan Liu (reel 11. 10. 2026) | 5 datových zdrojů zdarma pro quant projekty | **B** (zdroje existují); pro nás jen FRED, ostatní makro/krypto | tento soubor, N11–N15 |
+| N14 | 20. 12. 2026 | Instagram „After Hours Quant“ (Liam, reel 30. 11. 2026) | 6 typů strategií se vzorci | **B** (vzorce správné, sám píše „not backtested“); vše kromě párů a market makingu už máme otestované | tento soubor, N11–N15 |
+| N13 | 20. 12. 2026 | Instagram @sorhan.hq (reel 24. 11. 2026) | quant předpovídá denní výnosy, korelace ~5 % stačí, plat 100–200 tis. USD | **B** pojem (IC), **D** plat | tento soubor, N11–N15 |
+| N12 | 20. 12. 2026 | Instagram @mirkovicdev (reel 23. 10. 2026) | 4 knihovny „výzkumu hedge fondu“ | **B** (PySR, arch, MAPIE existují), 4. knihovna (Hawkes) nečitelná → ODHAD tick | tento soubor, N11–N15 |
+| N11 | 20. 12. 2026 | Instagram @graduate_ml (reel 23. 10. 2026) | gradient descent a backpropagation | **B** (matematika správně), pro FTMO bez užitku | tento soubor, N11–N15 |
+| N10 | 20. 12. 2026 | Instagram @jantje.algo (reel 10. 12. 2026) | 5 chyb backtestu: pohled do budoucnosti, fill přes gap, výběr podle dnešního close, stop i cíl v jedné svíčce, špatná data | **B** (věcně správně, naše testy 1–4 už ošetřují) | tento soubor, N10 |
+| N9 | 20. 12. 2026 | Instagram @danielbuilds.ai (reel „Comment algo“, 4 strategie) | IBS S&P, TT DAX, kanál zlato, rozsah USD/JPY; win 46–62 %, 10 z 11 let ziskových | IBS a TT na NQ: **čísla sedí (A/B)**, ale FTMO neprojde (S15); zlato a USD/JPY **C** (S16: PF 1,00 a 1,08, ziskové roky 4/10 a 6/10, tvrzení přehnané) | `../../docs/test-s15.md`, `../../docs/test-s16.md` |
+| N8 | 20. 12. 2026 | TikTok @kovaalpha, celý účet (57 příspěvků) | studie o strategiích + vzdělávací matematika | většinou **B** (zdroje sedí), titulky **C** (výběr nejlepších čísel), několik **D** | `kovaalpha-ucet.md` |
+| N7 | 20. 12. 2026 | TikTok @kovaalpha („Day 13 of showing you the best trading strategies“) | 5min ORB jen na 20 „akciích ve hře“: 1 637 %, Sharpe 2,81, propad 12 %, 2016–2023 | **B** pro hlavní čísla (souhlasí s abstraktem studie), **D** pro detaily (48,4 %, 29 %, 0,38 R: plný text nedostupný), **C** pro rámec „nejlepší strategie“ | tento soubor, N7 |
+| N3 | 17. 12. 2026 | TikTok „Bryan“ (video z 2. 10., „learn these concepts for quant finance“) | 28 studijních zdrojů v 7 tématech | B (zdroje existují), pro náš cíl většinou nepodstatné | tento soubor, N3 |
+| N2 | 17. 12. 2026 | Gemini (text, který Duy poslal) | Claude nejde provozovat v mikrosekundách; mozek oddělit od reflexů | B (viz níže) | tento soubor, N2 |
+| N1 | 17. 12. 2026 | TikTok @zscored (série o mikrostruktuře a matematice prop firem) | 16 zásad | většinou B/D: studie existují, čísla jsem znovu neověřoval | `../v7-poznatky-zscored.md` |
+
+## N11–N15: další Instagram reely (20. 12. 2026)
+
+Oficiální zdroje k reelu N10 (@jantje.algo): TradingView podpora „Strategy produces unrealistically good results by peeking into the future“ https://www.tradingview.com/support/solutions/43000614705 a Pine dokumentace Repainting https://tradingview.com/pine-script-docs/concepts/repainting (`request.security` s `lookahead_on` bez posunu `[1]` = pohled do budoucnosti). Přeučení backtestu: Bailey, Borwein, López de Prado, Zhu (2014) „Pseudo-mathematics and financial charlatanism“, Notices AMS; Harvey & Liu (2015) „Backtesting“, JPM; Harvey, Liu & Zhu (2016) RFS.
+
+- **N11 @graduate_ml:** ŷ=f(x;W), L=Σ(ŷ−y)², δ^ℓ=(W^{ℓ+1})ᵀδ^{ℓ+1}⊙σ'(z^ℓ), w←w−η∇L. Správně. Zdroj: Rumelhart, Hinton, Williams (1986) Nature 323:533–536. Pro FTMO nic.
+- **N12 @mirkovicdev („Comment REPOS“):** PySR https://github.com/MilesCranmer/PySR (symbolická regrese, arXiv 2305.01582); arch https://github.com/bashtage/arch (K. Sheppard; GARCH, bootstrap, test SPA Hansen 2005 JBES, StepM); MAPIE https://github.com/scikit-learn-contrib/MAPIE (konformní intervaly); 4. „Hawkes, jak jeden příkaz spouští další“ – název nečitelný, ODHAD tick https://github.com/X-DataInitiative/tick (JMLR 18, 2018). Užitečné pro nás: arch (SPA/StepM = test „je nejlepší ze N strategií jen štěstí“, doplněk DSR). PySR = stroj na přeučení, nepoužívat bez zámku OOS.
+- **N13 @sorhan.hq:** „přesnost ~5 %“ = informační koeficient (korelace předpovědi a výsledku). Grinold (1989) „The Fundamental Law of Active Management“, JPM 15(3); Grinold & Kahn, Active Portfolio Management. IC 0,05 denně je dobrý signál jen díky tisícům akcií (IR ≈ IC·√breadth). Pro nás: na 1–2 trzích (NQ) je breadth malá, takže IC 0,05 nestačí. Plat = D.
+- **N14 After Hours Quant:** momentum Jegadeesh & Titman (1993) JF, časové Moskowitz, Ooi, Pedersen (2012) JFE; mean reversion z-skóre; trend MA křížení; páry Gatev, Goetzmann, Rouwenhorst (2006) RFS; breakout (Donchian); market making r = s − qγσ²(T−t) = Avellaneda & Stoikov (2008) Quantitative Finance 8(3). U nás: trend S6/S8/S9, momentum S9/S11/S14, breakout S10/S16, mean reversion S15 – nic kromě S14 neprošlo blízko. Páry netestovány (FTMO má málo párových CFD), market making na FTMO nejde.
+- **N15 Bryan Liu (pravděpodobně týž „Bryan“ jako N3):** Alpha Vantage https://www.alphavantage.co, FRED https://fred.stlouisfed.org, CoinGecko https://www.coingecko.com/en/api, EIA https://www.eia.gov/opendata, BLS https://www.bls.gov/developers. Pro nás: FRED (sazby, makro filtr) zdarma; intradenní futures máme lepší z Databento.
+
+## N10: Instagram @jantje.algo, 5 chyb backtestu (20. 12. 2026)
+Staženo bez přihlášení (yt-dlp). Tvrzení: 1 989 nápadů, 247 „zemřelo“ na chybu v kódu; jediný řádek s `lookahead_on` dal PF 90.
+Kontrola u nás: 1–4 už ošetřeno (vstup další svíčku, fill max(open, stop), žádné řazení, stop dřív než cíl). Nové: kontrola spike/špatných dat
+a **závislosti na nejlepších dnech**. S14: největší obchod +10,4 % = 9. 4. 2025 (skutečný růst NQ po odkladu cel, ne chyba);
+top 10 dnů = 51 % zisku, bez nich OOS Sharpe 1,21 → 0,70 (bez top 5 0,92). Převzít do S14b: test bez top N dnů, alarm PF > 3, náhodné vstupy, zpoždění.
+**Pomůže to k projití challenge?** Ano nepřímo: chrání nás před falešným výsledkem před nákupem challenge.
+
+## N7: TikTok @kovaalpha, ORB na „akciích ve hře“ (20. 12. 2026)
+**Jak strategie funguje (podle snímků):**
+1. Každý den v 9:35 New York se u všech amerických akcií porovná objem prvních 5 minut s průměrem prvních 5 minut za 14 dní
+   (relativní objem, RV). Vezme se 20 akcií s nejvyšším RV („stocks in play“, obvykle akcie se zprávou, výsledky apod.).
+2. První 5min svíčka zelená → nákupní stop příkaz na jejím high. Červená → prodejní stop na low (short). Doji se neobchoduje.
+3. Stop ztráty = 10 % průměrného denního rozpětí (ATR 14 dní) od vstupu. Příklad ze snímku: ATR 1,50 USD → stop 0,15 USD.
+4. Bez cíle zisku: co nezastaví stop, se zavře v 16:00.
+
+**Původ (krok 2):** Zarattini, Barbon, Aziz (2024), *A Profitable Day Trading Strategy For The U.S. Equity Market*,
+Swiss Finance Institute RP 24-98, [SSRN 4729284](https://papers.ssrn.com/abstract=4729284),
+[abstrakt na RePEc](https://ideas.repec.org/p/chf/rpseri/rp2498.html) (čteno 20. 12. 2026).
+Abstrakt potvrzuje: >7 000 akcií USA 2016–2023, top 20 akcií ve hře, čistá výkonnost „přes 1 600 %“, Sharpe 2,81,
+roční alfa 36 %, S&P 500 ve stejném období 198 %. Navazuje na jejich starší studii *Can Day Trading Really Be Profitable?*
+([SSRN 4416622](https://papers.ssrn.com/abstract=4416622), ORB na QQQ).
+**Plný text jsem nečetl:** SSRN vrací 403 a repozitář St. Gallen není v povolené síti. Detaily níže jsou ze sekundárních
+zdrojů ([CXO Advisory](https://www.cxoadvisory.com/individual-investing/intraday-trading-of-overactive-stocks-via-opening-range-breakout/),
+[QuantConnect replikace](https://www.quantconnect.com/research/18444/opening-range-breakout-for-stocks-in-play/)):
+filtry cena > 5 USD, průměrný objem ≥ 1 mil. akcií/den, ATR > 0,50 USD, RV ≥ 100 %; riziko 1 % účtu na obchod,
+páka max. 4×, start 25 000 USD, „po provizích“; roční výnos 41,6 % vs ~15 % S&P. QuantConnect replikace: Sharpe 2,40, beta −0,04.
+
+| Tvrzení z TikToku | Známka | Poznámka |
+|---|---|---|
+| T1 1 637 %, Sharpe 2,81, 2016–2023 | **B** | abstrakt: „přes 1 600 %“, Sharpe 2,81 |
+| T2 S&P 500 +198 % | **B** | abstrakt |
+| T3 propad 12 % | **D** | v abstraktu není, plný text nečten |
+| T4 úspěšnost 48,4 % | **D** | plný text nečten |
+| T5 stejná pravidla na všech akciích jen +29 % | **D** | abstrakt jen říká, že výběr akcií ve hře výrazně pomáhá |
+| T6 RV ≥ 30× → +0,38 R na obchod, klidné akcie mírně ztrátové | **D** | plný text nečten |
+| T7 „nejlepší strategie“ | **C** | jedna studie, žádný zamčený test mimo vzorek, spoluautor A. Aziz provozuje komerční komunitu day traderů (Bear Bull Traders) → zájem na tom, aby day trading vypadal výdělečně (ODHAD motivace) |
+
+**Slabiny (proč 1 637 % neuvidíme):**
+- **Páka a velikost pozice.** Stop 10 % ATR je velmi těsný (typicky 0,2–0,5 % ceny). Riziko 1 % na obchod pak znamená
+  pozici 2–5× účtu na **jednu** akcii; proto strop 4×. Velkou část výnosu dělá páka, ne výhoda. Jak přesně strop
+  rozděluje 20 pozic, nevím (plný text nečten).
+- **Náklady.** Při stopu 0,15 USD stojí 2 centy skluzu na vstupu (stop příkaz při průrazu) a 2 centy na výstupu
+  ~0,27 R, provize 2 × 0,0035 USD/akcie ~0,05 R (ODHAD, příklad ze snímku). Studie podle CXO počítá jen provize;
+  jestli i skluz, nevím. U akcií ve hře (zprávy, široký spread v prvních minutách) je skluz větší než u běžných akcií.
+- **Likvidita / kapacita.** Akcie ve hře jsou často menší firmy; u nich pozice 3× účtu může hýbat cenou.
+- **Survivorship.** Není jasné, jestli data obsahují akcie, které později zmizely z burzy. Bez nich je výsledek přikrášlený.
+- **Žádný zamčený test mimo vzorek** a období 2016–2023 zahrnuje boom drobných investorů 2020–2021, kdy byly
+  „akcie ve hře“ extrémně živé. U nás všechny intradenní efekty (S10 ORB + gap na NQ, S11, rychlé kontroly NQ) po roce 2020 zeslábly nebo zmizely.
+- **FTMO.** (a) Akcie jen jako CFD a jen velké firmy (např. AMD, AVGO, JPM, PLTR přidané 03/2026,
+  [FTMO trading update](https://ftmo.com/en/blog/trading-updates/trading-update-19-mar-2026/)); akcie ve hře jsou většinou mimo nabídku.
+  (b) Páka na akciové CFD u Swing účtu **1:1** ([FTMO blog](https://ftmo.com/en/blog/a-few-answers-to-your-questions/), starší článek, ověřit v MT5)
+  → strategie potřebuje až 4× → výnos klesne cca 4× a víc. (c) Denní limit 3 %: 20 obchodů × 1 % riziko = při špatném dni až −20 %.
+  Muselo by být riziko ~0,1–0,15 % na obchod.
+
+**Cena dat pro vlastní test (ODHAD, přesně spočítá zdarma `metadata.get_cost` v Databento s klíčem):**
+- Varianta A, jen akcie dostupné na FTMO (~desítky velkých firem), minutové svíčky 2018–2025: **~1–5 USD** z kreditu (~100 USD).
+- Varianta B, celý trh USA bez survivorship (Nasdaq ITCH od 05/2018): denní svíčky všech + prvních 5 min všech + celý den jen u 20 vybraných
+  → **~10–40 USD**. Plný minutový archiv všech akcií by stál víc (stovky USD, ODHAD), není potřeba.
+- Varianta A odpovídá na naši otázku (dá se to obchodovat na FTMO?); B jen ověří studii.
+
+**Závěr:** Studie existuje a hlavní čísla z TikToku sedí. Je to ale jedna studie od lidí, kteří day trading prodávají,
+s velkou pákou, těsným stopem citlivým na skluz a bez zamčeného testu. Pro FTMO je převod slabý (malý výběr akcií, páka 1:1, denní limit).
+**Pomůže to k projití challenge?** Možná jen varianta A (velké akcie na FTMO), a i ta s malou nadějí: na NQ jsme ORB už testovali (S10) a po nákladech nevydělal.
+Test jen na výslovný pokyn Duye.
+
+## N3: TikTok „Bryan“, seznam zdrojů pro quant finance (17. 12. 2026)
+Video netvrdí nic o trhu, jen doporučuje, co se učit. Nedá se tedy testovat na datech, jen ověřit, že zdroje existují a co stojí.
+Popisek „napiš resources a pošlu odkazy“ je lov na komentáře a sledující (ODHAD motivace).
+Ověřeno 17. 12. 2026 webem a ze známých zdrojů (u známých kurzů jsem web znovu neprocházel: ODHAD, že jsou stále zdarma).
+
+| Téma | Zdroje | Zdarma? | Pro nás |
+|---|---|---|---|
+| Matematika | 3Blue1Brown, MIT OpenCourseWare, Khan Academy, Paul's Online Math Notes | ano | jen intuice, pro cíl nepotřebné |
+| Python | Harvard CS50P, Kaggle Learn, learnpython.org, QuantConnect Learning Center | ano | kód píše Claude; hodí se spíš parťákovi |
+| „SQL a analýza dat“ | Harvard Stat 110, Seeing Theory, StatQuest, Khan statistika | ano (StatQuest kniha placená, videa zdarma) | **užitečné pro Duye**: pravděpodobnost, proč 34 % úspěšnost při 2R = nula, proč hodně pokusů = falešné objevy. Pozor: SQL ve slajdu vůbec není, je tam jen pravděpodobnost |
+| Hádanky | Jane Street puzzles, IBM Ponder This, Project Euler, Puzzling StackExchange | ano | příprava na pohovor, nepotřebné |
+| Brain teasery | Brainstellar (zdarma), QuantGuide (free + placené cca 20–35 USD/měs., ceny se v různých zdrojích liší), LeetQuant (Product Hunt „Free“), PuzzledQuant (**nenalezeno, D**) | částečně | příprava na pohovor do quant firmy, nepotřebné |
+| AI/ML | Google ML Crash Course, fast.ai, Kaggle Learn, scikit-learn MOOC (Inria) | ano | ML u nás jen pro volatilitu/režim (zásada v7), kurz netřeba |
+| Finanční trhy | QuantStart (články zdarma, knihy placené), QuantConnect, CME Group Education, MIT 18.S096 (2013, nástupce 18.642 z 2024) | většinou ano | **CME Education užitečné** (futures ES/NQ, později FTMO); MIT 18.S096 volitelně |
+
+Zdroje ověření: [MIT OCW 18.S096](https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/pages/instructor-insights),
+[srovnání QuantGuide](https://quantvault.org/quantvault-vs-quantguide.html) (konkurenční web, opatrně), [MyntBit](https://myntbit.com/compare/quantguide),
+[LeetQuant na Product Hunt](https://www.producthunt.com/products/leetquant), [Brainstellar](https://www.datainterview.com/blog/datainterview-vs-brainstellar).
+
+**Závěr:** nejsou to blbosti, jsou to známé a většinou bezplatné kurzy. Jde ale o plán, jak se dostat na pohovor do quant firmy,
+ne jak projít prop challenge. Polovina (hádanky, brain teasery, Python, ML) nám nepřinese nic.
+**Převzít:** Seeing Theory (1 večer) + vybrané přednášky Stat 110 (pravděpodobnost, podmíněná pravděpodobnost, zákon velkých čísel)
+a CME Education (futures) až přijde na řadu ES/NQ. Pravidlo 0 Kč dodrženo, nic placeného.
+**Pomůže to k projití challenge?** Jen nepřímo: Duy lépe pochopí, proč testy padají. Neodvádět od hlavního kroku (S6 v2).
+
+## N2: Gemini o rychlosti Clauda (17. 12. 2026)
+Tvrzení a ověření:
+- **T1 „Mikrosekundy fyzikálně nejdou.“** → **B, pravda.** Světlo ve vlákně jede cca 5 µs na km
+  ([CommScope](https://www.commscope.com/globalassets/digizuite/2799-latency-in-optical-fiber-systems-wp-111432-en.pdf?r=1),
+  [TeleGeography](https://blog.telegeography.com/its-time-to-learn-about-latency)). Praha → datacentrum v USA
+  je cca 7 000–9 000 km, tedy jen cesta tam a zpět aspoň 70–90 ms, reálně víc: skutečné trasy internetu jsou
+  v mediánu cca 3× delší než teoretické minimum ([Bozkurt a spol., arXiv 1811.10737](https://arxiv.org/abs/1811.10737)).
+  Vzdálenosti jsou ODHAD (velká kružnice, nevím přesně, kde běží servery).
+- **T2 „Haiku potřebuje aspoň 200–500 ms na první slovo.“** → **C, Gemini to podcenil.** Měření Claude Haiku 4.5:
+  cca 0,66–1,0 s do prvního slova podle poskytovatele
+  ([Artificial Analysis](https://artificialanalysis.ai/models/claude-4-5-haiku/providers), čteno 17. 12. 2026),
+  jeden nezávislý test cca 0,6 s ([DEV Community](https://dev.to/kunal_d6a8fea2309e1571ee7/5-llm-apis-tested-for-latency-real-data-2026-3e4o)).
+  S přemýšlením („reasoning“) 10–19 s. Závěr stejný, jen ještě silnější: Claude je pomalejší, než Gemini napsal.
+- **T3 „Mozek odděl od reflexů: Claude píše a testuje kód, hotový bot běží bez Clauda.“** → **B, souhlasí** s naší
+  architekturou (`docs/ARCHITEKTURA.md`) od 16. 12. 2026.
+- **T4 „HFT používá malé ML modely v C++/FPGA na serverech u burzy (colocation).“** → **D/B, obecně známé**, primární
+  zdroj jsem nedohledával. Pro nás nepodstatné: rychlostí nikdy nevyhrajeme (zásada 2 ve v7).
+
+**Co přebíráme:** nic nového, jen potvrzení. Upřesnění pro MOZEK §5.6: Claude potřebuje cca 1 s na první slovo,
+proto smí rozhodovat jen tam, kde jedno rozhodnutí platí hodiny až dny (denní trend, ranní režim, rozbor chyb).
+
+**Pomůže to k projití challenge?** Nepřímo ano: potvrzuje, že máme hledat výhodu na denním grafu (S6), ne v rychlosti.
+„Brutální zrychlení“ pro nás znamená zrychlit **výzkum**: nápad z TikToku → pravidla → test → verdikt za minuty,
+ne za den. To je návrh další práce (viz MOZEK §5.6).

@@ -8,3 +8,5 @@ data/*.npz
 data/*.parquet
 data/*.log
 data/*.zst
+data/*.parquet
+vysledky/*.parquet
