@@ -5,3 +5,4 @@ data/raw/
 .venv/
 knihovna/texty/*.pdf
 data/*.parquet
+vysledky/*.parquet

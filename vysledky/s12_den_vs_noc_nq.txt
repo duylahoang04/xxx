@@ -1,0 +1,4 @@
+2010–19          n=2342  Sharpe celý den (cc) +0.98  jen RTH hrubě +0.86  RTH čistě +0.59  noc hrubě +0.50  podíl RTH na zisku +67 %
+2020–11/2025     n=1452  Sharpe celý den (cc) +0.63  jen RTH hrubě +0.82  RTH čistě +0.64  noc hrubě -0.01  podíl RTH na zisku +102 %
+03/2023–11/2025  n= 661  Sharpe celý den (cc) +0.12  jen RTH hrubě +1.26  RTH čistě +1.02  noc hrubě -1.44  podíl RTH na zisku +896 %
+celé             n=3794  Sharpe celý den (cc) +0.80  jen RTH hrubě +0.83  RTH čistě +0.60  noc hrubě +0.26  podíl RTH na zisku +80 %

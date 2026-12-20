@@ -1,7 +1,5 @@
 # Nejlepší strategie z order flow a option flow + jak zvednout win rate
 
-**AKTUALIZACE 2026-12-16: test na datech 2021–2026 ukázal, že edge kandidáta č. 1 zmizel (`docs/test-shen-2021-2026.md`). Kandidát č. 1 v této podobě končí.**
-
 Stav: 2026-12-15. Podklad: ~100 studií v `knihovna/karticky/` (seznam a hloubka čtení dole).
 Vše níže je **hypotéza k otestování**, ne ověřená strategie. Každé pravidlo má zdroj.
 
@@ -26,7 +24,11 @@ Vše níže je **hypotéza k otestování**, ne ověřená strategie. Každé pr
 6. Klasická technická analýza na BTC **mimo vzorek selhává** (Hudson & Urquhart 2019: nejlepší pravidlo
    v roce 2018 −0,1 %; Wei 2024: po korekci přežije jen 1 z 7 851 pravidel).
 
-## 2. Hlavní strategie (kandidát č. 1): „Večerní momentum s filtry"
+## ⚠️ Aktualizace 2026-12-16: kandidát č. 1 NEPROŠEL
+Test na BTC 2021–11/2026 (vlákno „Naučit se nástroje z videí a otestovat strategii", `docs/test-shen-2021-2026.md` na větvi claude/project-thread-m518il): −7 až −8 bps na obchod po maker nákladech, Sharpe ~ −2, ne lepší než náhoda; filtr aktivních dnů nepomohl. Podle pre-registrace S1 končí.
+**Další v pořadí:** kandidát č. 2 (fade po extrémním pohybu, De Nicola 2021) a samostatný test, zda filtry režimu (GEX 4 režimy, typ dne, víkend) mají vlastní hodnotu – už ne jako doplněk S1.
+
+## 2. (ZAMÍTNUTO) Hlavní strategie (kandidát č. 1): „Večerní momentum s filtry"
 
 **Základ (Shen 2022, pravidla přesně podle studie):**
 - ONFH = výnos od 17:00 EST předchozího dne do 30 min po otevření s nárůstem objemu (~9:30–10:00 EST).
@@ -49,6 +51,11 @@ Vše níže je **hypotéza k otestování**, ne ověřená strategie. Každé pr
 | F9 | Po kaskádě | 7 dní po likvidační kaskádě poloviční velikost | Lim 2026; Sepper 2026 | velikost |
 | F10 | Ne přesně na :00/:15/:30 | limit klást s posunem 1–2 min | Hansen 2021; Kim & Hansen 2026 | plnění |
 | F11 | Neplněný limit = žádný obchod | když se limit nevyplní do 5 min, obchod vynechat (ne taker); v backtestu −1 bp po plnění | Albers 2025 (živý test Binance BTC); Fabre & Ragel 2023 | realismus |
+
+**Kandidáti na další filtry (vlna 3, jen k testu, přidají se jen pokud zlepší OOS výsledek):**
+- F4b: místo znaménka GEX 4 režimy dealerů GEX × DOOD (OptionMetrics 2022); z Deribitu zdarma (obchody mají stranu).
+- F12: typ dne podle market profile – momentum jen v trendových dnech (rozšíření > 2× initial balance; CBOT 1996).
+- F13: víkend poloviční velikost (Kaiko 2024/2026: víkend ~½ objemu).
 
 **Velikost pozice:** podle jistoty meta-modelu (zlomkový Kelly, max. dle pravidel prop firmy)
 – Yarbakhsh 2023; Nousiainen 2021 (velikost místo tvrdého filtru).
