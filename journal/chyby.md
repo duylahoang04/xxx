@@ -11,6 +11,16 @@ Každá chyba: datum, co se stalo, proč, co jsme změnili, jak jsme to ověřil
 - Co: v1 počítala náklad jako pevných 1,6 bp; 1 tick ES byl v letech 2010–16 (cena 1100–2200) 1,1–2,3 bp na stranu. Proč: náklad v bp ze současné ceny.
   Změna: v2 počítá náklad max(podlaha, body/cena). Průměr 2,6 bp/den místo 1,6 bp.
 - Co: výběrové období 2010–16 dalo hrubý Sharpe 0,93, mimo něj 0,36. Lekce: silný IS u dávno zveřejněného efektu nic neslibuje; brána K0 nestačí.
+## 20. 12. 2026 – S14 (noise-area momentum NQ): kritérium FTMO špatně nastavené velikostí
+- Co: v předregistraci jsem pro FTMO zvolil cíl 0,5 % denní vol; kvůli neaktivním dnům a stropu páky vyšlo jen 0,23 % denně (~4 %/rok),
+  takže 6měsíční challenge nemohla projít ani se silnou výhodou (0 % vs 0 %).
+- Proč: velikost se nezkontrolovala proti cíli 10 % + 6 % před zamčením.
+- Změna: v předregistraci vždy spočítat, jakou roční vol/výnos velikost dá, a ověřit, že cíl challenge je v okně dosažitelný.
+
+## 20. 12. 2026 – Instagram @danielbuilds.ai: „10 of 11 profitable years“ u všech 4 strategií
+- Co tvrdili: 4 strategie (IBS, TT, zlato, USD/JPY), každá 10 z 11 let ziskových, „real costs“.
+- Co vyšlo u nás: IBS a TT na NQ věrohodné (hlavně beta / malý výnos), zlato PF 1,00 a USD/JPY 1,08 (4/10 a 6/10 let).
+- Poučení: stejné „10 z 11“ u všech strategií = známka výběru nejlepších výsledků. Ověřit vždy na vlastních datech s předregistrací.
 ## 2026-12-18 – S10 (ORB + gap z videa QuantPad)
 - Co: veřejný nález „velký gap zvyšuje úspěšnost ORB“ se na NQ zopakoval statisticky (p 0,00004), ale po nákladech ztrátový a v OOS filtr nepřidal nic (permutace p 0,53).
 - Proč: video počítalo bez nákladů; statistická významnost ≠ obchodovatelná výhoda (stejné jako OFI, Cont 2011).

@@ -1,0 +1,156 @@
+{
+ "zlato": {
+  "IS": {
+   "obchodu": 342,
+   "win": 0.4883,
+   "pf": 0.98,
+   "bp_hrube": 2.3,
+   "bp_ciste": -0.5,
+   "sharpe": -0.069,
+   "t": -0.16,
+   "rocne": -0.0033
+  },
+  "OOS": {
+   "obchodu": 401,
+   "win": 0.5112,
+   "pf": 1.0,
+   "bp_hrube": 1.8,
+   "bp_ciste": 0.0,
+   "sharpe": 0.005,
+   "t": 0.01,
+   "rocne": 0.0003
+  },
+  "OOS_1": {
+   "obchodu": 189,
+   "win": 0.4339,
+   "pf": 0.75,
+   "bp_hrube": -5.0,
+   "bp_ciste": -7.1,
+   "sharpe": -1.091,
+   "t": -1.74,
+   "rocne": -0.0527
+  },
+  "OOS_2": {
+   "obchodu": 212,
+   "win": 0.5802,
+   "pf": 1.31,
+   "bp_hrube": 7.9,
+   "bp_ciste": 6.4,
+   "sharpe": 1.102,
+   "t": 1.73,
+   "rocne": 0.0549
+  },
+  "roky": {
+   "2016": -0.017,
+   "2017": 0.0045,
+   "2018": -0.0243,
+   "2019": -0.024,
+   "2020": 0.0438,
+   "2021": -0.0553,
+   "2022": -0.0472,
+   "2023": -0.018,
+   "2024": 0.0222,
+   "2025": 0.0995
+  },
+  "roky_ziskove": "4/10",
+  "2x_naklady_sharpe": -0.352,
+  "zpozdeni_sharpe": 0.17,
+  "perm_p": 0.26787321267873215,
+  "dsr": {
+   "dsr": 0.0053,
+   "lat": 1.144
+  },
+  "ftmo_6m": {
+   "paka": 1.72,
+   "pass_": 0.01196,
+   "pass_bez_vyhody": 0.01204
+  },
+  "kriteria": {
+   "1 OOS Sharpe>=0,5 t>=2": false,
+   "2 2x naklady >0": false,
+   "3 obe poloviny >0": false,
+   "4 permutace p<0,05": false,
+   "5 zpozdeni >0": true,
+   "6 DSR>=0,95": false,
+   "7 FTMO +10 p.b.": false
+  },
+  "proslo": "1/7"
+ },
+ "usdjpy": {
+  "IS": {
+   "obchodu": 1207,
+   "win": 0.4482,
+   "pf": 1.03,
+   "bp_hrube": 2.3,
+   "bp_ciste": 0.5,
+   "sharpe": 0.178,
+   "t": 0.4,
+   "rocne": 0.0108
+  },
+  "OOS": {
+   "obchodu": 1216,
+   "win": 0.4515,
+   "pf": 1.08,
+   "bp_hrube": 3.4,
+   "bp_ciste": 1.2,
+   "sharpe": 0.43,
+   "t": 0.96,
+   "rocne": 0.028
+  },
+  "OOS_1": {
+   "obchodu": 615,
+   "win": 0.439,
+   "pf": 1.08,
+   "bp_hrube": 3.2,
+   "bp_ciste": 1.1,
+   "sharpe": 0.423,
+   "t": 0.68,
+   "rocne": 0.0269
+  },
+  "OOS_2": {
+   "obchodu": 601,
+   "win": 0.4642,
+   "pf": 1.08,
+   "bp_hrube": 3.7,
+   "bp_ciste": 1.2,
+   "sharpe": 0.437,
+   "t": 0.69,
+   "rocne": 0.0291
+  },
+  "roky": {
+   "2016": -0.0178,
+   "2017": -0.0143,
+   "2018": 0.0355,
+   "2019": -0.0481,
+   "2020": 0.0998,
+   "2021": 0.0039,
+   "2022": 0.146,
+   "2023": -0.0668,
+   "2024": 0.0007,
+   "2025": 0.0572
+  },
+  "roky_ziskove": "6/10",
+  "2x_naklady_sharpe": -0.324,
+  "zpozdeni_sharpe": 0.339,
+  "perm_p": 0.001999800019998,
+  "dsr": {
+   "dsr": 0.0526,
+   "lat": 1.144
+  },
+  "ftmo_6m": {
+   "paka": 2.38,
+   "pass_": 0.0786,
+   "pass_bez_vyhody": 0.04214
+  },
+  "kriteria": {
+   "1 OOS Sharpe>=0,5 t>=2": false,
+   "2 2x naklady >0": false,
+   "3 obe poloviny >0": true,
+   "4 permutace p<0,05": true,
+   "5 zpozdeni >0": true,
+   "6 DSR>=0,95": false,
+   "7 FTMO +10 p.b.": false
+  },
+  "proslo": "3/7"
+ }
+}
