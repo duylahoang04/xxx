@@ -30,3 +30,10 @@ Každá chyba: datum, co se stalo, proč, co jsme změnili, jak jsme to ověřil
 - Co: recenzovaný efekt (NQ t 7,97 ve studii) je na NQ 2010–2025 hrubě 0,4 bp/obchod (IS) a −0,1 bp po 6/2020; náklad 0,5–2 bp.
 - Proč: studie bez nákladů, koš trhů a delší historie; efekt po zveřejnění zmizel. Bez stopu by jeden obchod vzal až 6,8 % účtu.
 - Změna: u intradenních nápadů nejdřív spočítat hrubý bp/obchod na našich datech (5 s skript) a porovnat s náklady; teprve pak soud a plný test.
+
+## 2026-12-16 – Test Shen 2022 na datech 2021–2026
+- **Co:** hlavní strategie (večerní momentum BTC) po nákladech ztrácí −7 až −8 bps na obchod, hrubě ~0.
+- **Proč:** edge ze studie (2013–2020) zmizel; slábl už v roce 2020. Nejde o chybu kódu (kontrola: 4 verze dat/pásem, regrese jako ve studii).
+- **Změna:** strategie č. 1 v podobě ze studie končí. Pokračujeme dalším kandidátem.
+- **Datová past:** Binance spot od 2025 ukládá čas v mikrosekundách místo milisekund → ošetřeno v `scripts/test_shen.py`.
+- **Nejasnost studie:** „EST" může znamenat New York s letním časem i pevné UTC−5 → testováno obojí, započteno do počtu zkoušek.
