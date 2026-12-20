@@ -2,7 +2,7 @@
 
 > **Pro jakoukoli AI, která tento projekt přebírá (Claude, GPT, Gemini…):** přečti tento soubor celý jako první.
 > Pak `CLAUDE.md` (pravidla), `mozek/prepis-chatu.md` (celý rozhovor s Duyem) a soubory, na které tu odkazuji.
-> Stav k 20. 12. 2026, 16:00 (Praha). Aktualizuj ho na konci každé session.
+> Stav k 20. 12. 2026 23:40 (Praha). Aktualizuj ho na konci každé session.
 > Repo se na GitHubu jmenuje `duylahoang04/xxx` (dříve `mf-millionaire-trading`). Novější práce leží v otevřených PR, viz sekce 11.
 
 ---
@@ -81,6 +81,7 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | **S14 „pásmo šumu“ intradenní momentum (NQ, Zarattini 2024)** | **NEPROŠLA 6/8, ale NEJLEPŠÍ dosud**: OOS 2019–11/2025 Sharpe 1,21 po nákladech (t 3,1), ~17,6 %/rok, DD 15 %, permutace p 0,0008, 2× náklady 1,02. Chybí: DSR 0,73 (laťka náhody 0,99) a FTMO 6 měs. (chybně malá velikost). Varování: 2010–18 jen 0,25 → možná režim |
 | S15 IBS / Turnaround Tuesday (NQ, Instagram) | NEPROŠLY (3/7, 4/7): čísla z reelu sedí, ale IBS = hlavně beta, TT malý výnos; FTMO ~0 % |
 | S16 zlato kanál 175 h / USD/JPY denní rozsah (Instagram) | NEPROŠLY (1/7, 3/7): PF 1,00 a 1,08, „10 z 11 let ziskových“ nesedí (4/10, 6/10) |
+| S17 simulace: S14 na NQ + zlato GC (2020–11/2025, ne verdikt) | Sharpe 1,35 (t 3,3), korelace NQ/zlato ~0, zlato samo 0,41, 2× náklady 0,91; na 1 mil. USD při 0,7× velikosti ~7 600 USD/měsíc, nejhorší den −15 900, max. propad 5,3 %, FTMO do 1 roku 16 %. `docs/sim-s17-nq-zlato-ftmo.md` |
 **Závěr:** intradenní order flow na BTC i denní trend selhaly. Jediný kandidát nad laťkou mimo vzorek je **S14** na Nasdaqu.
 Další: **S14b** (sekce 9).
 ### 5.3 Nástroje (16. 12., samostudium)
@@ -140,6 +141,12 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - **Instagram @danielbuilds.ai:** 4 strategie → S15 a S16, všechny neprošly.
 - **Jiné AI (Gemini, ChatGPT, 18. 12.):** projekt „nejistý, ale smysluplný“; challenge zatím nekupovat, audit kódu, alternativa Topstep.
 
+- **Instagram/TikTok 20. 12. večer** (`knihovna/neoverene/REGISTR.md` N10–N17): 5 chyb backtestu (@jantje.algo, oficiální zdroj TradingView support 43000614705 + Pine Repainting), knihovny PySR/arch/MAPIE (arch = test SPA „nejlepší z N je štěstí?“), informační koeficient (Grinold 1989: IC 0,05 vydělá jen na tisících akcií), 6 typů strategií, datové zdroje (FRED). Žádná nová testovatelná výhoda.
+- **TikTok účty „NQ + zlato“ (Quantis, VNTR), N16–N17, známka C:** jen backtest, vyladěno na trend 2024–26, VNTR propad −20,7k a denní stop „není v kódu bota“.
+- **FTMO limit:** max. 400 000 USD na obchodníka/strategii, podíl na zisku až 90 % (ftmo.com/en/faq/how-many-accounts-can-i-have/, 20. 12.).
+- **Data:** zlato GC 1m 2019-11..2026-11 v `/mnt/project-files/data/s17/gc_1m.parquet` (9,03 USD; kredit Databento ~69 USD; klíč jen ve vlákně „Spustit test S9“). Holdout 12/2025–11/2026 stále zamčený (Duy potvrdil 20. 12.).
+- **PR:** 18, 19 sloučeny; 20 (S17) otevřený; konflikty PR 1, 2, 3, 13 vyřešeny 20. 12.
+
 ## 6. Data
 - **NQ 1m 2010–11/2026** (Databento, zpětně upravené rolování): `/mnt/project-files/data/nq_1m_2010-2026_adj.parquet`, `docs/data-nasdaq-1m.md`.
 - **30 futures trhů denně** (S9): `/mnt/project-files/data/s9/`. **ES + ZN 1h**: `data/s12f/`. **Zlato GC + 6J 1h**: `data/s16/`.
@@ -157,6 +164,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - Skills (18. 12.): 15 aktivních v `.claude/skills/` (vzorce quantdesk, riziko, Sharpe, Kelly, Monte Carlo, video). Přehled a katalog dalších: `docs/skills-prehled.md`.
 
 ## 8. Otevřené otázky na Duye
+- S17: zda zlepšovat S14 (vlastní filtry) dál; challenge zatím nekupovat (doporučení 20. 12.).
 - OK pro **S14b** (viz 9).
 - Sloučit otevřené PR (sekce 11) – dělá Duy na GitHubu.
 - Klíč Databento jako secret v cloudu + přegenerovat; swapy G10 z MT5 pro případné carry FX.
