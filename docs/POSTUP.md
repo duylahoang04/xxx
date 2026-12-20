@@ -213,3 +213,9 @@ Karty + souhrn: knihovna/studie-2026-12-20/. Žádná strategie; převzaty metod
   (verdikt beze změny; 5 oprav před S14c).
 - Bod 2: `docs/ftmo-naklady-us100.md` z oficiálního API FTMO (komise 0, swap, obchodní doba). Spread API neposílá → změřit v paper tradingu.
   Zamítnuto: hledat spread v JS stránky FTMO (načítá se živě, ne z dat).
+
+## 21. 12. 2026 – bod 3: kalendář zpráv 2010–2026
+- `scripts/kalendar_zprav.py` → `config/kalendar_historie.csv`: FOMC z federalreserve.gov, CPI a NFP z ALFRED (vintage = den zveřejnění).
+- Zamítnuto: bls.gov (blokuje automatický přístup), FRED kalendář (načítá se jen v prohlížeči), FRASER (jiná struktura stránek).
+- Kontrola: 12 CPI a 12 NFP ročně (2025 jen 11 kvůli zastavení vlády), FOMC 8 ročně + mimořádná 2020; 5 nepolitických prohlášení Fedu označeno FED_jine.
+- Výsledky S14 ve dny zpráv záměrně nepočítány před předregistrací S14c.
