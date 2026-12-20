@@ -1,0 +1,190 @@
+{
+ "IBS": {
+  "IS": {
+   "obchodu": 264,
+   "win": 0.6932,
+   "bp_obchod_hrube": 31.4,
+   "expozice": 0.343,
+   "sharpe_hrube": 1.132,
+   "sharpe_ciste": 1.056,
+   "t_ciste": 3.03,
+   "sharpe_cfd_swap": 0.847,
+   "rocne_ciste": 0.0938,
+   "roky_ziskove": null
+  },
+  "OOS": {
+   "obchodu": 247,
+   "win": 0.6437,
+   "bp_obchod_hrube": 34.4,
+   "expozice": 0.391,
+   "sharpe_hrube": 0.949,
+   "sharpe_ciste": 0.933,
+   "t_ciste": 2.42,
+   "sharpe_cfd_swap": 0.78,
+   "rocne_ciste": 0.1271,
+   "roky_ziskove": null
+  },
+  "OOS_1": {
+   "obchodu": 133,
+   "win": 0.6466,
+   "bp_obchod_hrube": 33.3,
+   "expozice": 0.401,
+   "sharpe_hrube": 0.997,
+   "sharpe_ciste": 0.977,
+   "t_ciste": 1.8,
+   "sharpe_cfd_swap": 0.819,
+   "rocne_ciste": 0.1285,
+   "roky_ziskove": null
+  },
+  "OOS_2": {
+   "obchodu": 114,
+   "win": 0.6404,
+   "bp_obchod_hrube": 35.8,
+   "expozice": 0.38,
+   "sharpe_hrube": 0.903,
+   "sharpe_ciste": 0.892,
+   "t_ciste": 1.62,
+   "sharpe_cfd_swap": 0.744,
+   "rocne_ciste": 0.1257,
+   "roky_ziskove": null
+  },
+  "alfa_OOS": {
+   "beta": 0.332,
+   "alfa_rocne": 0.0497,
+   "t": 1.16
+  },
+  "buy_hold_OOS_sharpe": 0.987,
+  "perm_p": 0.054989002199560086,
+  "dsr": {
+   "dsr": 0.4412,
+   "lat_nahody_sharpe": 0.988
+  },
+  "ftmo_6m_cfd": {
+   "paka": 0.73,
+   "pass_": 0.00642,
+   "pass_bez_vyhody": 0.00102
+  },
+  "roky": {
+   "2010": 0.1517,
+   "2011": 0.0418,
+   "2012": 0.0414,
+   "2013": 0.1925,
+   "2014": 0.0811,
+   "2015": -0.0216,
+   "2016": 0.0732,
+   "2017": 0.0945,
+   "2018": 0.1198,
+   "2019": 0.1023,
+   "2020": 0.3936,
+   "2021": 0.096,
+   "2022": -0.0551,
+   "2023": 0.1953,
+   "2024": 0.0234,
+   "2025": 0.0983
+  },
+  "kriteria": {
+   "1 OOS Sharpe>=0,5 a t>=2": true,
+   "2 CFD se swapem >0": true,
+   "3 alfa t>=2": false,
+   "4 obe poloviny >0": true,
+   "5 permutace p<0,05": false,
+   "6 DSR>=0,95": false,
+   "7 FTMO +10 p.b.": false
+  },
+  "proslo": "3/7"
+ },
+ "TT": {
+  "IS": {
+   "obchodu": 132,
+   "win": 0.6515,
+   "bp_obchod_hrube": 45.0,
+   "expozice": 0.126,
+   "sharpe_hrube": 1.042,
+   "sharpe_ciste": 0.994,
+   "t_ciste": 2.85,
+   "sharpe_cfd_swap": 0.941,
+   "rocne_ciste": 0.0678,
+   "roky_ziskove": null
+  },
+  "OOS": {
+   "obchodu": 104,
+   "win": 0.625,
+   "bp_obchod_hrube": 55.2,
+   "expozice": 0.123,
+   "sharpe_hrube": 0.99,
+   "sharpe_ciste": 0.98,
+   "t_ciste": 2.54,
+   "sharpe_cfd_swap": 0.94,
+   "rocne_ciste": 0.0864,
+   "roky_ziskove": null
+  },
+  "OOS_1": {
+   "obchodu": 51,
+   "win": 0.6471,
+   "bp_obchod_hrube": 78.7,
+   "expozice": 0.12,
+   "sharpe_hrube": 1.239,
+   "sharpe_ciste": 1.228,
+   "t_ciste": 2.27,
+   "sharpe_cfd_swap": 1.194,
+   "rocne_ciste": 0.1207,
+   "roky_ziskove": null
+  },
+  "OOS_2": {
+   "obchodu": 53,
+   "win": 0.6038,
+   "bp_obchod_hrube": 32.6,
+   "expozice": 0.127,
+   "sharpe_hrube": 0.681,
+   "sharpe_ciste": 0.672,
+   "t_ciste": 1.22,
+   "sharpe_cfd_swap": 0.621,
+   "rocne_ciste": 0.0513,
+   "roky_ziskove": null
+  },
+  "alfa_OOS": {
+   "beta": 0.143,
+   "alfa_rocne": 0.053,
+   "t": 1.69
+  },
+  "buy_hold_OOS_sharpe": 0.987,
+  "perm_p": 0.0015996800639872025,
+  "dsr": {
+   "dsr": 0.492,
+   "lat_nahody_sharpe": 0.988
+  },
+  "ftmo_6m_cfd": {
+   "paka": 0.64,
+   "pass_": 0.00164,
+   "pass_bez_vyhody": 0.00016
+  },
+  "roky": {
+   "2010": -0.0281,
+   "2011": 0.1433,
+   "2012": 0.1306,
+   "2013": 0.0512,
+   "2014": 0.0335,
+   "2015": 0.0572,
+   "2016": 0.0892,
+   "2017": 0.0451,
+   "2018": 0.0378,
+   "2019": 0.0827,
+   "2020": 0.2021,
+   "2021": 0.0859,
+   "2022": 0.035,
+   "2023": 0.0832,
+   "2024": 0.0789,
+   "2025": 0.0128
+  },
+  "kriteria": {
+   "1 OOS Sharpe>=0,5 a t>=2": true,
+   "2 CFD se swapem >0": true,
+   "3 alfa t>=2": false,
+   "4 obe poloviny >0": true,
+   "5 permutace p<0,05": true,
+   "6 DSR>=0,95": false,
+   "7 FTMO +10 p.b.": false
+  },
+  "proslo": "4/7"
+ }
+}

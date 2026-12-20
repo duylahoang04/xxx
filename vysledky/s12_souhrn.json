@@ -1,0 +1,149 @@
+{
+ "sharpe_hrube": {
+  "hlavní": 0.886,
+  "zpoždění 1 den": 0.123,
+  "2× náklady": 0.886,
+  "jen Threshold": 0.135,
+  "jen Calendar": 0.507,
+  "Calendar+den1": 0.893
+ },
+ "sharpe": {
+  "hlavní": {
+   "IS 2010–19": 0.186,
+   "OOS-A 2020–03/2023": -0.038,
+   "OOS-B 03/2023–11/2025": 0.26,
+   "po zveřejnění 03–11/2025": 0.342,
+   "2020–11/2025": 0.092,
+   "celé": 0.15
+  },
+  "zpoždění 1 den": {
+   "IS 2010–19": -0.873,
+   "OOS-A 2020–03/2023": -0.26,
+   "OOS-B 03/2023–11/2025": 0.044,
+   "po zveřejnění 03–11/2025": -0.603,
+   "2020–11/2025": -0.123,
+   "celé": -0.586
+  },
+  "2× náklady": {
+   "IS 2010–19": -0.758,
+   "OOS-A 2020–03/2023": -0.437,
+   "OOS-B 03/2023–11/2025": -0.15,
+   "po zveřejnění 03–11/2025": 0.008,
+   "2020–11/2025": -0.311,
+   "celé": -0.587
+  },
+  "jen Threshold": {
+   "IS 2010–19": -0.831,
+   "OOS-A 2020–03/2023": 0.678,
+   "OOS-B 03/2023–11/2025": -0.384,
+   "po zveřejnění 03–11/2025": -0.069,
+   "2020–11/2025": 0.197,
+   "celé": -0.429
+  },
+  "jen Calendar": {
+   "IS 2010–19": 0.062,
+   "OOS-A 2020–03/2023": 0.097,
+   "OOS-B 03/2023–11/2025": -0.018,
+   "po zveřejnění 03–11/2025": -0.043,
+   "2020–11/2025": 0.048,
+   "celé": 0.057
+  },
+  "Calendar+den1": {
+   "IS 2010–19": 0.447,
+   "OOS-A 2020–03/2023": -0.332,
+   "OOS-B 03/2023–11/2025": 0.392,
+   "po zveřejnění 03–11/2025": 0.083,
+   "2020–11/2025": -0.004,
+   "celé": 0.279
+  }
+ },
+ "rocne_cisty_pct": 1.88,
+ "vol_pct": 12.56,
+ "hruby_vs_naklad_bp_akt_den": [
+  4.44,
+  3.7
+ ],
+ "break_even_nasobek_nakladu": 1.25,
+ "oosb_bootstrap_90": [
+  -0.853,
+  0.943
+ ],
+ "permutace_p": 0.0,
+ "dsr": 0.0212,
+ "sr0_rocne": 0.66,
+ "roky_pct": {
+  "2010": 3.52,
+  "2011": 17.72,
+  "2012": 5.49,
+  "2013": -7.63,
+  "2014": -4.83,
+  "2015": 5.57,
+  "2016": 3.93,
+  "2017": -1.04,
+  "2018": 9.11,
+  "2019": -13.32,
+  "2020": -10.11,
+  "2021": -4.44,
+  "2022": 5.98,
+  "2023": -2.03,
+  "2024": 14.54,
+  "2025": 0.14
+ },
+ "korelace_s_ES": 0.017,
+ "paka": {
+  "median": 0.38,
+  "p95": 2.34,
+  "pct_u_stropu": 0.0
+ },
+ "sharpe_dle_kvartilu_vol_ES": [
+  -0.08,
+  -0.09,
+  0.04,
+  0.69
+ ],
+ "ftmo": {
+  "vol 10 % / 126 d": {
+   "strategie": 0.0264,
+   "nulova_vyhoda": 0.0231,
+   "s_prumerem_OOSB": 0.02825
+  },
+  "vol 10 % / 252 d": {
+   "strategie": 0.05085,
+   "nulova_vyhoda": 0.04115,
+   "s_prumerem_OOSB": 0.0554
+  },
+  "vol 6 % / 126 d": {
+   "strategie": 0.003,
+   "nulova_vyhoda": 0.0021,
+   "s_prumerem_OOSB": 0.0031
+  },
+  "vol 6 % / 252 d": {
+   "strategie": 0.02895,
+   "nulova_vyhoda": 0.02135,
+   "s_prumerem_OOSB": 0.0356
+  },
+  "vol 14 % / 126 d": {
+   "strategie": 0.04835,
+   "nulova_vyhoda": 0.0371,
+   "s_prumerem_OOSB": 0.0523
+  },
+  "vol 14 % / 252 d": {
+   "strategie": 0.05675,
+   "nulova_vyhoda": 0.0474,
+   "s_prumerem_OOSB": 0.06175
+  }
+ },
+ "kriteria": {
+  "1 celé ≥ 0,7": false,
+  "2 OOS-B ≥ 0,4 a bootstrap dolní ≥ −0,3 a 2020–25 ≥ 0,5": false,
+  "3 zpoždění > 0,3": false,
+  "4 2× náklady ≥ 0,5": false,
+  "5 hrubý ≥ 3× náklad": false,
+  "6 permutace p < 0,05": true,
+  "7 FTMO +10 p. b. (i s OOS-B)": false,
+  "8 DSR ≥ 0,95": false,
+  "9 žádný rok < −6 %": false,
+  "10 Threshold-only 2020–25 ≥ 0,3": false
+ },
+ "splneno": "1/10"
+}
