@@ -201,3 +201,11 @@ Karty + souhrn: knihovna/studie-2026-12-20/. Žádná strategie; převzaty metod
 ## 20. 12. 2026 – Video „efficiency ratio + logistická regrese“ (NQ): ZAMÍTNUTO soudem
 Snímky od Duye; vzorce = Kaufman ER + logistická regrese. Kontrola na NQ 2010–11/2025 (scripts/er_nq_kontrola.py): OOS AUC 0,529, autokorelace ER −0,07.
 Zdroj sám: Sharpe 1,42 → 1,43 za celé období. Soud runs/ER-zdroj/ (obhájce, žalobce, soudce): zamítnout, jistota 80 %. Do N se nepočítá.
+## 20. 12. 2026 večer – úklid MOZEK.md, pravidlo jednoduchosti, odpovědi na Duyovy otázky
+- Zdroje ověřené přes OpenAlex: DeMiguel, Garlappi, Uppal 2009 (doi 10.1093/rfs/hhm075), Bailey, Borwein, López de Prado 2016
+  (doi 10.21314/jcf.2016.322), Savor & Wilson 2013 (doi 10.1017/s002210901300015x), Moreira & Muir 2017 (doi 10.1111/jofi.12513),
+  Kaminski & Lo 2014 (doi 10.1016/j.finmar.2013.07.001).
+- RR S14 spočítáno z `vysledky/s14_obchody.csv` (čisté výnosy): win 37,7 %, průměrný zisk/ztráta 1,94, PF 1,17.
+- MOZEK.md: zkrácena BTC éra (5.1, 5.3, 5.4) a prop firmy, doplněna S14b, PR 17/20, nová sekce 5.8, další krok S14c místo S14b.
+- CLAUDE.md: pravidlo jednoduchosti (málo parametrů, každá varianta je pokus do N).
+- Zamítnuto: přesun starých dokumentů do archivu (odkazují na ně POSTUP a předregistrace; historie musí zůstat dohledatelná).

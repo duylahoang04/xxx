@@ -2,8 +2,9 @@
 
 > **Pro jakoukoli AI, která tento projekt přebírá (Claude, GPT, Gemini…):** přečti tento soubor celý jako první.
 > Pak `CLAUDE.md` (pravidla), `mozek/prepis-chatu.md` (celý rozhovor s Duyem) a soubory, na které tu odkazuji.
-> Stav k 20. 12. 2026, 16:00 (Praha). Aktualizuj ho na konci každé session.
-> Repo se na GitHubu jmenuje `duylahoang04/xxx` (dříve `mf-millionaire-trading`). Novější práce leží v otevřených PR, viz sekce 11.
+> Stav k 20. 12. 2026, 23:45 (Praha). Aktualizuj ho na konci každé session.
+> Repo se na GitHubu jmenuje `duylahoang04/xxx` (dříve `mf-millionaire-trading`). Otevřené PR viz sekce 11.
+> Starší podrobnosti z období BTC (16.–17. 12.) jsou zkrácené; plné znění v historii gitu a v `docs/POSTUP.md`.
 
 ---
 
@@ -44,24 +45,20 @@
 10. Architektura: **kód = motor** (běží každý tick), **AI = mozek** (jen v rozhodovacích bodech). Šetřit tokeny:
     nejdřív číst `docs/` a `knihovna/`, pak web. Opakované úkoly převést na skript. Viz `docs/ARCHITEKTURA.md`.
 
-## 4. Prop firmy (`docs/prop-firmy.md`)
-- Top 5: **HyroTrader, Propr, Breakout, FTMO, FXIFY.** Vyřazeny: FundedNext (zakazuje boty), The5ers (zákaz HFT).
-- Limity na osobu znemožňují 10 × 200k u jedné firmy → bude potřeba víc firem (Duy zatím nerozhodl).
-- Poplatky pro výpočty: Bybit/HyroTrader maker 0,02 %, taker 0,055 %.
-- **Od 17. 12. směr FTMO 2-Step Swing US100** (Nasdaq). HyroTrader vypadl kvůli pravidlu „30 dní bez uzavřeného obchodu“.
-  FTMO nemá dluhopisy (167 nástrojů), CFD mají swap. FTMO Futures = alternativa bez swapu (poplatek ODHAD 5 USD/obchod).
+## 4. Prop firma
+- **FTMO 2-Step Swing, US100/US500 CFD** (`docs/ftmo-pravidla-2step-swing.md`, ověřeno 18. 12.): denní limit 3 %, max. ztráta 10 % statická,
+  cíl 10 % + 6 %, bez časového limitu, min. 4 obchodní dny. FTMO nemá dluhopisy, CFD mají swap.
+  FTMO Futures (`docs/ftmo-futures-pravidla.md`) = alternativa bez swapu, ale zákaz držení přes noc.
+- Ostatní firmy (HyroTrader, Propr, Breakout, FXIFY…) jen jako záloha, srovnání v `docs/prop-firmy.md`.
 
 ## 5. Co jsme se naučili (výzkum)
-### 5.1 Studie (~106+ studií, karty v `knihovna/karticky/`)
-- **Order flow předpovídá BTC jen na 0,1–3 sekundy** a po poplatcích nevydělá → žádný scalping (Cont 2014, Silantyev 2019, v2A, v2B).
-- **Žádný zdroj nedokládá intradenní BTC strategii, která je po nákladech zisková mimo vzorek 2022–2025 s drawdownem
-  vhodným pro prop firmu** (`knihovna/karticky/v4-ziskovost-po-nakladech.md`).
-- Nejlépe podložené: **denní trend** (MA50, MAX(10)) a **žebříček drawdownu** (Talyxion: −20 % expozice při −2 %,
-  −40 % při −4 %, flat při −6 %, den pauza). Filtr nákladů (Bysik): obchodovat jen když předpověď > 2× náklady.
-- Po vyplnění limitu je průměrně −1 bp nepříznivý výběr (Albers 2025).
+### 5.1 Rané období BTC (16.–17. 12.) – uzavřeno
+- ~106 studií (`knihovna/karticky/`): order flow předpovídá BTC jen na sekundy a po poplatcích nevydělá. Intradenní BTC strategie
+  ziskovou po nákladech mimo vzorek nedokládá žádný zdroj. Z té doby zůstává: **žebříček propadu** (Talyxion) a **filtr nákladů**
+  (obchodovat jen když očekávaný zisk > 2× náklady).
 ### 5.2 Testy (stav 20. 12.)
 Všechny s náklady, OOS a Monte Carlo pro prop firmu. Detail v `docs/test-*.md`. Laťka (diagnóza 17. 12., `docs/diagnoza-backtestu.md`):
-FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektivní počet pokusů projektu N ≈ 111 → laťka náhody Sharpe ~0,99.
+FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektivní počet pokusů projektu N ≈ 113 → laťka náhody Sharpe ~0,98–1,0.
 | Strategie | Výsledek |
 |---|---|
 | S1 Shen večerní momentum (BTC 1 min) | NEPROŠLA: −7 až −8 bp/obchod, Sharpe ~−2 |
@@ -81,21 +78,15 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | **S14 „pásmo šumu“ intradenní momentum (NQ, Zarattini 2024)** | **NEPROŠLA 6/8, ale NEJLEPŠÍ dosud**: OOS 2019–11/2025 Sharpe 1,21 po nákladech (t 3,1), ~17,6 %/rok, DD 15 %, permutace p 0,0008, 2× náklady 1,02. Chybí: DSR 0,73 (laťka náhody 0,99) a FTMO 6 měs. (chybně malá velikost). Varování: 2010–18 jen 0,25 → možná režim |
 | S15 IBS / Turnaround Tuesday (NQ, Instagram) | NEPROŠLY (3/7, 4/7): čísla z reelu sedí, ale IBS = hlavně beta, TT malý výnos; FTMO ~0 % |
 | S16 zlato kanál 175 h / USD/JPY denní rozsah (Instagram) | NEPROŠLY (1/7, 3/7): PF 1,00 a 1,08, „10 z 11 let ziskových“ nesedí (4/10, 6/10) |
+| **S14b = S14 na NQ + ES, velikost pro FTMO** (`docs/test-s14b.md`) | **NEPROŠLA 7/10**, audit bez chyby. Portfolio OOS Sharpe 1,06 (t 2,78), ES jen 0,76 a v IS −1,10, DSR 0,59. FTMO bez termínu 99,5 %, ale do 6 měsíců 0,02 %, do roku 2,7 % → výhoda je malá a pomalá. Mechanismus: zisk hlavně long (4,9 vs 1,2 bp) a ve dnech s velkým pohybem od včerejška (horní třetina 7,4 bp vs dolní 0,3 bp) |
+| Video ER + logistická regrese (PR 17) | zamítnuto soudem: OOS AUC 0,529 (≈ hod mincí) |
+| Simulace S14 na NQ + zlato 2020–11/2025 (PR 20, otevřený) | Sharpe 1,35 (pod laťkou ~1,6), ~1 %/měsíc, max. propad 7,6 %, 69 % zelených měsíců, FTMO do roka 43 %. Doporučení: challenge zatím nekupovat |
 **Závěr:** intradenní order flow na BTC i denní trend selhaly. Jediný kandidát nad laťkou mimo vzorek je **S14** na Nasdaqu.
-Další: **S14b** (sekce 9).
-### 5.3 Nástroje (16. 12., samostudium)
-- **`knihovna/slovnik-nastroju.md`**: všechny pojmy lidsky (DOM, footprint, delta, CVD, imbalance, absorpce, iceberg,
-  VWAP, profil, POC, IB, gamma, GEX, zero gamma, walls, 0DTE, VIX, DVOL, skew, funding, OI, likvidace…).
-- **`knihovna/v5-manual-nastroju.md`**: manuál A–V, ~50 zdrojů, nastavení, pravidla čtení, kombinace, BTC vs ES/NQ.
-- **`knihovna/nastroje-prakticky.md`**: praktické tabulky + ověření top traderů (Valentini, Robbins Cup…).
-- **Hlavní poznatek:** prodejci (Bookmap, ATAS, SpotGamma) dávají nastavení, ale úspěšnost nedokládá nikdo.
-  Nástroje dobře ukazují, co se děje → použít jako **filtr režimu a místo vstupu**, ne jako samostatný signál.
-- Skládání ve 4 vrstvách: **režim** (gamma, DVOL/VIX1D, skew) → **úrovně** (VWAP, profil, walls) →
-  **spoušť** (delta, imbalance, absorpce) → **čas** (otevření NY, expirace 08:00 UTC Deribit, zprávy).
-- BTC: ~50 % denní volatility v hodinách USA (13–22 UTC), víkend ~0,5× objem. BTC jde s akciemi hlavně při výprodejích.
-
-### 5.4 Kombinace nástrojů (16. 12.)
-- `knihovna/v6-kombinace.md`: 16 806 kombinací, z toho 9 208 otestováno → 0 vítězů (viz 5.2).
+S14b ji na druhém trhu potvrdila jen slabě. Další krok viz sekce 9.
+### 5.3 Nástroje order flow / gamma (16. 12.)
+- Slovník a manuály: `knihovna/slovnik-nastroju.md`, `knihovna/v5-manual-nastroju.md`, `knihovna/nastroje-prakticky.md`.
+- Hlavní poznatek: prodejci nástrojů úspěšnost nedokládají. Nástroje použít jako **filtr režimu a místa vstupu**, ne jako signál.
+  9 208 kombinací nástrojů na BTC = 0 vítězů (`knihovna/v6-kombinace.md`).
 
 ### 5.5 Neověřené zdroje (TikTok @zscored aj.) → `knihovna/v7-poznatky-zscored.md`
 Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprve pak použijeme.
@@ -113,7 +104,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 ### 5.5b Kvantová znalostní báze (`knihovna/kvant/`)
 - Studijní cykly na pokyn „Pokračuj“ / „Uč se dál“: navázat na „Otevřené otázky“ poslední kapitoly, jen volné zdroje, žádné testy.
 - Hotovo 17. 12.: kapitoly 01–13 (LOB, propagátor, Kyle/GM/PIN/VPIN, market making, exekuce, Hawkes, fronty, HFT a latence, statistika přeučení, rozhodování a Kelly, stochastický počet, nízkolatenční architektura, opce a vol surface). Kap. 02–13 čteny přes výtahy → další cyklus = ověření rovnic proti originálům (kap. 14), pak 15+ podle README.
-- Klíčové pro projekt: při ~9 250 pokusech je laťka Sharpe z náhody ~1,7 (5 let) – kap. 09. Kelly je horní mez, u prop účtu s bariérou menší sázka – kap. 10.
+- Klíčové pro projekt: laťka Sharpe z náhody roste s počtem pokusů (kap. 09); efektivní N projektu je dnes ~113 (korelované pokusy), viz 5.2. Kelly je horní mez, u prop účtu s bariérou menší sázka – kap. 10.
 
 ### 5.6 Mozek vs. reflexy (rychlost)
 - Claude (jazykový model) **nikdy nebude obchodovat v mikro- ani milisekundách**: síť + výpočet = stovky ms až sekundy.
@@ -140,6 +131,20 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - **Instagram @danielbuilds.ai:** 4 strategie → S15 a S16, všechny neprošly.
 - **Jiné AI (Gemini, ChatGPT, 18. 12.):** projekt „nejistý, ale smysluplný“; challenge zatím nekupovat, audit kódu, alternativa Topstep.
 
+### 5.8 Lekce 20. 12. večer (Duyovy otázky)
+- **Jednoduchost vyhrává** (ověřeno): naivní 1/N porazilo 14 optimalizovaných modelů mimo vzorek (DeMiguel, Garlappi, Uppal 2009,
+  https://doi.org/10.1093/rfs/hhm075). Čím víc parametrů a pokusů, tím víc přeučení (Bailey, Borwein, López de Prado 2016,
+  https://doi.org/10.21314/jcf.2016.322). → Pravidlo v `CLAUDE.md`: málo parametrů, každý pokus do N.
+- **Velikost pozice:** zatím stejná logika pro všechny obchody (cílová volatilita, Moreira & Muir 2017). Data S14b ale ukazují, že
+  „kvalitní“ dny (velký pohyb od včerejšího close) vydělávají ~25× víc → kandidát na velikost podle kvality, jen přes novou předregistraci.
+- **Makro a zprávy:** dny zpráv CPI/NFP/FOMC nesou velkou část výnosu akcií (Savor & Wilson 2013, https://doi.org/10.1017/s002210901300015x).
+  Kandidát: větší velikost / filtr v dny zpráv, otestovat na S14 (kalendář FOMC z federalreserve.gov).
+- **Stop-loss:** S14 má trailing výstup na max(UB, VWAP), to je stop. Momentum stop potřebuje, mean reversion často ne (Kaminski & Lo 2014,
+  https://doi.org/10.1016/j.finmar.2013.07.001). Na prop účtu s denním limitem 3 % je tvrdý stop povinný v každém případě.
+- **RR S14** (`vysledky/s14_obchody.csv`, 3 473 obchodů 2010–11/2025): win rate 37,7 %, průměrný zisk / průměrná ztráta 1,94, profit factor 1,17.
+- **Odkazy 20. 12.** (`/mnt/project-files/odkazy/2026-12-20-odkazy-1.md`, `-2.md`): bereme ml-quant.com (zdroj studií), nákladový model
+  Bacidore (½ spreadu + σ·√(objem/obrat)), náhodné vstupy jako kontrolní skupina. HFT články pro nás nic.
+
 ## 6. Data
 - **NQ 1m 2010–11/2026** (Databento, zpětně upravené rolování): `/mnt/project-files/data/nq_1m_2010-2026_adj.parquet`, `docs/data-nasdaq-1m.md`.
 - **30 futures trhů denně** (S9): `/mnt/project-files/data/s9/`. **ES + ZN 1h**: `data/s12f/`. **Zlato GC + 6J 1h**: `data/s16/`.
@@ -157,17 +162,16 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - Skills (18. 12.): 15 aktivních v `.claude/skills/` (vzorce quantdesk, riziko, Sharpe, Kelly, Monte Carlo, video). Přehled a katalog dalších: `docs/skills-prehled.md`.
 
 ## 8. Otevřené otázky na Duye
-- OK pro **S14b** (viz 9).
-- Sloučit otevřené PR (sekce 11) – dělá Duy na GitHubu.
-- Klíč Databento jako secret v cloudu + přegenerovat; swapy G10 z MT5 pro případné carry FX.
+- Který další krok ze sekce 9 (rozhoduje Duy).
+- Klíč Databento jako secret v cloudu + přegenerovat (unikl do chatu).
 - Zveřejnění repa pro kamaráda (veřejná kopie `mf-millionaire-trading-verejne`, odloženo).
 
-## 9. Další krok k cíli (stav 20. 12. 2026)
-1. **S14b** (nová předregistrace, soud předem): stejná pravidla jako S14, jen velikost pozice pro FTMO (vyšší cílová vol, bez 6měs. okna,
-   FTMO Swing limit nemá), přidat **ES** jako druhý trh (šíře = silnější důkaz proti náhodě), nezávislý **audit kódu** (look-ahead).
-   Holdout 12/2025–11/2026 otevřít až při splnění všech kritérií.
-2. Pak **portfolio**: S14 + 2–3 nekorelované strategie (myšlenka Kuchryk), verdikt přes portfolio.
-3. Paper trading → FTMO Free Trial → jeden challenge.
+## 9. Další krok k cíli (stav 20. 12. 2026, 23:45)
+S14 je jediná výhoda nad nulou, ale **pomalá**: do 6 měsíců by FTMO skoro jistě neprošla. Zrychlit jde jen větší výhodou, ne větší pákou.
+1. **S14c** (nová předregistrace + soud): stejné vstupy, ale **velikost podle kvality dne** (pohyb od včerejšího close, mechanismus c ze S14b)
+   + **dny zpráv** (FOMC/CPI/NFP) + nákladový model v bp podle skutečného spreadu. Každá varianta = pokus do N.
+2. **Portfolio** S14 + 2–3 nekorelované jednoduché strategie (Kuchryk, PR 20 NQ + zlato).
+3. Paper trading → FTMO Free Trial → jeden challenge. Počítač nekupovat: rychlost není naše výhoda (sekce 5.6).
 
 ## 10. Jak tohle „vědomí“ přenést do jiné AI
 1. Dej jí přístup k repu (nebo nahraj ZIP repa).
@@ -175,7 +179,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
    Pokračuj sekcí 9.“*
 3. Všechno podstatné je v souborech, ne v hlavě AI. Proto vše nové hned zapisovat do repa a Notionu.
 
-## 11. Kde leží novější práce (otevřené PR v `duylahoang04/xxx`, stav 20. 12.)
-- PR 7: S9 (30 trhů). PR 8: soud, S10, S11, videa QuantPad/MCPT a Kuchryk. PR 10: S13 v2.
-- PR 11: N7 a @kovaalpha, **S14**, S15, S16 (`docs/test-s14.md` … `test-s16.md`), záznamy v `docs/POSTUP.md` a `journal/chyby.md`.
-- Sloučené: PR 5 (diagnóza, S8), 6 (skills), 9 (/quant, NBER, S12, S13). Dokud PR nejsou sloučené, `docs/POSTUP.md` na `main` končí 18. 12.
+## 11. Otevřené PR v `duylahoang04/xxx` (stav 20. 12. 23:45)
+- PR 20: simulace S17 NQ + zlato ve FTMO. PR 17: video ER (zamítnuto). PR 4: kvant báze kap. 14–22. PR 2: zpravodajský bot.
+- PR 1 a 13: staré BTC testy (jen historie, lze zavřít).
+- Vše ostatní (S9–S16, S14b, soud, /quant, skills, MOZEK) je sloučené v `main`.
