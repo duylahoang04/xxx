@@ -80,7 +80,7 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | S16 zlato kanál 175 h / USD/JPY denní rozsah (Instagram) | NEPROŠLY (1/7, 3/7): PF 1,00 a 1,08, „10 z 11 let ziskových“ nesedí (4/10, 6/10) |
 | **S14b = S14 na NQ + ES, velikost pro FTMO** (`docs/test-s14b.md`) | **NEPROŠLA 7/10**, audit bez chyby. Portfolio OOS Sharpe 1,06 (t 2,78), ES jen 0,76 a v IS −1,10, DSR 0,59. FTMO bez termínu 99,5 %, ale do 6 měsíců 0,02 %, do roku 2,7 % → výhoda je malá a pomalá. Mechanismus: zisk hlavně long (4,9 vs 1,2 bp) a ve dnech s velkým pohybem od včerejška (horní třetina 7,4 bp vs dolní 0,3 bp) |
 | Video ER + logistická regrese (PR 17) | zamítnuto soudem: OOS AUC 0,529 (≈ hod mincí) |
-| S17 simulace NQ + zlato, 1 mil. USD ve FTMO (PR 20, otevřený) | viz PR 20 |
+| Simulace S14 na NQ + zlato 2020–11/2025 (PR 20, otevřený) | Sharpe 1,35 (pod laťkou ~1,6), ~1 %/měsíc, max. propad 7,6 %, 69 % zelených měsíců, FTMO do roka 43 %. Doporučení: challenge zatím nekupovat |
 **Závěr:** intradenní order flow na BTC i denní trend selhaly. Jediný kandidát nad laťkou mimo vzorek je **S14** na Nasdaqu.
 S14b ji na druhém trhu potvrdila jen slabě. Další krok viz sekce 9.
 ### 5.3 Nástroje order flow / gamma (16. 12.)
