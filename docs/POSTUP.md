@@ -152,3 +152,5 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
 - Plný text nedostupný (SSRN 403, St. Gallen mimo síť) → detaily jen ze sekundárních zdrojů (CXO, QuantConnect), označeno D.
 - Rozbor slabin (páka, skluz vs. stop 10 % ATR, survivorship, FTMO páka 1:1 na akcie, denní limit 3 %) a odhad ceny dat
   v `knihovna/neoverene/REGISTR.md` (N7). Nic netestováno, nic nezaplaceno.
+- N8: celý účet @kovaalpha stažen (yt-dlp seznam + obrázky z dat stránky, Duy povolil hosty TikToku), 333 slidů přečetli 4 agenti,
+  výsledek `knihovna/neoverene/kovaalpha-ucet.md`. Nejlepší nový kandidát: noise-area intradenní momentum US100/US500. Netestováno.

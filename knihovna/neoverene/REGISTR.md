@@ -4,6 +4,7 @@ Postup a známky A–E: `POSTUP-OVERENI.md`. Nejnovější nahoře.
 
 | # | Datum | Odkud | Tvrzení | Známka | Kde je rozbor |
 |---|---|---|---|---|---|
+| N8 | 20. 12. 2026 | TikTok @kovaalpha, celý účet (57 příspěvků) | studie o strategiích + vzdělávací matematika | většinou **B** (zdroje sedí), titulky **C** (výběr nejlepších čísel), několik **D** | `kovaalpha-ucet.md` |
 | N7 | 20. 12. 2026 | TikTok @kovaalpha („Day 13 of showing you the best trading strategies“) | 5min ORB jen na 20 „akciích ve hře“: 1 637 %, Sharpe 2,81, propad 12 %, 2016–2023 | **B** pro hlavní čísla (souhlasí s abstraktem studie), **D** pro detaily (48,4 %, 29 %, 0,38 R: plný text nedostupný), **C** pro rámec „nejlepší strategie“ | tento soubor, N7 |
 | N3 | 17. 12. 2026 | TikTok „Bryan“ (video z 2. 10., „learn these concepts for quant finance“) | 28 studijních zdrojů v 7 tématech | B (zdroje existují), pro náš cíl většinou nepodstatné | tento soubor, N3 |
 | N2 | 17. 12. 2026 | Gemini (text, který Duy poslal) | Claude nejde provozovat v mikrosekundách; mozek oddělit od reflexů | B (viz níže) | tento soubor, N2 |
