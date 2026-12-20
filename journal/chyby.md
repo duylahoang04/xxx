@@ -17,3 +17,12 @@ Každá chyba: datum, co se stalo, proč, co jsme změnili, jak jsme to ověřil
 - Co tvrdili: 4 strategie (IBS, TT, zlato, USD/JPY), každá 10 z 11 let ziskových, „real costs“.
 - Co vyšlo u nás: IBS a TT na NQ věrohodné (hlavně beta / malý výnos), zlato PF 1,00 a USD/JPY 1,08 (4/10 a 6/10 let).
 - Poučení: stejné „10 z 11“ u všech strategií = známka výběru nejlepších výsledků. Ověřit vždy na vlastních datech s předregistrací.
+## 2026-12-18 – S10 (ORB + gap z videa QuantPad)
+- Co: veřejný nález „velký gap zvyšuje úspěšnost ORB“ se na NQ zopakoval statisticky (p 0,00004), ale po nákladech ztrátový a v OOS filtr nepřidal nic (permutace p 0,53).
+- Proč: video počítalo bez nákladů; statistická významnost ≠ obchodovatelná výhoda (stejné jako OFI, Cont 2011).
+- Změna: u každého nápadu z videa nejdřív spočítat hrubé R vs. náklady v R, teprve pak testovat filtry.
+
+## 2026-12-18 – S11 (momentum poslední půlhodiny, Baltussen 2021)
+- Co: recenzovaný efekt (NQ t 7,97 ve studii) je na NQ 2010–2025 hrubě 0,4 bp/obchod (IS) a −0,1 bp po 6/2020; náklad 0,5–2 bp.
+- Proč: studie bez nákladů, koš trhů a delší historie; efekt po zveřejnění zmizel. Bez stopu by jeden obchod vzal až 6,8 % účtu.
+- Změna: u intradenních nápadů nejdřív spočítat hrubý bp/obchod na našich datech (5 s skript) a porovnat s náklady; teprve pak soud a plný test.

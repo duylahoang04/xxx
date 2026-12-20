@@ -163,3 +163,14 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
   čísla z reelu sedí, ale IBS = hlavně beta, TT malý výnos; FTMO 6 m ~0 %. Zlato, USD/JPY, DAX netestovány (chybí data/klíč).
 - S16 (20. 12.): zlato kanál 175 h a USD/JPY denní rozsah (Instagram), hodinová data Databento 1,28 USD. Obě NEPROŠLY (1/7, 3/7);
   tvrzení „10 z 11 let ziskových“ nesedí (4/10, 6/10). Zápis i do journal/chyby.md.
+## 18. MCPT – permutační test celé optimalizace (18. 12. 2026)
+- Zdroj: přepis videa neurotrader888 (vložil Duy) + repo neurotrader888/mcpt (MIT) → `vendor/mcpt/`.
+- Postup: přečten celý přepis a `bar_permute.py`, porovnáno s naší permutací (posun signálu v S6/S7), DSR a PBO.
+- Závěr: nové je opakování optimalizace na permutovaných cenách; slabina = ničí shluky volatility. Detail
+  `docs/mcpt-permutacni-test.md`. Nic nespuštěno. Původně zadané video (Aman Manazir, kariéra quanta)
+  z cloudu nejde stáhnout, přínos odhadem malý.
+- 18. 12. (doplněk): 7 přepisů videí QuantPad/OFI → `docs/videa-quantpad.md`. Nový kandidát ORB + velký overnight gap (NQ), čeká na OK.
+- 18. 12. S10 (ORB + velký gap, NQ): předregistrace → test 8 s → NEPROŠLA 2/6 (docs/test-s10.md). Holdout neotevřen.
+- 18. 12. Soud strategií: agenti `.claude/agents/obhajce|zalobce|soudce.md`, postup `.claude/skills/soud/`. První soud nad návrhem S11 → „upravit a pak testovat“, 11 úprav zapracováno.
+- 18. 12. S11 (momentum poslední půlhodiny NQ): NEPROŠLA 0/9 (docs/test-s11.md). Počítadlo pokusů N = 107.
+- 20. 12. Kanál Václav Kuchryk: 31 videí přes Gemini → docs/videa-kuchryk.md + knihovna/videa/kuchryk/. Hlavní nové: portfolio nekorelovaných strategií, krypto universe top 50, stop dle typu strategie.
