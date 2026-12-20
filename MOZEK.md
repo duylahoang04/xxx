@@ -137,6 +137,10 @@ Data NQ.c.0 mají chybu rolování (oprava před dalším testem na NQ).
 3. Neověřené zdroje řešit v samostatném vlákně.
 4. Paper trading → Free Trial → jeden challenge.
 
+**Stav 18. 12. 22:40:** S9 (30 trhů, A = S6, B = TSMOM) NEPROŠLA: portfolio Sharpe A −0,72, B −0,54 s náklady CFD; hrubě A 0,04, B 0,42.
+Žádný trh po korekci. Denní trend končí jako cesta k FTMO do 6 měsíců (`docs/test-s9.md`). Další krok: kandidát 1 z `docs/kandidati-strategii.md`
+(intradenní momentum poslední půlhodiny NQ/ES) nebo jiný zdroj výhody; data 30 trhů jsou stažená (`data/s9_*.parquet`, mimo git).
+
 ## 10. Jak tohle „vědomí“ přenést do jiné AI
 1. Dej jí přístup k repu (nebo nahraj ZIP repa).
 2. Jako první zprávu jí pošli: *„Přečti MOZEK.md, CLAUDE.md a mozek/prepis-chatu.md. Dodržuj pravidla v sekci 3.

@@ -172,3 +172,10 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
 - Nezávislý audit S8 dělal agent Auditor backtestu (souběžně).
 - Doporučení: šíře (trend na 15–25 trzích FTMO, denní data z Databento kreditu se souhlasem), rozhodnout časový rámec,
   zamknout poslední rok dat jako finální kontrolu. `docs/diagnoza-backtestu.md`.
+
+## 22. Test S9 trend na 30 trzích (18. 12. 21:40–22:40)
+- Cena dat přes `metadata.get_cost` (zdarma): 23 trhů 1,80 USD, 30 trhů ~2,1 USD; Duy schválil „obojí“. Stáhl jsem 30 trhů `.v.0` + `.v.1`
+  (3,10 USD), druhý kontrakt kvůli přesnému rolování (výnos z téhož kontraktu; oprava chyby S8).
+- Kontrola dat (`vysledky/s9_kontrola_dat.csv`), pak zamčená předregistrace (commit d3bbd9b), pak výpočet (`scripts/test_s9_trhy.py`).
+- Výsledek: A Sharpe −0,72, B −0,54, žádný trh po korekci, zamčený rok neotevřen. Rozpad nákladů ukázal hrubou výhodu TSMOM 0,42
+  a že přirážka CFD ničí klidné trhy. `docs/test-s9.md`.

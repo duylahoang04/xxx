@@ -1,0 +1,50 @@
+[
+ {
+  "varianta": "A",
+  "celé_sharpe": -0.7206677335153808,
+  "celé_vol": 1.2457935548329737,
+  "celé_cagr": -0.9014895482775787,
+  "celé_maxdd": 13.711821088639986,
+  "celé_dni": 3746,
+  "sharpe_h1": -0.9944396396808552,
+  "sharpe_h2": -0.507972551540011,
+  "dsr": 1.9467658286454337e-14,
+  "sharpe_3ticky": -0.8587234498899061,
+  "p_perm": 0.049,
+  "perm_median": -1.1378867843933476,
+  "ftmo126_nej": 2.573,
+  "ftmo126_bez": 6.182,
+  "ftmo126_vol": 0.2,
+  "kriteria": [
+   false,
+   false,
+   true,
+   false
+  ],
+  "kriteria_1_4": false
+ },
+ {
+  "varianta": "B",
+  "celé_sharpe": -0.5358204177699367,
+  "celé_vol": 13.58714547247165,
+  "celé_cagr": -7.879192234930832,
+  "celé_maxdd": 75.41641694180534,
+  "celé_dni": 3746,
+  "sharpe_h1": -0.5703412587866775,
+  "sharpe_h2": -0.5033845490519534,
+  "dsr": 1.2314547668188811e-12,
+  "sharpe_3ticky": -0.5533018786165546,
+  "p_perm": 0.196,
+  "perm_median": -0.7889306683986923,
+  "ftmo126_nej": 3.3480000000000003,
+  "ftmo126_bez": 6.7250000000000005,
+  "ftmo126_vol": 0.15,
+  "kriteria": [
+   false,
+   false,
+   false,
+   false
+  ],
+  "kriteria_1_4": false
+ }
+]
