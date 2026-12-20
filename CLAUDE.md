@@ -3,6 +3,9 @@
 - S uživatelem mluv česky, jednoduše. Uživatel neprogramuje: kód píšeš a spouštíš ty.
 - **Nevymýšlej si.** Každé obchodní pravidlo musí mít zdroj (studie, kniha, dokumentace
   burzy, oficiální pravidla prop firmy) s odkazem. Co je odhad, označ slovem ODHAD.
+- **Zdroj peněz (Duy 20. 12. 2026):** před každou předregistrací a v soudu odpověz: *kdo je na druhé straně obchodu, proč prodělává
+  a proč nemůže přestat?* Typ výhody: odměna za riziko / chyba lidí / nucený účastník. Bez odpovědi netestovat; „chyba lidí“ = počítat
+  se slábnutím po zveřejnění (McLean & Pontiff 2016: −58 % po publikaci).
 - Pravidla prop firem jen z oficiálních stránek firmy (FAQ, podmínky), s datem ověření.
 - Backtest vždy s přesnými poplatky burzy/prop firmy, slippage, pravidly prop firmy a
   testem na datech, na kterých se strategie neladila.
