@@ -161,3 +161,5 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
 - IS 2010–18 jen 0,25 → riziko režimu. Další krok: S14b (ES + NQ, velikost pro FTMO, audit kódu), holdout zamčený. Soud se tentokrát nekonal (šetření tokenů).
 - S15 (20. 12.): Instagram @danielbuilds.ai, IBS a Turnaround Tuesday na NQ (náhrada S&P/DAX). Obě NEPROŠLY (3/7, 4/7):
   čísla z reelu sedí, ale IBS = hlavně beta, TT malý výnos; FTMO 6 m ~0 %. Zlato, USD/JPY, DAX netestovány (chybí data/klíč).
+- S16 (20. 12.): zlato kanál 175 h a USD/JPY denní rozsah (Instagram), hodinová data Databento 1,28 USD. Obě NEPROŠLY (1/7, 3/7);
+  tvrzení „10 z 11 let ziskových“ nesedí (4/10, 6/10). Zápis i do journal/chyby.md.

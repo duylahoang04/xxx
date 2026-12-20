@@ -12,3 +12,8 @@ Každá chyba: datum, co se stalo, proč, co jsme změnili, jak jsme to ověřil
   takže 6měsíční challenge nemohla projít ani se silnou výhodou (0 % vs 0 %).
 - Proč: velikost se nezkontrolovala proti cíli 10 % + 6 % před zamčením.
 - Změna: v předregistraci vždy spočítat, jakou roční vol/výnos velikost dá, a ověřit, že cíl challenge je v okně dosažitelný.
+
+## 20. 12. 2026 – Instagram @danielbuilds.ai: „10 of 11 profitable years“ u všech 4 strategií
+- Co tvrdili: 4 strategie (IBS, TT, zlato, USD/JPY), každá 10 z 11 let ziskových, „real costs“.
+- Co vyšlo u nás: IBS a TT na NQ věrohodné (hlavně beta / malý výnos), zlato PF 1,00 a USD/JPY 1,08 (4/10 a 6/10 let).
+- Poučení: stejné „10 z 11“ u všech strategií = známka výběru nejlepších výsledků. Ověřit vždy na vlastních datech s předregistrací.
