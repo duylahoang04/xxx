@@ -811,3 +811,22 @@ zaznam tohle urcite vedomi a vsechen mozek do repozitare a notion to je velky ob
 ### Claude (2026-12-16 12:21 UTC)
 
 Ano, umím to. Píšu jeden soubor „mozek“, podle kterého může pokračovat jakákoli AI, a k němu přepis našeho chatu.
+
+---
+
+## Shrnutí rozhovorů 16. 12. odpoledne – 20. 12. 2026 (ne doslovný přepis)
+
+> Doslovný přepis končí 16. 12. 12:21 UTC. Další rozhovory běžely v mnoha vláknech projektu; zde jsou jen Duyova rozhodnutí
+> a pokyny, které musí znát další AI. Výsledky testů jsou v `MOZEK.md` §5.2 a v `docs/test-*.md`.
+
+- **16. 12.:** Duy popsal vlastní strategii (odraz od VWAP, RR 2:1, NY + Londýn, riziko 1 %, po ztrátě půlka, max 3 obchody, po–čt) → test S5.
+  Chce zpravodajského bota (PR 2). „Mozek“ = MOZEK.md + tento soubor + Notion MOZEK, přenositelné do jiné AI.
+- **17. 12.:** schválil Databento (NQ 1m za 20 USD z kreditu 125 USD). Chce samostatné vlákno pro neověřené zdroje (TikTok, jiné AI).
+  Schválil směr „test napříč trhy“ (S9). Zveřejnění repa pro kamaráda odložil („vyřeším potom“).
+- **18. 12.:** chce „soud“ strategií (obhájce, žalobce, soudce) před i po testu; agenta quant researchera (/quant).
+  Potvrdil FTMO denní limit ztráty **3 %**. Pokyn: u každé zprávy použít všechny vhodné skills a u velké práce paralelní agenty
+  (zapsáno v `CLAUDE.md`). FTMO nástroje máme zjistit sami. Má usage ~99 % → šetřit tokeny.
+- **19.–20. 12.:** poslal TikTok @kovaalpha, Instagram @danielbuilds.ai a YouTube @vaclavkuchryk k rozboru a testu
+  (S14, S15, S16; Kuchryk jen rozbor). Kuchryk vlákno má čekat.
+- **20. 12.:** chtěl zapsat vše dosud zjištěné do repa i Notionu a vědět, zda jsme dnes udělali pokrok. Odpověď: ano, S14 je první
+  kandidát nad laťkou mimo vzorek; další krok S14b.
