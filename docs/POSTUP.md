@@ -206,3 +206,10 @@ Karty + souhrn: knihovna/studie-2026-12-20/. Žádná strategie; převzaty metod
 - MOZEK.md: zkrácena BTC éra (5.1, 5.3, 5.4) a prop firmy, doplněna S14b, PR 17/20, nová sekce 5.8, další krok S14c místo S14b.
 - CLAUDE.md: pravidlo jednoduchosti (málo parametrů, každá varianta je pokus do N).
 - Zamítnuto: přesun starých dokumentů do archivu (odkazují na ně POSTUP a předregistrace; historie musí zůstat dohledatelná).
+
+## 21. 12. 2026 – plán „co chybí“ bod 1 a 2
+- Bod 1: `docs/jak-backtest-lze.md` (16 způsobů, jak backtest lže; zdroje Bailey & López de Prado 2014, Bailey a kol. 2016,
+  Harvey, Liu, Zhu 2016, DeMiguel 2009, ověřeno přes OpenAlex). Nezávislý audit S14/S14b podle něj: `docs/audit-s14-podle-seznamu.md`
+  (verdikt beze změny; 5 oprav před S14c).
+- Bod 2: `docs/ftmo-naklady-us100.md` z oficiálního API FTMO (komise 0, swap, obchodní doba). Spread API neposílá → změřit v paper tradingu.
+  Zamítnuto: hledat spread v JS stránky FTMO (načítá se živě, ne z dat).
