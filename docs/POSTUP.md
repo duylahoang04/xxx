@@ -159,3 +159,5 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
 - Předregistrace zamčena (860a14b), test 19 s. OOS 2019–11/2025 čistý Sharpe 1,21 (t 3,1), 2× náklady 1,02, permutace p 0,0008.
 - NEPROŠLA 6/8: DSR 0,73 (N 107) a FTMO 6 měs. (chybně malá velikost, zapsáno v journal/chyby.md). Bez časového limitu 85 % vs 1 %.
 - IS 2010–18 jen 0,25 → riziko režimu. Další krok: S14b (ES + NQ, velikost pro FTMO, audit kódu), holdout zamčený. Soud se tentokrát nekonal (šetření tokenů).
+- S15 (20. 12.): Instagram @danielbuilds.ai, IBS a Turnaround Tuesday na NQ (náhrada S&P/DAX). Obě NEPROŠLY (3/7, 4/7):
+  čísla z reelu sedí, ale IBS = hlavně beta, TT malý výnos; FTMO 6 m ~0 %. Zlato, USD/JPY, DAX netestovány (chybí data/klíč).

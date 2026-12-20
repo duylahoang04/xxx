@@ -4,6 +4,7 @@ Postup a známky A–E: `POSTUP-OVERENI.md`. Nejnovější nahoře.
 
 | # | Datum | Odkud | Tvrzení | Známka | Kde je rozbor |
 |---|---|---|---|---|---|
+| N9 | 20. 12. 2026 | Instagram @danielbuilds.ai (reel „Comment algo“, 4 strategie) | IBS S&P, TT DAX, kanál zlato, rozsah USD/JPY; win 46–62 %, 10 z 11 let ziskových | IBS a TT na NQ: **čísla sedí (A/B)**, ale FTMO neprojde (S15); zlato/JPY **D** (netestováno) | `../../docs/test-s15.md` |
 | N8 | 20. 12. 2026 | TikTok @kovaalpha, celý účet (57 příspěvků) | studie o strategiích + vzdělávací matematika | většinou **B** (zdroje sedí), titulky **C** (výběr nejlepších čísel), několik **D** | `kovaalpha-ucet.md` |
 | N7 | 20. 12. 2026 | TikTok @kovaalpha („Day 13 of showing you the best trading strategies“) | 5min ORB jen na 20 „akciích ve hře“: 1 637 %, Sharpe 2,81, propad 12 %, 2016–2023 | **B** pro hlavní čísla (souhlasí s abstraktem studie), **D** pro detaily (48,4 %, 29 %, 0,38 R: plný text nedostupný), **C** pro rámec „nejlepší strategie“ | tento soubor, N7 |
 | N3 | 17. 12. 2026 | TikTok „Bryan“ (video z 2. 10., „learn these concepts for quant finance“) | 28 studijních zdrojů v 7 tématech | B (zdroje existují), pro náš cíl většinou nepodstatné | tento soubor, N3 |
