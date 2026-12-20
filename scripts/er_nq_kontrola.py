@@ -19,7 +19,7 @@ f["chop5"]=chop.rolling(5).mean(); f["chop10"]=chop.rolling(10).mean()
 y=(er.shift(-1)>med).astype(float); y[er.shift(-1).isna()|med.isna()]=np.nan
 D=f.assign(y=y,ern=er.shift(-1)).dropna()
 print("dní",len(D), "autokorelace ER lag1", round(er.autocorr(1),3), "lag5", round(er.autocorr(5),3))
-print("Spearman er0→ER zítra", round(D.er0.corr(D.ern),3), " rv→ER zítra", round(D.rv.corr(D.ern),3))
+print("Pearson er0→ER zítra", round(D.er0.corr(D.ern),3), " rv→ER zítra", round(D.rv.corr(D.ern),3))
 from sklearn.linear_model import LogisticRegression
 from sklearn.metrics import roc_auc_score
 X=D.drop(columns=["y","ern"]); IS=D.index<"2020-01-01"

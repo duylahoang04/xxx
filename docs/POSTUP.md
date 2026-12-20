@@ -182,3 +182,7 @@ Poplatek FTMO Futures na ftmo.com nenalezen → ODHAD 5 USD/RT. Detail docs/test
 ## 20. 12. 2026 – 6 studií z fotek (RL, LOB, LLM agenti)
 Duy poslal fotky 6 studií. Nalezeny přes OpenAlex, staženy z arXiv/ACL (zdarma), každou celou přečetl agent (sonnet).
 Karty + souhrn: knihovna/studie-2026-12-20/. Žádná strategie; převzaty metody (pásmo bez obchodování, skluz dle velikosti, N pro LLM kandidáty).
+
+## 20. 12. 2026 – Video „efficiency ratio + logistická regrese“ (NQ): ZAMÍTNUTO soudem
+Snímky od Duye; vzorce = Kaufman ER + logistická regrese. Kontrola na NQ 2010–11/2025 (scripts/er_nq_kontrola.py): OOS AUC 0,529, autokorelace ER −0,07.
+Zdroj sám: Sharpe 1,42 → 1,43 za celé období. Soud runs/ER-zdroj/ (obhájce, žalobce, soudce): zamítnout, jistota 80 %. Do N se nepočítá.

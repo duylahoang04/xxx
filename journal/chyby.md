@@ -30,3 +30,7 @@ Každá chyba: datum, co se stalo, proč, co jsme změnili, jak jsme to ověřil
 - Co: recenzovaný efekt (NQ t 7,97 ve studii) je na NQ 2010–2025 hrubě 0,4 bp/obchod (IS) a −0,1 bp po 6/2020; náklad 0,5–2 bp.
 - Proč: studie bez nákladů, koš trhů a delší historie; efekt po zveřejnění zmizel. Bez stopu by jeden obchod vzal až 6,8 % účtu.
 - Změna: u intradenních nápadů nejdřív spočítat hrubý bp/obchod na našich datech (5 s skript) a porovnat s náklady; teprve pak soud a plný test.
+
+## 20. 12. 2026 – Video ER + logistická regrese
+- Co: zdroj ukazuje „OOS“ zlepšení Sharpe 0,87 → 1,24 na 384 seancích, ale za celé období jen +0,01. Lekce: hodnotit vždy celé období a SE Sharpe (~0,8 na 1,5 roku); krátké OOS je šum.
+- Zdroj bez kódu, dat, nákladů a popisu strategie → nelze ověřit; jeho OOS 2025–26 se kryje s naším holdoutem.
