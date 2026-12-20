@@ -146,3 +146,9 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
 - 18. 12. 23:05 Replikace NBER w33554 (PDF nahrál Duy, agent přečetl celé) na ES+ZN 2010–11/2025: čistý Sharpe 0,99, po zveřejnění 0,43–0,50, korelace s ES 0,06 → `docs/replikace-nber-prevazovani.md`. Zatím ne plný backtest.
 - 18. 12. 23:25 S12 (převažování na US500 CFD): předregistrace → soud (1 kolo + soudce, 10 úprav) → zamčeno → test. NEPROŠLA 1/10: hrubý Sharpe 0,89, čistý 0,15 – swap CFD za noc sní výhodu. Holdout neotevřen. Další: FTMO Futures (bez swapu). `docs/test-s12.md`.
 - 18. 12. 23:30 S13 (převažování jen během seance, ES konfirmačně) NEPROŠLA 1/7, čistý Sharpe 0,16. `docs/test-s13.md`.
+
+## 20. 12. 2026 – N7: TikTok @kovaalpha, ORB na akciích ve hře
+- Snímky od Duye → strategie = Zarattini, Barbon, Aziz 2024 (SSRN 4729284). Abstrakt přes RePEc potvrdil 1 600 %+, Sharpe 2,81, S&P 198 %.
+- Plný text nedostupný (SSRN 403, St. Gallen mimo síť) → detaily jen ze sekundárních zdrojů (CXO, QuantConnect), označeno D.
+- Rozbor slabin (páka, skluz vs. stop 10 % ATR, survivorship, FTMO páka 1:1 na akcie, denní limit 3 %) a odhad ceny dat
+  v `knihovna/neoverene/REGISTR.md` (N7). Nic netestováno, nic nezaplaceno.
