@@ -4,12 +4,20 @@ Postup a známky A–E: `POSTUP-OVERENI.md`. Nejnovější nahoře.
 
 | # | Datum | Odkud | Tvrzení | Známka | Kde je rozbor |
 |---|---|---|---|---|---|
+| N10 | 20. 12. 2026 | Instagram @jantje.algo (reel 10. 12. 2026) | 5 chyb backtestu: pohled do budoucnosti, fill přes gap, výběr podle dnešního close, stop i cíl v jedné svíčce, špatná data | **B** (věcně správně, naše testy 1–4 už ošetřují) | tento soubor, N10 |
 | N9 | 20. 12. 2026 | Instagram @danielbuilds.ai (reel „Comment algo“, 4 strategie) | IBS S&P, TT DAX, kanál zlato, rozsah USD/JPY; win 46–62 %, 10 z 11 let ziskových | IBS a TT na NQ: **čísla sedí (A/B)**, ale FTMO neprojde (S15); zlato a USD/JPY **C** (S16: PF 1,00 a 1,08, ziskové roky 4/10 a 6/10, tvrzení přehnané) | `../../docs/test-s15.md`, `../../docs/test-s16.md` |
 | N8 | 20. 12. 2026 | TikTok @kovaalpha, celý účet (57 příspěvků) | studie o strategiích + vzdělávací matematika | většinou **B** (zdroje sedí), titulky **C** (výběr nejlepších čísel), několik **D** | `kovaalpha-ucet.md` |
 | N7 | 20. 12. 2026 | TikTok @kovaalpha („Day 13 of showing you the best trading strategies“) | 5min ORB jen na 20 „akciích ve hře“: 1 637 %, Sharpe 2,81, propad 12 %, 2016–2023 | **B** pro hlavní čísla (souhlasí s abstraktem studie), **D** pro detaily (48,4 %, 29 %, 0,38 R: plný text nedostupný), **C** pro rámec „nejlepší strategie“ | tento soubor, N7 |
 | N3 | 17. 12. 2026 | TikTok „Bryan“ (video z 2. 10., „learn these concepts for quant finance“) | 28 studijních zdrojů v 7 tématech | B (zdroje existují), pro náš cíl většinou nepodstatné | tento soubor, N3 |
 | N2 | 17. 12. 2026 | Gemini (text, který Duy poslal) | Claude nejde provozovat v mikrosekundách; mozek oddělit od reflexů | B (viz níže) | tento soubor, N2 |
 | N1 | 17. 12. 2026 | TikTok @zscored (série o mikrostruktuře a matematice prop firem) | 16 zásad | většinou B/D: studie existují, čísla jsem znovu neověřoval | `../v7-poznatky-zscored.md` |
+
+## N10: Instagram @jantje.algo, 5 chyb backtestu (20. 12. 2026)
+Staženo bez přihlášení (yt-dlp). Tvrzení: 1 989 nápadů, 247 „zemřelo“ na chybu v kódu; jediný řádek s `lookahead_on` dal PF 90.
+Kontrola u nás: 1–4 už ošetřeno (vstup další svíčku, fill max(open, stop), žádné řazení, stop dřív než cíl). Nové: kontrola spike/špatných dat
+a **závislosti na nejlepších dnech**. S14: největší obchod +10,4 % = 9. 4. 2025 (skutečný růst NQ po odkladu cel, ne chyba);
+top 10 dnů = 51 % zisku, bez nich OOS Sharpe 1,21 → 0,70 (bez top 5 0,92). Převzít do S14b: test bez top N dnů, alarm PF > 3, náhodné vstupy, zpoždění.
+**Pomůže to k projití challenge?** Ano nepřímo: chrání nás před falešným výsledkem před nákupem challenge.
 
 ## N7: TikTok @kovaalpha, ORB na „akciích ve hře“ (20. 12. 2026)
 **Jak strategie funguje (podle snímků):**
