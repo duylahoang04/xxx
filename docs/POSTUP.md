@@ -202,3 +202,11 @@ Karty + souhrn: knihovna/studie-2026-12-20/. Žádná strategie; převzaty metod
 Duy chtěl vidět „naše čísla“ vedle TikTok účtů NQ+zlato (N16, N17). Pravidla S14 beze změny i na zlatě, 1/2020–11/2025 (holdout zamčený,
 Duy zvolil na kartě). GC 1m stáhlo vlákno S9 (9,03 USD). Výsledek `docs/sim-s17-nq-zlato-ftmo.md`. Není to test s verdiktem
 (žádná předregistrace), jen popis; zlato přidává diverzifikaci (korelace ~0), ale samo je slabé.
+## 20. 12. 2026 večer – úklid MOZEK.md, pravidlo jednoduchosti, odpovědi na Duyovy otázky
+- Zdroje ověřené přes OpenAlex: DeMiguel, Garlappi, Uppal 2009 (doi 10.1093/rfs/hhm075), Bailey, Borwein, López de Prado 2016
+  (doi 10.21314/jcf.2016.322), Savor & Wilson 2013 (doi 10.1017/s002210901300015x), Moreira & Muir 2017 (doi 10.1111/jofi.12513),
+  Kaminski & Lo 2014 (doi 10.1016/j.finmar.2013.07.001).
+- RR S14 spočítáno z `vysledky/s14_obchody.csv` (čisté výnosy): win 37,7 %, průměrný zisk/ztráta 1,94, PF 1,17.
+- MOZEK.md: zkrácena BTC éra (5.1, 5.3, 5.4) a prop firmy, doplněna S14b, PR 17/20, nová sekce 5.8, další krok S14c místo S14b.
+- CLAUDE.md: pravidlo jednoduchosti (málo parametrů, každá varianta je pokus do N).
+- Zamítnuto: přesun starých dokumentů do archivu (odkazují na ně POSTUP a předregistrace; historie musí zůstat dohledatelná).
