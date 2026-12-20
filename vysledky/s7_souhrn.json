@@ -1,0 +1,764 @@
+{
+ "fazeA": {
+  "1 %": {
+   "portfolio_IS": {
+    "sharpe": 0.11776639587137835,
+    "cagr": 0.4346554142949488,
+    "maxdd": 5.246731952925964,
+    "vol_rok": 4.567066822522052,
+    "nejhorsi_den": -2.5103407499658337,
+    "nejlepsi_den": 1.7304288983400085
+   },
+   "portfolio_OOS": {
+    "sharpe": 0.2637419276728594,
+    "cagr": 1.040673224262867,
+    "maxdd": 6.2535436434202225,
+    "vol_rok": 4.26838374790818,
+    "nejhorsi_den": -2.4598871777352205,
+    "nejlepsi_den": 1.547618886412394
+   },
+   "BTC_OOS": {
+    "sharpe": 0.08365628398911351,
+    "cagr": 0.1970282604434992,
+    "maxdd": 5.214157477881621,
+    "vol_rok": 2.830012076960522,
+    "nejhorsi_den": -2.018879040277677,
+    "nejlepsi_den": 0.9115137087649883
+   },
+   "ETH_OOS": {
+    "sharpe": 0.5075623980877051,
+    "cagr": 1.3076198862483457,
+    "maxdd": 3.2741892314497645,
+    "vol_rok": 2.625763731743345,
+    "nejhorsi_den": -0.913561831316767,
+    "nejlepsi_den": 0.9097670165080229
+   },
+   "BTC_IS": {
+    "sharpe": 0.3952520597062195,
+    "cagr": 1.1671315164674123,
+    "maxdd": 3.744881886088458,
+    "vol_rok": 3.051572690667977,
+    "nejhorsi_den": -1.2990982968410614,
+    "nejlepsi_den": 1.285015994007499
+   },
+   "ETH_IS": {
+    "sharpe": -0.034715469663977885,
+    "cagr": -0.15372573509352394,
+    "maxdd": 4.4107342489742685,
+    "vol_rok": 3.0669790843321674,
+    "nejhorsi_den": -2.816123424750705,
+    "nejlepsi_den": 1.0434662486282553
+   },
+   "dni_v_pozici_pct": 94.35185185185185,
+   "max_mezera_bez_uzavreni": 20
+  },
+  "1.5 %": {
+   "portfolio_IS": {
+    "sharpe": 0.12596727143591072,
+    "cagr": 0.5020128521808553,
+    "maxdd": 6.402049167208512,
+    "vol_rok": 4.943562807069217,
+    "nejhorsi_den": -2.5900930435082348,
+    "nejlepsi_den": 1.7481954886745088
+   },
+   "portfolio_OOS": {
+    "sharpe": 0.3686006528106486,
+    "cagr": 1.682991894739705,
+    "maxdd": 6.366586315008938,
+    "vol_rok": 4.843254872576603,
+    "nejhorsi_den": -2.4598871773994446,
+    "nejlepsi_den": 1.5067740227284299
+   },
+   "BTC_OOS": {
+    "sharpe": 0.19276515471024058,
+    "cagr": 0.5534427462873692,
+    "maxdd": 4.901475351807216,
+    "vol_rok": 3.1125010995938442,
+    "nejhorsi_den": -2.0188790398248724,
+    "nejlepsi_den": 0.9115137087649883
+   },
+   "ETH_OOS": {
+    "sharpe": 0.6280264111668845,
+    "cagr": 1.8144151482823778,
+    "maxdd": 3.204065755486818,
+    "vol_rok": 2.929598344778223,
+    "nejhorsi_den": -0.913078819212132,
+    "nejlepsi_den": 0.958869690811448
+   },
+   "BTC_IS": {
+    "sharpe": 0.19584895025552856,
+    "cagr": 0.6346273401838687,
+    "maxdd": 4.5620675068929195,
+    "vol_rok": 3.5497729384124126,
+    "nejhorsi_den": -1.8678507153454427,
+    "nejlepsi_den": 1.2633762040337837
+   },
+   "ETH_IS": {
+    "sharpe": 0.05264761505839114,
+    "cagr": 0.12127470632066206,
+    "maxdd": 5.0364312923794845,
+    "vol_rok": 3.4063497630252355,
+    "nejhorsi_den": -2.815842115008138,
+    "nejlepsi_den": 1.5652005694917426
+   },
+   "dni_v_pozici_pct": 94.30555555555556,
+   "max_mezera_bez_uzavreni": 22
+  },
+  "2 %": {
+   "portfolio_IS": {
+    "sharpe": 0.1252374537471792,
+    "cagr": 0.5285058671044451,
+    "maxdd": 7.063829159493407,
+    "vol_rok": 5.3494418079670485,
+    "nejhorsi_den": -2.801873036803948,
+    "nejlepsi_den": 2.133806214456513
+   },
+   "portfolio_OOS": {
+    "sharpe": 0.364280061414188,
+    "cagr": 1.724802880018439,
+    "maxdd": 6.849757237456766,
+    "vol_rok": 5.040162735240851,
+    "nejhorsi_den": -2.4598871778274134,
+    "nejlepsi_den": 1.5067740192147294
+   },
+   "BTC_OOS": {
+    "sharpe": 0.22678361728278607,
+    "cagr": 0.6853532685641817,
+    "maxdd": 4.833573714356454,
+    "vol_rok": 3.241361810272906,
+    "nejhorsi_den": -2.0188790398248835,
+    "nejlepsi_den": 0.9115137087650105
+   },
+   "ETH_OOS": {
+    "sharpe": 0.6237507286141304,
+    "cagr": 1.85496712399833,
+    "maxdd": 3.312934475809992,
+    "vol_rok": 3.017686797792394,
+    "nejhorsi_den": -0.9844979588237268,
+    "nejlepsi_den": 0.958869690811448
+   },
+   "BTC_IS": {
+    "sharpe": 0.35746530859541426,
+    "cagr": 1.3117041134209417,
+    "maxdd": 4.5281080907629505,
+    "vol_rok": 3.8504374609695997,
+    "nejhorsi_den": -1.4357096251151669,
+    "nejlepsi_den": 1.3111490337589737
+   },
+   "ETH_IS": {
+    "sharpe": 0.07099783895817101,
+    "cagr": 0.19135375537517874,
+    "maxdd": 5.533344430357678,
+    "vol_rok": 3.6093820854202643,
+    "nejhorsi_den": -2.560852853019535,
+    "nejlepsi_den": 2.08693568805729
+   },
+   "dni_v_pozici_pct": 94.25925925925925,
+   "max_mezera_bez_uzavreni": 18
+  },
+  "SOL_holdout_celé": {
+   "sharpe": 0.4755467481964268,
+   "cagr": 1.4031846111198565,
+   "maxdd": 5.785723607832438,
+   "vol_rok": 3.0243205841570675,
+   "nejhorsi_den": -2.1711425280715346,
+   "nejlepsi_den": 1.1809098931258255
+  },
+  "SOL_holdout_OOS": {
+   "sharpe": -0.1628035934121933,
+   "cagr": -0.4180034904612051,
+   "maxdd": 5.785723607832249,
+   "vol_rok": 2.3949702207172514,
+   "nejhorsi_den": -0.9244274470322944,
+   "nejlepsi_den": 0.7141284020684591
+  },
+  "stres_skluz_20bp_OOS": {
+   "sharpe": 0.2783810221376983,
+   "cagr": 1.080838965293207,
+   "maxdd": 6.264574113943333,
+   "vol_rok": 4.171842216964007,
+   "nejhorsi_den": -1.8485929651468225,
+   "nejlepsi_den": 1.5476188864124163
+  },
+  "stres_skluz_50bp_OOS": {
+   "sharpe": 0.245742705545017,
+   "cagr": 0.9309679742222299,
+   "maxdd": 6.5802151409077965,
+   "vol_rok": 4.11248227753445,
+   "nejhorsi_den": -1.8485929651468225,
+   "nejlepsi_den": 1.5475798616735537
+  },
+  "p_permutace_OOS": 0.184
+ },
+ "fazeB": {
+  "variant": 1080,
+  "podil_oos_sharpe_kladny": 93.14814814814815,
+  "podil_oos_sharpe_0_7": 0.0,
+  "pbo": 0.9001554001554002,
+  "n_eff_mrizky": 2.0742234669736206,
+  "dsr_neff_plus100": 0.33103991999627036,
+  "sharpe_prah_neff": 0.5204981361535463,
+  "dsr_raw_10330": 0.18362628973309075,
+  "sharpe_prah_raw": 0.7934364519811794,
+  "sousedu": 8,
+  "sousede_oos_sharpe": [
+   0.27282315355792697,
+   0.11759075098227517,
+   0.28309251556124554,
+   0.3039152860962839,
+   0.31298156354144296,
+   0.3612179608075664,
+   0.2661443578935339,
+   0.2601295267891461
+  ],
+  "podil_sousedu_0_5": 0.0,
+  "median_oos_sharpe": 0.28697620238356153,
+  "median_is_sharpe": 0.17026955812777222
+ },
+ "fazeC": {
+  "stres_dny_ztrata_pct_pri_1pct": {
+   "2020-03-12": -2.5548404053196805,
+   "2021-05-19": -2.548552349448933,
+   "2022-11-09": -1.5112384365807097,
+   "2025-10-10": -0.9158275021108204
+  },
+  "plato_1%": {
+   "horiz": "60/120/240",
+   "polocas": 40,
+   "funding": "2.0",
+   "prah": 0.25,
+   "is_sharpe": 0.5368205168024414,
+   "oos_sharpe": -0.0031295603407644566
+  },
+  "S7 | riziko 1 % | HyroTrader | strategie": {
+   "p_projiti": 7.793200000000001,
+   "ci95": 0.052540651949632436,
+   "p_faze1": 16.0463,
+   "median_dni_faze1": 490.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 3.5265,
+   "p_30dni": 0.0,
+   "p_cas": 88.6803
+  },
+  "S7 | riziko 1 % | HyroTrader | bez výhody": {
+   "p_projiti": 3.4509,
+   "ci95": 0.035776378248116504,
+   "p_faze1": 9.4691,
+   "median_dni_faze1": 483.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 8.0026,
+   "p_30dni": 0.0,
+   "p_cas": 88.5465
+  },
+  "S7 | riziko 1 % | HyroTrader | se stresem": {
+   "p_projiti": 4.4974,
+   "ci95": 0.04062042160626578,
+   "p_faze1": 9.2588,
+   "median_dni_faze1": 531.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 7.9749,
+   "p_30dni": 0.0,
+   "p_cas": 87.5277
+  },
+  "S7 | riziko 1 % | HyroTrader | blok 10": {
+   "p_projiti": 8.558,
+   "ci95": 0.05482959911633132,
+   "p_faze1": 16.9179,
+   "median_dni_faze1": 501.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 3.8898,
+   "p_30dni": 0.1092,
+   "p_cas": 87.443
+  },
+  "S7 | riziko 1 % | HyroTrader | blok 40": {
+   "p_projiti": 7.3553999999999995,
+   "ci95": 0.051164563613608036,
+   "p_faze1": 15.3851,
+   "median_dni_faze1": 485.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 2.5968999999999998,
+   "p_30dni": 0.0,
+   "p_cas": 90.04769999999999
+  },
+  "S7 | riziko 1 % | kontrola bariérou": {
+   "vzorec_faze1": 77.48308678638823,
+   "mc_faze1_bez_denniho_a_30d": 16.168
+  },
+  "S7 | riziko 1 % | FTMO | strategie": {
+   "p_projiti": 7.793200000000001,
+   "ci95": 0.052540651949632436,
+   "p_faze1": 16.0463,
+   "median_dni_faze1": 490.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 3.5265,
+   "p_30dni": 0.0,
+   "p_cas": 88.6803
+  },
+  "S7 | riziko 1 % | FTMO | bez výhody": {
+   "p_projiti": 3.4509,
+   "ci95": 0.035776378248116504,
+   "p_faze1": 9.4691,
+   "median_dni_faze1": 483.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 8.0026,
+   "p_30dni": 0.0,
+   "p_cas": 88.5465
+  },
+  "S7 | riziko 1 % | FTMO | se stresem": {
+   "p_projiti": 4.4974,
+   "ci95": 0.04062042160626578,
+   "p_faze1": 9.2588,
+   "median_dni_faze1": 531.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 7.9749,
+   "p_30dni": 0.0,
+   "p_cas": 87.5277
+  },
+  "S7 | riziko 1 % | Propr | strategie": {
+   "p_projiti": 7.7631000000000006,
+   "ci95": 0.0524476472290514,
+   "p_faze1": 48.2956,
+   "median_dni_faze1": 300.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 27.339799999999997,
+   "p_30dni": 0.0,
+   "p_cas": 64.8971
+  },
+  "S7 | riziko 1 % | Propr | bez výhody": {
+   "p_projiti": 3.4191,
+   "ci95": 0.035617021373746345,
+   "p_faze1": 36.2055,
+   "median_dni_faze1": 294.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 41.0047,
+   "p_30dni": 0.0,
+   "p_cas": 55.5762
+  },
+  "S7 | riziko 1 % | Propr | se stresem": {
+   "p_projiti": 5.3133,
+   "ci95": 0.043962535364687236,
+   "p_faze1": 33.0983,
+   "median_dni_faze1": 367.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 36.6368,
+   "p_30dni": 0.0,
+   "p_cas": 58.0499
+  },
+  "medián plató | riziko 1 % | HyroTrader | strategie": {
+   "p_projiti": 2.4781999999999997,
+   "ci95": 0.030470185767697836,
+   "p_faze1": 7.7293,
+   "median_dni_faze1": 475.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 6.569,
+   "p_30dni": 16.608700000000002,
+   "p_cas": 74.3441
+  },
+  "medián plató | riziko 1 % | HyroTrader | bez výhody": {
+   "p_projiti": 2.5048999999999997,
+   "ci95": 0.030629694294314853,
+   "p_faze1": 7.7838,
+   "median_dni_faze1": 475.5,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 6.5107,
+   "p_30dni": 16.615,
+   "p_cas": 74.3694
+  },
+  "medián plató | riziko 1 % | HyroTrader | se stresem": {
+   "p_projiti": 1.3054,
+   "ci95": 0.022247159637017577,
+   "p_faze1": 4.0627,
+   "median_dni_faze1": 515.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 13.650699999999999,
+   "p_30dni": 15.3911,
+   "p_cas": 69.6528
+  },
+  "medián plató | riziko 1 % | FTMO | strategie": {
+   "p_projiti": 2.9294000000000002,
+   "ci95": 0.03305135485638409,
+   "p_faze1": 8.5332,
+   "median_dni_faze1": 484.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 7.599499999999999,
+   "p_30dni": 0.0,
+   "p_cas": 89.4711
+  },
+  "medián plató | riziko 1 % | FTMO | bez výhody": {
+   "p_projiti": 2.9617999999999998,
+   "ci95": 0.03322808415939167,
+   "p_faze1": 8.5942,
+   "median_dni_faze1": 484.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 7.5321,
+   "p_30dni": 0.0,
+   "p_cas": 89.5061
+  },
+  "medián plató | riziko 1 % | FTMO | se stresem": {
+   "p_projiti": 1.5427,
+   "ci95": 0.02415576367431044,
+   "p_faze1": 4.4808,
+   "median_dni_faze1": 521.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 15.401100000000001,
+   "p_30dni": 0.0,
+   "p_cas": 83.0562
+  },
+  "medián plató | riziko 1 % | Propr | strategie": {
+   "p_projiti": 2.9073,
+   "ci95": 0.03293019365167985,
+   "p_faze1": 33.9902,
+   "median_dni_faze1": 301.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 39.051399999999994,
+   "p_30dni": 0.0,
+   "p_cas": 58.04129999999999
+  },
+  "medián plató | riziko 1 % | Propr | bez výhody": {
+   "p_projiti": 2.9374000000000002,
+   "ci95": 0.033095090793825964,
+   "p_faze1": 34.1196,
+   "median_dni_faze1": 301.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 38.878299999999996,
+   "p_30dni": 0.0,
+   "p_cas": 58.1843
+  },
+  "medián plató | riziko 1 % | Propr | se stresem": {
+   "p_projiti": 1.8269,
+   "ci95": 0.026248815585390217,
+   "p_faze1": 21.2886,
+   "median_dni_faze1": 356.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 49.7338,
+   "p_30dni": 0.0,
+   "p_cas": 48.4393
+  },
+  "plato_1.5%": {
+   "horiz": "60/120/240",
+   "polocas": 40,
+   "funding": "2.0",
+   "prah": 0.25,
+   "is_sharpe": 0.5220796654205272,
+   "oos_sharpe": -0.00402429684985143
+  },
+  "S7 | riziko 1.5 % | HyroTrader | strategie": {
+   "p_projiti": 14.7401,
+   "ci95": 0.06948302151435834,
+   "p_faze1": 25.2483,
+   "median_dni_faze1": 459.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 5.361400000000001,
+   "p_30dni": 0.0,
+   "p_cas": 79.8985
+  },
+  "S7 | riziko 1.5 % | HyroTrader | bez výhody": {
+   "p_projiti": 5.3796,
+   "ci95": 0.04422048012620108,
+   "p_faze1": 13.081499999999998,
+   "median_dni_faze1": 454.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 14.2658,
+   "p_30dni": 0.0,
+   "p_cas": 80.3546
+  },
+  "S7 | riziko 1.5 % | HyroTrader | se stresem": {
+   "p_projiti": 8.9808,
+   "ci95": 0.05603767276388783,
+   "p_faze1": 15.3931,
+   "median_dni_faze1": 511.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 11.0684,
+   "p_30dni": 0.0,
+   "p_cas": 79.9508
+  },
+  "S7 | riziko 1.5 % | HyroTrader | blok 10": {
+   "p_projiti": 16.5983,
+   "ci95": 0.07292481361513224,
+   "p_faze1": 27.192899999999998,
+   "median_dni_faze1": 467.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 5.5048,
+   "p_30dni": 0.0631,
+   "p_cas": 77.8338
+  },
+  "S7 | riziko 1.5 % | HyroTrader | blok 40": {
+   "p_projiti": 13.008000000000001,
+   "ci95": 0.06593272011177455,
+   "p_faze1": 23.1663,
+   "median_dni_faze1": 461.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 4.3885,
+   "p_30dni": 0.0,
+   "p_cas": 82.6035
+  },
+  "S7 | riziko 1.5 % | kontrola bariérou": {
+   "vzorec_faze1": 82.08503869979725,
+   "mc_faze1_bez_denniho_a_30d": 25.349
+  },
+  "S7 | riziko 1.5 % | FTMO | strategie": {
+   "p_projiti": 14.7401,
+   "ci95": 0.06948302151435834,
+   "p_faze1": 25.2483,
+   "median_dni_faze1": 459.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 5.361400000000001,
+   "p_30dni": 0.0,
+   "p_cas": 79.8985
+  },
+  "S7 | riziko 1.5 % | FTMO | bez výhody": {
+   "p_projiti": 5.3796,
+   "ci95": 0.04422048012620108,
+   "p_faze1": 13.081499999999998,
+   "median_dni_faze1": 454.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 14.2658,
+   "p_30dni": 0.0,
+   "p_cas": 80.3546
+  },
+  "S7 | riziko 1.5 % | FTMO | se stresem": {
+   "p_projiti": 8.9808,
+   "ci95": 0.05603767276388783,
+   "p_faze1": 15.3931,
+   "median_dni_faze1": 511.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 11.0684,
+   "p_30dni": 0.0,
+   "p_cas": 79.9508
+  },
+  "S7 | riziko 1.5 % | Propr | strategie": {
+   "p_projiti": 14.454500000000001,
+   "ci95": 0.06892173356879236,
+   "p_faze1": 57.676300000000005,
+   "median_dni_faze1": 267.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 35.3316,
+   "p_30dni": 0.0,
+   "p_cas": 50.2139
+  },
+  "S7 | riziko 1.5 % | Propr | bez výhody": {
+   "p_projiti": 5.2372000000000005,
+   "ci95": 0.043664108070957504,
+   "p_faze1": 40.4396,
+   "median_dni_faze1": 258.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 55.7249,
+   "p_30dni": 0.0,
+   "p_cas": 39.0379
+  },
+  "S7 | riziko 1.5 % | Propr | se stresem": {
+   "p_projiti": 10.2319,
+   "ci95": 0.059401201765060474,
+   "p_faze1": 40.7599,
+   "median_dni_faze1": 332.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 45.7492,
+   "p_30dni": 0.0,
+   "p_cas": 44.0189
+  },
+  "medián plató | riziko 1.5 % | HyroTrader | strategie": {
+   "p_projiti": 4.0932,
+   "ci95": 0.03883401145877691,
+   "p_faze1": 10.8512,
+   "median_dni_faze1": 460.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 11.5771,
+   "p_30dni": 9.7654,
+   "p_cas": 74.56429999999999
+  },
+  "medián plató | riziko 1.5 % | HyroTrader | bez výhody": {
+   "p_projiti": 4.1507000000000005,
+   "ci95": 0.039094099739239635,
+   "p_faze1": 10.9459,
+   "median_dni_faze1": 460.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 11.4625,
+   "p_30dni": 9.7722,
+   "p_cas": 74.6146
+  },
+  "medián plató | riziko 1.5 % | HyroTrader | se stresem": {
+   "p_projiti": 2.1064,
+   "ci95": 0.028145154972749106,
+   "p_faze1": 5.5743,
+   "median_dni_faze1": 509.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 21.155099999999997,
+   "p_30dni": 8.8026,
+   "p_cas": 67.9359
+  },
+  "medián plató | riziko 1.5 % | FTMO | strategie": {
+   "p_projiti": 4.4664,
+   "ci95": 0.04048675322654638,
+   "p_faze1": 11.424900000000001,
+   "median_dni_faze1": 466.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 12.605,
+   "p_30dni": 0.0,
+   "p_cas": 82.9286
+  },
+  "medián plató | riziko 1.5 % | FTMO | bez výhody": {
+   "p_projiti": 4.5281,
+   "ci95": 0.04075227505298598,
+   "p_faze1": 11.5254,
+   "median_dni_faze1": 466.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 12.4808,
+   "p_30dni": 0.0,
+   "p_cas": 82.99109999999999
+  },
+  "medián plató | riziko 1.5 % | FTMO | se stresem": {
+   "p_projiti": 2.2977999999999996,
+   "ci95": 0.02936732269715195,
+   "p_faze1": 5.8686,
+   "median_dni_faze1": 513.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 22.646,
+   "p_30dni": 0.0,
+   "p_cas": 75.05619999999999
+  },
+  "medián plató | riziko 1.5 % | Propr | strategie": {
+   "p_projiti": 4.3919,
+   "ci95": 0.04016332288544642,
+   "p_faze1": 38.5859,
+   "median_dni_faze1": 275.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 51.65149999999999,
+   "p_30dni": 0.0,
+   "p_cas": 43.9566
+  },
+  "medián plató | riziko 1.5 % | Propr | bez výhody": {
+   "p_projiti": 4.446,
+   "ci95": 0.040398499668854046,
+   "p_faze1": 38.771899999999995,
+   "median_dni_faze1": 275.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 51.429,
+   "p_30dni": 0.0,
+   "p_cas": 44.125
+  },
+  "medián plató | riziko 1.5 % | Propr | se stresem": {
+   "p_projiti": 2.706,
+   "ci95": 0.03180262709057854,
+   "p_faze1": 23.7303,
+   "median_dni_faze1": 330.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 62.0615,
+   "p_30dni": 0.0,
+   "p_cas": 35.2325
+  },
+  "S7 | riziko 2 % | HyroTrader | strategie": {
+   "p_projiti": 15.6196,
+   "ci95": 0.07115604731137715,
+   "p_faze1": 26.2726,
+   "median_dni_faze1": 456.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 6.2608,
+   "p_30dni": 0.0186,
+   "p_cas": 78.101
+  },
+  "S7 | riziko 2 % | HyroTrader | bez výhody": {
+   "p_projiti": 5.715400000000001,
+   "ci95": 0.04549878171588932,
+   "p_faze1": 13.5881,
+   "median_dni_faze1": 451.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 15.7832,
+   "p_30dni": 0.0171,
+   "p_cas": 78.48429999999999
+  },
+  "S7 | riziko 2 % | HyroTrader | se stresem": {
+   "p_projiti": 9.6902,
+   "ci95": 0.057981558137434844,
+   "p_faze1": 16.3274,
+   "median_dni_faze1": 508.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 12.0632,
+   "p_30dni": 0.0161,
+   "p_cas": 78.2305
+  },
+  "S7 | riziko 2 % | HyroTrader | blok 10": {
+   "p_projiti": 17.6722,
+   "ci95": 0.07476091970040133,
+   "p_faze1": 28.5457,
+   "median_dni_faze1": 461.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 6.4209000000000005,
+   "p_30dni": 0.0692,
+   "p_cas": 75.8377
+  },
+  "S7 | riziko 2 % | HyroTrader | blok 40": {
+   "p_projiti": 13.689699999999998,
+   "ci95": 0.06737276168301738,
+   "p_faze1": 23.9297,
+   "median_dni_faze1": 460.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 5.4489,
+   "p_30dni": 0.0098,
+   "p_cas": 80.8516
+  },
+  "S7 | riziko 2 % | kontrola bariérou": {
+   "vzorec_faze1": 80.93063216830832,
+   "mc_faze1_bez_denniho_a_30d": 26.3565
+  },
+  "S7 | riziko 2 % | FTMO | strategie": {
+   "p_projiti": 15.6224,
+   "ci95": 0.07116124410822779,
+   "p_faze1": 26.276,
+   "median_dni_faze1": 456.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 6.2612000000000005,
+   "p_30dni": 0.0,
+   "p_cas": 78.1164
+  },
+  "S7 | riziko 2 % | FTMO | bez výhody": {
+   "p_projiti": 5.7162999999999995,
+   "ci95": 0.045502146731921295,
+   "p_faze1": 13.589699999999999,
+   "median_dni_faze1": 451.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 15.784799999999999,
+   "p_30dni": 0.0,
+   "p_cas": 78.4989
+  },
+  "S7 | riziko 2 % | FTMO | se stresem": {
+   "p_projiti": 9.6921,
+   "ci95": 0.05798663221693206,
+   "p_faze1": 16.3294,
+   "median_dni_faze1": 508.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 12.063500000000001,
+   "p_30dni": 0.0,
+   "p_cas": 78.2444
+  },
+  "S7 | riziko 2 % | Propr | strategie": {
+   "p_projiti": 15.248700000000001,
+   "ci95": 0.0704604910921553,
+   "p_faze1": 58.4527,
+   "median_dni_faze1": 260.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 38.2979,
+   "p_30dni": 0.0,
+   "p_cas": 46.4534
+  },
+  "S7 | riziko 2 % | Propr | bez výhody": {
+   "p_projiti": 5.507,
+   "ci95": 0.04471090167466543,
+   "p_faze1": 41.0658,
+   "median_dni_faze1": 254.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 58.5897,
+   "p_30dni": 0.0,
+   "p_cas": 35.9033
+  },
+  "S7 | riziko 2 % | Propr | se stresem": {
+   "p_projiti": 10.9063,
+   "ci95": 0.06109677531738394,
+   "p_faze1": 41.7903,
+   "median_dni_faze1": 325.0,
+   "p_denni_limit": 0.0,
+   "p_max_limit": 48.3247,
+   "p_30dni": 0.0,
+   "p_cas": 40.769
+  }
+ }
+}

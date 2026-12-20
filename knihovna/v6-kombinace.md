@@ -1,5 +1,7 @@
 # Kombinace nástrojů: katalog a plán testu (16. 12. 2026)
 
+> **Výsledek testu (16. 12.):** 9 208 kombinací z dat Binance otestováno, **0 prošlo**. Detail: `docs/test-kombinace-2021-2026.md`.
+
 Zadání Duye: naučit se stovky kombinací nástrojů a najít tu s **nejnižší chybovostí a nejvyšším ziskem**.
 
 **Upozornění k poctivosti:** žádný zdroj nedokládá úspěšnost konkrétní kombinace (viz `v5-manual-nastroju.md`).

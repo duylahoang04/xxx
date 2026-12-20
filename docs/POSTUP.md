@@ -111,11 +111,41 @@ Závěr: intraday edge na BTC po nákladech není nikde doložen; nejlépe podlo
 - Test předregistrován v `knihovna/v6-kombinace.md` §5 (trychtýř, OOS 2024–2026, deflated Sharpe, permutace, Wilson).
 - Testy běží ve vlákně „Najít nejlepší kombinace nástrojů“ (toto vlákno nemá přístup k Binance/Deribit).
 
-## 15. Předregistrace S6 (17. 12. 2026)
+## 15. Test 9 208 kombinací nástrojů (16. 12. 13:30–14:15)
+- Zadání Duye: stovky kombinací, nejnižší chybovost a nejvyšší zisk. Plán předregistrovaný v `knihovna/v6-kombinace.md` §5.
+- Postup: stažena data Binance (BTCUSDT perp 1m 2021-01 až 2026-11, OI 5 min, funding) → `scripts/kombinace_data.py`
+  spočítal úrovně (VWAP pásma, profil, IB, naked POC, kulatá čísla…), deltu/CVD a režimy jen z minulosti →
+  `scripts/kombinace_test.py` otestoval všech 9 208 kombinací, které jdou z dat Binance (16 s díky numba) →
+  `scripts/kombinace_vyhodnoceni.py`: výběr top 10 jen na 2021–23, ověření 2024–26, deflated Sharpe, permutace, Monte Carlo challenge.
+- Výsledek: **0 vítězů.** Medián −9,8 bps/obchod po nákladech, −0,9 bps i před náklady. Order flow spouště nejsou lepší než
+  obyčejný dotyk úrovně. Nejlepší kandidát K12487: OOS +4,7 bps, Sharpe 0,16, pravděpodobnost 2-Step 2,9 % (náhoda 1,9 %).
+  Detail: `docs/test-kombinace-2021-2026.md`.
+- Zamítnuto: Deribit (DVOL/GEX) – z prostředí nedostupný; aggTrades (T7) – velký objem dat, bez šance na změnu závěru,
+  protože ani hrubý výsledek spouští není kladný.
+- Chyba během práce: cache numba zapekla nulové náklady → opraveno, viz `journal/chyby.md`.
+
+## 16. Test S5 „Odraz na VWAP ve směru trendu“ (16. 12. 14:15–14:30)
+- Zadání: Duyova strategie, předregistrovaná v `docs/strategie-duy-v1.md` (32 variant). Pravidla po výsledcích neměněna.
+- Postup: `scripts/test_s5_vwap.py` na stejných datech jako test kombinací, funding podle skutečných sazeb, výběr na 2021–23,
+  ověření 2024–26, deflated Sharpe N = 32, permutace, Monte Carlo HyroTrader 2-Step a 1-Step.
+- Výsledek: **neprošla**, všechny varianty záporné. Diagnostika bez nákladů: úspěšnost ~33 % při 2R = nulová hrubá výhoda.
+  Medián stopu 21 bps, náklady ~13 bps na ztrátový obchod. Detail `docs/test-s5-vwap.md`.
+- Chyby během práce: časy převedené přes `asi8` byly v sekundách místo nanosekund (pandas 2.x) → 0 obchodů. Opraveno převodem na datetime64[m].
+
+## 17. Test Hull Suite (TradingView) na BTC denních svíčkách (16. 12. 15:45)
+- Zadání: čísla pro „Hull Suite Strategy“ (HMA 55, jen long / long-short) s náklady a fundingem, srovnání s buy & hold a MA50.
+- Postup: `scripts/test_hull_suite.py`, perp 2021–11/2026 + spot 1d od 2017 (staženo z data.binance.vision), IS/OOS, citlivost délky, MC HyroTrader.
+- Výsledek: Hull55-A IS −22,48 % CAGR, OOS +17,93 %. MA50-A je stejně dobrý nebo lepší. 2-Step ~17 % při páce 1×. Detail `docs/test-hull-suite.md`.
+
+## 18. Předregistrace S6 (17. 12. 2026)
 Hull Suite test (16. 12., větev h53hpo) ukázal, že denní trend je zatím nejlepší, ale obchod celým kapitálem neprojde 5% denním limitem.
 S6 = MA50 / MAX(10) denně + velikost podle ATR stopu + Duyovo riziko 1 % → 0,5 % → pauza. 8 variant + žebřík propadu na vítězi.
 BTC OOS 2024–26 je už „vypálený“ (MA50 viděn v Hull testu), proto je čistý vzorek ETHUSDT perp. Detail: docs/strategie-s6-denni-trend.md.
 Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI, Wyart) potvrzuje náš nález, že order flow vysvětluje současný pohyb, ne další → order flow jen jako filtr režimu.
+
+## 19. Test S6 denní trend (17. 12.)
+- Podle předregistrace `docs/strategie-s6-denni-trend.md`: 8 variant + žebřík, BTC i čisté ETH perp (staženo nově), MC HyroTrader s blokovým bootstrapem a pravidlem 30 dní.
+- Výsledek: neprošla (2 z 5). Kladný Sharpe ~0,7 a DD do 6 % na obou trzích, ale 2-Step ≈ 0 % kvůli pravidlu 30 dní a nízkému výnosu. Detail `docs/test-s6-denni-trend.md`.
 
 ## 16. Kvantová znalostní báze, cyklus 1 (17. 12. 2026)
 - Zadání Duye: jen studium (žádné testy), úroveň quant/market maker, jen volné legální zdroje.
@@ -126,6 +156,29 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
 - Co se nepovedlo: Glosten–Milgrom, Roll a propagátor z BFL za limitem čtení → označeno [Z PAMĚTI – ověřit], přesunuto do kap. 02–03.
 - Nalezen překlep ve Wyart 2008 (b' 0,53 vs. 1,80) a nesoulad R_ℓ v MRR mezi BFL a Wyart.
 
+## 20. Test S7 trend + carry, miliony scénářů (17. 12. 21:40–22:15)
+- Podle `docs/strategie-s7-prereg.md`: fáze A (S7 1/1,5/2 %), B (1 080 variant, PBO CSCV, DSR s efektivním N, plató), C (1 000 000 cest
+  na firmu × riziko × typ, bez výhody, stres dny, bloky 10/40, kontrola vzorcem bariéry). `scripts/test_s7.py`.
+- Výsledek: neprošla (1 z 9). OOS Sharpe 0,26–0,37, DD 6–7 %, PBO 0,90, DSR 0,33, permutace p 0,18, projití max 15,6 % vs 5,7 % bez výhody.
+- Rozdíl vzorec vs MC (77 vs 16 %) vysvětlen časovým limitem 730 dní (ověřeno simulací Brownova pohybu), ne chybou.
+
+## 21. Diagnóza backtestů a test S8 (17. 12. 22:05–22:45)
+- Zadání Duye: „co děláme špatně, co zlepšit, naprav to“. Prošel jsem kód S6/S7 a výsledky S1–S7.
+- Spočítal jsem laťku: `scripts/challenge_matematika.py` (MC FTMO 2-Step, Sharpe × volatilita × okno 6 m / 1 rok / 5 let,
+  i nová pravidla 10/6 % a 3 % denně). Výsledek: do 6 měsíců s šancí ≥ 40 % je potřeba Sharpe ~1,0; štěstí projde v ~21 %.
+- Předregistrace S8 (commit 07b76a3) → test S6 beze změny na NQ 2010–11/2026 (`scripts/test_s8_nq_trend.py`): Sharpe −0,10, 0 z 6 kritérií.
+  Kontrola motoru jednoduchým výpočtem close-to-close (L+S 0,18, long 0,85, držení 0,92) potvrdila směr.
+- Nalezené chyby: S6 denní výnos jako rozdíl equity (< 5 % vliv), MC limit 730 dní, malá velikost pozic vůči cíli. `journal/chyby.md`.
+- Nezávislý audit S8 dělal agent Auditor backtestu (souběžně).
+- Doporučení: šíře (trend na 15–25 trzích FTMO, denní data z Databento kreditu se souhlasem), rozhodnout časový rámec,
+  zamknout poslední rok dat jako finální kontrolu. `docs/diagnoza-backtestu.md`.
+
+## 22. Test S9 trend na 30 trzích (18. 12. 21:40–22:40)
+- Cena dat přes `metadata.get_cost` (zdarma): 23 trhů 1,80 USD, 30 trhů ~2,1 USD; Duy schválil „obojí“. Stáhl jsem 30 trhů `.v.0` + `.v.1`
+  (3,10 USD), druhý kontrakt kvůli přesnému rolování (výnos z téhož kontraktu; oprava chyby S8).
+- Kontrola dat (`vysledky/s9_kontrola_dat.csv`), pak zamčená předregistrace (commit d3bbd9b), pak výpočet (`scripts/test_s9_trhy.py`).
+- Výsledek: A Sharpe −0,72, B −0,54, žádný trh po korekci, zamčený rok neotevřen. Rozpad nákladů ukázal hrubou výhodu TSMOM 0,42
+  a že přirážka CFD ničí klidné trhy. `docs/test-s9.md`.
 ## 18. 12. 2026 – agent Quant researcher (`/quant`)
 - Zadání: Duy poslal přepis videa „jak se stát quant researcherem“ a chtěl agenta, který bude dělat quant researchera a hledat na internetu.
 - Z videa převzato do metody: problém, který stojí za to A je řešitelný; kritické čtení předpokladů a „future work“; disertace (nedávné nebo zakladatelské); základy před módou (žádné LSTM předpovědi); rozumět, ne přepisovat.
