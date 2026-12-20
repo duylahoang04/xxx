@@ -154,3 +154,8 @@ Kontext: TikTok shrnutí mikrostruktury (Lillo-Farmer, Bouchaud, Tóth, Cont OFI
   v `knihovna/neoverene/REGISTR.md` (N7). Nic netestováno, nic nezaplaceno.
 - N8: celý účet @kovaalpha stažen (yt-dlp seznam + obrázky z dat stránky, Duy povolil hosty TikToku), 333 slidů přečetli 4 agenti,
   výsledek `knihovna/neoverene/kovaalpha-ucet.md`. Nejlepší nový kandidát: noise-area intradenní momentum US100/US500. Netestováno.
+
+## 20. 12. 2026 – S14: noise-area intradenní momentum na NQ (z TikToku @kovaalpha → Zarattini, Aziz, Barbon 2024)
+- Předregistrace zamčena (860a14b), test 19 s. OOS 2019–11/2025 čistý Sharpe 1,21 (t 3,1), 2× náklady 1,02, permutace p 0,0008.
+- NEPROŠLA 6/8: DSR 0,73 (N 107) a FTMO 6 měs. (chybně malá velikost, zapsáno v journal/chyby.md). Bez časového limitu 85 % vs 1 %.
+- IS 2010–18 jen 0,25 → riziko režimu. Další krok: S14b (ES + NQ, velikost pro FTMO, audit kódu), holdout zamčený. Soud se tentokrát nekonal (šetření tokenů).
