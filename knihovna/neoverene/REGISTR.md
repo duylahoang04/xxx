@@ -4,6 +4,8 @@ Postup a známky A–E: `POSTUP-OVERENI.md`. Nejnovější nahoře.
 
 | # | Datum | Odkud | Tvrzení | Známka | Kde je rozbor |
 |---|---|---|---|---|---|
+| N17 | 20. 12. 2026 | TikTok @vantor.quant (foto, 12/2026) | „VNTR algo“ NQ+zlato (2 MNQ + 10 MGC), 431 dní, +143 690 USD, Sharpe 2,34, 90 %+ zelených měsíců | **C** (jen backtest; OOS 2,6× lepší než IS; propad −20,7k; denní stop −1 500 zasažen 171/431 dní a „není v kódu bota“; Sharpe z 1,7 roku ±1,5) | tento soubor, N16–N17 |
+| N16 | 20. 12. 2026 | TikTok @arc.light2 („Quantis“, foto, 12/2026) | NQ+zlato, 3 225 obchodů 2020–10/2026, 22/22 zelených měsíců, Sharpe 2,89, t 7,8 | **C** (vnitřně konzistentní, ale 2025–26 = 0,47 R/obchod vs průměr 0,136 R; roky 2020–23 jen ~7k/rok, 2021 +1k; dvě různá čísla pro 2025/2026; MC míchá obchody nezávisle) | tento soubor, N16–N17 |
 | N15 | 20. 12. 2026 | Instagram Bryan Liu (reel 11. 10. 2026) | 5 datových zdrojů zdarma pro quant projekty | **B** (zdroje existují); pro nás jen FRED, ostatní makro/krypto | tento soubor, N11–N15 |
 | N14 | 20. 12. 2026 | Instagram „After Hours Quant“ (Liam, reel 30. 11. 2026) | 6 typů strategií se vzorci | **B** (vzorce správné, sám píše „not backtested“); vše kromě párů a market makingu už máme otestované | tento soubor, N11–N15 |
 | N13 | 20. 12. 2026 | Instagram @sorhan.hq (reel 24. 11. 2026) | quant předpovídá denní výnosy, korelace ~5 % stačí, plat 100–200 tis. USD | **B** pojem (IC), **D** plat | tento soubor, N11–N15 |
@@ -16,6 +18,14 @@ Postup a známky A–E: `POSTUP-OVERENI.md`. Nejnovější nahoře.
 | N3 | 17. 12. 2026 | TikTok „Bryan“ (video z 2. 10., „learn these concepts for quant finance“) | 28 studijních zdrojů v 7 tématech | B (zdroje existují), pro náš cíl většinou nepodstatné | tento soubor, N3 |
 | N2 | 17. 12. 2026 | Gemini (text, který Duy poslal) | Claude nejde provozovat v mikrosekundách; mozek oddělit od reflexů | B (viz níže) | tento soubor, N2 |
 | N1 | 17. 12. 2026 | TikTok @zscored (série o mikrostruktuře a matematice prop firem) | 16 zásad | většinou B/D: studie existují, čísla jsem znovu neověřoval | `../v7-poznatky-zscored.md` |
+
+## N16–N17: dva „NQ + zlato“ algo účty z TikToku (20. 12. 2026)
+
+Kontrola čísel (Quantis): E[R]=0,576·0,97−0,424=0,135 R ✓, Kelly 0,139 ✓, t=0,136/0,995·√3225=7,8 ✓. Ale 2025–26: 91 129/650 = 140 USD = 0,47 R/obchod a win 69 % vs celek 0,136 R a 57,6 % → „v3.3 live setup“ je laděná na období, které ukazuje. Roční sloupce 2025 35 184 a 2026 43 432 vs součet měsíců 40 784 a 50 345 (jiná verze pravidel). 2020–23 dohromady ~28k (2021 +1 030) → výhoda hlavně 2024–26 = režim (býčí zlato, rally NQ). MC „0,2 % ztrátových let“ míchá obchody nezávisle, skutečná historie má rok 2021 skoro nulový.
+
+VNTR: IS 195 dní +40k, OOS 236 dní +103,7k (OOS lepší = podezřelé, nebo režim 2025–26). Max DD −20 717 USD; denní stop −1 500 „research rule, not in the bot code“, ale je to nejčastější výsledek dne (171 z 431). Výběr velikosti zlata a stopu z mřížky ~90 kombinací na stejných datech. Sharpe 2,34 z 1,7 roku: SE ≈ √((1+SR²/2)/1,7) ≈ 1,5. Na FTMO 100k (denní 3 000, max 10 000) by DD 20,7k účet zničil; velikost /4 → ~83 USD/den.
+
+Co si vzít: (1) oba profitují z NQ + zlata 2024–26; (2) VNTR profil (43 % zelených dní, výhra/ztráta 1,94, šikmost +1,24) = intradenní momentum jako naše S14; (3) Quantis má 8 nekorelovaných modelů (ρ≈0). Kandidát pro nás: S14 (pásmo šumu) i na zlatě jako druhý trh portfolia – vlastní předregistrace, 1m GC data (ODHAD ~10–15 USD, cena přes get_cost před nákupem).
 
 ## N11–N15: další Instagram reely (20. 12. 2026)
 
