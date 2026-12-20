@@ -187,6 +187,13 @@ Poplatek FTMO Futures na ftmo.com nenalezen → ODHAD 5 USD/RT. Detail docs/test
 - 18. 12. S11 (momentum poslední půlhodiny NQ): NEPROŠLA 0/9 (docs/test-s11.md). Počítadlo pokusů N = 107.
 - 20. 12. Kanál Václav Kuchryk: 31 videí přes Gemini → docs/videa-kuchryk.md + knihovna/videa/kuchryk/. Hlavní nové: portfolio nekorelovaných strategií, krypto universe top 50, stop dle typu strategie.
 
+## S14b pásmo šumu NQ + ES, velikost FTMO (20. 12. 2026)
+- Předregistrace → soud (obhájce, žalobce, soudce; 1 kolo kvůli tokenům) → 7 povinných úprav (korelace NQ/ES 0,92, laťka DSR ≈ Sharpe 1,6,
+  test mechanismu, bez 10 nejlepších dnů, rolování ES, pásmo vol FTMO, URL pravidel) → zamčeno acf28a0.
+- ES.v.0 1m z Databento za 21,04 USD (Duy schválil kartou), holdout oddělen do zvláštního souboru před analýzou.
+- `scripts/test_s14b.py`: NQ část ověřena proti S14 (Sharpe 1,21 shodně). Výsledek 7/10, neprošla (ES t 1,96, DSR 0,59, mechanismus a).
+- Audit agentem Auditor: bez chyby měnící verdikt. `docs/test-s14b.md`.
+
 ## 20. 12. 2026 – 6 studií z fotek (RL, LOB, LLM agenti)
 Duy poslal fotky 6 studií. Nalezeny přes OpenAlex, staženy z arXiv/ACL (zdarma), každou celou přečetl agent (sonnet).
 Karty + souhrn: knihovna/studie-2026-12-20/. Žádná strategie; převzaty metody (pásmo bez obchodování, skluz dle velikosti, N pro LLM kandidáty).

@@ -1,0 +1,267 @@
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:133: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  res["korelace_OOS_denni_NQ_ES"] = round(float(pd.concat([oos(bn.lev * bn.ciste), oos(be.lev * be.ciste)], axis=1).dropna().corr().iloc[0, 1]), 3)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:109: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  d = pd.concat([ra, rb], axis=1).fillna(0.0)
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:167: Pandas4Warning: Sorting by default when concatenating all DatetimeIndex is deprecated.  In the future, pandas will respect the default of `sort=False`. Specify `sort=True` or `sort=False` to silence this message. If you see this warnings when not directly calling concat, report a bug to pandas.
+  akt = (oos(pd.concat([bn.n, be.n], axis=1).fillna(0).sum(1)) > 0).values
+/home/user/mf-millionaire-trading/scripts/test_s14b.py:167: Pandas4Warning: Starting with pandas version 4.0 all arguments of sum will be keyword-only.
+  akt = (oos(pd.concat([bn.n, be.n], axis=1).fillna(0).sum(1)) > 0).values
+{
+ "dny_v_datech": {
+  "NQ": 3773,
+  "ES": 3853,
+  "ES_prvni": "2010-06-07",
+  "ES_posledni": "2025-11-26"
+ },
+ "IS NQ": {
+  "dnu": 2031,
+  "sharpe": 0.23,
+  "t": 0.65,
+  "rocne": 0.0243
+ },
+ "IS ES": {
+  "dnu": 2084,
+  "sharpe": -1.104,
+  "t": -3.18,
+  "rocne": -0.168
+ },
+ "IS portfolio": {
+  "dnu": 2118,
+  "sharpe": -0.478,
+  "t": -1.39,
+  "rocne": -0.0739
+ },
+ "OOS NQ": {
+  "dnu": 1666,
+  "sharpe": 1.211,
+  "t": 3.11,
+  "rocne": 0.1786
+ },
+ "OOS ES": {
+  "dnu": 1693,
+  "sharpe": 0.755,
+  "t": 1.96,
+  "rocne": 0.1046
+ },
+ "OOS portfolio": {
+  "dnu": 1720,
+  "sharpe": 1.063,
+  "t": 2.78,
+  "rocne": 0.1391
+ },
+ "OOS_1 NQ": {
+  "dnu": 843,
+  "sharpe": 0.887,
+  "t": 1.62,
+  "rocne": 0.1247
+ },
+ "OOS_1 ES": {
+  "dnu": 857,
+  "sharpe": 0.588,
+  "t": 1.08,
+  "rocne": 0.0808
+ },
+ "OOS_1 portfolio": {
+  "dnu": 871,
+  "sharpe": 0.803,
+  "t": 1.49,
+  "rocne": 0.102
+ },
+ "OOS_2 NQ": {
+  "dnu": 823,
+  "sharpe": 1.542,
+  "t": 2.79,
+  "rocne": 0.2365
+ },
+ "OOS_2 ES": {
+  "dnu": 836,
+  "sharpe": 0.943,
+  "t": 1.72,
+  "rocne": 0.1294
+ },
+ "OOS_2 portfolio": {
+  "dnu": 849,
+  "sharpe": 1.334,
+  "t": 2.45,
+  "rocne": 0.1785
+ },
+ "po_zverejneni_2024-06+ NQ": {
+  "dnu": 358,
+  "sharpe": 1.112,
+  "t": 1.33,
+  "rocne": 0.1929
+ },
+ "po_zverejneni_2024-06+ ES": {
+  "dnu": 364,
+  "sharpe": 0.206,
+  "t": 0.25,
+  "rocne": 0.0201
+ },
+ "po_zverejneni_2024-06+ portfolio": {
+  "dnu": 370,
+  "sharpe": 0.722,
+  "t": 0.87,
+  "rocne": 0.1015
+ },
+ "obchody OOS NQ": {
+  "n": 1555,
+  "win": 0.4051,
+  "bp_hrube": 5.03,
+  "bp_ciste": 4.44
+ },
+ "obchody OOS ES": {
+  "n": 1574,
+  "win": 0.3869,
+  "bp_hrube": 3.43,
+  "bp_ciste": 1.6
+ },
+ "korelace_OOS_denni_NQ_ES": 0.684,
+ "naklady_2x": {
+  "sharpe": 0.569,
+  "t": 1.49
+ },
+ "cfd": {
+  "sharpe": 0.569,
+  "t": 1.49
+ },
+ "zpozdeni_1": {
+  "sharpe": 0.854,
+  "t": 2.23
+ },
+ "zpozdeni_5": {
+  "sharpe": 0.615,
+  "t": 1.61
+ },
+ "perm_p": 9.999000099990002e-05,
+ "dsr_N112": {
+  "dsr": 0.5896,
+  "lat_nahody": 0.984
+ },
+ "dsr_N150": {
+  "dsr": 0.5469,
+  "lat_nahody": 1.022
+ },
+ "mechanismus": {
+  "bp_10_00_11_30": 3.82,
+  "bp_14_00_15_30": 3.63,
+  "bp_long": 4.86,
+  "bp_short": 1.22,
+  "bp_rrod_horni_tretina": 7.41,
+  "bp_rrod_dolni_tretina": 0.3,
+  "bp_opex": 1.37,
+  "bp_ostatni": 3.08,
+  "n_rano": 1712,
+  "n_vecer": 661
+ },
+ "bez_10_nejlepsich": 0.544,
+ "long_only_intraday": 0.139,
+ "ftmo": {
+  "k": 0.4528,
+  "denni_vol_IS": 0.004,
+  "denni_vol_OOS": 0.00372,
+  "nejhorsi_den_OOS": -0.0224,
+  "max_dd_OOS": 0.0669,
+  "okno_2520": {
+   "pass_": 0.99513,
+   "bez_vyhody": 0.21542,
+   "polovicni_vyhoda": 0.86557
+  },
+  "okno_252": {
+   "pass_": 0.02747,
+   "bez_vyhody": 0.00069,
+   "polovicni_vyhoda": 0.00491
+  },
+  "okno_126": {
+   "pass_": 0.00016,
+   "bez_vyhody": 0.0,
+   "polovicni_vyhoda": 1e-05
+  }
+ },
+ "kriteria": {
+  "1 ES OOS Sharpe>=0,7 a t>=2": false,
+  "2 portfolio OOS Sharpe>=1 a t>=2,5": true,
+  "3 2x naklady a CFD >0": true,
+  "4 poloviny >0 portfolio i ES": true,
+  "5 zpozdeni 1 a 5 >0": true,
+  "6 permutace p<0,05": true,
+  "7 DSR N112 >=0,95": false,
+  "8 FTMO bez limitu >=60 % a +20 p.b. a vol 0,3-0,5 %": true,
+  "9 mechanismus a+b+c": "False",
+  "10 bez 10 nej. dnu >0 a nad long-only": true
+ },
+ "proslo_1_10": "7/10 (11 = audit)"
+}
