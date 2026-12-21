@@ -188,7 +188,8 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - **YouTube** z cloudu nejde přímo → skill `watch` přes Gemini (GEMINI_API_KEY) nebo Duyův počítač.
 
 ## 7. Prostředí a nástroje
-- Repo: `duylahoang04/xxx` (soukromý, dříve `mf-millionaire-trading`), větev `main`. Veřejná kopie bez přepisu chatu: `mf-millionaire-trading-verejne`.
+- Repo: `duylahoang04/xxx` (dříve `mf-millionaire-trading`), větev `main`. **21. 12. 2026 ověřeno: je VEŘEJNÉ**, čeká na rozhodnutí Duye (`docs/slepa-mista.md` č. 1).
+  Kopie bez přepisu chatu `mf-millionaire-trading-verejne` je zatím soukromá.
 - Sdílená data projektu: `/mnt/project-files/data/` (mimo git).
 - Cloudové prostředí projektu: „mf-millionaire-trading“ (env_0137xpGY7LwKmpMsAK174LSa), povoleno: OpenAlex, arXiv,
   Binance, Bybit, Deribit, YouTube. Navíc nepoužívané „Obchodní výzkum (data + YouTube)“ (Duy ho může smazat).
