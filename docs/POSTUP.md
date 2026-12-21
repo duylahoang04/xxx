@@ -384,6 +384,11 @@ S14f při 2–2,5× nákladech: Sharpe 1,15–1,07, challenge do roka ~58–61 %
 Jiný model přepsal S14f od nuly z minutových dat a dostal stejná čísla (1,326 / 1,193). Pak přepočet nákladů podle změřeného spreadu, období po zveřejnění
 studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučení: `docs/audit-nezavisly-2026-12-21.md`. Kód se neopravoval, čeká na Duye.
 
+## 21. 12. 2026 – slepá místa, kolo 1 (soukromí repa)
+- Viditelnost ověřena přes GitHub API i otevřením bez přihlášení; soukromá repa projektu pro kontrolu vrátila 404.
+- Celá historie větví a PR prohledána podle vzorů klíčů a hesel: nic. Registr: `docs/slepa-mista.md`.
+- Kolo 2 (role AI): Duy vybral stínový zápis AI rozhodnutí před otevřením burzy. Pravidla zamčena předem v `docs/ai-rozhoduje-prereg.md`.
+
 ## 21. 12. 2026 23:50 – Signály S14f na mobil (Duy: „ano jsem připravený“, bude dostupný 16–22 h)
 - Cesty: TradingView zdarma nemá technická upozornění, cloud má Yahoo se zpožděním 10 min → zvolen MT5 indikátor na Macu + push zprávy (0 Kč, ceny FTMO).
 - `mt5/S14f_signaly.mq5`: pravidla S14f + soulad FTMO, velikost jako paper, stop R1. Bez obchodních funkcí. VWAP bez objemu (shoda 99,4 % rozhodnutí).
