@@ -10,6 +10,7 @@ import strazce_dat as SD  # noqa: E402
 import challenge_do_roka as C  # noqa: E402
 import ftmo_soulad_s14f as FS  # noqa: E402
 
+S.OOS_END = pd.Timestamp("2025-11-30")  # jiný import ho přepisuje na 2026 -> holdout by se četl
 PREREG = "docs/strategie-s26-prereg.md"
 TICK = 0.25; KOS = 0.0005; VA = 0.70; RISK = 0.005
 I_KONEC_SIG = 900 - 570   # 15:00 ET (index minuty začínající 15:00)

@@ -65,3 +65,8 @@ Každá chyba: datum, co se stalo, proč, co jsme změnili, jak jsme to ověřil
 ## 21. 12. 2026 – simulace challenge v testu holdoutu měla cíl fáze 2 +5 % místo +6 %
 Co: `scripts/test_s14f_holdout.py` použil starý cíl 5 %. Proč: opsáno ze staré verze pravidel. Dopad: žádný (cesta fázi 1 nedokončila).
 Změna: opraveno na 6 % (FTMO 2-Step Swing od 17. 12. 2026, `docs/ftmo-pravidla-2step-swing.md`).
+
+## 21. 12. 2026 – S26 načetl holdout NQ kvůli importu
+Co: `scripts/test_s26.py` importoval `ftmo_soulad_s14f`, který nastavuje `S.OOS_END = 2026-11-30`, takže se načetla data až do 11/2026.
+Proč: sdílený modul mění globální proměnnou jiného modulu při importu. Dopad: žádný na verdikt. Holdout byl už spotřebovaný (S14f)
+a kritéria se filtrují podle data. Změna: test nastavuje `S.OOS_END` po importech. U nových testů kontrolovat poslední datum v datech.

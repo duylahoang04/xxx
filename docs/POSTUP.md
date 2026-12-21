@@ -361,3 +361,11 @@ S14f při 2–2,5× nákladech: Sharpe 1,15–1,07, challenge do roka ~58–61 %
 ## 21. 12. 2026 17:30 – 6 YouTube kanálů (SMB, Raffaello, IQ Capital, Lewis Jackson, BMG, playlist)
 - yt-dlp výpis kanálů (2 645 videí) → výběr 308 (malé celé, SMB/Lewis podle názvu) → Gemini `watch` se skeptickou otázkou → 180 hotovo, pak limit 429.
 - 3 agenti výtahy po kanálech, Žalobce útok na 8 kandidátů. Závěr: nic hotového; levný test zaslouží jen návrat do value area na NQ. `docs/videa-6-kanalu.md`.
+
+## 21. 12. 2026 19:55 – S26: návrat do value area (Duy 19:48 „zkusme kandidáta a spusť další test“)
+- Zdroj: rozbor videí `docs/videa-6-kanalu.md`, kandidát B (IQ Capital). Pravidla doplněna podle Market Profile (Steidlmayer, Dalton:
+  value area 70 %, POC). Pravidlo 80 % je jen tvrzení praktiků (ODHAD).
+- Předregistrace, potom zkrácený soud (obhájce a žalobce paralelně, soudce): 6 povinných úprav, pak zámek cd76df0.
+- Test `scripts/test_s26.py` (30 s): NEPROŠLO 0/5. OOS −0,01, IS −2,57, hrubě OOS 0,48. Náklady na úzkých stopech sežerou slabou
+  hrubou výhodu. Nekorelovaná s S14f, ale nevydělává. Varianty se nezkouší. N = 133. Detail `docs/test-s26.md`.
+- Chyba: import přepsal konec OOS, takže se načetl spotřebovaný holdout. Do kritérií nevstoupil. Zapsáno v journal/chyby.md a opraveno.
