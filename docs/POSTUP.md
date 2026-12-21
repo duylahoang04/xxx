@@ -340,3 +340,8 @@ S14f při 2–2,5× nákladech: Sharpe 1,15–1,07, challenge do roka ~58–61 %
 - Výsledky 7 největších firem Nasdaqu (NVDA, AAPL, MSFT, AMZN, GOOGL, META, TSLA; data yfinance, den reakce = další seance po zveřejnění po zavření), 2015–11/2026:
   244 dní, průměr S14f +0,13 % vs ostatní +0,07 %, velký den 7,4 % vs 3,3 %; rozdíl NEPRŮKAZNÝ (p 0,34).
 - Závěr: S14f už tyto dny chytá sama (jde po pohybu, nepotřebuje vědět proč). Případné „větší sázka v den výsledků“ = nový parametr na viděných datech → jen kandidát s preregistrací. Počítá se jako pohled do dat (N ≈ 129).
+
+## 21. 12. 2026 12:45 – S23 (výsledky velkých firem), Duy OK 12:32
+- Prereg 7941ae9 (pevně ×1,5, žádné ladění), kalendář výsledků z yfinance (config/vysledky_firem.csv).
+- 5/5 srovnávacích kritérií, ale malé: Sharpe 2019+ 1,11→1,18 (2× náklady), challenge 61→63,5 %. DSR 0,68 → strážce NEPROŠLO absolutně, verdikt KANDIDÁT.
+- Do paperu jako stín (ucet_S23_pct). Podrobně docs/test-s23.md. N = 129.

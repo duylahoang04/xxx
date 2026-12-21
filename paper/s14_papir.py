@@ -128,7 +128,12 @@ def prehraj_den(D, i: int, k_ftmo: float, nasobek_r2: float = 1.0):
     ech = min(4.0, lev * k_ftmo * CH_NASOBEK)
     rch = ech * w <= -CH_R1
     uch = (-CH_R1 - ech * 2.5 * 0.25 / C[i][-1]) if rch else ech * gn
-    return dict(ucet_CH_pct=round(uch * 100, 4), CH_R1_zasah=bool(rch), ucet_R12_pct=round(u12 * 100, 4), nejhorsi_R12_pct=round(min(w12, u12) * 100, 4), R1_zasah=bool(r1),
+    # S23 stín (docs/strategie-s23-prereg.md, KANDIDÁT): v den reakce na výsledky 7 megafirem velikost challenge ×1,5 (strop 4)
+    s23 = den_reakce(pd.Timestamp(dny[i]).date(), pd.Timestamp(dny[i - 1]).date())
+    e23 = min(4.0, ech * (1.5 if s23 else 1.0))
+    r23 = e23 * w <= -CH_R1
+    u23 = (-CH_R1 - e23 * 2.5 * 0.25 / C[i][-1]) if r23 else e23 * gn
+    return dict(S23_den_vysledku=bool(s23), ucet_S23_pct=round(u23 * 100, 4), ucet_CH_pct=round(uch * 100, 4), CH_R1_zasah=bool(rch), ucet_R12_pct=round(u12 * 100, 4), nejhorsi_R12_pct=round(min(w12, u12) * 100, 4), R1_zasah=bool(r1),
                 R2_polovina=bool(nasobek_r2 < 1.0), ucet_A_pct=round(uA * 100, 4), nejhorsi_A_pct=round(min(wA, uA) * 100, 4),den=dny[i].date().isoformat(), obchodu=n, hrube_bp=round(gh * 1e4, 2), ciste_bp=round(gn * 1e4, 2),
                 nejhorsi_bp=round(w * 1e4, 2), sd=round(sd, 5), expozice=round(expo, 3),
                 ucet_pct=round(expo * gn * 100, 4), nejhorsi_ucet_pct=round(expo * w * 100, 4),
@@ -136,6 +141,15 @@ def prehraj_den(D, i: int, k_ftmo: float, nasobek_r2: float = 1.0):
 
 
 R1_LIMIT, R2_PROPAD = 0.015, 0.03
+
+
+def den_reakce(den, predchozi) -> bool:
+    """S23: zveřejnění výsledků NVDA/AAPL/MSFT/AMZN/GOOGL/META/TSLA před 12:00 ET dnes, nebo od 12:00 ET po předchozí seanci."""
+    E = pd.read_csv(Path(__file__).resolve().parent.parent / "config/vysledky_firem.csv")
+    for t in pd.to_datetime(E.zverejneni_ny):
+        if (t.hour < 12 and t.date() == den) or (t.hour >= 12 and predchozi <= t.date() < den):
+            return True
+    return False
 CH_NASOBEK, CH_R1 = 2.5, 0.02  # režim challenge, fáze 1
 
 
