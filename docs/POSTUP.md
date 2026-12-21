@@ -236,3 +236,8 @@ Duy zvolil na kartě). GC 1m stáhlo vlákno S9 (9,03 USD). Výsledek `docs/sim-
 - Předregistrace → soud (1 kolo + soudce, 7 povinných úprav) → zámek 3d6f368 → test `scripts/test_s14c.py` → `docs/test-s14c.md`.
 - A NEPROŠLA 7/10, ale zlepšila IS z 0,25 na 0,66 (p 0,0003) a OOS na 1,33; FTMO 12 m 3,0 → 10,6 %. B a C bez efektu.
 - Zamítnuto: přelaďovat A po testu (normalizace expozice) – pravidla zamčena; chyba zapsána do `journal/chyby.md`.
+
+## 21. 12. 2026 – Risk management: věda + pod-fondy + slavní manažeři
+4 agenti paralelně (velikost pozice, propady a stopy, pod-fondy, slavní manažeři), zdroje OpenAlex/arXiv/volné články, paywall neobcházen.
+Výstup knihovna/risk-management/ (0-souhrn.md + A–D + sim_cil_vs_limit.py). Podložené: zlomek Kelly, 1/N, vol targeting ořezává extrémy, kontrola propadu.
+Anekdoty: PTJ, Druckenmiller, čísla Millennia (jen z druhé ruky). Návrh pravidel pro FTMO je ODHAD, ověřit na dnech S14.
