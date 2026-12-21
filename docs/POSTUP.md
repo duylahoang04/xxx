@@ -354,3 +354,6 @@ S14f při 2–2,5× nákladech: Sharpe 1,15–1,07, challenge do roka ~58–61 %
 ## 21. 12. 2026 13:20 – S25: Markovovy režimy (HMM) na S14f (Duy 13:12 „použij nástroj správně … maximální jistota“)
 - Rešerše praxe (filtrované ne vyhlazené pravděpodobnosti, přeodhad jen na minulosti, srovnání se základnou), prereg zámek bfbd4f8, přes strážce.
 - 0/4: OOS Sharpe 1,33 → 0,45; režimy nemají stálý vztah k zisku (IS opačně než OOS); DSR 0,06, N 132. Žádný práh ani směr nepomohl. `docs/test-s25.md`.
+
+## 21. 12. 2026 13:30 – Sebereflexe (Duy: „kde je chyba, kterou přehlížíme“)
+- `docs/sebereflexe-2026-12-21.md`: 37 % ztrátových měsíců je matematika Sharpe 1,3; cesta dál = 2. nezávislá strategie + změřit provedení ve Free Trial, ne další filtry na S14f.
