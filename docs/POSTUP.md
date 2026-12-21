@@ -402,3 +402,4 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 ## 22. 12. 2026 – návrh S27 (opční tok)
 - Duy chtěl nový kvantový model z order flow / option flow jako doplněk S14f. Nalezena veřejná řada GEX/DIX, ověřena jen předpověď velikosti pohybu, ne zisk.
 - Směr podle DIX, denní obrat při vysoké gammě, filtr S14f a noční drift zamítnuty bez testu, důvody v `docs/navrh-s27-tlak-zajisteni.md`.
+- Duy schválil soud a jeden test. Soud změnil signál z nejnižší pětiny GEX na GEX < 0, zpřísnil srovnání, swap, FTMO a DSR. Test jednou: 6/8, neprošla. Podrobně `docs/test-s27.md`, N = 134.

@@ -21,3 +21,6 @@
 {"typ": "otevreni", "dataset": "nq_1m", "zona": "IS", "strategie": "S26", "prereg": "None", "commit": null, "uz_videno": true, "cas": "2026-12-21T18:52:09+00:00"}
 {"typ": "otevreni", "dataset": "nq_1m", "zona": "OOS", "strategie": "S26", "prereg": "docs/strategie-s26-prereg.md", "commit": "cd76df0878f043d5c1631fa2d7b5dcc815d9cb1a", "uz_videno": true, "cas": "2026-12-21T18:52:09+00:00"}
 {"typ": "vysledek", "strategie": "S26", "dataset": "nq_1m", "zona": "OOS", "prereg": "docs/strategie-s26-prereg.md", "n": 133, "sharpe": -0.007, "latka_nahody": 1.028, "dsr": 0.004, "verdikt": "NEPROŠLO", "cas": "2026-12-21T18:52:36+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "IS", "strategie": "S27", "prereg": "None", "commit": null, "uz_videno": true, "cas": "2026-12-21T23:36:20+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "OOS", "strategie": "S27", "prereg": "docs/strategie-s27-prereg.md", "commit": "9565671c554b8c44a52891671a0ea9ff31c0e7c0", "uz_videno": true, "cas": "2026-12-21T23:36:21+00:00"}
+{"typ": "vysledek", "strategie": "S27", "dataset": "nq_1m", "zona": "OOS", "prereg": "docs/strategie-s27-prereg.md", "n": 134, "sharpe": 0.879, "latka_nahody": 1.015, "dsr": 0.339, "verdikt": "NEPROŠLO", "cas": "2026-12-21T23:36:36+00:00"}
