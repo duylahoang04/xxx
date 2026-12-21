@@ -28,6 +28,7 @@ sys.path.insert(0, str(K / "scripts"))
 import test_s14_noise_area as s14  # noqa: E402  (stejná logika jako backtest)
 import test_s14f as s14f  # noqa: E402  (S14f: opravený vstup podle studie, od 21. 12. 2026)
 import test_s14c as s14c  # noqa: E402  (varianta A: velikost podle síly dne)
+import ftmo_soulad_s14f as fs  # noqa: E402  (pravidla FTMO: pátek/svátek, FOMC – docs/ftmo-soulad-s14f.md)
 
 SLOZKA = Path("/mnt/project-files/paper")
 ARCHIV = SLOZKA / "nq_yahoo_1m.parquet"
@@ -108,7 +109,8 @@ def prehraj_den(D, i: int, k_ftmo: float, nasobek_r2: float = 1.0):
     sd = np.std(dret[i - 15:i - 1], ddof=1)
     lev = min(4.0, 0.02 / sd) if sd > 0 else 0.0
     expo = min(4.0, lev * k_ftmo)
-    gh, gn, w, n, ob = s14f.den_obchody(O[i], H[i], L[i], C[i], V[i], C[i], sig, C[i - 1, -1], 0, 0.0)
+    # od 21. 12. 2026 s pravidly FTMO (žádný vstup v pátek/před svátkem 15:00+ ET, v den FOMC flat od 13:30)
+    gh, gn, w, n, ob = fs.den_obchody_den(pd.Timestamp(dny[i]).date(), O[i], H[i], L[i], C[i], V[i], C[i], sig, C[i - 1, -1], 0, 0.0)
     # varianta A (S14c, prahy a k z IS, vysledky/s14c_vysledky.json): násobek 1,5 / 1,0 / 0,5 podle |vstup / včerejší close − 1|
     a = konf_A()
     obA = s14c.den(O[i], H[i], L[i], C[i], V[i], C[i], sig, C[i - 1, -1], 1.5, 0.0, False)
