@@ -6,7 +6,7 @@ Každý obchodní den po 16:10 NY:
   3. zapíše obchody a den do deníku a porovná živé výsledky s očekáváním z backtestu.
 
 Neobchoduje, nepřipojuje se k žádnému účtu. Spread FTMO tím neměříme (Yahoo dává jen ceny, ne bid/ask);
-náklad = stejný model jako backtest (1,5 ticku na stranu, ODHAD do změření na FTMO MT5).
+náklad = 0,975 bodu na stranu (změřený spread FTMO 1,45/2 + skluz 0,25 ODHAD, konfigurace.json).
 
 Spuštění: python3 paper/s14_papir.py [--den YYYY-MM-DD] [--dopln]
   --dopln  přehraje všechny dny v archivu, které v deníku chybí (první spuštění).
@@ -36,6 +36,10 @@ DENIK_OBCHODY = SLOZKA / "s14_obchody.csv"
 DENIK_DNY = SLOZKA / "s14_dny.csv"
 DENIK_MD = SLOZKA / "denik.md"
 KONFIG = K / "paper" / "konfigurace.json"
+_KONF = json.loads(KONFIG.read_text())
+NAKLAD_TICKY = _KONF["naklad_bodu_na_stranu"] / s14.TICK  # tick = 0,25 bodu; od 22. 12. 2026 spread FTMO + skluz (audit)
+CH_K = _KONF["k_challenge"]  # fáze 1: denní vol 1,25 %
+s14.TICKY = NAKLAD_TICKY  # stejný modul používají i s14f a fs
 NY = "America/New_York"
 
 
@@ -113,7 +117,7 @@ def prehraj_den(D, i: int, k_ftmo: float, nasobek_r2: float = 1.0):
     gh, gn, w, n, ob = fs.den_obchody_den(pd.Timestamp(dny[i]).date(), O[i], H[i], L[i], C[i], V[i], C[i], sig, C[i - 1, -1], 0, 0.0)
     # varianta A (S14c, prahy a k z IS, vysledky/s14c_vysledky.json): násobek 1,5 / 1,0 / 0,5 podle |vstup / včerejší close − 1|
     a = konf_A()
-    obA = s14c.den(O[i], H[i], L[i], C[i], V[i], C[i], sig, C[i - 1, -1], 1.5, 0.0, False)
+    obA = s14c.den(O[i], H[i], L[i], C[i], V[i], C[i], sig, C[i - 1, -1], NAKLAD_TICKY, 0.0, False)
     uA = 0.0; wA = 0.0
     for t in obA:
         mult = a["c"] * (1.5 if t["x"] > a["q2"] else (0.5 if t["x"] <= a["q1"] else 1.0))
@@ -122,17 +126,17 @@ def prehraj_den(D, i: int, k_ftmo: float, nasobek_r2: float = 1.0):
     # risk pravidla S14e (docs/test-s14e.md): R1 denní stop −1,5 % účtu, R2 poloviční velikost v propadu ≥ 3 % od maxima
     e12 = expo * nasobek_r2
     r1 = e12 * w <= -R1_LIMIT
-    u12 = (-R1_LIMIT - e12 * 2.5 * 0.25 / C[i][-1]) if r1 else e12 * gn
-    w12 = -R1_LIMIT - e12 * 2.5 * 0.25 / C[i][-1] if r1 else e12 * w
-    # režim challenge (docs/challenge-do-roka.md, ODHAD): fáze 1 velikost 2,5× (1,25 % denní vol), denní stop R1 −2 %, bez R2
-    ech = min(4.0, lev * k_ftmo * CH_NASOBEK)
+    u12 = (-R1_LIMIT - e12 * (NAKLAD_TICKY + 1) * 0.25 / C[i][-1]) if r1 else e12 * gn
+    w12 = -R1_LIMIT - e12 * (NAKLAD_TICKY + 1) * 0.25 / C[i][-1] if r1 else e12 * w
+    # režim challenge (docs/challenge-do-roka.md, ODHAD): fáze 1 velikost na 1,25 % denní vol (opraveno 22. 12. 2026, dřív strop 4× srážel na 0,88 %), denní stop R1 −2 %, bez R2
+    ech = lev * CH_K
     rch = ech * w <= -CH_R1
-    uch = (-CH_R1 - ech * 2.5 * 0.25 / C[i][-1]) if rch else ech * gn
-    # S23 stín (docs/strategie-s23-prereg.md, KANDIDÁT): v den reakce na výsledky 7 megafirem velikost challenge ×1,5 (strop 4)
+    uch = (-CH_R1 - ech * (NAKLAD_TICKY + 1) * 0.25 / C[i][-1]) if rch else ech * gn
+    # S23 stín (docs/strategie-s23-prereg.md, KANDIDÁT): v den reakce na výsledky 7 megafirem páka S14f ×1,5 (strop 4 před násobením CH_K, jako v testu)
     s23 = den_reakce(pd.Timestamp(dny[i]).date(), pd.Timestamp(dny[i - 1]).date())
-    e23 = min(4.0, ech * (1.5 if s23 else 1.0))
+    e23 = min(4.0, lev * (1.5 if s23 else 1.0)) * CH_K
     r23 = e23 * w <= -CH_R1
-    u23 = (-CH_R1 - e23 * 2.5 * 0.25 / C[i][-1]) if r23 else e23 * gn
+    u23 = (-CH_R1 - e23 * (NAKLAD_TICKY + 1) * 0.25 / C[i][-1]) if r23 else e23 * gn
     return dict(S23_den_vysledku=bool(s23), ucet_S23_pct=round(u23 * 100, 4), ucet_CH_pct=round(uch * 100, 4), CH_R1_zasah=bool(rch), ucet_R12_pct=round(u12 * 100, 4), nejhorsi_R12_pct=round(min(w12, u12) * 100, 4), R1_zasah=bool(r1),
                 R2_polovina=bool(nasobek_r2 < 1.0), ucet_A_pct=round(uA * 100, 4), nejhorsi_A_pct=round(min(wA, uA) * 100, 4),den=dny[i].date().isoformat(), obchodu=n, hrube_bp=round(gh * 1e4, 2), ciste_bp=round(gn * 1e4, 2),
                 nejhorsi_bp=round(w * 1e4, 2), sd=round(sd, 5), expozice=round(expo, 3),
@@ -150,7 +154,7 @@ def den_reakce(den, predchozi) -> bool:
         if (t.hour < 12 and t.date() == den) or (t.hour >= 12 and predchozi <= t.date() < den):
             return True
     return False
-CH_NASOBEK, CH_R1 = 2.5, 0.02  # režim challenge, fáze 1
+CH_R1 = 0.02  # režim challenge, fáze 1
 
 
 def nasobek_r2() -> float:
@@ -193,7 +197,7 @@ def zapis_md(v: dict) -> None:
 
 
 def srovnani(konf: dict) -> str:
-    """Živé výsledky vs očekávání z backtestu (S14 OOS 2019–11/2025)."""
+    """Živé výsledky vs očekávání z backtestu (S14f + pravidla FTMO, 2019–11/2026, náklad 0,975 b)."""
     if not DENIK_OBCHODY.exists():
         return "Zatím žádné obchody."
     t = pd.read_csv(DENIK_OBCHODY)
@@ -211,7 +215,8 @@ def srovnani(konf: dict) -> str:
     return (f"Paper S14: {len(d)} dní, {n} obchodů. Čistě {prum:.1f} bp/obchod (±{se:.1f}), backtest {ocek['ciste_bp_obchod']} bp. "
             f"Úspěšnost {win:.0f} % (backtest {ocek['win_pct']} %). Virtuální FTMO účet {ucet * 100:+.2f} %, "
             f"nejhorší den {d.nejhorsi_ucet_pct.min():+.2f} % (limit −3 %). Varianta A (stín): účet {uA * 100:+.2f} %. "
-            f"S pojistkami R1+R2: účet {u12 * 100:+.2f} %, zásahů R1 {n1}.")
+            f"S pojistkami R1+R2: účet {u12 * 100:+.2f} %, zásahů R1 {n1}."
+            f" Režim challenge (1,25 % denní vol): {((1 + d.ucet_CH_pct.fillna(0) / 100).prod() - 1) * 100:+.2f} %, nejhorší den {d.ucet_CH_pct.min():+.2f} %.")
 
 
 def main() -> int:

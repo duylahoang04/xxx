@@ -2,9 +2,13 @@
  "k_ftmo": 0.4011,
  "k_poznamka": "měřítko tak, aby denní vol S14 NQ v IS 2010–2018 byla 0,40 % (stejně jako S14b, jen NQ)",
  "backtest": {
-  "ciste_bp_obchod": 4.4,
-  "win_pct": 40.5,
-  "zdroj": "vysledky/s14_obchody.csv, OOS 2019-01..2025-11, 1 555 obchodů"
+  "ciste_bp_obchod": 4.1,
+  "win_pct": 40.1,
+  "sharpe": 1.02,
+  "zdroj": "scripts/paper_ocekavani.py: S14f + pravidla FTMO, 2019–11/2026, 1605 obchodů, náklad 0.975"
  },
- "naklad": "1,5 ticku NQ na stranu (ODHAD do změření spreadu FTMO)"
+ "naklad": "0,975 bodu NQ na stranu = polovina změřeného spreadu FTMO 1,45 (docs/ftmo-spready.md) + skluz 0,25 (ODHAD)",
+ "naklad_bodu_na_stranu": 0.975,
+ "k_challenge": 1.4273,
+ "k_challenge_poznamka": "páka S14f × k dá denní vol 1,25 % na 2019–11/2026 při nákladu 0,975 (docs/challenge-do-roka.md, fáze 1), strop 4× jen před násobením"
 }

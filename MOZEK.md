@@ -209,7 +209,8 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 https://claude.ai/artifact/7icTHboT48ZikbMhwz99pt, graf obchodů na svíčkách https://claude.ai/artifact/QhNgewiLQDEup25FomhW9q
 (zdroj `/mnt/project-files/vizualizace/`). Víc prop účtů a časové limity: `docs/prop-firmy-vice-uctu.md`.
 **Živé signály (21. 12. 23:50):** `mt5/S14f_signaly.mq5` = indikátor pro MT5 na Duyově Macu, jen push zprávy na mobil, nic neobchoduje. Návod
-`docs/mt5-signaly-navod.md`. Duy je ve všední dny 16–22 h dostupný. Další krok: Duy nainstaluje, pak porovnávat s paperem a měřit skluz (20–30 obchodů).
+`docs/mt5-signaly-navod.md`. ODLOŽENO (22. 12.): Duy teď nechce nic instalovat ani zadávat; vrátit se k tomu i k měření skluzu před koupí challenge.
+**Paper opraven 22. 12.** (náklad 0,975 b/stranu, challenge 1,25 % vol, očekávání 4,1 bp a Sharpe 1,02): `paper/README.md`.
 **Pořadí teď:** (1) spread ověřen 1,45 (20:15 i 21:32) → HOTOVO; (2) paper S14f ≥ 100 obchodů; (3) dotaz FTMO na konzistenci;
 (4) druhá nezávislá strategie jen ze studií (drift před FOMC, noc vs den, obrat po extrémních dnech), žádné další filtry na S14f;
 (5) challenge až po paperu, rozhoduje Duy. Volitelně: simulace S14f podle pravidel futures prop firem (Topstep, Tradeify, Lucid).
