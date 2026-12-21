@@ -253,6 +253,18 @@ Anekdoty: PTJ, Druckenmiller, čísla Millennia (jen z druhé ruky). Návrh prav
 - Pravidla z `docs/risk-management.md` sladěná s rešerší quant researchera; předregistrace, soud (upravit a testovat, 6 úprav), zámek fbbed14.
 - Test 19 s, základ reprodukován (3,005 %, −1,79 %). Audit: nezávislý MC v pythonu sedí, look-ahead prošel.
 - Výsledek: DOPLNIT DŮKAZ. IS ztráta financovaného účtu 8,9 → 0,5 %, výnos stejný. R2 nese efekt, R3 v challenge škodí (pauza = neprojití).
+## 21. 12. 2026 – Audit S14 proti studii (Duy 10:04: data nekupovat, ověřit VWAP a nástroje)
+- Plný text studie zdarma z alexandria.unisg.ch (str. 6–14). Pravidla porovnána s `test_s14_noise_area.py` řádek po řádku.
+- σ, hranice s mezerou, časy HH:00/HH:30, stop jen v kontrolách, VWAP stop max/min, VWAP z RTH, velikost min(4, 2 %/σ14) = shoda.
+- Chyba: vstup i pod VWAP (13 % vstupů) a výstup + znovuvstup ve stejné kontrole (11 %). Oprava „cílová pozice“: IS 0,24 → 0,46, OOS 1,21 → 1,33 (t 3,41), bez nového parametru; plná kritéria ještě ne. N = 121. Detail `docs/audit-s14-vs-studie.md`.
+
+## 21. 12. 2026 – Rešerše: jak zlepšit S14
+4 agenti quant-researcher (navazující studie, protistrana, velikost, další trhy). Souhrn knihovna/vyzkum/2026-12-21-s14-souhrn.md.
+Zdroj peněz = nucený účastník (záporná gamma dealerů, pákové ETF). Kandidáti: šíře (GER40/UK100/JP225), NR4, GEX jako zesílení, ranní vol. Nic netestováno.
+## 21. 12. 2026 – S14f: plný test opravené S14 (Duy 10:10 „chci opravenou verzi“)
+- Prereg zámek bc248db (jediná změna = cílová pozice podle studie, N 121). Bez soudu: jde o opravu věrnosti studii, ne nový nápad.
+- Výsledek 6/8 (jako S14): OOS 1,33 t 3,41, DSR 0,82, FTMO 6 m 0 % (malá zamčená velikost), bez limitu 91 %. Paper trading přepnut na S14f. Detail `docs/test-s14f.md`.
+
 
 ## 21. 12. 2026 – S18 přelom měsíce: staženo před testem
 - Duy zvolil „víc nezávislých strategií“. Kandidáti ověřeni přes OpenAlex: pre-FOMC drift zamítnut (Kurov a kol. 2021: zmizel),

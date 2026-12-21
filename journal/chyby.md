@@ -50,6 +50,11 @@ Každá chyba: datum, co se stalo, proč, co jsme změnili, jak jsme to ověřil
   s vysokou volatilitou, kdy je páka nízká, takže efektivní expozice na IS vyšla 0,93 a kritérium „0,95–1,05“ neprošlo.
 - **Proč:** nepromyšlená interakce dvou pravidel velikosti (násobek × volatilitní páka).
 - **Co měníme:** u každé změny velikosti normalizovat na **efektivní** expozici (po páce) a ověřit to na IS před zamčením.
+## 21. 12. 2026 – S14: vstup pod vlastním VWAP stopem a zbytečný znovuvstup
+- **Co:** kód otevíral long nad UB i když byla cena pod VWAP (= pod stopem) a v jedné kontrole uměl pozici zavřít a hned znovu otevřít (2× náklady). Prereg přitom říkala „nový vstup v dalším rozhodnutí“.
+- **Proč:** stop a vstup byly napsané jako dvě oddělené podmínky, ne jako jedna cílová pozice; pravidla jsme psali bez PDF studie.
+- **Co měníme:** pravidla vstupu/výstupu psát jako cílovou pozici; před testem vždy porovnat kód s primárním textem (PDF), ne se sekundárními zdroji.
+
 
 ## 21. 12. 2026 – S18 (přelom měsíce) navržen, i když už byl zamítnutý
 - **Co:** připravil jsem předregistraci S18 (přelom měsíce long US500), ale stejný efekt už rychlá kontrola 18. 12. na NQ zamítla
