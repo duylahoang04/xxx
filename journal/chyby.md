@@ -61,3 +61,7 @@ Každá chyba: datum, co se stalo, proč, co jsme změnili, jak jsme to ověřil
   (`docs/rychle-kontroly-nq.md`: žádná výhoda nad drift). Odhalil to žalobce v soudu před testem.
 - **Proč:** nečetl jsem nejdřív `docs/` a tabulku výsledků v MOZEK.md (pravidlo CLAUDE.md „nejdřív docs/“), hledal jsem rovnou studie.
 - **Co jsme změnili:** S18 stažen před testem, N beze změny. Před každým novým kandidátem projít MOZEK §5.2 a `grep` v docs/ na stejný efekt.
+
+## 21. 12. 2026 – simulace challenge v testu holdoutu měla cíl fáze 2 +5 % místo +6 %
+Co: `scripts/test_s14f_holdout.py` použil starý cíl 5 %. Proč: opsáno ze staré verze pravidel. Dopad: žádný (cesta fázi 1 nedokončila).
+Změna: opraveno na 6 % (FTMO 2-Step Swing od 17. 12. 2026, `docs/ftmo-pravidla-2step-swing.md`).

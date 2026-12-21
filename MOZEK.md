@@ -58,7 +58,7 @@
   (obchodovat jen když očekávaný zisk > 2× náklady).
 ### 5.2 Testy (stav 20. 12.)
 Všechny s náklady, OOS a Monte Carlo pro prop firmu. Detail v `docs/test-*.md`. Laťka (diagnóza 17. 12., `docs/diagnoza-backtestu.md`):
-FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektivní počet pokusů projektu N ≈ 122 → laťka náhody Sharpe ~0,98–1,0.
+FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektivní počet pokusů projektu N ≈ 124 → laťka náhody Sharpe ~0,98–1,0.
 | Strategie | Výsledek |
 |---|---|
 | S1 Shen večerní momentum (BTC 1 min) | NEPROŠLA: −7 až −8 bp/obchod, Sharpe ~−2 |
@@ -195,7 +195,9 @@ FTMO 2-Step nemá časový limit: S14f s pojistkami R1+R2 při 0,50–0,75 % den
 porušení ~0–0,5 % (ODHAD z OOS, `docs/ftmo-cas-projiti-s14f.md`). Bez pojistek je 0,75 % hazard (40 % porušení).
 1. ~~Walk-forward S14f~~ HOTOVO (S14g, `docs/test-s14g.md`): přelaďování po roce nepomohlo průkazně (p 0,14), 2019+ horší,
    2025 −0,03 vs 0,42. Pevná S14f zůstává. Ladit na posledních 3 letech = honit šum.
-2. **Paper trading** S14f + stín A + pojistky R1+R2 (od 21. 12.) aspoň 100 obchodů (~5 měsíců), vypínač odchylky.
+2. **Challenge do roka** (`docs/challenge-do-roka.md`, kandidát): fáze 1 1,25 % vol + denní stop −2 % bez R2, fáze 2 0,75 %;
+   ODHAD 55–70 % do roka, 1,3–1,5 pokusu (~540–1 100 EUR). Paper zapisuje stín `ucet_CH_pct`.
+3. **Paper trading** S14f + stín A + pojistky R1+R2 (od 21. 12.) aspoň 100 obchodů (~5 měsíců), vypínač odchylky.
 3. Spread US100 na FTMO Free Trial → pak jeden challenge s R1+R2. Počítač nekupovat (sekce 5.6).
 
 ## 10. Jak tohle „vědomí“ přenést do jiné AI

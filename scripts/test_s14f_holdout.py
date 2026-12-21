@@ -20,9 +20,9 @@ def boot_ci(x, n=5000, blok=20, seed=3):
 
 
 def challenge(a, m, akt, r2=True):
-    """Jedna cesta od 1. 12. 2025: fáze 1 +10 %, fáze 2 +5 % (FTMO 2-Step), denní limit 3 % poč. kapitálu, max ztráta 10 %."""
+    """Jedna cesta od 1. 12. 2025: fáze 1 +10 %, fáze 2 +6 % (FTMO 2-Step Swing od 17. 12. 2026), denní limit 3 % poč. kapitálu, max ztráta 10 %."""
     den = 0
-    for faze, cil in enumerate((1.10, 1.05)):
+    for faze, cil in enumerate((1.10, 1.06)):
         E = vrch = 1.0; obch = 0
         while den < len(a):
             pul = r2 and E <= vrch * 0.97; k = 0.5 if pul else 1.0
