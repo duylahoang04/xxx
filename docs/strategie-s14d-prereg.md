@@ -36,6 +36,16 @@ Efektivní N = 116 + 2 = **118**. DSR hlásit pro N = 118, 150, 500; rozhoduje N
 **Holdout:** jen pro A2 a jen při splnění 1–8; musí mít Sharpe > 0 a max. propad FTMO velikostí < 10 %. Pro D se neotevírá
 (D je odpověď na otázku, ne kandidát).
 
+## Povinné úpravy ze soudu (`runs/S14d-soud/verdikt.md`, mají přednost)
+1. **D nemá verdikt prošla/neprošla.** Předpověď předem: OOS Sharpe D < 1,21 a nejhorší den účtu hlubší než u základu. Hlásí se oboustranně.
+2. D se porovná i se základem „jen první obchod dne“ (se stopem S14), aby se oddělil vliv stopu od počtu obchodů.
+3. Velikost D: rozhoduje k základu (stejná velikost); pro informaci i vlastní k na denní vol 0,40 %.
+4. A2: FTMO (krit. 5) při vlastním k na denní vol 0,40 % na IS; hlásí se podíl obchodů na stropu 4×.
+5. Předpověď předem: **A2 nejspíš selže na DSR** (Sharpe nezávisí na velikosti); kritérium 8 je jen kontrola konstrukce.
+6. Holdout pro A2 jen při splnění 1–8 **a** Sharpe A2 > základ a ≥ 0,5 na holdoutu (podmínka úspěchu); po otevření nic neladit.
+7. DSR i pro N = 200; výsledky 06/2024–11/2025 pro D i A2.
+8. Žádné další varianty na těchto datech. Audit znovu spočítá základ.
+
 ## Po testu (povinně)
 Nezávislý audit kódu a čísel (agent auditor-backtestu) a pak paralelně Býk a Ďáblův advokát se stejnými podklady.
 Výsledek do `docs/test-s14d.md`, `docs/POSTUP.md`, chyby do `journal/chyby.md`.
