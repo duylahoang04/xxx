@@ -96,7 +96,7 @@ def matice_dnu(m: pd.DataFrame):
     return pd.DatetimeIndex(dny), np.array(O), np.array(H), np.array(L), np.array(C), np.array(V, float)
 
 
-def prehraj_den(D, i: int, k_ftmo: float):
+def prehraj_den(D, i: int, k_ftmo: float, nasobek_r2: float = 1.0):
     dny, O, H, L, C, V = D
     if i < 15:
         return None, "málo historie (potřeba 15 dní)"
@@ -117,10 +117,29 @@ def prehraj_den(D, i: int, k_ftmo: float):
         mult = a["c"] * (1.5 if t["x"] > a["q2"] else (0.5 if t["x"] <= a["q1"] else 1.0))
         e = min(4.0, lev * a["k"] * mult)
         wA = min(wA, uA + e * t["adv"]); uA += e * t["n"]
-    return dict(ucet_A_pct=round(uA * 100, 4), nejhorsi_A_pct=round(min(wA, uA) * 100, 4),den=dny[i].date().isoformat(), obchodu=n, hrube_bp=round(gh * 1e4, 2), ciste_bp=round(gn * 1e4, 2),
+    # risk pravidla S14e (docs/test-s14e.md): R1 denní stop −1,5 % účtu, R2 poloviční velikost v propadu ≥ 3 % od maxima
+    e12 = expo * nasobek_r2
+    r1 = e12 * w <= -R1_LIMIT
+    u12 = (-R1_LIMIT - e12 * 2.5 * 0.25 / C[i][-1]) if r1 else e12 * gn
+    w12 = -R1_LIMIT - e12 * 2.5 * 0.25 / C[i][-1] if r1 else e12 * w
+    return dict(ucet_R12_pct=round(u12 * 100, 4), nejhorsi_R12_pct=round(min(w12, u12) * 100, 4), R1_zasah=bool(r1),
+                R2_polovina=bool(nasobek_r2 < 1.0), ucet_A_pct=round(uA * 100, 4), nejhorsi_A_pct=round(min(wA, uA) * 100, 4),den=dny[i].date().isoformat(), obchodu=n, hrube_bp=round(gh * 1e4, 2), ciste_bp=round(gn * 1e4, 2),
                 nejhorsi_bp=round(w * 1e4, 2), sd=round(sd, 5), expozice=round(expo, 3),
                 ucet_pct=round(expo * gn * 100, 4), nejhorsi_ucet_pct=round(expo * w * 100, 4),
                 obchody=[dict(smer=int(p), hrube_bp=round(g * 1e4, 2), ciste_bp=round(c * 1e4, 2)) for p, g, c in ob]), "ok"
+
+
+R1_LIMIT, R2_PROPAD = 0.015, 0.03
+
+
+def nasobek_r2() -> float:
+    """R2: když je účet s pravidly R1+R2 aspoň 3 % pod svým maximem, další den poloviční velikost."""
+    if not DENIK_DNY.exists():
+        return 1.0
+    d = pd.read_csv(DENIK_DNY).sort_values("den")
+    r = d["ucet_R12_pct"].fillna(d["ucet_pct"]) if "ucet_R12_pct" in d else d["ucet_pct"]
+    e = (1 + r / 100).cumprod()
+    return 0.5 if len(e) and e.iloc[-1] <= max(1.0, e.max()) * (1 - R2_PROPAD) else 1.0
 
 
 def konf_A() -> dict:
@@ -144,12 +163,12 @@ def zapis_md(v: dict) -> None:
     if not DENIK_MD.exists():
         DENIK_MD.write_text("# Deník paper tradingu S14 (stínový, NQ, data Yahoo)\n\n"
                             "Pravidla: docs/strategie-s14-prereg.md. Vstup, když cena v půlhodině 10:00–15:30 NY vyjde z pásma šumu; "
-                            "výstup pod VWAP/hranicí pásma nebo v 16:00.\n\n| Den | Obchody (směr: čistě bp) | Den čistě bp | Účet S14 | Nejhorší bod dne | Účet varianta A |\n|---|---|---|---|---|---|\n")
+                            "výstup pod VWAP/hranicí pásma nebo v 16:00.\n\n| Den | Obchody (směr: čistě bp) | Den čistě bp | Účet S14 | Nejhorší bod dne | Účet varianta A | Účet s R1+R2 |\n|---|---|---|---|---|---|---|\n")
     if v["den"] in DENIK_MD.read_text():
         return
     ob = ", ".join(f"{'long' if o['smer'] > 0 else 'short'}: {o['ciste_bp']:+.1f}" for o in v["obchody"]) or "žádný signál"
     with DENIK_MD.open("a") as f:
-        f.write(f"| {v['den']} | {ob} | {v['ciste_bp']:+.1f} | {v['ucet_pct']:+.3f} % | {v['nejhorsi_ucet_pct']:+.3f} % | {v['ucet_A_pct']:+.3f} % |\n")
+        f.write(f"| {v['den']} | {ob} | {v['ciste_bp']:+.1f} | {v['ucet_pct']:+.3f} % | {v['nejhorsi_ucet_pct']:+.3f} % | {v['ucet_A_pct']:+.3f} % | {v['ucet_R12_pct']:+.3f} %{' R1' if v['R1_zasah'] else ''}{' ½' if v['R2_polovina'] else ''} |\n")
 
 
 def srovnani(konf: dict) -> str:
@@ -165,9 +184,13 @@ def srovnani(konf: dict) -> str:
     ocek = konf["backtest"]
     ucet = (1 + d.ucet_pct / 100).prod() - 1
     uA = (1 + d.ucet_A_pct.fillna(0) / 100).prod() - 1 if "ucet_A_pct" in d else float("nan")
+    r12 = d["ucet_R12_pct"].fillna(d["ucet_pct"]) if "ucet_R12_pct" in d else d["ucet_pct"]
+    u12 = (1 + r12 / 100).prod() - 1
+    n1 = int(d["R1_zasah"].fillna(False).astype(bool).sum()) if "R1_zasah" in d else 0
     return (f"Paper S14: {len(d)} dní, {n} obchodů. Čistě {prum:.1f} bp/obchod (±{se:.1f}), backtest {ocek['ciste_bp_obchod']} bp. "
             f"Úspěšnost {win:.0f} % (backtest {ocek['win_pct']} %). Virtuální FTMO účet {ucet * 100:+.2f} %, "
-            f"nejhorší den {d.nejhorsi_ucet_pct.min():+.2f} % (limit −3 %). Varianta A (stín): účet {uA * 100:+.2f} %.")
+            f"nejhorší den {d.nejhorsi_ucet_pct.min():+.2f} % (limit −3 %). Varianta A (stín): účet {uA * 100:+.2f} %. "
+            f"S pojistkami R1+R2: účet {u12 * 100:+.2f} %, zásahů R1 {n1}.")
 
 
 def main() -> int:
@@ -184,7 +207,7 @@ def main() -> int:
     for den in cil:
         if den in hotove or den not in dny:
             continue
-        v, duvod = prehraj_den(D, dny.index(den), konf["k_ftmo"])
+        v, duvod = prehraj_den(D, dny.index(den), konf["k_ftmo"], nasobek_r2())
         print(den, duvod if v is None else f"{v['obchodu']} obchodů, čistě {v['ciste_bp']} bp, účet {v['ucet_pct']:+.3f} %")
         if v:
             zapis(v)
