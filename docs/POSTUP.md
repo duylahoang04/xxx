@@ -253,3 +253,7 @@ Anekdoty: PTJ, Druckenmiller, čísla Millennia (jen z druhé ruky). Návrh prav
 - Pravidla z `docs/risk-management.md` sladěná s rešerší quant researchera; předregistrace, soud (upravit a testovat, 6 úprav), zámek fbbed14.
 - Test 19 s, základ reprodukován (3,005 %, −1,79 %). Audit: nezávislý MC v pythonu sedí, look-ahead prošel.
 - Výsledek: DOPLNIT DŮKAZ. IS ztráta financovaného účtu 8,9 → 0,5 %, výnos stejný. R2 nese efekt, R3 v challenge škodí (pauza = neprojití).
+
+## 21. 12. 2026 – Rešerše: jak zlepšit S14
+4 agenti quant-researcher (navazující studie, protistrana, velikost, další trhy). Souhrn knihovna/vyzkum/2026-12-21-s14-souhrn.md.
+Zdroj peněz = nucený účastník (záporná gamma dealerů, pákové ETF). Kandidáti: šíře (GER40/UK100/JP225), NR4, GEX jako zesílení, ranní vol. Nic netestováno.
