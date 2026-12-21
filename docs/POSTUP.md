@@ -258,3 +258,5 @@ Anekdoty: PTJ, Druckenmiller, čísla Millennia (jen z druhé ruky). Návrh prav
 - Duy zvolil „víc nezávislých strategií“. Kandidáti ověřeni přes OpenAlex: pre-FOMC drift zamítnut (Kurov a kol. 2021: zmizel),
   přelom měsíce (McConnell & Xu 2008, Ogden 1990, Etula a kol. 2020) → předregistrace `docs/strategie-s18-prereg.md`.
 - Soud před testem: žalobce našel, že stejný efekt už zamítla rychlá kontrola 18. 12. (`docs/rychle-kontroly-nq.md`). Ověřeno → staženo, netestováno.
+- Quant researcher (21. 12.): žádný silný nezávislý kandidát; nejlepší G10 carry. Ověřeno v API FTMO: swap vyplácí nanejvýš ~1,5 %/rok
+  (AUD/JPY), u většiny párů platíme oběma směry → carry zamítnut bez testu (`knihovna/vyzkum/2026-12-21-nezavisle-strategie.md`).
