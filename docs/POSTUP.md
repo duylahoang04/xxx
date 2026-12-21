@@ -282,3 +282,7 @@ Zdroj peněz = nucený účastník (záporná gamma dealerů, pákové ETF). Kan
 Předregistrace + soud (obhájce ∥ žalobce → soudce: přidat náhodnou kontrolu, prahy +0,10/+0,05, 2× náklady ≥ 0,5) → zámek 6197575 →
 `scripts/test_s14g.py`. Výsledek: pevná S14f zůstává (p 0,14; 2019+ WF horší). 2020–11/2025: WF 1,33 vs pevná 1,48. Klouzavé okno od
 2022 honilo krátká okna a 2025 prodělalo. Detail `docs/test-s14g.md`. N = 122.
+
+## 21. 12. 2026 – S14f na zamčeném roce 12/2025–11/2026 (Duy 10:39: „Ano, jen pevná S14f“)
+Prereg zamčen f5ef8d7 před otevřením (laťka Sharpe > 0, ≥ 0,5, 2× náklady > 0), bez soudu (žádný nový parametr). Výsledek: Sharpe 1,19
+(2× náklady 1,11, NQ držení 0,28) → POTVRZENO. FTMO s R1+R2 za ten rok fáze 1 +6–7 %, bez porušení. Holdout spotřebován. `docs/test-s14f-holdout.md`.

@@ -87,6 +87,7 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | **S19 = S14 na zlatě, nová data 2010–2019** (`docs/test-s19.md`) | **NEPROŠLO**: Sharpe −0,02, 2× náklady −0,85, p 0,52. Zlato 0,41 v 2020–25 byl režim → simulace S17 (NQ + zlato 43 %) padá. Audit potvrdil |
 | **S14f = S14 s opraveným vstupem podle studie** (`docs/test-s14f.md`, `docs/audit-s14-vs-studie.md`) | **NOVÝ ZÁKLAD**, 6/8: chyba kódu (13 % longů pod VWAP, 11 % zavřít+hned otevřít) opravena. OOS 1,33 (t 3,41), IS 0,46, DSR 0,82, 2× náklady 1,16, po zveřejnění 0,99. Paper běží na S14f od 21. 12. |
 | S14g walk-forward S14f (`docs/test-s14g.md`) | **pevná zůstává**: 2013–11/2025 WF 1,16 vs 1,01 (p 0,14), 2019+ 1,26 vs 1,33, 2020–11/2025 1,33 vs 1,48; klouzavé okno od 2022 honilo krátká okna. |
+| **S14f na zamčeném roce 12/2025–11/2026** (`docs/test-s14f-holdout.md`) | **POTVRZENO**: Sharpe 1,19 (2× náklady 1,11; NQ držení 0,28), interval −0,17–2,29. FTMO 0,5–0,75 % s R1+R2: +7,5/+11,4 %, DD −4,1/−6,2 %, fáze 1 nedokončena. Holdout spotřebován. |
 | Video ER + logistická regrese (PR 17) | zamítnuto soudem: OOS AUC 0,529 (≈ hod mincí) |
 | Simulace S14 na NQ + zlato 2020–11/2025 (PR 20, otevřený) | Sharpe 1,35 (pod laťkou ~1,6), ~1 %/měsíc, max. propad 7,6 %, 69 % zelených měsíců, FTMO do roka 43 %. Doporučení: challenge zatím nekupovat |
 **Závěr:** intradenní order flow na BTC i denní trend selhaly. Jediný kandidát nad laťkou mimo vzorek je **S14** na Nasdaqu.
@@ -188,7 +189,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - Zveřejnění repa pro kamaráda (veřejná kopie `mf-millionaire-trading-verejne`, odloženo).
 
 ## 9. Další krok k cíli (stav 21. 12. 2026, 10:30)
-Základ = **S14f** (NQ, OOS 1,33, DSR 0,82). Nezávislý druhý zdroj zisku zatím není (S18, carry, S19 zlato padly).
+Základ = **S14f** (NQ, OOS 1,33, DSR 0,82; zamčený rok 12/2025–11/2026 Sharpe 1,19 = potvrzeno). Nezávislý druhý zdroj zisku zatím není (S18, carry, S19 zlato padly).
 FTMO 2-Step nemá časový limit: S14f s pojistkami R1+R2 při 0,50–0,75 % denní vol projde do 2 let ~58–64 %, medián 18–21 měsíců,
 porušení ~0–0,5 % (ODHAD z OOS, `docs/ftmo-cas-projiti-s14f.md`). Bez pojistek je 0,75 % hazard (40 % porušení).
 1. ~~Walk-forward S14f~~ HOTOVO (S14g, `docs/test-s14g.md`): přelaďování po roce nepomohlo průkazně (p 0,14), 2019+ horší,
