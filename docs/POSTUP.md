@@ -398,3 +398,7 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - Náklad 0,975 bodu/stranu, režim challenge na skutečných 1,25 % denní vol, nová srovnávací čísla (`scripts/paper_ocekavani.py`), test výpočtu `tests/test_papir.py`.
   Pravidla vstupu a výstupu beze změny, N beze změny. Podrobně `paper/README.md`. Dny 16.–21. 12. přepočítány.
 - Duy nechce nic instalovat ani zadávat: signály v MT5 a měření skluzu odloženy do doby před koupí challenge, paper běží jen v cloudu.
+
+## 22. 12. 2026 – návrh S27 (opční tok)
+- Duy chtěl nový kvantový model z order flow / option flow jako doplněk S14f. Nalezena veřejná řada GEX/DIX, ověřena jen předpověď velikosti pohybu, ne zisk.
+- Směr podle DIX, denní obrat při vysoké gammě, filtr S14f a noční drift zamítnuty bez testu, důvody v `docs/navrh-s27-tlak-zajisteni.md`.
