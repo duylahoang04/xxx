@@ -301,3 +301,11 @@ Strategie beze změny; MC velikosti po fázích × pojistky × opakování (`scr
 Zjištění: zabiják je denní limit 3 %; R2 brzdí. Kandidát: fáze 1 1,25 % vol + stop −2 %, fáze 2 0,75 %: ~55 % (Sharpe 1,0) až ~70 % (1,31)
 do roka, 1,3–1,5 pokusu; štěstí 14–17 %. Zamítnuto: stop −2,5 % (bez rezervy na skluz), vol > 1,5 % (kraj mřížky, poplatky).
 Paper: stínový sloupec ucet_CH_pct. N +1 (rodina velikostí) → 124.
+
+## 21. 12. 2026 – S20: S14f na Nikkei (NKD 1m, 13,25 USD, Duy schválil)
+DAX zamítnut (Eurex na Databento až od 3/2025). Kontrola dat → prereg → soud (k1 ≥ 0,3, likvidita, korelace t±1, seance 15:30) → zámek 0ee7804
+→ test přes strážce. Výsledek NEPROŠLO: čistě −1,03, hrubě 0,95; náklady NKD 2,7–4,2 bp/stranu zabíjejí signál. N = 126. `docs/test-s20.md`.
+
+## 21. 12. 2026 – S21: S14f + potvrzení ES (Duy: „trh, co koreluje s Nasdaqem, pomůže?“)
+Prereg → soud (AND, p < 0,05, ≥ 10 % vyřazeno, challenge +10 p. b.) → zámek eae2bcb → test přes strážce. NEPROŠLO: 2010–18 0,75 vs 0,46,
+ale 2019–25 1,21 vs 1,34 a 2023–25 1,01 vs 1,50; challenge do roka 62 % vs 70 %. S14f beze změny. N = 127. `docs/test-s21.md`.
