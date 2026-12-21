@@ -309,3 +309,8 @@ DAX zamítnut (Eurex na Databento až od 3/2025). Kontrola dat → prereg → so
 ## 21. 12. 2026 – S21: S14f + potvrzení ES (Duy: „trh, co koreluje s Nasdaqem, pomůže?“)
 Prereg → soud (AND, p < 0,05, ≥ 10 % vyřazeno, challenge +10 p. b.) → zámek eae2bcb → test přes strážce. NEPROŠLO: 2010–18 0,75 vs 0,46,
 ale 2019–25 1,21 vs 1,34 a 2023–25 1,01 vs 1,50; challenge do roka 62 % vs 70 %. S14f beze změny. N = 127. `docs/test-s21.md`.
+
+## 21. 12. 2026 – RR S14f (Duy: průměrné a nejvyšší RR), obchody bez páky, po nákladech
+2019–11/2026: 1 619 obchodů, úspěšnost 40,8 %, průměrný zisk 53,7 bp, ztráta −28,2 bp → RR 1,90 (medián 1,53), profit factor 1,31,
+největší obchod +1 038 bp (≈ 37× průměrná ztráta), největší ztráta −238 bp; 10 % nejlepších obchodů = 265 % čistého zisku.
+2010–2026: 3 357 obchodů, 38 %, RR 1,99, PF 1,22.
