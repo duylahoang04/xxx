@@ -277,3 +277,8 @@ Zdroj peněz = nucený účastník (záporná gamma dealerů, pákové ETF). Kan
 - Data GC 2010-06..2019-10 koupena za 11,84 USD (Duy schválil cenu), audit dat před zámkem; soud (upravit a testovat, 6 úprav), zámek e625105.
 - Výsledek: zlato Sharpe −0,02 (poloviny 0,42 / −0,48), 2× náklady −0,85, p 0,52 → NEPROŠLO; portfolio s NQ se neposuzuje. Audit: skutečný neúspěch.
 - Závěr: zlato 2020–25 (0,41) byl režim; simulace S17 (FTMO 43 %) neplatí. Jediný zdroj nad nulou zůstává S14 na NQ.
+
+## 21. 12. 2026 – S14g walk-forward S14f (Duy: „ladit na novějších datech kvůli aktuálnosti?“)
+Předregistrace + soud (obhájce ∥ žalobce → soudce: přidat náhodnou kontrolu, prahy +0,10/+0,05, 2× náklady ≥ 0,5) → zámek 6197575 →
+`scripts/test_s14g.py`. Výsledek: pevná S14f zůstává (p 0,14; 2019+ WF horší). 2020–11/2025: WF 1,33 vs pevná 1,48. Klouzavé okno od
+2022 honilo krátká okna a 2025 prodělalo. Detail `docs/test-s14g.md`. N = 122.
