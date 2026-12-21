@@ -22,7 +22,7 @@ medián 2 028 kontraktů za seanci (10. percentil 711). NKD v Tokiu je tenčí n
 
 ## Období
 Rozhoduje **2013-01 až 2025-11** (~13 let, poloviny 2013–2018 / 2019–11/2025). Holdout 12/2025–11/2026 jen když projdou k1–4.
-Strážce: N = 124 + 1 = **125**.
+Strážce: N = 124 + 2 (test + citlivost seance) = **126**.
 
 ## Zdroj peněz
 Jako S14 (chyba lidí / trend dne, ODHAD): kdo reaguje pozdě na silný pohyb dne, dorovnává ve směru pohybu; proč nemůže přestat, nevíme.
@@ -30,13 +30,20 @@ Počítat se slábnutím po zveřejnění (McLean & Pontiff 2016). Intradenní m
 https://doi.org/10.1016/j.jfineco.2021.04.029) napříč futures – přesné zahrnutí Nikkei neověřeno (ODHAD).
 
 ## Kritéria
-1. Čistý Sharpe > 0 a obě poloviny > 0.
+1. Čistý Sharpe celku **≥ 0,3** a obě poloviny > 0.
 2. 2× náklady: Sharpe > 0.
-3. Korelace denních výsledků s S14f NQ < 0,2.
+3. Korelace denních výsledků s S14f NQ < 0,2 pro stejný den i pro NQ den t−1 a t+1.
 4. Stacionární bootstrap (bloky 20) p < 0,10 pro průměr > 0.
 5. Jen když 1–4: portfolio NQ + Nikkei (stejná denní vol na trh, pak škálováno) má Sharpe > NQ samotné a šance projít challenge do roka
    (`scripts/challenge_do_roka.py`, kandidát fáze 1 1,25 % / fáze 2 0,75 %, stop −2 %) ≥ NQ + 5 p. b.
-Informace: DSR (N 125 a 150), počet obchodů, long/short, bod nuly v nákladech, výsledek po rocích.
+Informace: DSR (N 126 a 150), počet obchodů, long/short, bod nuly v nákladech, výsledek po rocích.
 
 ## Předpověď předem
 Slabší než NQ: Sharpe 0–0,5 (náklady v bodech ~10× vyšší než NQ, tenčí trh), korelace s NQ ~0.
+
+## Povinné úpravy ze soudu (`runs/S20-soud/verdikt.md`, mají přednost)
+- Likvidita: σ a VWAP jen z minut s obchodem; rozhodnutí jen v minutě rozhodnutí s obchodem, jinak pozice beze změny; doplnění poslední
+  cenou jen pro ocenění. Výsledky po rocích a po třetinách denního objemu.
+- Citlivost: seance 9:00–15:30 (rozhodování do 15:00). Pokles Sharpe o > 0,3 → „křehké“.
+- Status: bez známé protistrany a bez DSR ≥ 0,95 (N 126) je S20 i po k1–5 nanejvýš **KANDIDÁT**. Zamčený rok 12/2025–11/2026 se otevře
+  jednou, jen když projdou k1–5. Náklady uvést i v bp po polovinách.
