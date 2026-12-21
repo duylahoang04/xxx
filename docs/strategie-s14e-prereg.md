@@ -1,5 +1,7 @@
 # S14e předregistrace: risk pravidla (překryv) na S14 (21. 12. 2026)
 
+**Test pojistky, ne výhody.**
+
 Zadal Duy 21. 12. 2026 1:24 („dej to do předregistrace se soudem a otestuj to“). Pravidla jsou z `docs/risk-management.md` v1,
 sladěná s rešerší `knihovna/risk-management/0-souhrn.md` (PR 17). Postup: soud před testem → zámek commitem → test → audit → verdikt.
 Strategie (vstupy, výstupy, posuvný stop), data, období (IS 2010–2018, OOS 2019–11/2025), náklady 1,5 ticku/stranu, vyřazení dnů rolu
@@ -33,5 +35,13 @@ Baltussen a kol. 2021). Riziko pravidla bez výhody nic nezachrání (rešerše,
 ## Předpověď předem
 R1 zasáhne zřídka (nejhorší den základu −1,79 %); R2 a R3 sníží porušení i projití. Čekám splnění 1–2 a možné selhání 3
 (nižší riziko = pomalejší cíl). Pravidla nic nepřidají k Sharpe.
+
+## Povinné úpravy ze soudu (`runs/S14e-soud/verdikt.md`, mají přednost)
+1. Financovaný MC: k1 a k4 s R3 vypnutou (R1+R2); R3 hodnotí jen challenge (P(pauza), k3), ve financovaném jen výpis.
+2. Kontrola reprodukce: projití OOS základu 3,0 % ± 0,3 p. b. a nejhorší den −1,79 %; jinak test bez výsledku.
+3. k1 a k2 musí mít stejný směr i v OOS_1 a OOS_2.
+4. Vypsat i absolutní rozdíly (p. b.) a počet dnů pod −3 % v historii. Má-li základ v OOS historii < 1 takový den → verdikt „doplnit důkaz“, ne „prošla“.
+5. R1, R2, R3 každé zvlášť jen informativně.
+6. Verdikt neříká nic o vhodnosti S14 pro FTMO.
 
 **Holdout se neotevírá** (překryv nemění signál; holdout zůstává pro strategii). Výsledek do `docs/test-s14e.md`.
