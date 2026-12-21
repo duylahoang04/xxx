@@ -378,3 +378,4 @@ S14f při 2–2,5× nákladech: Sharpe 1,15–1,07, challenge do roka ~58–61 %
 - Graf obchodů na svíčkách (5 min, pásmo, VWAP, vstupy/výstupy, 5 ukázkových + 45 posledních dní): https://claude.ai/artifact/QhNgewiLQDEup25FomhW9q,
   skripty `/mnt/project-files/vizualizace/extract.py`, `build.py` (logika S14f bez denního stopu a pravidel FTMO).
 - Spread US100: Duy změřil na webové platformě FTMO 1,45 bodu (20:15) → `docs/ftmo-spready.md`. Přihlásit se za Duye Claude odmítl (heslo Googlu v chatu → doporučena změna + 2FA).
+- 21. 12. 21:32: kontrolní měření spreadu US100 na FTMO = 1,45 b (stejné jako 20:15). Spread hotový, zbývá skluz (paper).

@@ -198,7 +198,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 ## 8. Otevřené otázky na Duye (stav 21. 12. 20:40)
 - Otevřít zamčený rok 12/2025–11/2026 pro walk-forward? (doporučeno: zatím ne)
 - Spread US100: **Duy změřil sám na webové platformě FTMO (Free Trial 200K) 21. 12. 20:15 = 1,45 bodu** (≈ 0,73/stranu = náš test 2× nákladů, Sharpe 2020+ ~1,24).
-  Čeká se na kontrolu ve 21:30 (poslední vstupní čas). Skluz změří až paper/první obchody. Platforma ukazuje čas serveru UTC+2 (o 1 h víc než Praha).
+  Kontrola 21:32 = znovu 1,45 → spread hotový. Skluz změří až paper/první obchody. Platforma ukazuje čas serveru UTC+2 (o 1 h víc než Praha).
 - **Bezpečnost:** Duy poslal do chatu heslo ke Googlu (přihlášení FTMO) → doporučeno změnit + 2FA. NIKDY se nepřihlašovat za něj, hesla nikam neukládat.
 - Pravidlo konzistence 50 % u výplat 2-Step funded → zeptat se podpory FTMO.
 - Klíč Databento jako secret v cloudu + přegenerovat (unikl do chatu). Kredit ~57 USD. Data nekupovat, dokud se strategie nedoladí (Duy 21. 12.).
@@ -208,7 +208,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 **Dokumenty pro Duye:** report S14f https://claude.ai/artifact/EtBEghceBfbx4b2JYrGjb2, kompletní popis strategie + verze pro kamaráda
 https://claude.ai/artifact/7icTHboT48ZikbMhwz99pt, graf obchodů na svíčkách https://claude.ai/artifact/QhNgewiLQDEup25FomhW9q
 (zdroj `/mnt/project-files/vizualizace/`). Víc prop účtů a časové limity: `docs/prop-firmy-vice-uctu.md`.
-**Pořadí teď:** (1) spread ověřen ~1,45 → hotovo po kontrole 21:30; (2) paper S14f ≥ 100 obchodů; (3) dotaz FTMO na konzistenci;
+**Pořadí teď:** (1) spread ověřen 1,45 (20:15 i 21:32) → HOTOVO; (2) paper S14f ≥ 100 obchodů; (3) dotaz FTMO na konzistenci;
 (4) druhá nezávislá strategie jen ze studií (drift před FOMC, noc vs den, obrat po extrémních dnech), žádné další filtry na S14f;
 (5) challenge až po paperu, rozhoduje Duy. Volitelně: simulace S14f podle pravidel futures prop firem (Topstep, Tradeify, Lucid).
 **Pravidla FTMO v provozu S14f:** pátek/před svátkem bez vstupu od 15:00 ET, FOMC flat od 13:30 ET; stop jako příkaz v MT5; velikost ručně nepřifukovat. Slabina: dekáda 2010–19 slabá, propad trval ~4,7 roku → na FTMO malá velikost + R2.
