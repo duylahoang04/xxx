@@ -286,3 +286,7 @@ Předregistrace + soud (obhájce ∥ žalobce → soudce: přidat náhodnou kont
 ## 21. 12. 2026 – S14f na zamčeném roce 12/2025–11/2026 (Duy 10:39: „Ano, jen pevná S14f“)
 Prereg zamčen f5ef8d7 před otevřením (laťka Sharpe > 0, ≥ 0,5, 2× náklady > 0), bez soudu (žádný nový parametr). Výsledek: Sharpe 1,19
 (2× náklady 1,11, NQ držení 0,28) → POTVRZENO. FTMO s R1+R2 za ten rok fáze 1 +6–7 %, bez porušení. Holdout spotřebován. `docs/test-s14f-holdout.md`.
+
+## 21. 12. 2026 – Strážce dat (Duy: „testovat různé strategie na stejných datech, ale správně a opakovaně“)
+`scripts/strazce_dat.py` + 7 testů: zámek předregistrace (hash), registr pokusů (N samo), DSR laťka, viděná zóna = jen KANDIDÁT.
+Všechny zóny NQ 2010–11/2026 jsou už viděné; čistá je jen PAPER (od 12/2026). `docs/strazce-dat.md`, soud SKILL odkazuje.

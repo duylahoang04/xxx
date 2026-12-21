@@ -26,3 +26,6 @@ Proč: hlavní relace má sklon věřit vlastním nápadům. Soud ji nutí obhá
 
 Agenti jsou v `.claude/agents/`. Když je relace nevidí (nový soubor), spusť obecného agenta s obsahem souboru jako zadáním.
 Náklady: 5 běhů agentů na jeden soud – nepoužívat na drobnosti.
+
+## Strážce dat (od 21. 12. 2026)
+Každý nový test musí jít přes `scripts/strazce_dat.py` (`otevri` → test → `zapis`), viz `docs/strazce-dat.md`. Verdikt strážce (DSR s N z registru, viděná zóna = jen KANDIDÁT) má přednost před dojmem.
