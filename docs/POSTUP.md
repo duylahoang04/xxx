@@ -290,3 +290,8 @@ Prereg zamčen f5ef8d7 před otevřením (laťka Sharpe > 0, ≥ 0,5, 2× nákla
 ## 21. 12. 2026 – Strážce dat (Duy: „testovat různé strategie na stejných datech, ale správně a opakovaně“)
 `scripts/strazce_dat.py` + 7 testů: zámek předregistrace (hash), registr pokusů (N samo), DSR laťka, viděná zóna = jen KANDIDÁT.
 Všechny zóny NQ 2010–11/2026 jsou už viděné; čistá je jen PAPER (od 12/2026). `docs/strazce-dat.md`, soud SKILL odkazuje.
+
+## 21. 12. 2026 – S14f 2020–11/2026 souhrn pro Duye (viděná data, žádný nový test)
+Velikost ze studie (2 % denní vol, páka ≤ 4): Sharpe 1,44, ročně 21,4 %, celkem +260 %, max DD −16 %; bez nákladů 1,56 / 23,5 % (náklady jen 1,8 %/rok).
+NQ držení 0,79, 17,7 %/rok, DD −38,6 %. FTMO velikost + R1: 0,5 % vol 10,9 %/rok DD −8,5 %; 0,75 % 15,3 %/rok DD −10,6 %; 1 % 19,9 %/rok DD −11,6 %.
+Roky: 2020 +20,5, 2021 +14,1, 2022 +25,1, 2023 +31,6, 2024 +31,4, 2025 +4,9, 2026 +15,4 %. Nízký zisk = malá velikost kvůli limitům FTMO, ne náklady.
