@@ -11,6 +11,9 @@ Proč: hlavní relace má sklon věřit vlastním nápadům. Soud ji nutí obhá
 - **Po testu:** podklad = výsledky + kód. Cíl: zjistit, jestli verdikt drží.
 
 ## Postup
+0. **Už testováno?** Před založením soudu projdi tabulku výsledků v `MOZEK.md` (§5.2), `docs/rychle-kontroly-nq.md` a
+   `grep -ril "<klíčové slovo>" docs/ knihovna/vyzkum/`. Když stejný efekt už padl, nápad netestuj (lekce S18, 21. 12. 2026).
+   Simulace bez testu na neviděných datech (např. S17 NQ + zlato) není doporučení, jen hypotéza (lekce S19).
 1. Založ `runs/<ID>/` a vypiš do `runs/<ID>/podklady.md` seznam souborů (stejný pro obě strany).
 2. Do podkladů vždy přidej otázku **„zdroj peněz“**: kdo je na druhé straně, proč prodělává a proč nemůže přestat
    (odměna za riziko / chyba lidí / nucený účastník). Obě strany i soudce se k ní musí vyjádřit. Bez přesvědčivé odpovědi = netestovat.
@@ -23,3 +26,6 @@ Proč: hlavní relace má sklon věřit vlastním nápadům. Soud ji nutí obhá
 
 Agenti jsou v `.claude/agents/`. Když je relace nevidí (nový soubor), spusť obecného agenta s obsahem souboru jako zadáním.
 Náklady: 5 běhů agentů na jeden soud – nepoužívat na drobnosti.
+
+## Strážce dat (od 21. 12. 2026)
+Každý nový test musí jít přes `scripts/strazce_dat.py` (`otevri` → test → `zapis`), viz `docs/strazce-dat.md`. Verdikt strážce (DSR s N z registru, viděná zóna = jen KANDIDÁT) má přednost před dojmem.

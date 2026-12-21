@@ -13,3 +13,8 @@
 Skutečný spread a plnění změří až FTMO Free Trial v MT5.
 
 Spuštění: `python3 paper/s14_papir.py` (dnešek) nebo `--dopln` (všechny chybějící dny). Potřebuje numba, scipy, pyarrow.
+
+
+## Pojistky R1 + R2 (od 21. 12. 2026, Duy schválil)
+Sloupce `ucet_R12_pct`, `R1_zasah`, `R2_polovina`: stejné obchody, ale R1 = denní stop −1,5 % účtu (zavřít vše, den končí),
+R2 = poloviční velikost, když je účet s pojistkami ≥ 3 % pod maximem. Ověřeno na S14e (`docs/test-s14e.md`).

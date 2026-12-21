@@ -1,0 +1,51 @@
+{
+ "dni": 241,
+ "od": "2025-12-01",
+ "do": "2026-11-30",
+ "sharpe": 1.193,
+ "sharpe_2x_naklady": 1.114,
+ "ci90": [
+  -0.17,
+  2.29
+ ],
+ "kontrola_oos_2019_2025": 1.326,
+ "dni_s_obchodem": 135,
+ "nq_kup_a_drz": {
+  "sharpe": 0.28,
+  "vynos_pct": 3.8
+ },
+ "ftmo_0.5pct": {
+  "vynos_pct": 7.5,
+  "max_propad_pct": -4.1,
+  "nejhorsi_den_pct": -1.25,
+  "r1_zasahy": 0,
+  "challenge_R1R2": "nedokončeno ve fázi 1 (E 6.4 %)"
+ },
+ "ftmo_0.75pct": {
+  "vynos_pct": 11.4,
+  "max_propad_pct": -6.2,
+  "nejhorsi_den_pct": -1.52,
+  "r1_zasahy": 3,
+  "challenge_R1R2": "nedokončeno ve fázi 1 (E 6.6 %)"
+ },
+ "mesice_pct_plna_velikost": {
+  "2025-12": -0.5,
+  "2026-01": -7.1,
+  "2026-02": 1.5,
+  "2026-03": 4.7,
+  "2026-04": -0.5,
+  "2026-05": 0.3,
+  "2026-06": 4.3,
+  "2026-07": -0.0,
+  "2026-08": 2.1,
+  "2026-09": -0.1,
+  "2026-10": 6.1,
+  "2026-11": 3.8
+ },
+ "verdikt": "POTVRZENO",
+ "krit": {
+  "k1_sharpe_nad_0": true,
+  "k2_nad_0_5": true,
+  "k3_2x_naklady_nad_0": true
+ }
+}
