@@ -257,3 +257,7 @@ Anekdoty: PTJ, Druckenmiller, čísla Millennia (jen z druhé ruky). Návrh prav
 - Plný text studie zdarma z alexandria.unisg.ch (str. 6–14). Pravidla porovnána s `test_s14_noise_area.py` řádek po řádku.
 - σ, hranice s mezerou, časy HH:00/HH:30, stop jen v kontrolách, VWAP stop max/min, VWAP z RTH, velikost min(4, 2 %/σ14) = shoda.
 - Chyba: vstup i pod VWAP (13 % vstupů) a výstup + znovuvstup ve stejné kontrole (11 %). Oprava „cílová pozice“: IS 0,24 → 0,46, OOS 1,21 → 1,33 (t 3,41), bez nového parametru; plná kritéria ještě ne. N = 121. Detail `docs/audit-s14-vs-studie.md`.
+
+## 21. 12. 2026 – Rešerše: jak zlepšit S14
+4 agenti quant-researcher (navazující studie, protistrana, velikost, další trhy). Souhrn knihovna/vyzkum/2026-12-21-s14-souhrn.md.
+Zdroj peněz = nucený účastník (záporná gamma dealerů, pákové ETF). Kandidáti: šíře (GER40/UK100/JP225), NR4, GEX jako zesílení, ranní vol. Nic netestováno.
