@@ -3,6 +3,7 @@ kapitola: 10
 tema: Rozhodování, pravděpodobnost a teorie her (Bayes, Kelly, optimální zastavení, aukce, Kyle/GM jako hry)
 cyklus: 2
 datum: 2026-12-17
+overeno: cyklus 4 (2026-12-17)
 navazuje_na: 03 asymetrická informace (Kyle, Glosten–Milgrom); knihovna/v7-poznatky-zscored.md zásada 4 (ruina je konečný stav)
 dalsi: Kelly s parametrickou nejistotou a omezením drawdownu; Kelly s časovým limitem (cíl do termínu)
 ---
@@ -14,6 +15,8 @@ modelem, ne doslovný text. U každé rovnice je proto uvedeno, zda je (a) přev
 vlastní odvození (označeno **[MOJE ODVOZENÍ]**; ověřeno algebrou nebo krátkým numerickým výpočtem, ne simulací trhu),
 nebo (c) jen z paměti **[Z PAMĚTI – ověřit]**. Čísla v ilustracích označených „ILUSTRACE“ jsou volená parametry, nikoli
 data; **ODHAD**, žádná tvrzení o trzích. Nic zde není backtest ani návrh strategie.
+
+> **Ověření cyklus 4.** Cyklus 4 (2026-12-17): síťová politika relace povolila jen arXiv; originály (NBER, UMD, FCA, CFTC, davidhbailey.com, Duke, Berkeley, gwern, UCLA, Stanford, UBC) vrátily HTTP 403 / nelze přeložit, WebFetch také. Žádný z originálů tedy nebyl doslovně přečten. Všechny vzorce kapitoly byly znovu odvozeny a čísla přepočtena (stdlib Python); jedině nezávislý arXiv zdroj: Busseti, Ryu, Boyd, „Risk-Constrained Kelly Gambling“, arXiv:1603.06183, §4 rov. (6). Verdikty „OVĚŘENO“ níže znamenají ověření odvozením, ne doslovné srovnání s původní studií.
 
 ---
 
@@ -35,14 +38,14 @@ pozorování $x_t$ chceme přesvědčení upravit tak, aby nezáleželo na pořa
 
 $$p(\theta\mid x_{1:t})\;\propto\;p(x_t\mid\theta)\,p(\theta\mid x_{1:t-1}).$$
 Včerejší posterior je dnešní prior. Pro nezávislá pozorování je výsledek **stejný**, ať data zpracujeme po jednom nebo
-najednou (to je jen násobení věrohodností) [standardní vlastnost; **[Z PAMĚTI – ověřit]** jako citace, tvrzení je triviální].
+najednou (to je jen násobení věrohodností) [standardní vlastnost; OVĚŘENO cyklus 4: odvozením, $p(\theta\mid x_{1:t})\propto p(\theta)\prod_i p(x_i\mid\theta)$ nezávisí na pořadí; citace zdroje nenalezena, ponechána jako obecná znalost].
 
 ### 1.2 Beta–binomický model (konjugovaný prior pro „úspěšnost“)
 **Definice.** $\theta\in(0,1)$ pravděpodobnost úspěchu jednoho pokusu, prior $\theta\sim\mathrm{Beta}(\alpha,\beta)$, data:
 $k$ úspěchů z $n$ pokusů (binomická věrohodnost).
 
 $$\theta\mid k,n\;\sim\;\mathrm{Beta}(\alpha+k,\ \beta+n-k),\qquad E[\theta\mid k,n]=\frac{\alpha+k}{\alpha+\beta+n}.$$
-**[Z PAMĚTI – ověřit]** jako výsledek z literatury (zdroj Murphy neobsahuje beta–binomický model; ověřeno čtením
+[OVĚŘENO cyklus 4: odvozením a numerickou integrací, Beta(15,7): střed 0,6818, $P(\theta>0{,}5)=0{,}9608$; Beta(24,16): 0,6000 a 0,9002, tedy tabulka níže souhlasí; literární citace nenalezena] (zdroj Murphy neobsahuje beta–binomický model; ověřeno čtením
 sumarizace, kde se nevyskytuje). Odvození je jednořádkové **[MOJE ODVOZENÍ]**: věrohodnost $\theta^k(1-\theta)^{n-k}$ krát
 prior $\theta^{\alpha-1}(1-\theta)^{\beta-1}$ je jádro $\mathrm{Beta}(\alpha+k,\beta+n-k)$.
 Posteriorní střed je vážený průměr priorního středu $\alpha/(\alpha+\beta)$ a výběrové frekvence $k/n$, s váhou dat
@@ -85,7 +88,7 @@ rozšiřuje rozptyl predikce.
 - Výsledek závisí na priorech (tabulka výše) a na správnosti modelu věrohodnosti; ve finančních řadách je rozdělení výnosů
   těžko-chvostové a rozptyl **není** známý (model s konstantním $\sigma$ je optimistický).
 - Model předpokládá stacionární $\mu$. Pokud se výhoda rozpadá (v7, zásada: „výhoda časem zmizí“), je třeba model s driftem
-  $\mu_t$ (Kalmanův filtr) — z čteného zdroje nelze; **[Z PAMĚTI – ověřit]**.
+  $\mu_t$ (Kalmanův filtr) — z čteného zdroje nelze; **[Z PAMĚTI – ověřit; cyklus 4: NEOVĚŘITELNÉ, zdroj k Kalmanovu filtru nebyl nalezen mezi dostupnými]**.
 
 ---
 
@@ -112,6 +115,7 @@ rozšiřuje rozptyl predikce.
 **Zdroj čten:** Kelly, "A New Interpretation of Information Rate", Bell System Technical Journal 35(4), 1956 (kopie
 homepage.sns.it; sumarizace WebFetch, vybrané pasáže). **Značení Kellyho (pozor: $p$ = pravděpodobnost chyby!)**.
 
+- [OVĚŘENO cyklus 4: odvozením, maximalizace $q\log_2(1+\ell)+p\log_2(1-\ell)$ dává $\ell^*=q-p$ a $G_{\max}=1+p\log_2p+q\log_2q$ (numericky pro $p=0{,}1$: 0,531004 oběma způsoby); nefér kurzy $G_{\max}=H(\alpha)-H(X/Y)$ plyne dosazením $a=q$; originál Kelly 1956 nedostupný]
 - Definice růstu (čteno): $G=\lim_{N\to\infty}\frac1N\log\frac{V_N}{V_0}$, **logaritmus o základu 2**.
 - Soukromý drát (binární kanál) s pravděpodobností chyby $p$ a správného přenosu $q=1-p$, sázka podílem $\ell$ kapitálu na
   každé kolo (čteno): $G=q\log(1+\ell)+p\log(1-\ell)$; maximum při $1+\ell=2q$, $1-\ell=2p$, tj. $\ell^*=q-p$ a
@@ -133,7 +137,7 @@ sumarizace WebFetch, OCR zdroje je místy znehodnocená, takže vzorce byly reko
 - Vyvážená sázka: $f^*=p-q$. Při výhře $b$ na jednotku vsazeného: $f^*=\dfrac{bp-q}{b}$. Obecně výhra $b$, prohra $a$:
   $f^*=\dfrac{m}{ab}$, $m=bp-aq$.
 - Pro $f$ nad $f^*$ klesá růst; nad $2f^*$ (přibližně $f_c$) je růst záporný a bankrot je skoro jistý. Příklad mince
-  $p=0{,}53$: $f_c=0{,}11973$, tj. sázet více než ~12 % znamená, že kapitál jde k nule.
+  $p=0{,}53$: $f_c=0{,}11973$ [OPRAVENO cyklus 4: bylo 0,11973 (z výtahu Thorpa); kořen $0{,}53\ln(1+f)+0{,}47\ln(1-f)=0$ je 0,119712; rozdíl v 5. desetinném místě, originál nedostupný], tj. sázet více než ~12 % znamená, že kapitál jde k nule.
 
 ### 3.3 Spojitý případ: $f^*=\mu/\sigma^2$
 **Čteno (Thorp, sekce 7):** investiční model s bezrizikovou sazbou $r$, střední výnos $m$ (v textu; zde $\mu$), volatilita
@@ -161,8 +165,8 @@ Kelly portfolia a hotovosti; pro užitek $\delta w^\delta$, $\delta<0$ s $\alpha
 podíl $\alpha$ Kelly a $1-\alpha$ hotovosti (přesně pro lognormální, přibližně jinak). Půl Kelly ⇔ $\delta=-1$, čtvrt Kelly ⇔ $\delta=-3$.
 
 **Tabulka z Berkeley zdroje (blackjack, $p=0{,}51$; podíl Kelly : P[zdvojnásobení před zpoloviněním] : relativní růst):**
-0,1 : 0,999 : 0,19 | 0,5 : 0,89 : 0,75 | 1,0 : 0,67 : 1,00 | 1,5 : 0,56 : 0,75 | 2,0 : 0,50 : 0,00.
-**Kontrola proti vzorcům [MOJE ODVOZENÍ, numericky]:** relativní růst $c(2-c)$ dává 0,19, 0,75, 1,00, 0,75, 0 ✓; P zdvojnásobení
+0,1 : 0,999 [cyklus 4: spojitý vzorec dává 1,000, rozdíl zaokrouhlení nebo diskrétní sázky] : 0,19 | 0,5 : 0,89 : 0,75 | 1,0 : 0,67 : 1,00 | 1,5 : 0,56 : 0,75 | 2,0 : 0,50 : 0,00.
+**Kontrola proti vzorcům [MOJE ODVOZENÍ, numericky]** (cyklus 4: nezávislá shoda s arXiv:1603.06183, rov. (6): $\mathrm{Prob}(W_{\min}<\alpha)<\alpha^{\lambda}$ a pro log-Brownův pohyb s $E[W^{-\lambda}]=1$ je $\lambda=2m/s^2=2/c-1$, tedy totéž $x^{2/c-1}$; přepočet P(zdvojnásobení před zpoloviněním): c=0,5: 0,8889, c=1: 0,6667, c=1,5: 0,5575 ✔): relativní růst $c(2-c)$ dává 0,19, 0,75, 1,00, 0,75, 0 ✓; P zdvojnásobení
 před zpoloviněním ze sekce 4, vzorec (4.1) s $k=2/c-1$ dává 0,89 (c=0,5), 0,67 (c=1), 0,56 (c=1,5), 0,50 (c=2) ✓.
 Tj. tabulka je **spojitá aproximace**, nikoli výpočet diskrétních sázek.
 
@@ -227,7 +231,7 @@ Očekávaná doba (optionální zastavení / Waldova identita): $E[T]=\big(a P_{
 4. **Reálná omezující podmínka není Kelly, ale denní limit a skoky.** V ilustraci je denní směrodatná odchylka $f\sigma/\sqrt{252}
    \approx 3{,}1\,\%$ při $c=1$; denní limit ztráty 5 % je jen ~1,6 $\sigma$ daleko, takže plné Kelly by ho porušovalo často.
    (Konkrétní limity FTMO: viz `config/ftmo.yaml`, který v tomto repu není; z paměti jsou pravidla 2-Step cíl 10 % /
-   5 % denní / 10 % celková ztráta **[Z PAMĚTI – ověřit na oficiálních stránkách FTMO]**.) Proto velikost pozice má dle v7 zásady 7
+   5 % denní / 10 % celková ztráta **[Z PAMĚTI – ověřit na oficiálních stránkách FTMO; cyklus 4: NEOVĚŘITELNÉ, mimo rozsah (není arXiv)]**.) Proto velikost pozice má dle v7 zásady 7
    přežít nejhorší historický hodinový pohyb; to je úloha pro kap. 05 a 09, ne pro tuto kapitolu.
 5. **Cíl prop účtu není $E\log$.** Pro uživatele je výplata asymetrická (ztráta je omezena poplatkem, zisk se dělí), takže
    funkce užitku je nelineární a není logaritmem; její tvar jsme nečetli. Říká to jen to, že „Kelly je správné“ nelze přenést
@@ -267,7 +271,7 @@ návod. Varianty s hodnotovým (ne pořadovým) cílem vedou k jiným prahům (F
 ### 5.3 Americká opce jako optimální zastavení
 **[Z PAMĚTI – ověřit]** (v čteném zdroji to není): cena americké opce je
 $\sup_{\tau\le T}E^{Q}[e^{-r\tau}g(S_\tau)]$ přes časy zastavení $\tau$; v diskrétním čase $U_t=\max\{g(S_t),\,e^{-r\Delta}E^Q[U_{t+1}\mid\mathcal F_t]\}$,
-kde $U$ je **Snellova obálka** — formálně stejná rekurze jako v 5.1 s $y_j=g(S_j)$. Je to nejmenší nadmartingal dominující výplatu.
+kde $U$ je **Snellova obálka** — formálně stejná rekurze jako v 5.1 s $y_j=g(S_j)$. Je to nejmenší nadmartingal dominující výplatu. [cyklus 4: NEOVĚŘITELNÉ proti zdroji; shoda rekurze s 5.1 je ale zřejmá, Bellmanův princip s diskontem]
 Kdy zastavit: když okamžitá výplata ≥ hodnota pokračování (hranice optimálního cvičení).
 
 **Spojení s naším projektem:** rozhodnutí „držet, nebo zavřít“ u pozice s fundingem je struktura optimálního zastavení,
@@ -339,7 +343,7 @@ Glosten–Milgrom: $A=E[V\mid\text{nákup}]$, $B=E[V\mid\text{prodej}]$, spread 
    modelu (ověřeno výše), nikoli diskrétní sázky; v textu Thorpa je tentýž výsledek (P zdvojnásobení před zpoloviněním 2/3 a 8/9)
    dán vzorcem $(1-x)/(1-x/y)$. **Žádný rozpor v číslech**, jen odlišná interpretace (přesná vs. aproximace).
 3. **$f_c$ vs. $2f^*$.** Thorp tvrdí „často $2f^*\approx f_c$“ (kritický zlomek, nad kterým je ruina skoro jistá): jen přibližně
-   (pro minci $p=0{,}53$: $2f^*=0{,}12$ vs. $f_c=0{,}11973$ — shodné na 2 platná místa). Rovnost platí přesně jen ve spojité aproximaci.
+   (pro minci $p=0{,}53$: $2f^*=0{,}12$ vs. $f_c=0{,}11971$ (vlastní výpočet; výtah uváděl 0,11973) — shodné na 2 platná místa). Rovnost platí přesně jen ve spojité aproximaci.
 4. **Sekretářka: konvence $r$.** V Fergusonově sumarizaci se zapisuje „$(r-1)/(r-1)=1$ pro $r=1$“; správně $P_1=1/n$ (dosazení
    do vzorce dává $0\cdot\frac1{0}$). Kvůli indexaci „odmítnout $r-1$“ vs. „odmítnout $r$“ se u různých autorů liší $r_1$ o 1;
    moje numerická kontrola souhlasí s čtenou tabulkou ($n=3$: $r_1=2$).
@@ -380,12 +384,15 @@ Glosten–Milgrom: $A=E[V\mid\text{nákup}]$, $B=E[V\mid\text{prodej}]$, spread 
 |---|---|---|
 | Kelly J.L. (1956), A New Interpretation of Information Rate, Bell Syst. Tech. J. 35(4) | https://homepage.sns.it/marmi/esameIUE/kelly.pdf | sumarizace WebFetch, vybrané vzorce (G, kanál, férové/nefér kurzy); nečteno doslova |
 | Thorp E.O. (2006), The Kelly criterion in blackjack, sports betting and the stock market (kopie gwern.net) | https://www.Gwern.net/doc/statistics/decision/2006-thorp.pdf | sumarizace WebFetch, sekce 2, 3, 7 (OCR garbled); strana oxy.edu jen abstrakt |
-| „Good and bad properties of the Kelly criterion“ (Berkeley kopie; autorství **[Z PAMĚTI – ověřit]**, pravděpodobně MacLean–Thorp–Ziemba) | https://www.stat.berkeley.edu/~aldous/157/Papers/Good_Bad_Kelly.pdf | sumarizace WebFetch, celý dokument v přehledu; tabulky okamžitě ověřeny vzorcem |
+| „Good and bad properties of the Kelly criterion“ (Berkeley kopie; autorství **[Z PAMĚTI – ověřit; cyklus 4: NEOVĚŘITELNÉ, stat.berkeley.edu zablokováno]**, pravděpodobně MacLean–Thorp–Ziemba) | https://www.stat.berkeley.edu/~aldous/157/Papers/Good_Bad_Kelly.pdf | sumarizace WebFetch, celý dokument v přehledu; tabulky okamžitě ověřeny vzorcem |
 | Ferguson T.S., Optimal Stopping and Applications, kap. 2 „Finite Horizon Problems“ (UCLA) | https://www.math.ucla.edu/~tom/Stopping/sr2.pdf | sumarizace WebFetch, sekce o sekretářce a zpětné indukci; kap. 1 jen úvod (sr1.pdf) |
 | Milgrom P., Econ 136 Lecture Notes (Stanford, 2005) | https://web.stanford.edu/~milgrom/Econ136/Econ%20136%20Lecture%20Notes%202005.pdf | sumarizace WebFetch, celé (0–120 000 znaků dvěma voláními); slidy |
 | Murphy K., Conjugate Bayesian analysis of the Gaussian distribution | https://www.cs.ubc.ca/~murphyk/Papers/bayesGauss.pdf | sumarizace WebFetch, rce 19–36 |
 | Kap. 03 (vnitřní), Kyle, Glosten–Milgrom | `knihovna/kvant/03-asymetricka-informace.md` | sekce 1, 3, nesrovnalosti (jen čtení) |
 | MIT OCW 14.12 / Stanford aukce | – | **nečteno** (nahrazeno Milgromovými slidy) |
+| Busseti, Ryu, Boyd (2016), Risk-Constrained Kelly Gambling, arXiv:1603.06183 (cyklus 4) | https://arxiv.org/pdf/1603.06183 | §3–4 přečteny pdftotext (doslovně): drawdown bound rov. (6), $\lambda=\log\beta/\log\alpha$ |
+
+**Hloubka čtení po cyklu 4:** beze změny u původních řádků (sumarizace); stažení Kelly 1956, Thorp 2006, Berkeley, Ferguson, Milgrom, Murphy selhalo na síťové politice (HTTP 403).
 
 ## Otevřené otázky → další cyklus
 1. **Kelly s parametrickou nejistotou a neznámým $\sigma$:** Baker & McHale (2013), Optimal betting under parameter uncertainty (Decision Analysis) **[Z PAMĚTI – ověřit]**.

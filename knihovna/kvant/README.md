@@ -35,20 +35,32 @@ Zdroje: jen legální a zdarma (arXiv q-fin, SSRN, disertace přes CORE/BASE, op
 ## Poctivost čtení v cyklech 2–3
 Kapitoly 02–13 psali pomocní výzkumní agenti přes nástroj WebFetch, který vrací **výtah z PDF (sumarizaci menším modelem), ne doslovný text**.
 Rovnice jsou proto buď přepsané z výtahu, nebo vlastním odvozením ověřené (vždy označeno). Kapitola 01 byla čtena doslova.
-Prioritou dalšího cyklu je **ověřit klíčové rovnice proti originálním PDF** (až bude arxiv.org dostupný přímo).
+V cyklu 4 byly klíčové rovnice ověřeny proti originálním PDF z arXiv a chyby opraveny přímo v kapitolách; výsledek viz [14-overeni.md](14-overeni.md).
 
-## Návrh dalších pokročilých kapitol (cyklus 4+)
+### Cyklus 4 (17. 12. 2026): ověření a nové kapitoly
+| # | Kapitola | Stav | Datum |
+|---|---|---|---|
+| 14 | [Ověření kapitol 02–13 proti originálním PDF](14-overeni.md) | hotovo; část mimo arXiv neověřitelná (síť) | 2026-12-17 |
+| 15 | [Krypto mikrostruktura: perpetuals, funding, likvidace, fragmentace](15-krypto-mikrostruktura.md) | hotovo (cyklus 4) | 2026-12-17 |
+| 16 | [Rough volatility a mikrostrukturní základy volatility](16-rough-volatility.md) | hotovo (cyklus 4) | 2026-12-17 |
+| 17 | [Cross-impact a portfoliová mikrostruktura](17-cross-impact.md) | hotovo (cyklus 4) | 2026-12-17 |
+| 18 | [Optimální obchodování se signály a náklady](18-signaly-naklady.md) | hotovo; Gârleanu–Pedersen originál nečten (síť) | 2026-12-17 |
+| 19 | [Strojové učení na LOB s poctivou validací](19-ml-lob-validace.md) | hotovo (cyklus 4) | 2026-12-17 |
+| 20 | [Reinforcement learning pro exekuci a MM (kriticky)](20-rl-exekuce-mm.md) | hotovo (cyklus 4) | 2026-12-17 |
+| 21 | [Tržní design: tick size, maker-taker, poplatky](21-trzni-design.md) | hotovo; SEC pilot jen z výtahů (síť) | 2026-12-17 |
+| 22 | [Riziko a kapitál market makera, crowding](22-riziko-mm-crowding.md) | hotovo; Brunnermeier–Pedersen, Khandani–Lo nečteny (síť) | 2026-12-17 |
+
+Od cyklu 4 se arXiv čte doslova (`curl` + `pdftotext`). Zdroje mimo arXiv jsou v této relaci blokované (HTTP 403), proto u nich zůstávají značky [Z PAMĚTI – ověřit]. Seznam hostů k povolení je v [14-overeni.md](14-overeni.md), oddíl 2.
+
+## Návrh dalších pokročilých kapitol (cyklus 5+)
 | # | Téma | Klíčové volné zdroje (ověřit dostupnost) |
 |---|---|---|
-| 14 | Ověřovací cyklus: klíčové rovnice 02–13 proti originálům | arXiv PDF přímo |
-| 15 | Krypto mikrostruktura: perpetuals, funding, likvidace, fragmentace burz | Makarov–Schoar 2020, He a kol. (perpetuals), studie BitMEX/Binance |
-| 16 | Rough volatility a mikrostrukturní základy volatility | Gatheral–Jaisson–Rosenbaum 2018, El Euch–Rosenbaum |
-| 17 | Cross-impact a portfolio mikrostruktura | Benzaquen–Mastromatteo–Eisler–Bouchaud 2017 |
-| 18 | Optimální obchodování se signály (alpha decay, náklady) | Gârleanu–Pedersen 2013, Cartea–Jaimungal signály |
-| 19 | Strojové učení na LOB s poctivou validací | Sirignano–Cont 2019, Kolm–Turiel–Westray 2021, Briola a kol. |
-| 20 | Reinforcement learning pro exekuci a market making (kriticky) | Nevmyvaka–Feng–Kearns 2006, Spooner a kol. 2018 |
-| 21 | Regulatorní a tržní design: tick size, maker-taker, batch aukce | Budish a kol., SEC tick pilot studie |
-| 22 | Riziko a kapitál market makera: inventář, funding spirála, crowding | Brunnermeier–Pedersen 2009, Khandani–Lo 2007 |
+| 23 | Dočtení neověřených klasik po povolení hostů: Almgren–Chriss, Obizhaeva–Wang, Gârleanu–Pedersen, Brunnermeier–Pedersen, Khandani–Lo, Kirilenko a kol., Avellaneda–Stoikov | autorské PDF, NBER |
+| 24 | Opční tok a dealerský gamma režim na kryptu (GEX, DVOL, Deribit) | arXiv q-fin.TR (Deribit studie), Baltussen a kol. 2021 |
+| 25 | Metaordery a square-root law na kryptu | Donier–Bonart 2015 (arXiv 1412.4503), Bucci a kol. |
+| 26 | Odhad mikrostrukturního šumu a realizované volatility s vysokou frekvencí (předprůměrování, realized kernels) | Jacod a kol., Barndorff-Nielsen a kol. |
+| 27 | Lead–lag mezi burzami a perp/spot na úrovni milisekund | Hayashi–Yoshida, Huth–Abergel, krypto arXiv |
+| 28 | Kauzální inference a falešné objevy ve financích (multiple testing za hranicí kap. 09) | Harvey–Liu, López de Prado, arXiv stat.ME |
 
 ## Související dříve (nepřepisovat, jen odkazovat)
 - `../karticky/cont-2014.md` (OFI, Cont–Kukanov–Stoikov 2014)

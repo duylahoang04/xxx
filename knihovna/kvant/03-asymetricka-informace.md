@@ -3,6 +3,7 @@ kapitola: 03
 tema: Asymetrická informace a adverse selection (Kyle, Glosten–Milgrom, PIN, VPIN)
 cyklus: 2
 datum: 2026-12-17
+overeno: cyklus 4 (2026-12-17)
 navazuje_na: 01 anatomie LOB (priorita fronty, adverse selection u limitních příkazů)
 dalsi: toxicita toku v krypto perpetuálech, vliv funding/likvidací
 ---
@@ -33,7 +34,7 @@ informovaného toku.
 a nastaví cenu tak, aby měl nulový očekávaný zisk.
 
 **Zdroje čtení:** Brunnermeier, slidy Princeton (2007), Duke Module1_5 (2025), Liu (2025, poznámky ke Kyleovi) a preprint
-arXiv 1809.03885 (autoři neověřeni), sekce 1. Všechny sumarizace se shodují.
+arXiv 1809.03885 (Çetin 2018, sekce 1, rov. 1.1–1.3; PDF doslovně, cyklus 4). Všechny sumarizace se shodují.
 
 **Proměnné.**
 - $v\sim N(p_0,\Sigma_0)$ hodnota aktiva (velikost informační výhody = $\Sigma_0$),
@@ -49,8 +50,8 @@ $$\lambda=\frac{\mathrm{Cov}(v,y)}{\mathrm{Var}(y)}=\frac{\beta\Sigma_0}{\beta^2
 
 **Řešení.** Dosazením $\beta=1/(2\lambda)$ do podmínky MM (moje algebra, výsledek odpovídá všem čtyřem zdrojům):
 $$\lambda=\tfrac12\sqrt{\Sigma_0/\sigma_u^2}=\frac{\sigma_v}{2\sigma_u},\qquad \beta=\sqrt{\sigma_u^2/\Sigma_0}=\frac{\sigma_u}{\sigma_v},$$
-kde $\sigma_v^2\equiv\Sigma_0$. **Ověřeno:** $\lambda=\sigma_v/(2\sigma_u)$ potvrzují Liu (rce 16), arXiv 2307.09392 (rce 1.2 a text),
-Brunnermeier, Duke.
+kde $\sigma_v^2\equiv\Sigma_0$. **Ověřeno:** $\lambda=\sigma_v/(2\sigma_u)$ potvrzují Liu (rce 16), Brunnermeier, Duke (zdroje 403, NEOVĚŘITELNÉ v cyklu 4) a
+[OPRAVENO cyklus 4: bylo „arXiv 2307.09392 (rce 1.2 a text)“; rov. 1.2 a text λ = σ/(2σ_ν) jsou v Çetin 2018, arXiv 1809.03885, sekce 1; Çetin–Larsen 2307.09392 tuto rovnici nemá, jen pevný bod (3.7) $T(\beta)=(\beta^2\Sigma_0\Delta+\sigma_u^2)/(2\Delta\beta\Sigma_0)$, z něhož pro $\Delta=1$ vychází stejné $\beta$ a $\lambda$]. Vlastní symbolický výpočet cyklus 4: $\lambda=\sqrt{\Sigma_0}/(2\sigma_u)$, $\beta=\sigma_u/\sqrt{\Sigma_0}$, $\Sigma_1=\Sigma_0/2$ – OK.
 
 **Cenová informativnost.** Posteriorní rozptyl $\mathrm{Var}(v\mid y)=\Sigma_0-\beta\lambda\Sigma_0$; protože $\beta\lambda=\tfrac12$,
 $$\Sigma_1=\tfrac12\Sigma_0.$$
@@ -58,8 +59,8 @@ Polovina informace se do ceny dostane **bez ohledu na $\sigma_u$** (Duke, Liu rc
 obchoduje agresivněji ($\beta\propto\sigma_u$), cena je pak stejně informativní, jen hlubší trh ($1/\lambda\propto\sigma_u$).
 
 **Zisky (část z vlastního odvození).**
-- Očekávaný zisk insidera: $\tfrac12\beta\Sigma_0=\tfrac12\sigma_u\sqrt{\Sigma_0}$ (Duke; arXiv 2307.09392 rce 1.3 uvádí $\beta\sigma^2/2=\sigma\sigma_\nu/2$ — stejné).
-- Očekávaná ztráta šumových obchodníků: $E[u\,(p-v)\ldots]$ vychází jako $\lambda\sigma_u^2=\tfrac12\sigma_u\sqrt{\Sigma_0}$ **(vlastní výpočet, v čteném textu není)**.
+- Očekávaný zisk insidera: $\tfrac12\beta\Sigma_0=\tfrac12\sigma_u\sqrt{\Sigma_0}$ (Duke; Çetin 2018, arXiv 1809.03885, rov. 1.3: $\beta\sigma^2/2=\sigma\sigma_\nu/2$ — stejné) [OPRAVENO cyklus 4: bylo přisouzeno arXiv 2307.09392].
+- Očekávaná ztráta šumových obchodníků: $E[u\,(p-v)\ldots]$ vychází jako $\lambda\sigma_u^2=\tfrac12\sigma_u\sqrt{\Sigma_0}$ **(vlastní výpočet, v čteném textu není; symbolicky potvrzeno cyklus 4: $\lambda\sigma_u^2=\tfrac12\sigma_u\sqrt{\Sigma_0}$)**.
   Zisk insidera = ztráta šumu, MM má nulový zisk: hra s nulovým součtem. To je nákladový obraz adverse selection.
 
 **Interpretace.** $1/\lambda$ = hloubka trhu; roste s množstvím šumového toku a klesá s informační asymetrií.
@@ -74,13 +75,13 @@ empirické číslo**.
 
 ## 2. Kyle (1985): více aukcí a spojitý čas
 
-**Diskrétní $N$ aukcí (arXiv 2307.09392 arXiv 2307.09392, Věta 2.1 = Kyle; Brunnermeier).** Interval $\Delta$, $\alpha_N=0$:
+**Diskrétní $N$ aukcí (Çetin–Larsen, arXiv 2307.09392, Věta 2.1 = Kyle, rov. 2.4 [OVĚŘENO cyklus 4: PDF doslovně, všechny čtyři vzorce včetně $\lambda_n\alpha_n<1$ a $\alpha_N=0$]; Brunnermeier).** Interval $\Delta$, $\alpha_N=0$:
 $$\lambda_n=\frac{\beta_n\Sigma_{n-1}}{\beta_n^2\Sigma_{n-1}\Delta+\sigma_u^2},\quad
 \Sigma_n=\frac{\Sigma_{n-1}\sigma_u^2}{\beta_n^2\Sigma_{n-1}\Delta+\sigma_u^2},$$
 $$\alpha_{n-1}=\frac{1}{4\lambda_n(1-\alpha_n\lambda_n)},\quad
 \beta_n=\frac{1-2\alpha_n\lambda_n}{2\Delta\lambda_n(1-\alpha_n\lambda_n)},$$
 s podmínkou druhého řádu $\lambda_n\alpha_n<1$ a cenou $\Delta p_n=\lambda_n(\Delta u_n+\Delta x_n)$. Pro $N=1$ ($\alpha_1=0$) dostaneme
-$\beta_1=1/(2\Delta\lambda_1)$, tj. výsledek z kap. 1. Také platí $\lambda_n=\beta_n\Sigma_n/\sigma_u^2$ (arXiv 2307.09392 citují Kyle rce 3.18).
+$\beta_1=1/(2\Delta\lambda_1)$, tj. výsledek z kap. 1. Také platí $\lambda_n=\beta_n\Sigma_n/\sigma_u^2$ ([OVĚŘENO cyklus 4: Çetin–Larsen, důkaz B.1: „Eq. (3.18) in Kyle (1985)“, $\hat\lambda_n=\hat\beta_n\hat\Sigma_n/\sigma_u^2$; numericky potvrzeno i pro $N=2$).
 Intuice: insider se „brzdí", protože jeho dnešní obchod posouvá cenu i pro všechny budoucí aukce (Brunnermeier).
 
 **Spojitý čas (čteno v Back-formulaci, ne v původním Kyleově textu).** Zdroj: Khedher a kol., skripta winterschool UvA
@@ -98,13 +99,13 @@ $\Sigma_t=\Sigma_0-\lambda^2\sigma^2t=\Sigma_0-\Sigma_0 t/T$. Požadavek $\Sigma
 **Rozdíl oproti jedné aukci.** S $T=1$, $\sigma=\sigma_u$ je spojitý $\lambda=\sqrt{\Sigma_0}/\sigma_u$, tj. **dvakrát větší** než
 $\tfrac12\sqrt{\Sigma_0}/\sigma_u$ v jedné aukci; zisk insidera $\sqrt{\Sigma_0}\sigma_u$ je **dvojnásobný** (z uvedených vzorců; moje
 srovnání). Jedna aukce prozradí 1/2 informace, spojitý čas všechnu do konce $T$. Přesné znění Kyleových vět a čísel
-rovnic v původním článku **[Z PAMĚTI – ověřit]**; Kyle (1985) Econometrica 53(6):1315–1335 **[Z PAMĚTI – ověřit]**.
+rovnic v původním článku **NEOVĚŘITELNÉ cyklus 4 (článek placený, volná kopie nedostupná)**; Kyle (1985) Econometrica 53, 1315–1335 [OVĚŘENO cyklus 4: bibliografie Çetin 2018 [21] a Çetin–Larsen; číslo sešitu (6) neověřeno]. Spojitý čas: vzorce λ, Σ_t, θ*, Brownův most a zisk Σ0/λ jsou vlastním výpočtem konzistentní (cyklus 4: $\int_0^T \Sigma_t/(\lambda(T-t))dt=\Sigma_0/\lambda$), ale zdroj Khedher a kol. nebylo možné stáhnout (403).
 
 **Omezení:** $\lambda$ konstantní v čase (jen kvůli konstantnímu $\sigma$; Khedher a kol. ukazují jiné chování při stochastické $\sigma_t$),
-insider ví, že cena je lineární; v realitě více insiderů (Holden–Subrahmanyam 1992 **[Z PAMĚTI – ověřit]**), přeměnu informace urychluje konkurence.
+insider ví, že cena je lineární; v realitě více insiderů (Holden–Subrahmanyam 1992, J. Finance 47, 247–270 [OVĚŘENO cyklus 4: Çetin 2018, ref. [19], text: „allow multiplicity of insiders having the same information“]), přeměnu informace urychluje konkurence.
 
-**Stabilita.** arXiv 2307.09392 (arXiv 2307.09392) ukazují, že Kyleova rovnováha je lokálně stabilní (při iterativním
-učení insidera i MM) jen pro $N\in\{1,2\}$ a pro $N\ge3$ není stabilní (Věty 4.1, 5.5; abstrakt). Praktický význam: rovnováha je
+**Stabilita.** Çetin a Larsen (arXiv 2307.09392) ukazují, že Kyleova rovnováha je lokálně stabilní (při iterativním
+učení insidera i MM) jen pro $N\in\{1,2\}$ a pro $N\ge3$ není stabilní (Věty 4.1, 5.5; abstrakt; [OVĚŘENO cyklus 4: PDF doslovně, Tab. 1: N=1 superatraktivní, N=2 atraktivní, N≥3 odpuzující]; vlastní numerika: koeficient $\hat\beta_3=1{,}36512$ pro $N=3$ souhlasí s PDF). Praktický význam: rovnováha je
 referenční benchmark, ne popis učení reálných účastníků.
 
 ---
@@ -154,7 +155,7 @@ nemění velikost; empirická kalibrace v čtených zdrojích chybí.
 
 **Zdroje čtení:** EKOP (1996, J. Finance 51(4):1405–1436) **sám nečten** (jen metadata). Struktura a PIN: Easley–López de Prado–O'Hara
 (2012, working-paper kopie Stern, sekce 1, rce 6; sumarizace). Věrohodnostní funkce: z OCR kopie Easley–Hvidkjaer–O'Hara (název „Is information risk a determinant of asset returns?“; rok neověřen) přes SciSpace,
-**rekonstruovaná z poškozeného textu** — **[Z PAMĚTI – ověřit]** u přesného tvaru.
+**rekonstruovaná z poškozeného textu** — **NEOVĚŘITELNÉ cyklus 4 (SciSpace a Stern PDF nedostupné, 403)**; tvar je konzistentní se stromem popsaným výše (vlastní kontrola: součet pravděpodobností = 1, PIN = $\alpha\mu/(\alpha\mu+\varepsilon_b+\varepsilon_s)$).
 
 **Strom.** Informační událost nastane s pravděpodobností $\alpha$; je-li, špatná zpráva $\delta$, dobrá $1-\delta$.
 Informovaní přicházejí s intenzitou $\mu$ (kupují po dobré, prodávají po špatné zprávě). Neinformovaní přicházejí denně s intenzitou
@@ -175,10 +176,9 @@ jmenovatel = celková intenzita příkazů.
 **Spojení se spreadem.** ELO uvádějí kotace (rce 2–5): bid = očekávaná hodnota podmíněná prodejem s korekcí o pravděpodobnost špatné zprávy, ask zrcadlově,
 spread = součet obou korekcí; $\mu=0$ ⇒ bid = ask = prior; $\varepsilon=0$ ⇒ kotace v extrémech, trh se zavře. Zjednodušené odvození (moje, $\delta=\tfrac12$,
 hodnoty $V_H,V_L,\bar V=(V_H+V_L)/2$, první obchod dne):
-$P(G\mid\text{buy})=\alpha\frac{\mu+\varepsilon}{\mu+2\varepsilon}$, $P(B\mid\text{buy})=\alpha\frac{\varepsilon}{\mu+2\varepsilon}$, odtud
-$$A-\bar V=\tfrac{V_H-V_L}{2}\cdot\frac{\alpha\mu}{\mu+2\varepsilon},\qquad \text{spread}\ (\text{první obchod})=(V_H-V_L)\frac{\alpha\mu}{\mu+2\varepsilon}.$$
-Vidíme, že spread je rostoucí v $\alpha\mu$ a klesající v $\varepsilon$, ale **není totožný s PIN** (jmenovatel $\mu+2\varepsilon$, ne $\alpha\mu+2\varepsilon$);
-PIN je tedy ukazatel, ne přesný spread.
+$P(G\mid\text{buy})=\alpha\frac{\mu+\varepsilon}{\alpha\mu+2\varepsilon}$, $P(B\mid\text{buy})=\alpha\frac{\varepsilon}{\alpha\mu+2\varepsilon}$, odtud
+$$A-\bar V=\tfrac{V_H-V_L}{2}\cdot\frac{\alpha\mu}{\alpha\mu+2\varepsilon},\qquad \text{spread}\ (\text{první obchod})=(V_H-V_L)\frac{\alpha\mu}{\alpha\mu+2\varepsilon}=(V_H-V_L)\cdot\mathrm{PIN}.$$
+[OPRAVENO cyklus 4: bylo jmenovatel $\mu+2\varepsilon$ (chyba v mém odvození: nepočítal jsem, že informovaný přichází jen s pravděpodobností $\alpha/2$ na každou stranu; ověřeno symbolicky, pravděpodobnosti dávají součet 1). Správně: spread prvního obchodu dne je přesně $(V_H-V_L)\cdot$PIN (symetrický případ $\delta=\tfrac12$, $\varepsilon_b=\varepsilon_s$), tedy PIN je s tímto spreadem přímo úměrný.] Spread je rostoucí v $\alpha\mu$ a klesající v $\varepsilon$.
 
 **Omezení (ELO sekce 1–2).** Odhad MLE směsi Poissonů je v aktivním trhu těžký (numerické přetečení, trh s tisíci obchody denně,
 objemy přicházejí ve shlucích po zprávě). Odhad vyžaduje klasifikaci obchodů (Lee–Ready) a **předpokládá nezávislé dny, jednu informační událost za den,
@@ -253,12 +253,12 @@ teorie nezahrnuje více HF market makerů. **Střet zájmů:** VPIN je ochranná
 - Růst nových případů: koef. 1,047 (adj. $R^2$ 0,134); s kontrolami 0,817. Adj. $R^2$ s kontrolami 0,57–0,60.
 - Omezení autorů: jedna burza (Bitstamp), denní agregace, krátký vzorek kolem pandemie; data jen na vyžádání; VPIN je citlivý na implementaci.
 - **Omezení pro nás:** studie měří *úroveň* VPIN a vztah k ne-tržní proměnné (covid), **ne** predikci pohybu ceny; hledané studie
-  „Bitcoin wild moves: VPIN and price jumps" (Kitvanitphasu a kol.?) **jsem nenašel/nečetl** **[Z PAMĚTI – ověřit; nesmí se citovat bez ověření]**.
+  „Bitcoin wild moves: VPIN and price jumps" (Kitvanitphasu a kol.?) **jsem nenašel/nečetl** **[NEOVĚŘITELNÉ cyklus 4: existenci jsem nehledal; nesmí se citovat bez ověření]**.
 
 ---
 
 ## Nesrovnalosti a chyby ve zdrojích
-1. **Faktor 2 mezi jednou aukcí a spojitým časem.** Jedna aukce: $\lambda=\sigma_v/(2\sigma_u)$ (Liu, Duke, arXiv 2307.09392, Brunnermeier); spojitý čas: $\lambda=\sqrt{\Sigma_0/\tau_T}=\sigma_v/\sigma$ (Khedher a kol., s $\sigma_v^2=\Sigma_0/T$). Při $T=1$ je spojitý $\lambda$ dvojnásobek. Není to chyba, ale hrozí záměna „Kyleova $\lambda$" v literatuře; v každé studii je třeba ověřit, který model se kalibruje.
+1. **Faktor 2 mezi jednou aukcí a spojitým časem.** Jedna aukce: $\lambda=\sigma_v/(2\sigma_u)$ (Liu, Duke, Çetin 2018 arXiv 1809.03885 rov. 1.2, Brunnermeier); spojitý čas: $\lambda=\sqrt{\Sigma_0/\tau_T}=\sigma_v/\sigma$ (Khedher a kol., s $\sigma_v^2=\Sigma_0/T$). Při $T=1$ je spojitý $\lambda$ dvojnásobek. Není to chyba, ale hrozí záměna „Kyleova $\lambda$" v literatuře; v každé studii je třeba ověřit, který model se kalibruje.
 2. **Značení PIN.** EKOP 1996 má $\varepsilon_b,\varepsilon_s$ (jmenovatel $\alpha\mu+\varepsilon_b+\varepsilon_s$), ELO 2012 symetrické $\varepsilon$ (jmenovatel $\alpha\mu+2\varepsilon$); v GM se $\alpha$ používá pro **podíl informovaných obchodníků**, v EKOP pro **pravděpodobnost informační události** — nepřenášet bez překladu.
 3. **VPIN a objem/volatilita.** ELO: VPIN přidává informaci o toxicitě a signalizoval flash crash ≥2 h předem; AB: pre-crash VPIN nebyl rekordní, silně závisí na objemu a start-bucketu, kontrolou objemu nezbývá prediktivní hodnota u TR-VPIN. Spor není vyřešen v čtených textech; nezávislé potvrzení nebylo hledáno.
 4. **Klasifikace.** ELO: Lee–Ready dává jiné výsledky než BVC (kvůli misklasifikaci); AB: TR-VPIN je téměř nezávislý na pravidle (Nález 5) a bránit BVC je „disputed" (pozn. 15). Dva autoři se přímo neshodují o tom, které pravidlo je přesnější.
@@ -271,7 +271,7 @@ teorie nezahrnuje více HF market makerů. **Střet zájmů:** VPIN je ochranná
 1. **Kyle:** jedna aukce prozradí přesně polovinu informace, bez ohledu na množství šumu; $\lambda\propto\sigma_v/\sigma_u$ a zisk insidera = ztráta šumového toku. Hloubka je endogenní: víc šumu → hlubší trh.
 2. **Spojitý čas:** cena je Brownovo most, $\lambda$ konstantní, $\Sigma_t$ lineárně klesá, informace se vyřeší do $T$; spojitý model je „agresivnější" než jedna aukce (2× $\lambda$).
 3. **Glosten–Milgrom:** spread vzniká z Bayesova učení MM z obchodu; v nejjednodušším případě $A-B=\gamma(V_H-V_L)$; ceny transakcí jsou martingal, kotace se posouvají po tocích.
-4. **PIN** je parametrický odhad podílu informovaných příkazů ($\alpha\mu/(\alpha\mu+2\varepsilon)$); není to totéž co spread (viz odvození), a MLE je v HF nepraktické.
+4. **PIN** je parametrický odhad podílu informovaných příkazů ($\alpha\mu/(\alpha\mu+2\varepsilon)$); spread prvního obchodu dne je v symetrickém případě $(V_H-V_L)\cdot$PIN (viz opravené odvození, cyklus 4), a MLE je v HF nepraktické.
 5. **VPIN** nahrazuje MLE objemovým časem a BVC; formálně je to průměrná relativní absolutní nerovnováha bucketů, **není směrový**, silně autokorelovaný (0,996), s potenciálním zkreslením z abs. hodnoty a klasifikace.
 6. **Kritika AB:** VPIN je citlivý na start koše a klasifikaci, silně koreluje s objemem, a po kontrole objemu nemusí mít přírůstkovou prediktivní sílu; spor s ELO není rozhodnut.
 7. **Krypto:** jediná čtená studie (Bitstamp, 2019–2020) ukazuje, že VPIN existuje a mění se se stresem, ne že předpovídá pohyb.
@@ -286,17 +286,17 @@ vs. odhad z dat (kap. 02).
 ## Prostudované zdroje
 | Zdroj | URL | Hloubka čtení |
 |---|---|---|
-| Liu (2025), poznámky ke Kyle (1985), jedna aukce | https://ronming1303.github.io/documents/Kyle_1985_.pdf | celé (sumarizace), rce 1–18 |
-| Jiang, Duke Module1_5 (2025), Kyle jedna aukce | https://sites.duke.edu/xjiang/files/2025/06/Module1_5.pdf | sekce Kyle (sumarizace) |
-| Brunnermeier (2007), slidy Princeton, statický i dynamický Kyle | https://markus.scholar.princeton.edu/document/82 | sekce Kyle (sumarizace); spojitý čas neobsažen |
-| Autoři neověřeni, arXiv 1809.03885 (Kyle–Back), sekce 1–3 | https://ar5iv.arxiv.org/html/1809.03885 | sekce 1–3 (do ~100 000 znaků); závěrečné výsledky nečteny |
-| Autoři neověřeni, arXiv 2307.09392 „Is Kyle's equilibrium model stable?" | https://arxiv.org/pdf/2307.09392 | sekce 2, 3, abstrakt, Věta 2.1, 4.1, 5.5 (sumarizace) |
-| Khedher a kol., skripta UvA (StocLiq20), Kyle se stochastickou volatilitou | https://staff.fnwi.uva.nl/a.khedher/winterschool/12StocLiq20.pdf | sekce 2–3.1 (sumarizace) |
-| Glosten–Milgrom (1985), JFE 14(1):71–100, OCR kopie | https://www.edegan.com/pdfs/Glosten%20Milgrom%20%281985%29%20-%20Bid%20Ask%20and%20Transaction%20Prices%20in%20a%20Specialist%20Market%20with%20Heterogeneously%20Informed%20Trades.pdf | sekce 2–3, Prop. 1–4 (sumarizace OCR) |
-| Easley, Hvidkjaer, O'Hara (kopie PIN věrohodnosti, SciSpace) | https://scispace.com/pdf/is-information-risk-a-determinant-of-asset-returns-8uthpgb1u0.pdf | rce 3–5 (OCR, rekonstrukce) |
-| Easley, López de Prado, O'Hara (2012), RFS 25(5), pracovní verze Stern | https://www.stern.nyu.edu/sites/default/files/assets/documents/con_035928.pdf | sekce 1–2, empirika (cca 100 000 / 106 618 znaků) |
-| Andersen, Bondarenko (2014), J. Financ. Markets 17:1–46, CREATES WP 2011-50 | https://repec.econ.au.dk/repec/creates/rp/11/rp11_50.pdf | ~100 000 / 120 000 znaků; chybí 7.2 a závěr |
-| Mavropoulos, Ersan, Demir (2026), JRFM 19(1):59 | https://www.mdpi.com/1911-8074/19/1/59 | ~100 000 / 120 000 znaků |
+| Liu (2025), poznámky ke Kyle (1985), jedna aukce | https://ronming1303.github.io/documents/Kyle_1985_.pdf | celé (sumarizace), rce 1–18; **cyklus 4: NEOVĚŘITELNÉ (host zablokován, 403)** |
+| Jiang, Duke Module1_5 (2025), Kyle jedna aukce | https://sites.duke.edu/xjiang/files/2025/06/Module1_5.pdf | sekce Kyle (sumarizace); **cyklus 4: NEOVĚŘITELNÉ (403)** |
+| Brunnermeier (2007), slidy Princeton, statický i dynamický Kyle | https://markus.scholar.princeton.edu/document/82 | sekce Kyle (sumarizace); spojitý čas neobsažen; **cyklus 4: NEOVĚŘITELNÉ (403)** |
+| Çetin (2018), „Mathematics of market microstructure under asymmetric information“, arXiv 1809.03885 | https://arxiv.org/pdf/1809.03885 | PDF doslovně (cyklus 4): sekce 1 (rov. 1.1–1.3), 2–3 (kontrola); filtrování a můstky nečteny; spojitý Kyle–Back výsledek v dostupném textu nenalezen |
+| Çetin, Larsen (2023), arXiv 2307.09392 „Is Kyle's equilibrium model stable?" | https://arxiv.org/pdf/2307.09392 | PDF doslovně (cyklus 4): abstrakt, Tab. 1, rov. 2.1–2.6, Věta 2.1, 3.7–3.8, Věty 4.1, 5.1, 5.5, důkaz B.1 |
+| Khedher a kol., skripta UvA (StocLiq20), Kyle se stochastickou volatilitou | https://staff.fnwi.uva.nl/a.khedher/winterschool/12StocLiq20.pdf | sekce 2–3.1 (sumarizace); **cyklus 4: NEOVĚŘITELNÉ (403); vzorce ověřeny vlastním výpočtem** |
+| Glosten–Milgrom (1985), JFE 14(1):71–100, OCR kopie | https://www.edegan.com/pdfs/Glosten%20Milgrom%20%281985%29%20-%20Bid%20Ask%20and%20Transaction%20Prices%20in%20a%20Specialist%20Market%20with%20Heterogeneously%20Informed%20Trades.pdf | sekce 2–3, Prop. 1–4 (sumarizace OCR); **cyklus 4: NEOVĚŘITELNÉ (host zablokován, HTTP 403)** |
+| Easley, Hvidkjaer, O'Hara (kopie PIN věrohodnosti, SciSpace) | https://scispace.com/pdf/is-information-risk-a-determinant-of-asset-returns-8uthpgb1u0.pdf | rce 3–5 (OCR, rekonstrukce); **cyklus 4: NEOVĚŘITELNÉ (host zablokován, HTTP 403)** |
+| Easley, López de Prado, O'Hara (2012), RFS 25(5), pracovní verze Stern | https://www.stern.nyu.edu/sites/default/files/assets/documents/con_035928.pdf | sekce 1–2, empirika (cca 100 000 / 106 618 znaků); **cyklus 4: NEOVĚŘITELNÉ (host zablokován, HTTP 403)** |
+| Andersen, Bondarenko (2014), J. Financ. Markets 17:1–46, CREATES WP 2011-50 | https://repec.econ.au.dk/repec/creates/rp/11/rp11_50.pdf | ~100 000 / 120 000 znaků; chybí 7.2 a závěr; **cyklus 4: NEOVĚŘITELNÉ (host zablokován, HTTP 403)** |
+| Mavropoulos, Ersan, Demir (2026), JRFM 19(1):59 | https://www.mdpi.com/1911-8074/19/1/59 | ~100 000 / 120 000 znaků; **cyklus 4: NEOVĚŘITELNÉ (host zablokován, HTTP 403)** |
 | Easley, Kiefer, O'Hara, Paperman (1996) JF 51(4):1405–1436 | https://econpapers.repec.org/RePEc:bla:jfinan:v:51:y:1996:i:4:p:1405-36 | **jen metadata (nečteno)** |
 | Kyle (1985) Econometrica 53(6) | (placeno; nečteno) | **nečteno** |
 
@@ -305,6 +305,6 @@ vs. odhad z dat (kap. 02).
 2. Easley, López de Prado, O'Hara (2012) RFS verze vs. pracovní verze: změny parametrů a prahů.
 3. Easley, Engle, O'Hara, Wu (2008) „Time-varying arrival rates of informed and uninformed trades" — odhad $\alpha\mu$ a $\varepsilon$ v čase.
 4. Duarte & Young (2009) „Why is PIN priced?" — rozklad PIN na asymetrii a iliquiditu (nezávislé na ELO).
-5. Abad & Yagüe (2012), Wei, Gerace, Frino (2013) — alternativy BVC/VPIN a jejich přesnost **[Z PAMĚTI – ověřit existenci]**.
+5. Abad & Yagüe (2012), Wei, Gerace, Frino (2013) — alternativy BVC/VPIN a jejich přesnost **[Z PAMĚTI – ověřit existenci; cyklus 4 nehledáno]**.
 6. Studie VPIN na kryptu s predikcí skoků (hledat konkrétně, např. na SSRN/arXiv q-fin.TR): ověřit zdroj, burzu a design testu out-of-sample.
 7. Rozhodnout spor ELO vs. AB pomocí novějších nezávislých replikací.

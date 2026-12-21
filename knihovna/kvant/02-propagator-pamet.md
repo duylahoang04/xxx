@@ -3,6 +3,7 @@ kapitola: 02
 tema: Propagátor, dlouhá paměť toku příkazů a efektivita trhu
 cyklus: 2
 datum: 2026-12-17
+overeno: cyklus 4 (2026-12-17)
 navazuje_na: 01 (LOB a tvorba ceny; sekce o difuzním paradoxu a MRR modelu)
 ---
 
@@ -71,7 +72,7 @@ Barclays 2002 pro Londýn; přesný počet akcií zdroj neuvádí):**
 **Předpoklady / omezení:** lineární v $\varepsilon\ln V$ (ignoruje konkávnost a závislost na stavu knihy); tok znamének je
 exogenní (neodpovídá na cenu); jen jedna $G_0$ pro všechny události; tick/spread určují, co je „tržní příkaz“;
 latence a priorita fronty v modelu nejsou; přesný odhad $\beta$ je citlivý na deconvoluci.
-*Hloubka čtení: Eq. 7–28, empirika a závěr přes extrakci (WebFetch), ne celý text doslova.*
+*Hloubka čtení: původně extrakce (WebFetch). [OVĚŘENO cyklus 4: PDF arXiv cond-mat/0307332 doslovně, rov. 7, 11, 12, 14, 17, 22–23, 28, Obr. 9 a text sekcí 2–3; všechna čísla (γ, β, β_c, C0, Γ0, ℓ0, ν = 0,01 EUR = polovina spreadu) souhlasí.]*
 
 ---
 
@@ -107,11 +108,11 @@ limitní příkazy) může **koexistovat**; které dominuje, nerozhodnou.
 těžké chvosty porušují předpoklady Lova testu; efektivita jen v lineárním smyslu a „zanedbatelná“ autokorelace je
 subjektivní; **neodhadují transakční náklady ani zisk**; analýza institucí jen 1 akcie-měsíc (Vodafone, 07/2002);
 příčiny dlouhé paměti spekulativní (shlukování zpráv, štěpení velkých příkazů, poskytovatelé trendující).
-*Hloubka čtení: celý text přes extrakci (WebFetch, abstrakt, data, modely, závěr); ne doslovně každá strana.*
+*Hloubka čtení: původně extrakce. [OVĚŘENO cyklus 4: PDF arXiv cond-mat/0311053 doslovně (kontrola čísel): α≈0,6 (0,36–0,77), H = 0,695/0,716/0,768, R/S 0,696, objem 0,732, Lo test 89/97/96 %, ACF α = 0,39, 75 %, 48/61 %, ≈20 %, β≈0,3, surrogátní H = 0,66, Tab. II. Rov. 9 (tvar E(r|V)) je v textové vrstvě PDF poškozená; tvar s λ potvrzuje jen slovní popis „parametr likvidity λ“.]*
 
 **Důležité upřesnění:** pozdější práce (BFL 2009, sekce 4) přisuzují původ $\gamma$ štěpení velkých skrytých příkazů
 (metaorderů) s mocninným rozdělením velikostí $P(V)\sim V^{-(\alpha+1)}$, kde $\alpha=\gamma+1$ (Eq. 4.4 zdroje);
-při $\gamma\approx0{,}5$ je $\alpha\approx1{,}5$. (Číslo ze zdroje, ale vztah čten jen přes výtah.)
+při $\gamma\approx0{,}5$ je $\alpha\approx1{,}5$. [OVĚŘENO cyklus 4: BFL 2009, PDF, rov. 4.2–4.4, $\alpha=\gamma+1$ a text „α = 1,5“.]
 
 ---
 
@@ -183,7 +184,7 @@ Silně vázaná verze (11 parametrů, $\lambda_g=N_\beta g^{-\beta}$; MLE) dáv�
 (10denní okno, posun po 1 dni) ztráta EPE pro MSFT: model A (nepodmíněný) 1,928; B (silný MTD) 1,199; C (slabý MTD) 1,181.
 Data: MSFT, AAPL (+BAC, GE, CSCO, AMZN pro out-of-sample); roky zdroj v čteném výtahu neuvádí. Omezení: kernel míchá štěpení
 příkazů a skutečnou reakci trhu, takže nejde o čistou impulzní odezvu; chybí proměnné (nerovnováha knihy).
-*Hloubka čtení: obě práce přes extrakci (WebFetch) abstrakt, modely, kalibrace, závěry; rovnice rekonstruovány z garbled PDF – symboly (vlnky) mohou mírně lišit od originálu.*
+*Hloubka čtení: původně extrakce. [OVĚŘENO cyklus 4: PDF 1602.02735v1 doslovně: rov. 1, 2, 3, 5, 6, 10, kalibrační systém, Tab. 1 hodnoty (AAPL 9,14 tick, MSFT 1,00 tick, P(π=C) 0,69/0,08, C_NC,C(1)≈0,95, D_LF/D_HF všech modelů); PDF 1604.07556v1: rov. 1–4, β = 2,38/2,21, 11 vs. ~1 300 vs. 500 parametrů, Tab. 1 EPE 1,928/1,199/1,181, trénink 10 dní.]*
 
 ---
 
@@ -200,8 +201,8 @@ příkazů a skutečnou reakci trhu, takže nejde o čistou impulzní odezvu; ch
 ## Nesrovnalosti a chyby ve zdrojích
 
 ### N1. Vyřešeno: MRR odezva $\theta(1-\rho^\ell)$ vs. $\theta(1-\rho^2)$ (nesrovnalost z kap. 01)
-Zdroje (čteno): Wyart a kol. 2008 (arXiv physics/0603084) Eq. 36: $R_\ell=\theta(1-\rho^\ell)$ s $R_\ell=\langle\varepsilon_i(m_{i+\ell}-m_i)\rangle$ **pro midpoint**
-$m_i=p_i-\theta\rho\varepsilon_{i-1}$. BFL 2009 (arXiv 0809.0822) Eq. 6.10 (přes extrakci): $R_\ell=\theta(1-\rho^2)$, „$\forall\ell$“, konstantní, s Eq. 6.8
+Zdroje (čteno): Wyart a kol. 2008 (arXiv physics/0603084; [OVĚŘENO cyklus 4: PDF doslovně, rov. 3, 5, 10, 32, 34, 36, 38]) Eq. 36: $R_\ell=\theta(1-\rho^\ell)$ s $R_\ell=\langle\varepsilon_i(m_{i+\ell}-m_i)\rangle$ **pro midpoint**
+$m_i=p_i-\theta\rho\varepsilon_{i-1}$. BFL 2009 (arXiv 0809.0822) Eq. 6.10 ([OVĚŘENO cyklus 4: PDF doslovně, rov. 6.8 a 6.10 přesně takto]): $R_\ell=\theta(1-\rho^2)$, „$\forall\ell$“, konstantní, s Eq. 6.8
 $\theta[\varepsilon_n-\rho\varepsilon_{n-1}]$.
 
 **Odvození.** (a) Midpoint, $m_{i+1}-m_i=\xi_i+\theta(1-\rho)\varepsilon_i$: $R_\ell=\sum_{k=i}^{i+\ell-1}\theta(1-\rho)\rho^{k-i}=\theta(1-\rho^\ell)$ ✓ (Wyart; $R_1=\theta(1-\rho)$, $R_\infty=\theta$).
@@ -209,7 +210,7 @@ $\theta[\varepsilon_n-\rho\varepsilon_{n-1}]$.
 Konzistence: $p_{i+\ell}-p_i=(m_{i+\ell}-m_i)+\theta\rho(\varepsilon_{i+\ell-1}-\varepsilon_{i-1})$, korelace s $\varepsilon_i$ dává $\theta(1-\rho^\ell)+\theta\rho^\ell-\theta\rho^2=\theta(1-\rho^2)$ ✓.
 **Závěr:** obě formule jsou správné, ale pro **různé veličiny**. Vzorec $\theta(1-\rho^\ell)$ platí pro odezvu **midpointu**
 (to je veličina relevantní pro propagátor a modely 1, 4); $\theta(1-\rho^2)$ platí pro odezvu **ceny obchodu** $p$. BFL ve čteném textu označují levou stranu Eq. 6.8 jako $m$, ale vzorec je pro $p$ – pravděpodobně notační sklouznutí. Kdo použije 6.10 pro midpoint, dostane špatný (nerostoucí) tvar odezvy a špatný limit $R_\infty=\theta(1-\rho^2)\ne\theta$.
-Pozn.: neověřeno, zda BFL v tištěné verzi Eq. 6.10 neopravila; četl jsem arXiv verzi přes extrakci.
+[OVĚŘENO cyklus 4: arXiv PDF 0809.0822, rov. 6.10 doslova $R_\ell=\theta(1-\rho^2)$, $\forall\ell$, hned po rov. 6.8–6.9 pro $m_n$; tedy nejde o chybu extrakce, ale o notační nedůslednost samotných BFL (vzorec platí pro cenu obchodu, ne midpoint). Tištěnou verzi nemám; neověřeno, zda ji opravili.]
 
 ### N2. Kap. 02 zadání vs. realita: Taranto II není srovnání TIM/HDIM
 arXiv 1604.07556 je „Part II: The Mixture Transition Distribution model“, tedy model znamének; TIM vs. HDIM je v Part I (1602.02735).
@@ -221,7 +222,7 @@ tržní příkazy z ACF $\alpha=0{,}39$ (jen „indikace“). Nejde o tutéž me
 ### N4. Taranto I vnitřní nesrovnanosti (podle čtení)
 - Úvod: HDIM „vždy (mírně) lepší“ než TIM pro malé ticky; Sec. 4.3.2: u [18] (6-event) vyšly HDIM mírně horší pro malé ticky; autoři to nesladí.
 - Popisek Tab. 1 „průměrný tick (bp)“ vs. hlavička „poměr tick/cena“; „APPL“ v popiscích Obr. 3, 5–7; ve čteném textu se ztrácí tilda u $\tilde G$.
-- Výtah tvrdí, že $G$ je pro malý tick pro $\ell>0$ záporná („asymetrická likvidita“) – to odporuje monotónně klesajícímu kladnému $G$ v téže sekci; **pravděpodobně chyba extrakce nebo $\tilde G$**, neověřeno.
+- [OVĚŘENO cyklus 4: PDF 1602.02735, sekce 2, před rov. 3] Záporná je **diferencovaná** funkce $\tilde G(\ell)=G(\ell+1)-G(\ell)$ (tj. $G$ klesá), ne $G$ samotná; původní podezření na rozpor bylo chybou extrakce, ne studie.
 
 ### N5. Jednotný $\beta$ v literatuře
 Symbol $\beta$ znamená 4 různé věci: exponent propagátoru (BGPW, Taranto), exponent konkávního dopadu $E(r|V)\sim V^{\beta_V}$ (Lillo–Farmer, $\approx0{,}3$), exponent vah MTD ($\approx2{,}2$–$2{,}4$) a $\psi$ v BFL (Eq. 5.1, $\psi\approx0{,}3$ LSE). Při porovnávání čísel pozor.
@@ -250,24 +251,24 @@ V Obr. 9: $\beta=0{,}42$ (fit) vs. $\beta_c\approx0{,}38$ – mírná odchylka, 
 ## Prostudované zdroje
 | Zdroj | URL | Hloubka čtení |
 |---|---|---|
-| Bouchaud, Gefen, Potters, Wyart 2004, Quant. Finance 4(2), „Fluctuations and response in financial markets“ | https://arxiv.org/abs/cond-mat/0307332 (pdf) | abstrakt + sekce modelu/empirie přes extrakci (Eq. 7, 11, 12, 14, 17, 22–23, 28, Obr. 9) |
-| Lillo & Farmer 2004, Stud. Nonlinear Dyn. Econometrics 8(3), „The long memory of the efficient market“ | https://arxiv.org/abs/cond-mat/0311053 (pdf) | celý text přes extrakci |
-| Taranto, Bormetti, Bouchaud, Lillo, Tóth 2018, Quant. Finance, „Linear models for the impact of order flow on prices I“ | https://arxiv.org/abs/1602.02735 | celý text přes extrakci (rovnice rekonstruovány z garbled PDF) |
-| Taranto a kol. 2018, „… II: The Mixture Transition Distribution model“ | https://arxiv.org/abs/1604.07556 | celý text přes extrakci |
-| Bouchaud, Farmer, Lillo 2009, „How markets slowly digest changes in supply and demand“ | https://arxiv.org/abs/0809.0822 | prvních ~100 000 znaků (sekce 3–5.2) + sekce 6.3–6.4.1 (MRR, TIM) přes extrakci; sekce 6.4.2 a dál NEPŘEČTENY (nepodařilo se získat) |
-| Wyart, Bouchaud, Kockelkoren, Potters, Vettorazzo 2008, Quant. Finance 8(1), „Relation between bid-ask spread, impact and volatility“ | https://arxiv.org/abs/physics/0603084 | MRR sekce, Eq. 1–6, 10, 32, 34–38 přes extrakci |
-| Roll 1984, J. Finance 39(4), „A simple implicit measure of the effective bid-ask spread“ | https://www.bauer.uh.edu/rsusmel/phd/roll1984.pdf | celý text přes extrakci; vzorec ověřen vlastním odvozením |
+| Bouchaud, Gefen, Potters, Wyart 2004, Quant. Finance 4(2), „Fluctuations and response in financial markets“ | https://arxiv.org/abs/cond-mat/0307332 (pdf) | PDF doslovně (cyklus 4): Eq. 7, 11, 12, 14, 17, 22–23, 28, Obr. 9, sekce 2–3 |
+| Lillo & Farmer 2004, Stud. Nonlinear Dyn. Econometrics 8(3), „The long memory of the efficient market“ | https://arxiv.org/abs/cond-mat/0311053 (pdf) | PDF: kontrola všech čísel kapitoly (cyklus 4); sekce 1–5 nečteny souvisle |
+| Taranto, Bormetti, Bouchaud, Lillo, Tóth 2018, Quant. Finance, „Linear models for the impact of order flow on prices I“ | https://arxiv.org/abs/1602.02735 | PDF doslovně (cyklus 4): rov. 1–6, 10, Tab. 1, signature plot parametry; zbytek extrakce |
+| Taranto a kol. 2018, „… II: The Mixture Transition Distribution model“ | https://arxiv.org/abs/1604.07556 | PDF doslovně (cyklus 4): rov. 1–4, Tab. 1, parametry β, EPE; zbytek extrakce |
+| Bouchaud, Farmer, Lillo 2009, „How markets slowly digest changes in supply and demand“ | https://arxiv.org/abs/0809.0822 | PDF (cyklus 4): rov. 4.2–4.4, 5.1 (ψ ≈ 0,3), 6.6–6.11 doslovně; zbytek extrakce / nečteno |
+| Wyart, Bouchaud, Kockelkoren, Potters, Vettorazzo 2008, Quant. Finance 8(1), „Relation between bid-ask spread, impact and volatility“ | https://arxiv.org/abs/physics/0603084 | PDF doslovně (cyklus 4): Eq. 3, 5, 10, 32, 34, 36, 38 |
+| Roll 1984, J. Finance 39(4), „A simple implicit measure of the effective bid-ask spread“ | https://www.bauer.uh.edu/rsusmel/phd/roll1984.pdf | extrakce; vzorec ověřen vlastním odvozením; **PDF v cyklu 4 nedostupné (host zablokován, HTTP 403) – NEOVĚŘITELNÉ** |
 
 Pozn. k metodě: veškeré čtení šlo přes WebFetch, který vrací shrnutí malým modelem, ne doslovný text; číselné hodnoty a rovnice jsou proto jen tak spolehlivé jako tato extrakce.
 
 ## Otevřené otázky → další cyklus
-1. **Metaordery jako původ $\gamma$:** Tóth, Palit, Lillo, Farmer 2015 (J. Econ. Dyn. Control, „Why is equity order flow so persistent?“) – [Z PAMĚTI – ověřit]; Bouchaud, Bonart, Donier, Gould (kniha 2018, sekce o propagátoru) – ověřit.
-2. **Latentní LOB a lineární dopad:** Donier, Bonart, Mastromatteo, Bouchaud 2015 „A fully consistent, minimal model for non-linear market impact“ – [Z PAMĚTI – ověřit].
-3. **Přechod lineární → odmocninový dopad:** Bucci, Mastromatteo, Eisler, Lillo, Bouchaud 2019/2020 (Quant. Finance) – [Z PAMĚTI – ověřit].
-4. **Propagátor včetně dalších událostí knihy (limitní příkazy, zrušení):** Eisler, Bouchaud, Kockelkoren 2012 „The price impact of order book events“ – [Z PAMĚTI – ověřit].
+1. **Metaordery jako původ $\gamma$:** Tóth, Palit, Lillo, Farmer 2015 (J. Econ. Dyn. Control, „Why is equity order flow so persistent?“) – [OVĚŘENO cyklus 4: existuje, je citována jako ref. [10] v arXiv 1604.07556 – J. Econ. Dyn. Control 51, 218–239]; Bouchaud, Bonart, Donier, Gould (kniha 2018, sekce o propagátoru) – ověřit.
+2. **Latentní LOB a lineární dopad:** Donier, Bonart, Mastromatteo, Bouchaud 2015 „A fully consistent, minimal model for non-linear market impact“ – [OVĚŘENO cyklus 4: arXiv 1412.0141, Quant. Finance 15(7), 1109–1121 (ref. [13] v arXiv 1604.07556)].
+3. **Přechod lineární → odmocninový dopad:** Bucci, Benzaquen, Lillo, Bouchaud, „Crossover from linear to square-root market impact“, Phys. Rev. Lett. 122, 108302 (2019), arXiv 1811.05230 – [OPRAVENO cyklus 4: bylo „Bucci, Mastromatteo, Eisler, Lillo, Bouchaud 2019/2020 (Quant. Finance)“ – špatní autoři i časopis; metadata z arXiv API, text nečten].
+4. **Propagátor včetně dalších událostí knihy (limitní příkazy, zrušení):** Eisler, Bouchaud, Kockelkoren 2012 „The price impact of order book events: market orders, limit orders and cancellations“ – [OVĚŘENO cyklus 4: existuje, arXiv 0904.0900, Quant. Finance 12(9); metadata z arXiv API, text nečten]. Nezaměňovat s Cont, Kukanov, Stoikov (arXiv 1011.6402, J. Financ. Econometrics 12(1), 47–88) – podobný název.
 5. **Krypto:** existuje měření $\gamma$ a $G$ na BTC/ETH (spot i perp) na úrovni událostí? Hledat v arXiv q-fin.TR; zatím nepotvrzeno.
 6. Zbytek BFL 2009 sekce 6.4.2+ (vztah $G$–$C$ a diffusivity v tomto zdroji) dočíst.
 
 ## Položky [Z PAMĚTI – ověřit]
-- Odkazy v „Otevřené otázky“ 1–4 (autoři/roky/názvy jsou z paměti, žádný nebyl čten).
-- Přesné rozlišení „Eq. 6.10“ BFL: čteno jen přes extrakci; mohou existovat opravy ve vydané verzi.
+- Odkazy v „Otevřené otázky“ 1–4: cyklus 4 ověřil existenci a metadata (1, 2, 4 potvrzeno; 3 opraveno), obsah studií stále nečten.
+- BFL Eq. 6.10: arXiv verze potvrzena doslova (cyklus 4); vydaná verze nedostupná, mohou existovat opravy.

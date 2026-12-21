@@ -3,6 +3,7 @@ kapitola: 08
 tema: Fragmentace trhu, latence a HFT závody (latency arbitrage, model BCS, frequent batch auctions)
 cyklus: 2
 datum: 2026-12-17
+overeno: cyklus 4 (2026-12-17)
 navazuje_na: 01 anatomie LOB (priorita cena-čas, hodnota fronty), 07 (priorita fronty, adverse selection)
 ---
 
@@ -13,6 +14,8 @@ navazuje_na: 01 anatomie LOB (priorita cena-čas, hodnota fronty), 07 (priorita 
 > neviděl jako doslovný sazbový text; jsou **rekonstruované ze shrnutí a ověřené vlastním odvozením** (sekce 2.3).
 > Čísla z empirických studií jsou převzata z těchto shrnutí a u klíčových jsem je porovnal mezi dvěma verzemi/stránkami
 > téhož článku. Co jsem nečetl, je označeno. Neověřené věci jsou **[Z PAMĚTI – ověřit]**.
+>
+> **Ověření cyklus 4.** Cyklus 4 (2026-12-17): síťová politika relace povolila jen arXiv; originály (NBER, UMD, FCA, CFTC, davidhbailey.com, Duke, Berkeley, gwern, UCLA, Stanford, UBC) vrátily HTTP 403 / nelze přeložit, WebFetch také. Žádný z originálů tedy nebyl doslovně přečten. Provedeno jen: (a) vlastní odvození rovnic BCS (algebra, sekce 2.3), (b) křížové kontroly vnitřní konzistence čísel (viz Nesrovnalosti č. 7). Čísla z empirických studií (BCS, Aquilina a kol., Menkveld, Baron a kol.) proto zůstávají **NEOVĚŘENÁ proti originálu**, jen konzistentní uvnitř kapitoly.
 
 ## 0. Jaký problém řešíme
 Na trhu s kontinuální aukcí (FIFO, kap. 01) se informace o témže aktivu objevuje na více místech (jiná burza, derivát,
@@ -38,7 +41,7 @@ a ETF SPY) by měly mít stejně se pohybující ceny.
   10 ms ≈ 0,0923; 100 ms ≈ 0,4622**; na minutových intervalech se blíží 1. Korelace tedy „rozpadá“ pod ~100 ms.
 - Medián délky arbitrážní příležitosti klesl z **97 ms (2005) na 7 ms (2011)**.
 - Medián zisku na příležitost zůstal přibližně **0,08 indexového bodu na jednotku** (tj. nezmizel, jen se zrychlil závod).
-- Průměr **~891 příležitostí denně** (Tab. 3); odhad celku **~312 tis. USD/den ≈ 75 mil. USD/rok**; autoři to označují
+- Průměr **~891 příležitostí denně** (Tab. 3); odhad celku **~312 tis. USD/den ≈ 75 mil. USD/rok** [cyklus 4: poměr 75 mil./312 tis. = 240 dnů, tedy ne 252; originál nedostupný, nevím, zda rozdíl je zaokrouhlení nebo počet obchodních dnů]; autoři to označují
   za podhodnocení (jen ES–SPY).
 - Interpretace: arbitráž nebyla odstraněna konkurencí, jen se **zkrátila a zůstala stejně velká** → renta se rozděluje
   mezi závodníky v rychlosti, ne ve výši zisku (základ modelu v sekci 2).
@@ -79,6 +82,7 @@ $$ \frac{L(s)}{N} \;=\; c_{speed} $$
 (Obě podmínky jsou **podmínka rovnováhy sniping vs. poskytování likvidity**: obě role musí vydělat právě náklady na rychlost.)
 
 ### 2.3 Odvození klíčových výsledků (moje odvození z rovnic 6.1–6.2, ověřuje shrnutí)
+[OVĚŘENO cyklus 4: vlastní algebraické odvození, ne zdroj. Součet LP + (N−1)·sniper dává $\lambda_{inv}s/2=Nc_{speed}$, rozdíl LP − sniper dává $\lambda_{inv}s/2=L(s)$; $L(s)=\lambda_{jump}E[(J-s/2)^+]$ je klesající v $s$, levá strana roste, tedy jediné řešení. Rovnice 6.1–6.2 samotné (tvar podmínek nulového zisku) jsou rekonstrukce z výtahu; originální text nebyl čten.]
 1. **Součet:** (LP) + $(N-1)\times$(sniper) dává
 $$ \lambda_{inv}\,\frac{s}{2} \;=\; N\,c_{speed}. $$
    (Eq. 6.3 / 7.) Celé spreadové příjmy LP z investorů se utratí za rychlost: náklady na rychlost = výnos ze spreadu.
@@ -212,6 +216,7 @@ sekundy. Použitelné je jen:
 3. **Menkveld:** abstrakt „80 %“ pasivních obchodů vs. tabulka a závěr ~78 % (78,1 % / 78,0 %).
 4. **Baron et al.:** časopisecká verze JFQA 2019 má čtyři autory, pracovní verze CFTC (2014) tři; čísla se mohou lišit (čtena jen pracovní verze).
 5. **Model vs. data (ne chyba):** v BCS je daň z latence rovna $s/2$ na jednotku objemu investorů; empiricky ~17 % efektivního spreadu.
+7. **Kontroly vnitřní konzistence (cyklus 4, vlastní aritmetika):** 0,419/0,534 = 0,785, tedy závodní podíl objemu 21,5 % ≈ uváděných 22 % ✔; 0,53/3,1 = 17,1 % ✔; Menkveld: čistý spread 1,55 − pozice 0,68 = 0,87 ≈ hrubý zisk 0,88 € ✔; Baron: 18 + 39 + 28 = 85 firem ✔; FBA: 100 ms / 100 µs = 1000× ✔; BCS: 97 ms → 7 ms je pokles ~14×. Vše shodné, ale nejde o ověření proti originálu.
 6. **Rozsah odhadu 5 mld. USD:** bodový odhad v abstraktu vs. interval 2,3–8,4 mld. a 7 mld. pro rok 2020; „≈ 5 mld.“ je tedy řádový údaj, ne přesné číslo.
 
 ## Syntéza
@@ -236,17 +241,19 @@ sekundy. Použitelné je jen:
 | Zdroj | URL | Hloubka čtení |
 |---|---|---|
 | Budish, Cramton, Shim (2015), QJE 130(4):1547–1621; NBER WP 21959 | https://conference.nber.org/conf_papers/f69665.pdf ; https://econ.umd.edu/sites/www.econ.umd.edu/files/pubs/budish-cramton-shim-hft-frequent-batch-auctions.pdf | sekce 4–6 (ES–SPY, model), VII.A + začátek VII.B; ne celé; přes shrnutí WebFetch, rovnice rekonstruovány a ověřeny odvozením |
-| Aquilina, Budish, O'Neill (2022), QJE (ročník/strany **[Z PAMĚTI – ověřit]**); FCA Occasional Paper 50 | https://www.fca.org.uk/publication/occasional-papers/occasional-paper-50.pdf ; NBER w29011 https://www.nber.org/system/files/working_papers/w29011/w29011.pdf | ~100 000 znaků ze 120 000 obou verzí (data, definice, výsledky); sekce 6–7 (extrapolace, limity) nečteny |
+| Aquilina, Budish, O'Neill (2022), QJE (ročník/strany **[Z PAMĚTI – ověřit]**; cyklus 4: NEOVĚŘITELNÉ, nber.org a QJE zablokovány); FCA Occasional Paper 50 | https://www.fca.org.uk/publication/occasional-papers/occasional-paper-50.pdf ; NBER w29011 https://www.nber.org/system/files/working_papers/w29011/w29011.pdf | ~100 000 znaků ze 120 000 obou verzí (data, definice, výsledky); sekce 6–7 (extrapolace, limity) nečteny |
 | Menkveld (2013), J. Financial Markets 16(4):712–740 (SSRN 1722924) | https://c.mql5.com/forextsd/forum/102/high_frequency_trading_and_the_new-market_makers.pdf (SSRN kopie, neoficiální hostitel); https://research.vu.nl/en/publications/high-frequency-trading-and-the-new-market-makers/ | SSRN verze 2/2012 ze shrnutí (většina textu); časopisecká verze jen abstrakt |
 | Baron, Brogaard, Hagströmer, Kirilenko (2019), JFQA 54(3):993–1024 | https://www.cftc.gov/idc/groups/public/@economicanalysis/documents/file/oce_riskandreturn0414.pdf | pracovní verze 2014, ~100 000 z 109 000 znaků, Tab. 7–11 jen ve zmínkách |
 | O'Hara (2015), JFE 116(2):257–270 | https://opus.lib.uts.edu.au/handle/10453/121972 (zavřený přístup) | jen abstrakt |
 | Budish, Lee, Shim (2022) NBER 25855 (pouze kontext) | https://www.nber.org/system/files/working_papers/w25855/w25855.pdf | jen abstrakt (ověření, že neobsahuje recap BCS) |
 | Schei (2019), CBS magisterská práce – krypto lead-lag | https://research-api.cbs.dk/ws/portalfiles/portal/59795067/612646_High_Frequency_Lead_Lag_Relationships_in_The_Bitcoin_Market.pdf | ~100 000 z 121 000 znaků, výsledky o vedoucí burze neviděny; nerecenzováno |
 
+**Hloubka čtení po cyklu 4:** beze změny u všech řádků (výtah WebFetch); pokus o stažení originálů (BCS na NBER a UMD, Aquilina na NBER a FCA, Baron na CFTC, Menkveld na mql5) selhal na síťové politice (HTTP 403). Na arXiv BCS, Aquilina, Menkveld ani Baron nejsou; arXiv:1912.04012 (modelování snipingu) cituje BCS; zda přebírá rovnice 6.1–6.2, jsem nekontroloval.
+
 ## Otevřené otázky → další cyklus
 1. **Budish, Cramton, Shim 2015, sekce VII.C–F** (důkaz eliminace snipingu v FBA, spread v FBA, volba $\Delta$): doslovné přečtení celé sekce (náš nástroj čtení zkrátil dokument).
 2. **Aquilina, Budish, O'Neill 2022, sekce 6–7:** přesná extrapolace 5 mld. USD, bázové objemy, limity.
-3. **Makarov & Schoar (2020, JFE) „Trading and arbitrage in cryptocurrency markets“** a **Brauneis, Mestel, Riordan, Theissen (2021) „How to measure the liquidity of cryptocurrency markets?“** – srovnání s krypto fragmentací **[tituly z paměti – ověřit]**.
+3. **Makarov & Schoar (2020, JFE) „Trading and arbitrage in cryptocurrency markets“** a **Brauneis, Mestel, Riordan, Theissen (2021) „How to measure the liquidity of cryptocurrency markets?“** – srovnání s krypto fragmentací **[tituly z paměti – ověřit; cyklus 4: neověřeno, hledání mimo arXiv bylo zablokováno]**.
 4. **Brogaard, Hendershott, Riordan (2014) „High-frequency trading and price discovery“ (RFS)** a **Wah (2016)** – latence napříč trhy a price discovery (křížové ověření výsledků o koncentraci a rychlosti).
 5. **Baron a kol. (JFQA 2019) – časopisecká verze**: ověřit rozdíly proti pracovní verzi (Sharpe, koncentrace).
 6. **Budish, Lee, Shim (2022)** – zda burzy FBA zavedou (IEX „speed bump“, Eurex); empirická data o dopadu, studie IEX **[autoři neověřeni]**.
