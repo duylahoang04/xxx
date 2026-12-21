@@ -1,0 +1,56 @@
+{
+ "podil_vyrazenych_rozhodnuti": 0.3,
+ "obchodu_den_S21": 0.65,
+ "obchodu_den_S14f": 0.85,
+ "2010_2018": {
+  "S21": 0.745,
+  "S14f": 0.46
+ },
+ "2019_2025": {
+  "S21": 1.209,
+  "S14f": 1.337
+ },
+ "2019_2022": {
+  "S21": 1.371,
+  "S14f": 1.207
+ },
+ "2023_2025": {
+  "S21": 1.014,
+  "S14f": 1.503
+ },
+ "vse": {
+  "S21": 0.944,
+  "S14f": 0.831
+ },
+ "kontrola_S14f_OOS_1_33": 1.337,
+ "p_boot": 0.2309,
+ "naklady_2x": {
+  "S21": 0.513,
+  "S14f": 0.35
+ },
+ "challenge_do_roka_pct": {
+  "S21": 61.7,
+  "S14f": 69.5
+ },
+ "krit": {
+  "k0": true,
+  "k1": false,
+  "k2": false,
+  "k3": true,
+  "k4": false
+ },
+ "strazce": {
+  "typ": "vysledek",
+  "strategie": "S21",
+  "dataset": "nq_1m",
+  "zona": "OOS",
+  "prereg": "docs/strategie-s21-prereg.md",
+  "n": 127,
+  "sharpe": 1.209,
+  "latka_nahody": 1.025,
+  "dsr": 0.699,
+  "verdikt": "NEPROŠLO",
+  "cas": "2026-12-21T10:12:58+00:00"
+ },
+ "verdikt": "NEPROŠLO – S14f beze změny"
+}

@@ -58,7 +58,7 @@
   (obchodovat jen když očekávaný zisk > 2× náklady).
 ### 5.2 Testy (stav 20. 12.)
 Všechny s náklady, OOS a Monte Carlo pro prop firmu. Detail v `docs/test-*.md`. Laťka (diagnóza 17. 12., `docs/diagnoza-backtestu.md`):
-FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektivní počet pokusů projektu N ≈ 126 → laťka náhody Sharpe ~0,98–1,0.
+FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektivní počet pokusů projektu N ≈ 127 → laťka náhody Sharpe ~0,98–1,0.
 | Strategie | Výsledek |
 |---|---|
 | S1 Shen večerní momentum (BTC 1 min) | NEPROŠLA: −7 až −8 bp/obchod, Sharpe ~−2 |
@@ -88,6 +88,7 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | **S14f = S14 s opraveným vstupem podle studie** (`docs/test-s14f.md`, `docs/audit-s14-vs-studie.md`) | **NOVÝ ZÁKLAD**, 6/8: chyba kódu (13 % longů pod VWAP, 11 % zavřít+hned otevřít) opravena. OOS 1,33 (t 3,41), IS 0,46, DSR 0,82, 2× náklady 1,16, po zveřejnění 0,99. Paper běží na S14f od 21. 12. |
 | S14g walk-forward S14f (`docs/test-s14g.md`) | **pevná zůstává**: 2013–11/2025 WF 1,16 vs 1,01 (p 0,14), 2019+ 1,26 vs 1,33, 2020–11/2025 1,33 vs 1,48; klouzavé okno od 2022 honilo krátká okna. |
 | S20 S14f na Nikkei NKD, Tokio (`docs/test-s20.md`) | **neprošla**: čistě −1,03, hrubě 0,95 (nezávislé na NQ, korelace ~0); náklady NKD 2,7–4,2 bp/stranu. Bod nuly ~0,7 ticku → jen kdyby FTMO JP225 spread ≤ ~3 body. |
+| S21 S14f + potvrzení ES (`docs/test-s21.md`) | **neprošla**: IS 0,75 vs 0,46, ale OOS 1,21 vs 1,34, 2023–25 1,01 vs 1,50; challenge do roka 62 vs 70 %. Další filtry nezkoušet. |
 | **S14f na zamčeném roce 12/2025–11/2026** (`docs/test-s14f-holdout.md`) | **POTVRZENO**: Sharpe 1,19 (2× náklady 1,11; NQ držení 0,28), interval −0,17–2,29. FTMO 0,5–0,75 % s R1+R2: +7,5/+11,4 %, DD −4,1/−6,2 %, fáze 1 nedokončena. Holdout spotřebován. |
 | Video ER + logistická regrese (PR 17) | zamítnuto soudem: OOS AUC 0,529 (≈ hod mincí) |
 | Simulace S14 na NQ + zlato 2020–11/2025 (PR 20, otevřený) | Sharpe 1,35 (pod laťkou ~1,6), ~1 %/měsíc, max. propad 7,6 %, 69 % zelených měsíců, FTMO do roka 43 %. Doporučení: challenge zatím nekupovat |
