@@ -58,7 +58,7 @@
   (obchodovat jen když očekávaný zisk > 2× náklady).
 ### 5.2 Testy (stav 20. 12.)
 Všechny s náklady, OOS a Monte Carlo pro prop firmu. Detail v `docs/test-*.md`. Laťka (diagnóza 17. 12., `docs/diagnoza-backtestu.md`):
-FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektivní počet pokusů projektu N ≈ 120 → laťka náhody Sharpe ~0,98–1,0.
+FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektivní počet pokusů projektu N ≈ 121 → laťka náhody Sharpe ~0,98–1,0.
 | Strategie | Výsledek |
 |---|---|
 | S1 Shen večerní momentum (BTC 1 min) | NEPROŠLA: −7 až −8 bp/obchod, Sharpe ~−2 |
@@ -85,6 +85,7 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | S18 přelom měsíce US500 | STAŽENO před testem: stejný efekt už zamítla rychlá kontrola 18. 12. (chyba postupu v journal/chyby.md) |
 | Měnový carry (rešerše 21. 12.) | ZAMÍTNUT bez testu: swap FTMO vyplácí max ~1,5 %/rok (API FTMO) |
 | **S19 = S14 na zlatě, nová data 2010–2019** (`docs/test-s19.md`) | **NEPROŠLO**: Sharpe −0,02, 2× náklady −0,85, p 0,52. Zlato 0,41 v 2020–25 byl režim → simulace S17 (NQ + zlato 43 %) padá. Audit potvrdil |
+| **S14f = S14 s opraveným vstupem podle studie** (`docs/test-s14f.md`, `docs/audit-s14-vs-studie.md`) | **NOVÝ ZÁKLAD**, 6/8: chyba kódu (13 % longů pod VWAP, 11 % zavřít+hned otevřít) opravena. OOS 1,33 (t 3,41), IS 0,46, DSR 0,82, 2× náklady 1,16, po zveřejnění 0,99. Paper běží na S14f od 21. 12. |
 | Video ER + logistická regrese (PR 17) | zamítnuto soudem: OOS AUC 0,529 (≈ hod mincí) |
 | Simulace S14 na NQ + zlato 2020–11/2025 (PR 20, otevřený) | Sharpe 1,35 (pod laťkou ~1,6), ~1 %/měsíc, max. propad 7,6 %, 69 % zelených měsíců, FTMO do roka 43 %. Doporučení: challenge zatím nekupovat |
 **Závěr:** intradenní order flow na BTC i denní trend selhaly. Jediný kandidát nad laťkou mimo vzorek je **S14** na Nasdaqu.
@@ -157,6 +158,12 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - **Odkazy 20. 12.** (`/mnt/project-files/odkazy/2026-12-20-odkazy-1.md`, `-2.md`): bereme ml-quant.com (zdroj studií), nákladový model
   Bacidore (½ spreadu + σ·√(objem/obrat)), náhodné vstupy jako kontrolní skupina. HFT články pro nás nic.
 
+### 5.9 Lekce 21. 12.
+- Velikost pozice nemění Sharpe; zvyšuje zisk i riziko stejně. FTMO projití zvedne jen silnější/další výhoda nebo pojistky, které dovolí větší velikost bez porušení (R1+R2).
+- Stop posouvaný s VWAP/pásmem je součást výhody S14 (bez stopu OOS 0,80, propad 2×); posun do zisku navíc nic nepřidá.
+- Než navrhnu nápad, zkontrolovat MOZEK §5.2 a docs/ (S18 už byl zamítnutý). Simulace bez testu na neviděných datech je hypotéza (S17 → S19 padla).
+- FTMO swap zabíjí carry a držení indexu přes noc; intradenní strategie swap neplatí.
+
 ## 6. Data
 - **NQ 1m 2010–11/2026** (Databento, zpětně upravené rolování): `/mnt/project-files/data/nq_1m_2010-2026_adj.parquet`, `docs/data-nasdaq-1m.md`.
 - **30 futures trhů denně** (S9): `/mnt/project-files/data/s9/`. **ES + ZN 1h**: `data/s12f/`. **Zlato GC + 6J 1h**: `data/s16/`.
@@ -173,22 +180,20 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - Notion deník: odkaz výše. Paměť projektu (Claude): `/channel_private/` (project-goal, preferences, vysledky-testu).
 - Skills (18. 12.): 15 aktivních v `.claude/skills/` (vzorce quantdesk, riziko, Sharpe, Kelly, Monte Carlo, video). Přehled a katalog dalších: `docs/skills-prehled.md`.
 
-## 8. Otevřené otázky na Duye
-- S17: zda zlepšovat S14 (vlastní filtry) dál; challenge zatím nekupovat (doporučení 20. 12.).
-- OK pro **S14b** (viz 9).
-- Sloučit otevřené PR (sekce 11) – dělá Duy na GitHubu.
-- Klíč Databento jako secret v cloudu + přegenerovat; swapy G10 z MT5 pro případné carry FX.
-
-- Který další krok ze sekce 9 (rozhoduje Duy).
-- Klíč Databento jako secret v cloudu + přegenerovat (unikl do chatu).
+## 8. Otevřené otázky na Duye (stav 21. 12. 10:30)
+- Otevřít zamčený rok 12/2025–11/2026 pro walk-forward? (doporučeno: zatím ne)
+- Měření spreadu US100 na FTMO Free Trial (jeho Windows PC + MT5, jen investor heslo jako secret, ne v chatu).
+- Klíč Databento jako secret v cloudu + přegenerovat (unikl do chatu). Kredit ~57 USD. Data nekupovat, dokud se strategie nedoladí (Duy 21. 12.).
 - Zveřejnění repa pro kamaráda (veřejná kopie `mf-millionaire-trading-verejne`, odloženo).
 
-## 9. Další krok k cíli (stav 20. 12. 2026, 23:45)
-S14 je jediná výhoda nad nulou, ale **pomalá**: do 6 měsíců by FTMO skoro jistě neprošla. Zrychlit jde jen větší výhodou, ne větší pákou.
-1. **S14c** (nová předregistrace + soud): stejné vstupy, ale **velikost podle kvality dne** (pohyb od včerejšího close, mechanismus c ze S14b)
-   + **dny zpráv** (FOMC/CPI/NFP) + nákladový model v bp podle skutečného spreadu. Každá varianta = pokus do N.
-2. **Portfolio** S14 + 2–3 nekorelované jednoduché strategie (Kuchryk, PR 20 NQ + zlato).
-3. Paper trading → FTMO Free Trial → jeden challenge. Počítač nekupovat: rychlost není naše výhoda (sekce 5.6).
+## 9. Další krok k cíli (stav 21. 12. 2026, 10:30)
+Základ = **S14f** (NQ, OOS 1,33, DSR 0,82). Nezávislý druhý zdroj zisku zatím není (S18, carry, S19 zlato padly).
+FTMO 2-Step nemá časový limit: S14f s pojistkami R1+R2 při 0,50–0,75 % denní vol projde do 2 let ~58–64 %, medián 18–21 měsíců,
+porušení ~0–0,5 % (ODHAD z OOS, `docs/ftmo-cas-projiti-s14f.md`). Bez pojistek je 0,75 % hazard (40 % porušení).
+1. **Walk-forward S14f** (Duy 21. 12.: „trh se mění, ladit na novějších datech“): přelaďovat 2–3 parametry po roce jen z minulých dat,
+   obchodovat další rok; srovnat s pevnými pravidly. Předregistrace + soud.
+2. **Paper trading** S14f + stín A + pojistky R1+R2 (od 21. 12.) aspoň 100 obchodů (~5 měsíců), vypínač odchylky.
+3. Spread US100 na FTMO Free Trial → pak jeden challenge s R1+R2. Počítač nekupovat (sekce 5.6).
 
 ## 10. Jak tohle „vědomí“ přenést do jiné AI
 1. Dej jí přístup k repu (nebo nahraj ZIP repa).
@@ -196,7 +201,6 @@ S14 je jediná výhoda nad nulou, ale **pomalá**: do 6 měsíců by FTMO skoro 
    Pokračuj sekcí 9.“*
 3. Všechno podstatné je v souborech, ne v hlavě AI. Proto vše nové hned zapisovat do repa a Notionu.
 
-## 11. Otevřené PR v `duylahoang04/xxx` (stav 20. 12. 23:45)
-- PR 20: simulace S17 NQ + zlato ve FTMO. PR 17: video ER (zamítnuto). PR 4: kvant báze kap. 14–22. PR 2: zpravodajský bot.
-- PR 1 a 13: staré BTC testy (jen historie, lze zavřít).
-- Vše ostatní (S9–S16, S14b, soud, /quant, skills, MOZEK) je sloučené v `main`.
+## 11. Otevřené PR v `duylahoang04/xxx` (stav 21. 12. 10:30)
+- PR 30: pojistky R1+R2 v paperu, krok 0 soudu, čas do projití FTMO. Starší: PR 4 (kvant báze), PR 2 (zpravodajský bot), PR 1 a 13 (staré BTC, lze zavřít).
+- Vše ostatní (S9–S19, S14f, risk management, soud, /quant, skills) je sloučené v `main`.
