@@ -58,7 +58,7 @@
   (obchodovat jen když očekávaný zisk > 2× náklady).
 ### 5.2 Testy (stav 20. 12.)
 Všechny s náklady, OOS a Monte Carlo pro prop firmu. Detail v `docs/test-*.md`. Laťka (diagnóza 17. 12., `docs/diagnoza-backtestu.md`):
-FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektivní počet pokusů projektu N ≈ 127 → laťka náhody Sharpe ~0,98–1,0.
+FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektivní počet pokusů projektu N ≈ 128 → laťka náhody Sharpe ~0,98–1,0.
 | Strategie | Výsledek |
 |---|---|
 | S1 Shen večerní momentum (BTC 1 min) | NEPROŠLA: −7 až −8 bp/obchod, Sharpe ~−2 |
@@ -89,6 +89,7 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | S14g walk-forward S14f (`docs/test-s14g.md`) | **pevná zůstává**: 2013–11/2025 WF 1,16 vs 1,01 (p 0,14), 2019+ 1,26 vs 1,33, 2020–11/2025 1,33 vs 1,48; klouzavé okno od 2022 honilo krátká okna. |
 | S20 S14f na Nikkei NKD, Tokio (`docs/test-s20.md`) | **neprošla**: čistě −1,03, hrubě 0,95 (nezávislé na NQ, korelace ~0); náklady NKD 2,7–4,2 bp/stranu. Bod nuly ~0,7 ticku → jen kdyby FTMO JP225 spread ≤ ~3 body. |
 | S21 S14f + potvrzení ES (`docs/test-s21.md`) | **neprošla**: IS 0,75 vs 0,46, ale OOS 1,21 vs 1,34, 2023–25 1,01 vs 1,50; challenge do roka 62 vs 70 %. Další filtry nezkoušet. |
+| S22 S14f (opravený vstup) na zlatě (`docs/test-s22.md`) | **neprošla**: čistě 0,22 (poloviny −0,01/0,45), hrubě 0,88, 2× náklady −0,44. Zlato i Nikkei mají hrubý signál, ale náklady ho sní → rozhodne spread na FTMO. |
 | **S14f na zamčeném roce 12/2025–11/2026** (`docs/test-s14f-holdout.md`) | **POTVRZENO**: Sharpe 1,19 (2× náklady 1,11; NQ držení 0,28), interval −0,17–2,29. FTMO 0,5–0,75 % s R1+R2: +7,5/+11,4 %, DD −4,1/−6,2 %, fáze 1 nedokončena. Holdout spotřebován. |
 | Video ER + logistická regrese (PR 17) | zamítnuto soudem: OOS AUC 0,529 (≈ hod mincí) |
 | Simulace S14 na NQ + zlato 2020–11/2025 (PR 20, otevřený) | Sharpe 1,35 (pod laťkou ~1,6), ~1 %/měsíc, max. propad 7,6 %, 69 % zelených měsíců, FTMO do roka 43 %. Doporučení: challenge zatím nekupovat |

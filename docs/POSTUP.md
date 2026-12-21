@@ -314,3 +314,7 @@ ale 2019–25 1,21 vs 1,34 a 2023–25 1,01 vs 1,50; challenge do roka 62 % vs 7
 2019–11/2026: 1 619 obchodů, úspěšnost 40,8 %, průměrný zisk 53,7 bp, ztráta −28,2 bp → RR 1,90 (medián 1,53), profit factor 1,31,
 největší obchod +1 038 bp (≈ 37× průměrná ztráta), největší ztráta −238 bp; 10 % nejlepších obchodů = 265 % čistého zisku.
 2010–2026: 3 357 obchodů, 38 %, RR 1,99, PF 1,22.
+
+## 21. 12. 2026 – S22: S14f na zlatě (Duy: „nezkoušeli jsme nejlepší strategii na zlatě?“)
+S19 měla starou chybu vstupu → S22 = S19 s opraveným vstupem, 0 nových parametrů, zámek 190a00e, přes strážce. NEPROŠLO: čistě 0,22
+(poloviny −0,01 / 0,45), hrubě 0,88, 2× náklady −0,44, p 0,19. Holdout zlata neotevřen. N = 128. `docs/test-s22.md`.
