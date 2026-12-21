@@ -198,6 +198,9 @@ Poplatek FTMO Futures na ftmo.com nenalezen → ODHAD 5 USD/RT. Detail docs/test
 Duy poslal fotky 6 studií. Nalezeny přes OpenAlex, staženy z arXiv/ACL (zdarma), každou celou přečetl agent (sonnet).
 Karty + souhrn: knihovna/studie-2026-12-20/. Žádná strategie; převzaty metody (pásmo bez obchodování, skluz dle velikosti, N pro LLM kandidáty).
 
+## 20. 12. 2026 – Video „efficiency ratio + logistická regrese“ (NQ): ZAMÍTNUTO soudem
+Snímky od Duye; vzorce = Kaufman ER + logistická regrese. Kontrola na NQ 2010–11/2025 (scripts/er_nq_kontrola.py): OOS AUC 0,529, autokorelace ER −0,07.
+Zdroj sám: Sharpe 1,42 → 1,43 za celé období. Soud runs/ER-zdroj/ (obhájce, žalobce, soudce): zamítnout, jistota 80 %. Do N se nepočítá.
 ## S17 simulace NQ + zlato pro 1 mil. USD ve FTMO (20. 12. 2026)
 Duy chtěl vidět „naše čísla“ vedle TikTok účtů NQ+zlato (N16, N17). Pravidla S14 beze změny i na zlatě, 1/2020–11/2025 (holdout zamčený,
 Duy zvolil na kartě). GC 1m stáhlo vlákno S9 (9,03 USD). Výsledek `docs/sim-s17-nq-zlato-ftmo.md`. Není to test s verdiktem
@@ -234,6 +237,10 @@ Duy zvolil na kartě). GC 1m stáhlo vlákno S9 (9,03 USD). Výsledek `docs/sim-
 - A NEPROŠLA 7/10, ale zlepšila IS z 0,25 na 0,66 (p 0,0003) a OOS na 1,33; FTMO 12 m 3,0 → 10,6 %. B a C bez efektu.
 - Zamítnuto: přelaďovat A po testu (normalizace expozice) – pravidla zamčena; chyba zapsána do `journal/chyby.md`.
 
+## 21. 12. 2026 – Risk management: věda + pod-fondy + slavní manažeři
+4 agenti paralelně (velikost pozice, propady a stopy, pod-fondy, slavní manažeři), zdroje OpenAlex/arXiv/volné články, paywall neobcházen.
+Výstup knihovna/risk-management/ (0-souhrn.md + A–D + sim_cil_vs_limit.py). Podložené: zlomek Kelly, 1/N, vol targeting ořezává extrémy, kontrola propadu.
+Anekdoty: PTJ, Druckenmiller, čísla Millennia (jen z druhé ruky). Návrh pravidel pro FTMO je ODHAD, ověřit na dnech S14.
 ## 21. 12. 2026 – S14d: bez stopu (D) a A2 (Duyovo zadání 1:15)
 - Předregistrace `docs/strategie-s14d-prereg.md`, soud před testem (`runs/S14d-soud/`, 8 povinných úprav), zámek a461546.
 - Test `scripts/test_s14d.py`: základ shodný se S14 (4e-16). D: OOS 0,80 vs. 1,21, max DD 13,7 vs. 6,3 % (předpověď Kaminski & Lo splněna).

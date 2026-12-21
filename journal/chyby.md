@@ -36,6 +36,9 @@ Každá chyba: datum, co se stalo, proč, co jsme změnili, jak jsme to ověřil
 - Proč: studie bez nákladů, koš trhů a delší historie; efekt po zveřejnění zmizel. Bez stopu by jeden obchod vzal až 6,8 % účtu.
 - Změna: u intradenních nápadů nejdřív spočítat hrubý bp/obchod na našich datech (5 s skript) a porovnat s náklady; teprve pak soud a plný test.
 
+## 20. 12. 2026 – Video ER + logistická regrese
+- Co: zdroj ukazuje „OOS“ zlepšení Sharpe 0,87 → 1,24 na 384 seancích, ale za celé období jen +0,01. Lekce: hodnotit vždy celé období a SE Sharpe (~0,8 na 1,5 roku); krátké OOS je šum.
+- Zdroj bez kódu, dat, nákladů a popisu strategie → nelze ověřit; jeho OOS 2025–26 se kryje s naším holdoutem.
 ## 2026-12-20 – fixní náklad v ticích zkresluje levnější období (S14b, ES)
 - **Co:** ES IS 2010–18 vyšlo po nákladech Sharpe −1,10, i když hrubě +0,81.
 - **Proč:** 1,5 ticku na stranu je při ceně ES 1 100–2 000 až 6,8 bp na obchod; skutečný spread ES je ~1 tick (ODHAD, neověřeno).
