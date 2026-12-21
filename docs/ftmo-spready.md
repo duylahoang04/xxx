@@ -1,0 +1,17 @@
+# Spready FTMO z internetu (21. 12. 2026, 11:55 SEČ) – ODHAD, ne vlastní měření
+
+| Symbol | FTMO spread | Zdroj | Náš model v testech | Poměr |
+|---|---|---|---|---|
+| US100 (NAS100) | **1,48 bodu** (≈ 0,74 b/stranu) | [propspread.com/live](https://www.propspread.com/live), 15min průměr, 21. 12. 10:55 UTC (mimo US seanci) | 1,5 ticku = 0,375 b/stranu | ~2× |
+| US100 | ~1,7 bodu průměr, širší v evropské seanci | [GitHub TTrades bot](https://github.com/robinvandschang-png/TTrades-mechanical-bot) (bez data) | | ~2,3× |
+| US100 | 1,66 (Raw účet) | [fxverify.com](https://fxverify.com/tools/prop-firm-spreads/ftmo-2509) (bez data) | | ~2,2× |
+| XAUUSD | **42,5 ¢**, 47,59 USD/lot round turn vč. komise | propspread.com/live, 21. 12. | 0,15 USD/stranu | ~1,6× |
+| JP225 | ~10 (jednotka a datum neuvedeny) | souhrn vyhledávání, propfirmmatch/fxverify | 7,5 b/stranu (NKD) | ~0,7× (neověřeno) |
+FTMO spready oficiálně nezveřejňuje (živě jen v MT5/na stránce symbolů); indexy bez komise, páka Swing 1:15 (`ftmo.com/wp-json/ftmo/symbols`, 21. 12.).
+
+## Co to znamená (ODHAD)
+- **US100:** náklady ~2× náš model; s rezervou na skluz 2,5×. S14f 2019–11/2026: Sharpe 1,31 → 1,15 (2×) → 1,07 (2,5×) → 1,00 (3×).
+  Šance projít challenge do roka (fáze 1 1,25 % vol, stop −2 %): 69 % → **61 %** → **58 %** → 54 %. Pod laťkou 1,1 b/stranu → OK.
+- **Zlato:** 1,6× model → S22 (0,22 při 1×, −0,44 při 2×) ≈ nula. Zlato na FTMO nepoužitelné.
+- **Nikkei:** bod nuly ~3,5 b/stranu; FTMO ~5 b/stranu (neověřené) → stále ztráta. Nepoužitelné, dokud měření neukáže ≤ 3 body.
+Ověřit vlastním měřením v MT5 v 10:00–15:30 ET (spread i skluz tržních příkazů) před nákupem challenge.
