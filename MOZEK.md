@@ -58,7 +58,7 @@
   (obchodovat jen když očekávaný zisk > 2× náklady).
 ### 5.2 Testy (stav 20. 12.)
 Všechny s náklady, OOS a Monte Carlo pro prop firmu. Detail v `docs/test-*.md`. Laťka (diagnóza 17. 12., `docs/diagnoza-backtestu.md`):
-FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektivní počet pokusů projektu N ≈ 116 → laťka náhody Sharpe ~0,98–1,0.
+FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektivní počet pokusů projektu N ≈ 118 → laťka náhody Sharpe ~0,98–1,0.
 | Strategie | Výsledek |
 |---|---|
 | S1 Shen večerní momentum (BTC 1 min) | NEPROŠLA: −7 až −8 bp/obchod, Sharpe ~−2 |
@@ -80,6 +80,7 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | S16 zlato kanál 175 h / USD/JPY denní rozsah (Instagram) | NEPROŠLY (1/7, 3/7): PF 1,00 a 1,08, „10 z 11 let ziskových“ nesedí (4/10, 6/10) |
 | **S14b = S14 na NQ + ES, velikost pro FTMO** (`docs/test-s14b.md`) | **NEPROŠLA 7/10**, audit bez chyby. Portfolio OOS Sharpe 1,06 (t 2,78), ES jen 0,76 a v IS −1,10, DSR 0,59. FTMO bez termínu 99,5 %, ale do 6 měsíců 0,02 %, do roku 2,7 % → výhoda je malá a pomalá. Mechanismus: zisk hlavně long (4,9 vs 1,2 bp) a ve dnech s velkým pohybem od včerejška (horní třetina 7,4 bp vs dolní 0,3 bp) |
 | **S14c = S14 + A velikost podle síly dne / B dny zpráv / C posun stopu** (`docs/test-s14c.md`) | Všechny NEPROŠLY. **A nejsilnější stopa:** IS 0,25 → 0,66 (p 0,0003), OOS 1,33, FTMO do roka 3 → 10,6 %, ale DSR 0,80 a expozice IS 0,93 mimo pásmo. B (zprávy) a C (stop do zisku) beze změny |
+| **S14d = D bez stopu / A2 opravená expozice** (`docs/test-s14d.md`) | D horší: OOS 0,80 vs. 1,21, max DD 13,7 vs. 6,3 % → stop zůstává. A2 = stejný Sharpe jako A (OOS 1,33), FTMO 10,6 %, DSR 0,80 → NEPROŠLA 6/8, holdout zavřený. Audit po testu čistý |
 | Video ER + logistická regrese (PR 17) | zamítnuto soudem: OOS AUC 0,529 (≈ hod mincí) |
 | Simulace S14 na NQ + zlato 2020–11/2025 (PR 20, otevřený) | Sharpe 1,35 (pod laťkou ~1,6), ~1 %/měsíc, max. propad 7,6 %, 69 % zelených měsíců, FTMO do roka 43 %. Doporučení: challenge zatím nekupovat |
 **Závěr:** intradenní order flow na BTC i denní trend selhaly. Jediný kandidát nad laťkou mimo vzorek je **S14** na Nasdaqu.
