@@ -122,7 +122,11 @@ def prehraj_den(D, i: int, k_ftmo: float, nasobek_r2: float = 1.0):
     r1 = e12 * w <= -R1_LIMIT
     u12 = (-R1_LIMIT - e12 * 2.5 * 0.25 / C[i][-1]) if r1 else e12 * gn
     w12 = -R1_LIMIT - e12 * 2.5 * 0.25 / C[i][-1] if r1 else e12 * w
-    return dict(ucet_R12_pct=round(u12 * 100, 4), nejhorsi_R12_pct=round(min(w12, u12) * 100, 4), R1_zasah=bool(r1),
+    # režim challenge (docs/challenge-do-roka.md, ODHAD): fáze 1 velikost 2,5× (1,25 % denní vol), denní stop R1 −2 %, bez R2
+    ech = min(4.0, lev * k_ftmo * CH_NASOBEK)
+    rch = ech * w <= -CH_R1
+    uch = (-CH_R1 - ech * 2.5 * 0.25 / C[i][-1]) if rch else ech * gn
+    return dict(ucet_CH_pct=round(uch * 100, 4), CH_R1_zasah=bool(rch), ucet_R12_pct=round(u12 * 100, 4), nejhorsi_R12_pct=round(min(w12, u12) * 100, 4), R1_zasah=bool(r1),
                 R2_polovina=bool(nasobek_r2 < 1.0), ucet_A_pct=round(uA * 100, 4), nejhorsi_A_pct=round(min(wA, uA) * 100, 4),den=dny[i].date().isoformat(), obchodu=n, hrube_bp=round(gh * 1e4, 2), ciste_bp=round(gn * 1e4, 2),
                 nejhorsi_bp=round(w * 1e4, 2), sd=round(sd, 5), expozice=round(expo, 3),
                 ucet_pct=round(expo * gn * 100, 4), nejhorsi_ucet_pct=round(expo * w * 100, 4),
@@ -130,6 +134,7 @@ def prehraj_den(D, i: int, k_ftmo: float, nasobek_r2: float = 1.0):
 
 
 R1_LIMIT, R2_PROPAD = 0.015, 0.03
+CH_NASOBEK, CH_R1 = 2.5, 0.02  # režim challenge, fáze 1
 
 
 def nasobek_r2() -> float:

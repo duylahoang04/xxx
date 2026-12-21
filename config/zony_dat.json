@@ -1,6 +1,6 @@
 {
  "_popis": "Zóny dat pro strážce (scripts/strazce_dat.py). 'videno' = zóna už použitá k testu; výsledek na ní nemůže nic potvrdit. Mění se jen přes strážce nebo ručně s důvodem v POSTUP.md. PAPER = budoucí data z paper tradingu (jediná čistá zóna NQ od 21. 12. 2026).",
- "n_historie": 123,
+ "n_historie": 124,
  "nq_1m": {
   "soubor": "/mnt/project-files/data/nq_1m_2010-2026_adj.parquet",
   "zony": {

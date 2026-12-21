@@ -295,3 +295,9 @@ Všechny zóny NQ 2010–11/2026 jsou už viděné; čistá je jen PAPER (od 12/
 Velikost ze studie (2 % denní vol, páka ≤ 4): Sharpe 1,44, ročně 21,4 %, celkem +260 %, max DD −16 %; bez nákladů 1,56 / 23,5 % (náklady jen 1,8 %/rok).
 NQ držení 0,79, 17,7 %/rok, DD −38,6 %. FTMO velikost + R1: 0,5 % vol 10,9 %/rok DD −8,5 %; 0,75 % 15,3 %/rok DD −10,6 %; 1 % 19,9 %/rok DD −11,6 %.
 Roky: 2020 +20,5, 2021 +14,1, 2022 +25,1, 2023 +31,6, 2024 +31,4, 2025 +4,9, 2026 +15,4 %. Nízký zisk = malá velikost kvůli limitům FTMO, ne náklady.
+
+## 21. 12. 2026 – Challenge do roka > 50 % (Duy 10:51)
+Strategie beze změny; MC velikosti po fázích × pojistky × opakování (`scripts/challenge_do_roka.py`, `docs/challenge-do-roka.md`).
+Zjištění: zabiják je denní limit 3 %; R2 brzdí. Kandidát: fáze 1 1,25 % vol + stop −2 %, fáze 2 0,75 %: ~55 % (Sharpe 1,0) až ~70 % (1,31)
+do roka, 1,3–1,5 pokusu; štěstí 14–17 %. Zamítnuto: stop −2,5 % (bez rezervy na skluz), vol > 1,5 % (kraj mřížky, poplatky).
+Paper: stínový sloupec ucet_CH_pct. N +1 (rodina velikostí) → 124.
