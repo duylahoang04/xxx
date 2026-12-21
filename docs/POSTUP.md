@@ -387,3 +387,4 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 ## 21. 12. 2026 – slepá místa, kolo 1 (soukromí repa)
 - Viditelnost ověřena přes GitHub API i otevřením bez přihlášení; soukromá repa projektu pro kontrolu vrátila 404.
 - Celá historie větví a PR prohledána podle vzorů klíčů a hesel: nic. Registr: `docs/slepa-mista.md`.
+- Kolo 2 (role AI): Duy vybral stínový zápis AI rozhodnutí před otevřením burzy. Pravidla zamčena předem v `docs/ai-rozhoduje-prereg.md`.
