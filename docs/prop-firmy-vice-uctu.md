@@ -27,3 +27,18 @@ Obcházení pravidel nedoporučujeme a nepomůžeme s ním: firmy ho trestají p
 Futures firmy obchodují přímo NQ/MNQ futures → náklady jako v našem modelu (1×), ne 2× spread CFD. S14f je jen intradenní,
 což futures firmy vyžadují. Jejich pravidla (trailing drawdown, max. kontrakty, konzistence) jsou jiná než FTMO → nutná vlastní simulace.
 Dřív (18. 12., docs/nasdaq-prop-a-data.md, docs/ftmo-futures-pravidla.md) jsme futures firmy odložili kvůli držení přes noc – to S14f nedělá.
+
+## Maximum na jednoho člověka a cena (ODHAD, 21. 12. 2026, zdroje převážně srovnávací weby – ověřit)
+| Firma | Max. účtů × velikost | Kapitál | Cena 1 pokusu za účet | Celkem 1 pokus |
+|---|---|---|---|---|
+| FTMO 2-Step | 2 × 200k (strop 400k) | 400k (scaling až 2M) | ~1 080 EUR, vrací se s 1. výplatou | ~2 160 EUR |
+| Apex | až 20 × 150k | 3 000k | ~55 USD/měs. (akce) + 130–160 aktivace | ~4 000 USD |
+| Topstep | 5 Express Funded × 150k | 750k | ~229 USD/měs. | ~1 150 USD/měs. |
+| Lucid | 5 × 150k | 750k | ~193–222 USD | ~1 100 USD |
+| Take Profit Trader | 5 × 150k | 750k | ~216 USD (+130 aktivace) | ~1 700 USD |
+| Tradeify | 5 × 150k (300k max 3) | 750k | ~185–221 USD | ~1 000 USD (zakazuje stejnou strategii u jiných firem!) |
+| My Funded Futures | 3 × 150k | 450k | ? | ? |
+| Alpha Futures | 3–5 × 150k | 450–750k | ? | ? |
+| The5ers | strop ~500k | 500k | ? | ? |
+Součet bez Tradeify ~7 mil. USD simulovaného kapitálu, 1 pokus na každý účet ~10–13 tis. USD; při úspěšnosti ~50–60 % reálně ~20–25 tis. USD (ODHAD).
+Zdroje: [FTMO FAQ strop](https://ftmo.com/en/faq/does-the-maximum-capital-allocation-apply-across-both-1-step-and-2-step-accounts/), [FTMO scaling](https://ftmo.com/reward-growth-and-scaling-plan/), [ceny FTMO](https://proptradingvibes.com/de/blog/ftmo-account-sizes-pricing), [počty účtů](https://fundedtruth.com/which-futures-prop-firm-allows-the-most-funded-accounts/), [damnpropfirms](https://damnpropfirms.com/best-prop-firms-with-multiple-accounts/), [ceny 150k](https://damnpropfirms.com/account-plans/150k/), [TradersPost Apex](https://blog.traderspost.io/article/top-one-futures-pricing-evaluation-guide).
