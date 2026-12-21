@@ -326,3 +326,11 @@ cenu minuty (−1,40) a nákladů ≥ 3× na celém období (2019+ drží i 3×:
 ## 21. 12. 2026 – Spready FTMO z internetu (Duy: „prohrab internet“)
 propspread.com/live (živě), fxverify, GitHub bot: US100 ~1,5–1,7 bodu (≈ 2× náš model), XAUUSD 42,5 ¢ (1,6×), JP225 ~10 (neověřeno).
 S14f při 2–2,5× nákladech: Sharpe 1,15–1,07, challenge do roka ~58–61 % (ODHAD). Zlato a Nikkei na FTMO nepoužitelné. `docs/ftmo-spready.md`.
+
+## 21. 12. 2026 12:10 – Soulad S14f s pravidly FTMO (Duy: „nesmí porušit pravidla FTMO“)
+- Přečteny oficiální stránky FTMO (zakázané praktiky, trading objectives, Swing FAQ, symboly a hodiny US100.cash), stav 21. 12.
+- Nalezeno: pravidlo „gap trading“ zakazuje otevírat obchody ≤ 2 h před zavřením trhu na ≥ 2 h (pátek, svátky) a při velkých plánovaných zprávách.
+  S14f otevírá až do 15:30 ET → v pátek 15:00/15:30 porušení; FOMC 14:00 ET riziko.
+- Oprava provozu (ne ladění): pátek/před svátkem bez vstupu 15:00+, v den FOMC flat od 13:30. Cena: Sharpe od 2020 1,44 → 1,40 (1×), 1,31 → 1,27 (2×).
+- Zapojeno do paperu (paper/s14_papir.py přes scripts/ftmo_soulad_s14f.py). Consistency pravidlo u výplat: nejasné u 2-Step, ověřit u podpory.
+- Podrobně docs/ftmo-soulad-s14f.md.
