@@ -14,4 +14,10 @@ FTMO spready oficiálně nezveřejňuje (živě jen v MT5/na stránce symbolů);
   Šance projít challenge do roka (fáze 1 1,25 % vol, stop −2 %): 69 % → **61 %** → **58 %** → 54 %. Pod laťkou 1,1 b/stranu → OK.
 - **Zlato:** 1,6× model → S22 (0,22 při 1×, −0,44 při 2×) ≈ nula. Zlato na FTMO nepoužitelné.
 - **Nikkei:** bod nuly ~3,5 b/stranu; FTMO ~5 b/stranu (neověřené) → stále ztráta. Nepoužitelné, dokud měření neukáže ≤ 3 body.
+## Vlastní měření (Duy, webová platforma FTMO, Free Trial 200K)
+| Čas (Praha) | Bid / Ask US100.cash | Spread |
+|---|---|---|
+| 21. 12. 2026 20:15 (14:15 NY) | 27 797,33 / 27 798,78 | **1,45 bodu** (≈ 0,73 b/stranu) |
+Sedí s veřejnými čísly a s naším testem 2× nákladů. Kontrola v posledním vstupním čase 21:30 čeká. Skluz zatím neměřen.
+
 Ověřit vlastním měřením v MT5 v 10:00–15:30 ET (spread i skluz tržních příkazů) před nákupem challenge.

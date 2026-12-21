@@ -14,6 +14,8 @@
   testem na datech, na kterých se strategie neladila.
 - Každou chybu z backtestu a paper tradingu zapiš do `journal/chyby.md` (co, proč, co jsme změnili).
 - API klíče jen v `.env` (je v .gitignore). Nikdy je nevypisuj.
+- Hesla z chatu nikdy nepoužívej ani neukládej a za Duye se nepřihlašuj (Google, FTMO, burzy). Když heslo pošle, doporuč změnu + 2FA.
+  Měření na účtu (spread) dělá Duy sám nebo přes MT5 s investor heslem uloženým jako secret.
 - **Zatím 0 Kč:** jen zdroje a nástroje zdarma (OpenAlex, arXiv, data z burz). Žádné placené API ani data bez souhlasu uživatele a předem spočítané ceny.
 - Ke každému výsledku zapiš do `docs/POSTUP.md`, jak jsi k němu došel (zdroje, kroky, co se zamítlo a proč).
 - Po každé session zapiš záznam do deníku v Notionu.

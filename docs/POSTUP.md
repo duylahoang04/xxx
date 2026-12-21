@@ -369,3 +369,12 @@ S14f při 2–2,5× nákladech: Sharpe 1,15–1,07, challenge do roka ~58–61 %
 - Test `scripts/test_s26.py` (30 s): NEPROŠLO 0/5. OOS −0,01, IS −2,57, hrubě OOS 0,48. Náklady na úzkých stopech sežerou slabou
   hrubou výhodu. Nekorelovaná s S14f, ale nevydělává. Varianty se nezkouší. N = 133. Detail `docs/test-s26.md`.
 - Chyba: import přepsal konec OOS, takže se načetl spotřebovaný holdout. Do kritérií nevstoupil. Zapsáno v journal/chyby.md a opraveno.
+
+## 21. 12. 2026 18:40–20:40 – dokumenty, graf, spread (HLAVNÍ CHAT)
+- Claude Doc „Strategie S14f: kompletní popis“ (2 stránky: podrobně + pro kamaráda): https://claude.ai/artifact/7icTHboT48ZikbMhwz99pt.
+- Odpovědi Duyovi: order/option flow S14f nepoužívá; obchoduje jen US seanci (rozhodování 16:00–21:30 Praha, flat 22:00); videa do pravidel nic nového;
+  zprávy jsou v ceně (velké dny = dny zpráv), velikost podle zpráv = S14c nic, S23 stín.
+- S26 návrat do value area: NEPROŠLO (viz výše, `docs/test-s26.md`).
+- Graf obchodů na svíčkách (5 min, pásmo, VWAP, vstupy/výstupy, 5 ukázkových + 45 posledních dní): https://claude.ai/artifact/QhNgewiLQDEup25FomhW9q,
+  skripty `/mnt/project-files/vizualizace/extract.py`, `build.py` (logika S14f bez denního stopu a pravidel FTMO).
+- Spread US100: Duy změřil na webové platformě FTMO 1,45 bodu (20:15) → `docs/ftmo-spready.md`. Přihlásit se za Duye Claude odmítl (heslo Googlu v chatu → doporučena změna + 2FA).
