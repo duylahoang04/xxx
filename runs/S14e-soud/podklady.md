@@ -1,0 +1,7 @@
+# Podklady soudu S14e (stejné pro obě strany)
+- docs/strategie-s14e-prereg.md (návrh)
+- docs/risk-management.md, knihovna/risk-management/0-souhrn.md (na větvi claude/project-thread-vd2ih0, výtah v risk-management.md)
+- docs/test-s14d.md, vysledky/s14d_vysledky.json (základ: OOS 1,207, nejhorší den −1,79 %, max DD 6,3 %, FTMO 12 m 3,0 %)
+- scripts/test_s14d.py, scripts/test_s14c.py (denni, k_ftmo), scripts/test_s14_noise_area.py (mc_ftmo)
+- docs/jak-backtest-lze.md (16 bodů)
+Otázka zdroje peněz: kdo je na druhé straně, proč prodělává, proč nemůže přestat — a mění to překryv?

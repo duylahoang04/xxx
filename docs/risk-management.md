@@ -22,6 +22,9 @@ Hodnoty níže jsou **ODHAD k ověření testem** (každá změna velikosti = po
 4. Velikost nikdy podle plného Kelly: Kelly je horní mez, při bariéře prop účtu menší sázka (MOZEK §5.5b, kap. 10). U S14 velikost určuje FTMO MC (cíl denní vol 0,40 %).
 5. Víc účtů u stejné firmy se stejnou strategií = **stejné riziko vícekrát** (korelace 1). Škálovat přes nekorelované strategie, ne přes kopie.
 
+## Výsledek testu S14e (21. 12.)
+R1 + R2 doporučeno (IS ztráta financovaného účtu 8,9 → 0,5 %, výnos stejný); R3 jen pro financovaný účet, v challenge ne. `docs/test-s14e.md`.
+
 ## Další krok
 Předregistrace: max. 3 volné parametry (denní stop, práh snížení, práh pauzy), přepočet blokovým bootstrapem na denních výnosech S14 bez holdoutu.
 Pravidla 2 a 3 přidat do paper tradingu (stínově) a jednou je otestovat jako překryv na S14/A2 s předregistrací (předpověď: nižší FTMO

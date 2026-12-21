@@ -248,3 +248,8 @@ Anekdoty: PTJ, Druckenmiller, čísla Millennia (jen z druhé ruky). Návrh prav
 - Po testu: nezávislý audit (čísla sedí, bez look-ahead) + Býk ∥ Ďáblův advokát (`runs/S14d-soud/`). Shrnutí `docs/test-s14d.md`.
 - Zamítnuto: odstranit stop. Ponecháno: A jen jako stín v paperu. Nová hypotéza (netestovat na stejných datech): méně vstupů za den.
 - Risk management v1: `docs/risk-management.md` (5 úrovní, škálování; hodnoty ODHAD k testu).
+
+## 21. 12. 2026 – S14e: risk pravidla jako pojistka (Duy 1:24)
+- Pravidla z `docs/risk-management.md` sladěná s rešerší quant researchera; předregistrace, soud (upravit a testovat, 6 úprav), zámek fbbed14.
+- Test 19 s, základ reprodukován (3,005 %, −1,79 %). Audit: nezávislý MC v pythonu sedí, look-ahead prošel.
+- Výsledek: DOPLNIT DŮKAZ. IS ztráta financovaného účtu 8,9 → 0,5 %, výnos stejný. R2 nese efekt, R3 v challenge škodí (pauza = neprojití).
