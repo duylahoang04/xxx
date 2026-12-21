@@ -322,3 +322,7 @@ S19 měla starou chybu vstupu → S22 = S19 s opraveným vstupem, 0 nových para
 ## 21. 12. 2026 – Pokus zabít S14f (Duy: „zkusit tu strategii zabít na Nasdaqu“)
 `scripts/zabij_s14f.py`: bez top dní, náklady 2–6×, nejhorší cena minuty, long/short, krize, MC propad. Přežila vše kromě plnění za nejhorší
 cenu minuty (−1,40) a nákladů ≥ 3× na celém období (2019+ drží i 3×: 1,00). Laťka pro FTMO: spread + skluz ≤ ~1,1 bodu/stranu. `docs/zabij-s14f.md`.
+
+## 21. 12. 2026 – Spready FTMO z internetu (Duy: „prohrab internet“)
+propspread.com/live (živě), fxverify, GitHub bot: US100 ~1,5–1,7 bodu (≈ 2× náš model), XAUUSD 42,5 ¢ (1,6×), JP225 ~10 (neověřeno).
+S14f při 2–2,5× nákladech: Sharpe 1,15–1,07, challenge do roka ~58–61 % (ODHAD). Zlato a Nikkei na FTMO nepoužitelné. `docs/ftmo-spready.md`.
