@@ -42,3 +42,11 @@ Dřív (18. 12., docs/nasdaq-prop-a-data.md, docs/ftmo-futures-pravidla.md) jsme
 | The5ers | strop ~500k | 500k | ? | ? |
 Součet bez Tradeify ~7 mil. USD simulovaného kapitálu, 1 pokus na každý účet ~10–13 tis. USD; při úspěšnosti ~50–60 % reálně ~20–25 tis. USD (ODHAD).
 Zdroje: [FTMO FAQ strop](https://ftmo.com/en/faq/does-the-maximum-capital-allocation-apply-across-both-1-step-and-2-step-accounts/), [FTMO scaling](https://ftmo.com/reward-growth-and-scaling-plan/), [ceny FTMO](https://proptradingvibes.com/de/blog/ftmo-account-sizes-pricing), [počty účtů](https://fundedtruth.com/which-futures-prop-firm-allows-the-most-funded-accounts/), [damnpropfirms](https://damnpropfirms.com/best-prop-firms-with-multiple-accounts/), [ceny 150k](https://damnpropfirms.com/account-plans/150k/), [TradersPost Apex](https://blog.traderspost.io/article/top-one-futures-pricing-evaluation-guide).
+
+## Časový limit zkoušky (21. 12. 2026, ověřit u firem)
+- FTMO 2-Step: bez časového limitu (ftmo.com/en/trading-objectives, ověřeno 18. 12.).
+- Topstep, Lucid, Tradeify, Take Profit Trader: bez limitu; Topstep je měsíční předplatné (platí se, dokud zkouška běží).
+- Apex: ZDROJE SE LIŠÍ – novější průvodce (24. 11. 2026) uvádí 30 kalendářních dní, starší bez limitu.
+- The5ers: bez limitu, ale účet bez obchodu 30 dní (funded 60) zaniká.
+- Obecně: „bez limitu“ ≠ bez pravidla neaktivity (např. E8 7 dní). S14f obchoduje v ~59 % dnů → neaktivita nehrozí.
+Zdroje: [Phidias](https://phidiaspropfirm.com/education/prop-firm-no-time-limit), [damnpropfirms](https://damnpropfirms.com/best-prop-firms-with-no-time-limit/), [The5ers blog](https://the5ers.com/the5ers-evaluation-rules-mistakes-that-get-you-disqualified/), [TradeTanto](https://tradetanto.com/learn/the-5-ers-rules-explained-a-complete-guide).
