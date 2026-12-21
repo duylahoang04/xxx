@@ -393,3 +393,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - Náklad 0,975 bodu/stranu, režim challenge na skutečných 1,25 % denní vol, nová srovnávací čísla (`scripts/paper_ocekavani.py`), test výpočtu `tests/test_papir.py`.
   Pravidla vstupu a výstupu beze změny, N beze změny. Podrobně `paper/README.md`. Dny 16.–21. 12. přepočítány.
 - Duy nechce nic instalovat ani zadávat: signály v MT5 a měření skluzu odloženy do doby před koupí challenge, paper běží jen v cloudu.
+
+## 22. 12. 2026 00:45 – Rok 2026 po měsících (Duy chtěl vidět, co se kdy dařilo)
+- `scripts/rok_2026.py` přehrál S14f + pravidla FTMO, náklad 0,975 b, 1. 1.–21. 12. 2026 (237 dní, 201 obchodů; prosinec z Yahoo, sedí s paperem). Není to nový test.
+- Velikost paperu: +6,7 %, propad −2,8 %, 8 z 12 měsíců v plusu. Prodeje +6,3 %, nákupy +0,3 %; 5 nejlepších dnů +7,4 % = víc než celý rok.
+- Velikost challenge: +19,6 %, ale 30. 1. by účet prorazil −10 % → challenge zahájená 1. 1. 2026 by skončila.
