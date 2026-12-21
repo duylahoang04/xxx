@@ -388,3 +388,13 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - Viditelnost ověřena přes GitHub API i otevřením bez přihlášení; soukromá repa projektu pro kontrolu vrátila 404.
 - Celá historie větví a PR prohledána podle vzorů klíčů a hesel: nic. Registr: `docs/slepa-mista.md`.
 - Kolo 2 (role AI): Duy vybral stínový zápis AI rozhodnutí před otevřením burzy. Pravidla zamčena předem v `docs/ai-rozhoduje-prereg.md`.
+
+## 21. 12. 2026 23:50 – Signály S14f na mobil (Duy: „ano jsem připravený“, bude dostupný 16–22 h)
+- Cesty: TradingView zdarma nemá technická upozornění, cloud má Yahoo se zpožděním 10 min → zvolen MT5 indikátor na Macu + push zprávy (0 Kč, ceny FTMO).
+- `mt5/S14f_signaly.mq5`: pravidla S14f + soulad FTMO, velikost jako paper, stop R1. Bez obchodních funkcí. VWAP bez objemu (shoda 99,4 % rozhodnutí).
+- Ověření: indikátor přehrán na NQ 2019–11/2026 (`mt5/test/`), 23 199/23 244 rozhodnutí shodných s Pythonem; přeložen v MetaEditoru bez chyb. Živý běh čeká na Duye.
+
+## 22. 12. 2026 00:30 – Oprava paperu podle auditu (Duy: „ano“)
+- Náklad 0,975 bodu/stranu, režim challenge na skutečných 1,25 % denní vol, nová srovnávací čísla (`scripts/paper_ocekavani.py`), test výpočtu `tests/test_papir.py`.
+  Pravidla vstupu a výstupu beze změny, N beze změny. Podrobně `paper/README.md`. Dny 16.–21. 12. přepočítány.
+- Duy nechce nic instalovat ani zadávat: signály v MT5 a měření skluzu odloženy do doby před koupí challenge, paper běží jen v cloudu.

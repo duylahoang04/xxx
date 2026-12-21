@@ -70,3 +70,9 @@ Změna: opraveno na 6 % (FTMO 2-Step Swing od 17. 12. 2026, `docs/ftmo-pravidla-
 Co: `scripts/test_s26.py` importoval `ftmo_soulad_s14f`, který nastavuje `S.OOS_END = 2026-11-30`, takže se načetla data až do 11/2026.
 Proč: sdílený modul mění globální proměnnou jiného modulu při importu. Dopad: žádný na verdikt. Holdout byl už spotřebovaný (S14f)
 a kritéria se filtrují podle data. Změna: test nastavuje `S.OOS_END` po importech. U nových testů kontrolovat poslední datum v datech.
+
+## 22. 12. 2026 – Paper: malé pozice v režimu challenge a nízké náklady
+- Co: stín „režim challenge“ běžel s denní vol 0,88 % místo plánovaných 1,25 %; náklad 0,375 bodu místo ~0,975.
+- Proč: plán (simulace) strop 4× po násobení neměl, paper ano; náklad se po změření spreadu neaktualizoval.
+- Změna: velikost i náklad jsou v `paper/konfigurace.json`, počítá je `scripts/paper_ocekavani.py`.
+- Ověření: `tests/test_papir.py`, nezávislý přepis dá stejné obchody i výsledek.
