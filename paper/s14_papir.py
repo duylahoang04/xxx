@@ -2,7 +2,7 @@
 
 Každý obchodní den po 16:10 NY:
   1. stáhne 1min data NQ=F z Yahoo (zdarma, max. 30 dní zpět) a přidá je do archivu,
-  2. přehraje S14 na dnešní seanci STEJNOU funkcí jako backtest (`scripts/test_s14_noise_area.den_obchody`),
+  2. přehraje S14 na dnešní seanci STEJNOU funkcí jako backtest (od 21. 12. 2026 `scripts/test_s14f.den_obchody`, opravený vstup),
   3. zapíše obchody a den do deníku a porovná živé výsledky s očekáváním z backtestu.
 
 Neobchoduje, nepřipojuje se k žádnému účtu. Spread FTMO tím neměříme (Yahoo dává jen ceny, ne bid/ask);
@@ -26,6 +26,7 @@ import pandas as pd
 K = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(K / "scripts"))
 import test_s14_noise_area as s14  # noqa: E402  (stejná logika jako backtest)
+import test_s14f as s14f  # noqa: E402  (S14f: opravený vstup podle studie, od 21. 12. 2026)
 import test_s14c as s14c  # noqa: E402  (varianta A: velikost podle síly dne)
 
 SLOZKA = Path("/mnt/project-files/paper")
@@ -107,7 +108,7 @@ def prehraj_den(D, i: int, k_ftmo: float):
     sd = np.std(dret[i - 15:i - 1], ddof=1)
     lev = min(4.0, 0.02 / sd) if sd > 0 else 0.0
     expo = min(4.0, lev * k_ftmo)
-    gh, gn, w, n, ob = s14.den_obchody(O[i], H[i], L[i], C[i], V[i], C[i], sig, C[i - 1, -1], 0, 0.0)
+    gh, gn, w, n, ob = s14f.den_obchody(O[i], H[i], L[i], C[i], V[i], C[i], sig, C[i - 1, -1], 0, 0.0)
     # varianta A (S14c, prahy a k z IS, vysledky/s14c_vysledky.json): násobek 1,5 / 1,0 / 0,5 podle |vstup / včerejší close − 1|
     a = konf_A()
     obA = s14c.den(O[i], H[i], L[i], C[i], V[i], C[i], sig, C[i - 1, -1], 1.5, 0.0, False)
