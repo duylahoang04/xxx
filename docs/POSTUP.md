@@ -264,3 +264,16 @@ Zdroj peněz = nucený účastník (záporná gamma dealerů, pákové ETF). Kan
 ## 21. 12. 2026 – S14f: plný test opravené S14 (Duy 10:10 „chci opravenou verzi“)
 - Prereg zámek bc248db (jediná změna = cílová pozice podle studie, N 121). Bez soudu: jde o opravu věrnosti studii, ne nový nápad.
 - Výsledek 6/8 (jako S14): OOS 1,33 t 3,41, DSR 0,82, FTMO 6 m 0 % (malá zamčená velikost), bez limitu 91 %. Paper trading přepnut na S14f. Detail `docs/test-s14f.md`.
+
+
+## 21. 12. 2026 – S18 přelom měsíce: staženo před testem
+- Duy zvolil „víc nezávislých strategií“. Kandidáti ověřeni přes OpenAlex: pre-FOMC drift zamítnut (Kurov a kol. 2021: zmizel),
+  přelom měsíce (McConnell & Xu 2008, Ogden 1990, Etula a kol. 2020) → předregistrace `docs/strategie-s18-prereg.md`.
+- Soud před testem: žalobce našel, že stejný efekt už zamítla rychlá kontrola 18. 12. (`docs/rychle-kontroly-nq.md`). Ověřeno → staženo, netestováno.
+- Quant researcher (21. 12.): žádný silný nezávislý kandidát; nejlepší G10 carry. Ověřeno v API FTMO: swap vyplácí nanejvýš ~1,5 %/rok
+  (AUD/JPY), u většiny párů platíme oběma směry → carry zamítnut bez testu (`knihovna/vyzkum/2026-12-21-nezavisle-strategie.md`).
+
+## 21. 12. 2026 – S19: S14 na zlatě na nových datech (NEPROŠLO)
+- Data GC 2010-06..2019-10 koupena za 11,84 USD (Duy schválil cenu), audit dat před zámkem; soud (upravit a testovat, 6 úprav), zámek e625105.
+- Výsledek: zlato Sharpe −0,02 (poloviny 0,42 / −0,48), 2× náklady −0,85, p 0,52 → NEPROŠLO; portfolio s NQ se neposuzuje. Audit: skutečný neúspěch.
+- Závěr: zlato 2020–25 (0,41) byl režim; simulace S17 (FTMO 43 %) neplatí. Jediný zdroj nad nulou zůstává S14 na NQ.

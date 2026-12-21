@@ -1,0 +1,67 @@
+{
+ "videne_2020_2025": {
+  "sharpe_nq": 1.446,
+  "sharpe_gc": 0.406,
+  "sharpe_port": 1.351,
+  "korelace": -0.009,
+  "k_port": 0.668281019561038,
+  "k_nq": 0.44811179941966517,
+  "k_gc": 0.4967141547572191
+ },
+ "novy_2010_2019": {
+  "obdobi": "2010-06-28 až 2019-10-31, 2384 dní",
+  "gc_obchody": 1811,
+  "gc_uspesnost_pct": 35.1,
+  "sharpe_gc": -0.017,
+  "t_gc": -0.05,
+  "sharpe_gc_pul1": 0.416,
+  "sharpe_gc_pul2": -0.479,
+  "sharpe_gc_naklady_2x": -0.851,
+  "korelace_gc_nq": 0.006,
+  "sharpe_nq": 0.183,
+  "sharpe_port": 0.128,
+  "ftmo_12m_port": 0.02243,
+  "ftmo_12m_nq": 0.02925,
+  "denni_vol_port_pct": 0.418,
+  "denni_vol_nq_pct": 0.427,
+  "nejhorsi_den_port_pct": -2.31,
+  "nejhorsi_den_nq_pct": -3.07,
+  "boot_p_gc": 0.5239,
+  "dsr_gc_N120": 0.00410862808038381,
+  "dsr_port_N120": 0.01347926800003659,
+  "dsr_gc_N150": 0.003275015220753366,
+  "dsr_port_N150": 0.011053035997555506,
+  "latka_N150_sharpe": 0.868111876651158,
+  "k_port": 0.668281019561038,
+  "k_nq": 0.44811179941966517,
+  "k_gc": 0.4967141547572191,
+  "info_ftmo_12m_gc_samotne": 0.00784,
+  "denni_vol_gc_pct": 0.401,
+  "info_sharpe_gc_naklady_ticky": {
+   "1.5": -0.017,
+   "3.0": -0.851,
+   "4.5": -1.651,
+   "6.0": -2.408
+  },
+  "info_sharpe_gc_mrizka_minus30": -0.133,
+  "info_sharpe_gc_mrizka_plus30": -0.037,
+  "info_gc_long_bp": -0.58,
+  "info_gc_short_bp": 0.09,
+  "info_gc_rano_bp": -0.08,
+  "info_gc_pozdeji_bp": -0.49,
+  "info_gc_n_long_short": [
+   870,
+   941
+  ]
+ },
+ "krit": {
+  "k1": false,
+  "k2": false,
+  "k3": true,
+  "k4": false,
+  "k5": false
+ },
+ "verdikt_zlato": "NEPROŠLO",
+ "verdikt_portfolio": "NEPOSUZUJE SE (zlato neprošlo)",
+ "holdout_otevrit": false
+}
