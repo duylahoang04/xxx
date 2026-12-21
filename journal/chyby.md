@@ -50,3 +50,9 @@ Každá chyba: datum, co se stalo, proč, co jsme změnili, jak jsme to ověřil
   s vysokou volatilitou, kdy je páka nízká, takže efektivní expozice na IS vyšla 0,93 a kritérium „0,95–1,05“ neprošlo.
 - **Proč:** nepromyšlená interakce dvou pravidel velikosti (násobek × volatilitní páka).
 - **Co měníme:** u každé změny velikosti normalizovat na **efektivní** expozici (po páce) a ověřit to na IS před zamčením.
+
+## 21. 12. 2026 – S18 (přelom měsíce) navržen, i když už byl zamítnutý
+- **Co:** připravil jsem předregistraci S18 (přelom měsíce long US500), ale stejný efekt už rychlá kontrola 18. 12. na NQ zamítla
+  (`docs/rychle-kontroly-nq.md`: žádná výhoda nad drift). Odhalil to žalobce v soudu před testem.
+- **Proč:** nečetl jsem nejdřív `docs/` a tabulku výsledků v MOZEK.md (pravidlo CLAUDE.md „nejdřív docs/“), hledal jsem rovnou studie.
+- **Co jsme změnili:** S18 stažen před testem, N beze změny. Před každým novým kandidátem projít MOZEK §5.2 a `grep` v docs/ na stejný efekt.

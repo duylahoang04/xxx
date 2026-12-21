@@ -253,3 +253,8 @@ Anekdoty: PTJ, Druckenmiller, čísla Millennia (jen z druhé ruky). Návrh prav
 - Pravidla z `docs/risk-management.md` sladěná s rešerší quant researchera; předregistrace, soud (upravit a testovat, 6 úprav), zámek fbbed14.
 - Test 19 s, základ reprodukován (3,005 %, −1,79 %). Audit: nezávislý MC v pythonu sedí, look-ahead prošel.
 - Výsledek: DOPLNIT DŮKAZ. IS ztráta financovaného účtu 8,9 → 0,5 %, výnos stejný. R2 nese efekt, R3 v challenge škodí (pauza = neprojití).
+
+## 21. 12. 2026 – S18 přelom měsíce: staženo před testem
+- Duy zvolil „víc nezávislých strategií“. Kandidáti ověřeni přes OpenAlex: pre-FOMC drift zamítnut (Kurov a kol. 2021: zmizel),
+  přelom měsíce (McConnell & Xu 2008, Ogden 1990, Etula a kol. 2020) → předregistrace `docs/strategie-s18-prereg.md`.
+- Soud před testem: žalobce našel, že stejný efekt už zamítla rychlá kontrola 18. 12. (`docs/rychle-kontroly-nq.md`). Ověřeno → staženo, netestováno.
