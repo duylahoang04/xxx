@@ -1,0 +1,53 @@
+{
+ "dni_reakce": 345,
+ "dni_reakce_rocne_2015plus": 21.3,
+ "IS": {
+  "zaklad": -0.184,
+  "s23": -0.094,
+  "rozdil": 0.089
+ },
+ "OOS_HOLD": {
+  "zaklad": 1.113,
+  "s23": 1.183,
+  "rozdil": 0.07
+ },
+ "pol1": {
+  "zaklad": 0.845,
+  "s23": 0.9,
+  "rozdil": 0.055
+ },
+ "pol2": {
+  "zaklad": 1.372,
+  "s23": 1.462,
+  "rozdil": 0.09
+ },
+ "maxdd_2019_stejna_vol": {
+  "zaklad": -18.17,
+  "s23": -17.42
+ },
+ "challenge_do_roka_pct": {
+  "zaklad": 61.0,
+  "s23": 63.5
+ },
+ "kriteria_1_5": [
+  true,
+  true,
+  true,
+  true,
+  true
+ ],
+ "strazce": {
+  "typ": "vysledek",
+  "strategie": "S23",
+  "dataset": "nq_1m",
+  "zona": "OOS",
+  "prereg": "docs/strategie-s23-prereg.md",
+  "n": 129,
+  "sharpe": 1.185,
+  "latka_nahody": 1.019,
+  "dsr": 0.681,
+  "verdikt": "NEPROŠLO",
+  "cas": "2026-12-21T11:34:55+00:00"
+ },
+ "verdikt": "KANDIDÁT (prošlo 5/5 na viděných datech)"
+}

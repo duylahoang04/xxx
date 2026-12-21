@@ -6,3 +6,7 @@
 {"typ": "vysledek", "strategie": "S21", "dataset": "nq_1m", "zona": "OOS", "prereg": "docs/strategie-s21-prereg.md", "n": 127, "sharpe": 1.209, "latka_nahody": 1.025, "dsr": 0.699, "verdikt": "NEPROŠLO", "cas": "2026-12-21T10:12:58+00:00"}
 {"typ": "otevreni", "dataset": "gc_1m", "zona": "OOS", "strategie": "S22", "prereg": "docs/strategie-s22-prereg.md", "commit": "190a00ef81f0a459b8c636a683b7ca98c4394c72", "uz_videno": true, "cas": "2026-12-21T10:41:30+00:00"}
 {"typ": "vysledek", "strategie": "S22", "dataset": "gc_1m", "zona": "OOS", "prereg": "docs/strategie-s22-prereg.md", "n": 128, "sharpe": 0.218, "latka_nahody": 0.668, "dsr": 0.037, "verdikt": "NEPROŠLO", "cas": "2026-12-21T10:41:54+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "IS", "strategie": "S23", "prereg": "None", "commit": null, "uz_videno": true, "cas": "2026-12-21T11:33:56+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "OOS", "strategie": "S23", "prereg": "docs/strategie-s23-prereg.md", "commit": "7941ae99edd05a1cae4a36cbd07d4f1ee8cc316d", "uz_videno": true, "cas": "2026-12-21T11:33:57+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "HOLDOUT", "strategie": "S23", "prereg": "docs/strategie-s23-prereg.md", "commit": "7941ae99edd05a1cae4a36cbd07d4f1ee8cc316d", "uz_videno": true, "cas": "2026-12-21T11:33:57+00:00"}
+{"typ": "vysledek", "strategie": "S23", "dataset": "nq_1m", "zona": "OOS", "prereg": "docs/strategie-s23-prereg.md", "n": 129, "sharpe": 1.185, "latka_nahody": 1.019, "dsr": 0.681, "verdikt": "NEPROŠLO", "cas": "2026-12-21T11:34:55+00:00"}
