@@ -1,0 +1,61 @@
+{
+ "IS_2013_18": {
+  "dnu": 1434,
+  "podil_vysoka": 0.397,
+  "s14f_1x": 0.692,
+  "s25_1x": 0.678,
+  "s14f_2x": 0.089,
+  "s25_2x": 0.356,
+  "zakladna_1x": 0.441,
+  "bp_den_vysoka": 10.36,
+  "bp_den_nizka": 5.4,
+  "p_rozdil_jednostranne": 0.2879,
+  "zmen_rezimu_rocne": 38.0
+ },
+ "OOS_2019_2511": {
+  "dnu": 1666,
+  "podil_vysoka": 0.429,
+  "s14f_1x": 1.326,
+  "s25_1x": 0.452,
+  "s14f_2x": 1.158,
+  "s25_2x": 0.35,
+  "zakladna_1x": 1.13,
+  "bp_den_vysoka": 5.54,
+  "bp_den_nizka": 18.03,
+  "p_rozdil_jednostranne": 0.9586,
+  "zmen_rezimu_rocne": 27.4
+ },
+ "HOLDOUT_info": {
+  "dnu": 241,
+  "podil_vysoka": 0.357,
+  "s14f_1x": 1.193,
+  "s25_1x": 1.063,
+  "s14f_2x": 1.114,
+  "s25_2x": 1.023,
+  "zakladna_1x": 1.329,
+  "bp_den_vysoka": 13.54,
+  "bp_den_nizka": 8.94,
+  "p_rozdil_jednostranne": 0.4002,
+  "zmen_rezimu_rocne": 19.9
+ },
+ "strazce": {
+  "typ": "vysledek",
+  "strategie": "S25-HMM",
+  "dataset": "nq_1m",
+  "zona": "OOS",
+  "prereg": "docs/strategie-s25-prereg.md",
+  "n": 132,
+  "sharpe": 0.452,
+  "latka_nahody": 1.022,
+  "dsr": 0.063,
+  "verdikt": "NEPROŠLO",
+  "cas": "2026-12-21T12:15:26+00:00"
+ },
+ "kriteria": {
+  "1 lepší než S14f 1× i 2×": false,
+  "2 rozdíl režimů p<0,05 v IS i OOS": false,
+  "3 lepší než základna": false,
+  "4 strážce DSR>=0,95": false
+ },
+ "proslo": "0/4"
+}

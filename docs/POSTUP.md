@@ -350,3 +350,7 @@ S14f při 2–2,5× nákladech: Sharpe 1,15–1,07, challenge do roka ~58–61 %
 - Kontrola zdarma z denních dat (2016–11/2025): korelace trhů a náklady v % denního rozpětí: NQ 0,22, YM 0,41, RTY 0,48, GC 0,83, ES 0,85, HG 1,32, CL 1,96, SI 2,04 → komodity zamítnuty předem (náklady), Duy souhlasil s YM+RTY.
 - Data YM+RTY 31,61 USD (kredit ~12 USD). Prereg c37bb9c. Motor ověřen na NQ (OOS 1,32).
 - NEPROŠLA: YM OOS 0,04 (hrubě 0,41), RTY −0,71. Holdout neotevřen, OOS zóny označeny jako viděné. N = 131. Detail docs/test-s24.md.
+
+## 21. 12. 2026 13:20 – S25: Markovovy režimy (HMM) na S14f (Duy 13:12 „použij nástroj správně … maximální jistota“)
+- Rešerše praxe (filtrované ne vyhlazené pravděpodobnosti, přeodhad jen na minulosti, srovnání se základnou), prereg zámek bfbd4f8, přes strážce.
+- 0/4: OOS Sharpe 1,33 → 0,45; režimy nemají stálý vztah k zisku (IS opačně než OOS); DSR 0,06, N 132. Žádný práh ani směr nepomohl. `docs/test-s25.md`.
