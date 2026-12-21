@@ -1,0 +1,308 @@
+{
+ "k": 0.4010527572602346,
+ "OOS": {
+  "zaklad_challenge": {
+   "projiti": 0.03005,
+   "poruseni": 0.00051
+  },
+  "sada_challenge": {
+   "projiti": 0.02976,
+   "poruseni": 0.0,
+   "pauza": 0.00788
+  },
+  "zaklad_financovany": {
+   "ztrata_uctu": 0.00045,
+   "prumer": 0.07020636861697732,
+   "q5": -0.005523319769957295
+  },
+  "sada_financovany_R1R2": {
+   "ztrata_uctu": 1e-05,
+   "prumer": 0.06406697091264738,
+   "q5": -0.01805969478359252
+  },
+  "info_financovany_R1R2R3": {
+   "ztrata_uctu": 0.0,
+   "prumer": 0.06396785204963017
+  },
+  "info_jen_R1": {
+   "ch_projiti": 0.03108,
+   "ch_poruseni": 0.00048,
+   "fin_ztrata": 0.00045,
+   "fin_prumer": 0.07107596413025691
+  },
+  "info_jen_R2": {
+   "ch_projiti": 0.02946,
+   "ch_poruseni": 0.0,
+   "fin_ztrata": 1e-05,
+   "fin_prumer": 0.06295484481036671
+  },
+  "info_jen_R3": {
+   "ch_projiti": 0.03082,
+   "ch_poruseni": 0.0,
+   "fin_ztrata": 0.00045,
+   "fin_prumer": 0.07020636861697732
+  },
+  "zaklad_sharpe": 1.207,
+  "zaklad_maxdd_pct": 6.28,
+  "zaklad_nejhorsi_den_pct": -1.79,
+  "zaklad_dny_pod_3pct": 0,
+  "jen_R1_sharpe": 1.225,
+  "jen_R1_maxdd_pct": 6.28,
+  "jen_R1_nejhorsi_den_pct": -1.51,
+  "jen_R1_dny_pod_3pct": 0,
+  "dny_R1": 4,
+  "k1_fin_ztrata_rel": -0.9777777777777777,
+  "k1_fin_ztrata_pb": -0.044,
+  "k2_poruseni_pb": -0.051000000000000004,
+  "k2_poruseni_rel": -1.0,
+  "k3_projiti_pb": -0.02899999999999986,
+  "k4_sharpe_rozdil": 0.018000000000000016,
+  "k4_prumer_fin_rel": -0.08744787439191543
+ },
+ "IS": {
+  "zaklad_challenge": {
+   "projiti": 0.02514,
+   "poruseni": 0.08613
+  },
+  "sada_challenge": {
+   "projiti": 0.02155,
+   "poruseni": 0.0,
+   "pauza": 0.2148
+  },
+  "zaklad_financovany": {
+   "ztrata_uctu": 0.08894,
+   "prumer": 0.014412003102479485,
+   "q5": -0.1
+  },
+  "sada_financovany_R1R2": {
+   "ztrata_uctu": 0.00457,
+   "prumer": 0.014061410919977516,
+   "q5": -0.06230352238754876
+  },
+  "info_financovany_R1R2R3": {
+   "ztrata_uctu": 0.0,
+   "prumer": 0.013543611639958401
+  },
+  "info_jen_R1": {
+   "ch_projiti": 0.02565,
+   "ch_poruseni": 0.08279,
+   "fin_ztrata": 0.08113,
+   "fin_prumer": 0.015937258301905732
+  },
+  "info_jen_R2": {
+   "ch_projiti": 0.02244,
+   "ch_poruseni": 0.00531,
+   "fin_ztrata": 0.00929,
+   "fin_prumer": 0.013168978159578883
+  },
+  "info_jen_R3": {
+   "ch_projiti": 0.02594,
+   "ch_poruseni": 0.00017,
+   "fin_ztrata": 0.08894,
+   "fin_prumer": 0.014412003102479485
+  },
+  "zaklad_sharpe": 0.245,
+  "zaklad_maxdd_pct": 15.94,
+  "zaklad_nejhorsi_den_pct": -2.76,
+  "zaklad_dny_pod_3pct": 0,
+  "jen_R1_sharpe": 0.25,
+  "jen_R1_maxdd_pct": 15.63,
+  "jen_R1_nejhorsi_den_pct": -1.55,
+  "jen_R1_dny_pod_3pct": 0,
+  "dny_R1": 4,
+  "k1_fin_ztrata_rel": -0.9486170451990105,
+  "k1_fin_ztrata_pb": -8.437,
+  "k2_poruseni_pb": -8.613,
+  "k2_poruseni_rel": -1.0,
+  "k3_projiti_pb": -0.35899999999999993,
+  "k4_sharpe_rozdil": 0.0050000000000000044,
+  "k4_prumer_fin_rel": -0.024326402097544077
+ },
+ "OOS_1": {
+  "zaklad_challenge": {
+   "projiti": 0.00728,
+   "poruseni": 0.00033
+  },
+  "sada_challenge": {
+   "projiti": 0.00773,
+   "poruseni": 0.0,
+   "pauza": 0.01227
+  },
+  "zaklad_financovany": {
+   "ztrata_uctu": 0.00039,
+   "prumer": 0.04854834904375822,
+   "q5": -0.021636104047597922
+  },
+  "sada_financovany_R1R2": {
+   "ztrata_uctu": 0.0,
+   "prumer": 0.041523144659892194,
+   "q5": -0.028822054528214288
+  },
+  "info_financovany_R1R2R3": {
+   "ztrata_uctu": 0.0,
+   "prumer": 0.0414890802850554
+  },
+  "info_jen_R1": {
+   "ch_projiti": 0.00784,
+   "ch_poruseni": 0.00022,
+   "fin_ztrata": 0.00033,
+   "fin_prumer": 0.05019445147810117
+  },
+  "info_jen_R2": {
+   "ch_projiti": 0.0073,
+   "ch_poruseni": 0.0,
+   "fin_ztrata": 0.0,
+   "fin_prumer": 0.03959028029052816
+  },
+  "info_jen_R3": {
+   "ch_projiti": 0.00752,
+   "ch_poruseni": 0.0,
+   "fin_ztrata": 0.00039,
+   "fin_prumer": 0.04854834904375822
+  },
+  "zaklad_sharpe": 0.865,
+  "zaklad_maxdd_pct": 4.27,
+  "zaklad_nejhorsi_den_pct": -1.79,
+  "zaklad_dny_pod_3pct": 0,
+  "jen_R1_sharpe": 0.898,
+  "jen_R1_maxdd_pct": 4.25,
+  "jen_R1_nejhorsi_den_pct": -1.51,
+  "jen_R1_dny_pod_3pct": 0,
+  "dny_R1": 4,
+  "k1_fin_ztrata_rel": -1.0,
+  "k1_fin_ztrata_pb": -0.039,
+  "k2_poruseni_pb": -0.033,
+  "k2_poruseni_rel": -1.0,
+  "k3_projiti_pb": 0.044999999999999984,
+  "k4_sharpe_rozdil": 0.03300000000000003,
+  "k4_prumer_fin_rel": -0.14470532000035627
+ },
+ "OOS_2": {
+  "zaklad_challenge": {
+   "projiti": 0.08455,
+   "poruseni": 0.00039
+  },
+  "sada_challenge": {
+   "projiti": 0.08009,
+   "poruseni": 0.0,
+   "pauza": 0.00708
+  },
+  "zaklad_financovany": {
+   "ztrata_uctu": 0.0004,
+   "prumer": 0.09250270366408106,
+   "q5": 0.011171397566069276
+  },
+  "sada_financovany_R1R2": {
+   "ztrata_uctu": 0.0,
+   "prumer": 0.08666370044092658,
+   "q5": -0.0025821891093408757
+  },
+  "info_financovany_R1R2R3": {
+   "ztrata_uctu": 0.0,
+   "prumer": 0.08648625965481865
+  },
+  "info_jen_R1": {
+   "ch_projiti": 0.08455,
+   "ch_poruseni": 0.00039,
+   "fin_ztrata": 0.0004,
+   "fin_prumer": 0.09250270366408106
+  },
+  "info_jen_R2": {
+   "ch_projiti": 0.07893,
+   "ch_poruseni": 1e-05,
+   "fin_ztrata": 0.0,
+   "fin_prumer": 0.08666370044092658
+  },
+  "info_jen_R3": {
+   "ch_projiti": 0.08421,
+   "ch_poruseni": 0.0,
+   "fin_ztrata": 0.0004,
+   "fin_prumer": 0.09250270366408106
+  },
+  "zaklad_sharpe": 1.557,
+  "zaklad_maxdd_pct": 6.28,
+  "zaklad_nejhorsi_den_pct": -1.38,
+  "zaklad_dny_pod_3pct": 0,
+  "jen_R1_sharpe": 1.557,
+  "jen_R1_maxdd_pct": 6.28,
+  "jen_R1_nejhorsi_den_pct": -1.38,
+  "jen_R1_dny_pod_3pct": 0,
+  "dny_R1": 0,
+  "k1_fin_ztrata_rel": -1.0,
+  "k1_fin_ztrata_pb": -0.04,
+  "k2_poruseni_pb": -0.039,
+  "k2_poruseni_rel": -1.0,
+  "k3_projiti_pb": -0.44600000000000056,
+  "k4_sharpe_rozdil": 0.0,
+  "k4_prumer_fin_rel": -0.06312251417383999
+ },
+ "OOS_naklady_2x": {
+  "zaklad_challenge": {
+   "projiti": 0.01927,
+   "poruseni": 0.001
+  },
+  "sada_challenge": {
+   "projiti": 0.01871,
+   "poruseni": 0.0,
+   "pauza": 0.01399
+  },
+  "zaklad_financovany": {
+   "ztrata_uctu": 0.00097,
+   "prumer": 0.05899879228039925,
+   "q5": -0.016768784339158536
+  },
+  "sada_financovany_R1R2": {
+   "ztrata_uctu": 1e-05,
+   "prumer": 0.05235118948273848,
+   "q5": -0.025777351857150244
+  },
+  "info_financovany_R1R2R3": {
+   "ztrata_uctu": 0.0,
+   "prumer": 0.052132930258280065
+  },
+  "info_jen_R1": {
+   "ch_projiti": 0.0194,
+   "ch_poruseni": 0.00085,
+   "fin_ztrata": 0.00086,
+   "fin_prumer": 0.05988374042946515
+  },
+  "info_jen_R2": {
+   "ch_projiti": 0.01825,
+   "ch_poruseni": 0.0,
+   "fin_ztrata": 1e-05,
+   "fin_prumer": 0.0511692680634857
+  },
+  "info_jen_R3": {
+   "ch_projiti": 0.01952,
+   "ch_poruseni": 0.0,
+   "fin_ztrata": 0.00097,
+   "fin_prumer": 0.05899879228039925
+  },
+  "zaklad_sharpe": 1.021,
+  "zaklad_maxdd_pct": 6.6,
+  "zaklad_nejhorsi_den_pct": -1.79,
+  "zaklad_dny_pod_3pct": 0,
+  "jen_R1_sharpe": 1.04,
+  "jen_R1_maxdd_pct": 6.6,
+  "jen_R1_nejhorsi_den_pct": -1.51,
+  "jen_R1_dny_pod_3pct": 0,
+  "dny_R1": 4,
+  "k1_fin_ztrata_rel": -0.9896907216494845,
+  "k1_fin_ztrata_pb": -0.096,
+  "k2_poruseni_pb": -0.1,
+  "k2_poruseni_rel": -1.0,
+  "k3_projiti_pb": -0.0559999999999998,
+  "k4_sharpe_rozdil": 0.019000000000000128,
+  "k4_prumer_fin_rel": -0.11267354026616665
+ },
+ "kontrola_reprodukce": true,
+ "krit": {
+  "k1": true,
+  "k2": true,
+  "k3": true,
+  "k4": true,
+  "k5": true,
+  "uprava3_poloviny": true
+ },
+ "verdikt": "DOPLNIT D\u016eKAZ (krit\u00e9ria spln\u011bna, ale z\u00e1klad nem\u00e1 v OOS historii den pod \u22123 %)"
+}
