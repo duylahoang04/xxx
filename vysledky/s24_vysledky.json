@@ -1,0 +1,109 @@
+{
+ "YM": {
+  "dni_oos": 1755,
+  "sharpe_oos": 0.037,
+  "pol1": 0.024,
+  "pol2": 0.054,
+  "sharpe_oos_2x": -0.333,
+  "sharpe_hrube": 0.409,
+  "sharpe_is": -0.177,
+  "p_boot": 0.4464,
+  "obchodu_den": 0.88,
+  "long": -0.0,
+  "short": 0.047,
+  "kor_s14f_nq": 0.372,
+  "challenge_2x": 15.0,
+  "roky": {
+   "2010": -1.82,
+   "2011": 0.26,
+   "2012": -1.12,
+   "2013": -0.75,
+   "2014": 1.16,
+   "2015": 0.34,
+   "2016": -1.55,
+   "2017": -0.7,
+   "2018": 1.33,
+   "2019": 0.29,
+   "2020": -0.26,
+   "2021": 0.15,
+   "2022": -0.05,
+   "2023": 0.36,
+   "2024": -0.39,
+   "2025": 0.22
+  },
+  "portfolio_s_nq": {
+   "sharpe_nq": 1.295,
+   "sharpe_port": 0.806
+  },
+  "strazce": {
+   "typ": "vysledek",
+   "strategie": "S24-YM",
+   "dataset": "ym_1m",
+   "zona": "OOS",
+   "prereg": "docs/strategie-s24-prereg.md",
+   "n": 130,
+   "sharpe": 0.037,
+   "latka_nahody": 0.993,
+   "dsr": 0.006,
+   "verdikt": "NEPROŠLO",
+   "cas": "2026-12-21T12:00:58+00:00"
+  },
+  "bh_ok": false,
+  "krit": {
+   "k1": false,
+   "k2": false,
+   "k3": false,
+   "k4": false
+  }
+ },
+ "RTY": {
+  "dni_oos": 1756,
+  "sharpe_oos": -0.705,
+  "pol1": -0.677,
+  "pol2": -0.742,
+  "sharpe_oos_2x": -1.142,
+  "sharpe_hrube": -0.262,
+  "sharpe_is": 1.313,
+  "p_boot": 0.9696,
+  "obchodu_den": 0.94,
+  "long": -0.422,
+  "short": -0.567,
+  "kor_s14f_nq": 0.354,
+  "challenge_2x": 7.4,
+  "roky": {
+   "2017": 1.37,
+   "2018": 1.31,
+   "2019": -0.07,
+   "2020": -2.31,
+   "2021": 0.34,
+   "2022": -0.8,
+   "2023": -0.46,
+   "2024": -1.61,
+   "2025": -0.23
+  },
+  "portfolio_s_nq": {
+   "sharpe_nq": 1.259,
+   "sharpe_port": 0.337
+  },
+  "strazce": {
+   "typ": "vysledek",
+   "strategie": "S24-RTY",
+   "dataset": "rty_1m",
+   "zona": "OOS",
+   "prereg": "docs/strategie-s24-prereg.md",
+   "n": 131,
+   "sharpe": -0.705,
+   "latka_nahody": 0.994,
+   "dsr": 0.0,
+   "verdikt": "NEPROŠLO",
+   "cas": "2026-12-21T12:01:12+00:00"
+  },
+  "bh_ok": false,
+  "krit": {
+   "k1": false,
+   "k2": false,
+   "k3": false,
+   "k4": false
+  }
+ }
+}

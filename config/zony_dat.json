@@ -76,7 +76,8 @@
    ]
   },
   "videno": {
-   "IS": "vždy (ladění)"
+   "IS": "vždy (ladění)",
+   "OOS": "S24 21. 12. 2026"
   }
  },
  "rty_1m": {
@@ -96,7 +97,8 @@
    ]
   },
   "videno": {
-   "IS": "vždy (ladění)"
+   "IS": "vždy (ladění)",
+   "OOS": "S24 21. 12. 2026"
   }
  }
 }
