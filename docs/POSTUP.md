@@ -357,3 +357,7 @@ S14f při 2–2,5× nákladech: Sharpe 1,15–1,07, challenge do roka ~58–61 %
 
 ## 21. 12. 2026 13:30 – Sebereflexe (Duy: „kde je chyba, kterou přehlížíme“)
 - `docs/sebereflexe-2026-12-21.md`: 37 % ztrátových měsíců je matematika Sharpe 1,3; cesta dál = 2. nezávislá strategie + změřit provedení ve Free Trial, ne další filtry na S14f.
+
+## 21. 12. 2026 17:30 – 6 YouTube kanálů (SMB, Raffaello, IQ Capital, Lewis Jackson, BMG, playlist)
+- yt-dlp výpis kanálů (2 645 videí) → výběr 308 (malé celé, SMB/Lewis podle názvu) → Gemini `watch` se skeptickou otázkou → 180 hotovo, pak limit 429.
+- 3 agenti výtahy po kanálech, Žalobce útok na 8 kandidátů. Závěr: nic hotového; levný test zaslouží jen návrat do value area na NQ. `docs/videa-6-kanalu.md`.
