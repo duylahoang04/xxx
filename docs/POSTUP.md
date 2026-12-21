@@ -309,3 +309,16 @@ DAX zamítnut (Eurex na Databento až od 3/2025). Kontrola dat → prereg → so
 ## 21. 12. 2026 – S21: S14f + potvrzení ES (Duy: „trh, co koreluje s Nasdaqem, pomůže?“)
 Prereg → soud (AND, p < 0,05, ≥ 10 % vyřazeno, challenge +10 p. b.) → zámek eae2bcb → test přes strážce. NEPROŠLO: 2010–18 0,75 vs 0,46,
 ale 2019–25 1,21 vs 1,34 a 2023–25 1,01 vs 1,50; challenge do roka 62 % vs 70 %. S14f beze změny. N = 127. `docs/test-s21.md`.
+
+## 21. 12. 2026 – RR S14f (Duy: průměrné a nejvyšší RR), obchody bez páky, po nákladech
+2019–11/2026: 1 619 obchodů, úspěšnost 40,8 %, průměrný zisk 53,7 bp, ztráta −28,2 bp → RR 1,90 (medián 1,53), profit factor 1,31,
+největší obchod +1 038 bp (≈ 37× průměrná ztráta), největší ztráta −238 bp; 10 % nejlepších obchodů = 265 % čistého zisku.
+2010–2026: 3 357 obchodů, 38 %, RR 1,99, PF 1,22.
+
+## 21. 12. 2026 – S22: S14f na zlatě (Duy: „nezkoušeli jsme nejlepší strategii na zlatě?“)
+S19 měla starou chybu vstupu → S22 = S19 s opraveným vstupem, 0 nových parametrů, zámek 190a00e, přes strážce. NEPROŠLO: čistě 0,22
+(poloviny −0,01 / 0,45), hrubě 0,88, 2× náklady −0,44, p 0,19. Holdout zlata neotevřen. N = 128. `docs/test-s22.md`.
+
+## 21. 12. 2026 – Pokus zabít S14f (Duy: „zkusit tu strategii zabít na Nasdaqu“)
+`scripts/zabij_s14f.py`: bez top dní, náklady 2–6×, nejhorší cena minuty, long/short, krize, MC propad. Přežila vše kromě plnění za nejhorší
+cenu minuty (−1,40) a nákladů ≥ 3× na celém období (2019+ drží i 3×: 1,00). Laťka pro FTMO: spread + skluz ≤ ~1,1 bodu/stranu. `docs/zabij-s14f.md`.
