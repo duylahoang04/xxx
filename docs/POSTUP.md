@@ -253,3 +253,7 @@ Anekdoty: PTJ, Druckenmiller, čísla Millennia (jen z druhé ruky). Návrh prav
 - Pravidla z `docs/risk-management.md` sladěná s rešerší quant researchera; předregistrace, soud (upravit a testovat, 6 úprav), zámek fbbed14.
 - Test 19 s, základ reprodukován (3,005 %, −1,79 %). Audit: nezávislý MC v pythonu sedí, look-ahead prošel.
 - Výsledek: DOPLNIT DŮKAZ. IS ztráta financovaného účtu 8,9 → 0,5 %, výnos stejný. R2 nese efekt, R3 v challenge škodí (pauza = neprojití).
+## 21. 12. 2026 – Audit S14 proti studii (Duy 10:04: data nekupovat, ověřit VWAP a nástroje)
+- Plný text studie zdarma z alexandria.unisg.ch (str. 6–14). Pravidla porovnána s `test_s14_noise_area.py` řádek po řádku.
+- σ, hranice s mezerou, časy HH:00/HH:30, stop jen v kontrolách, VWAP stop max/min, VWAP z RTH, velikost min(4, 2 %/σ14) = shoda.
+- Chyba: vstup i pod VWAP (13 % vstupů) a výstup + znovuvstup ve stejné kontrole (11 %). Oprava „cílová pozice“: IS 0,24 → 0,46, OOS 1,21 → 1,33 (t 3,41), bez nového parametru; plná kritéria ještě ne. N = 121. Detail `docs/audit-s14-vs-studie.md`.
