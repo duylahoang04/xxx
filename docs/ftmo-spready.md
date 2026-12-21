@@ -18,6 +18,7 @@ FTMO spready oficiálně nezveřejňuje (živě jen v MT5/na stránce symbolů);
 | Čas (Praha) | Bid / Ask US100.cash | Spread |
 |---|---|---|
 | 21. 12. 2026 20:15 (14:15 NY) | 27 797,33 / 27 798,78 | **1,45 bodu** (≈ 0,73 b/stranu) |
-Sedí s veřejnými čísly a s naším testem 2× nákladů. Kontrola v posledním vstupním čase 21:30 čeká. Skluz zatím neměřen.
+| 21. 12. 2026 21:32 (15:32 NY, hned po posledním vstupním čase) | 27 824,58 / 27 826,03 | **1,45 bodu** |
+Sedí s veřejnými čísly a s naším testem 2× nákladů. Spread je stabilní i v rozhodovací čas (21:30). Měření spreadu je tím hotové. Skluz zatím neměřen.
 
 Ověřit vlastním měřením v MT5 v 10:00–15:30 ET (spread i skluz tržních příkazů) před nákupem challenge.
