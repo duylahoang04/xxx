@@ -403,3 +403,7 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - Duy chtěl nový kvantový model z order flow / option flow jako doplněk S14f. Nalezena veřejná řada GEX/DIX, ověřena jen předpověď velikosti pohybu, ne zisk.
 - Směr podle DIX, denní obrat při vysoké gammě, filtr S14f a noční drift zamítnuty bez testu, důvody v `docs/navrh-s27-tlak-zajisteni.md`.
 - Duy schválil soud a jeden test. Soud změnil signál z nejnižší pětiny GEX na GEX < 0, zpřísnil srovnání, swap, FTMO a DSR. Test jednou: 6/8, neprošla. Podrobně `docs/test-s27.md`, N = 134.
+
+## 22. 12. 2026 – S28 (Duy: „hledej dál zdroj zisku, který by obchodoval častěji“)
+- Zamítnuto bez testu: noční drift (NY Fed 7/2026: v letech 2021–25 plochý), hodinové vzory zlata (jen diplomka, zlato už dvakrát padlo na nákladech), páteční ORB na NQ (S10 padl, silný jen po 2018).
+- Vybrán návrat dolaru kolem fixingů (nucený účastník, JF 2024). Data HistData zdarma (Dukascopy server odmítal, limit neobcházen). Soud 1 kolo, zámek 00d68f9, výsledek 0/8. `docs/test-s28.md`.

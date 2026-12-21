@@ -76,3 +76,8 @@ a kritéria se filtrují podle data. Změna: test nastavuje `S.OOS_END` po impor
 - Proč: plán (simulace) strop 4× po násobení neměl, paper ano; náklad se po změření spreadu neaktualizoval.
 - Změna: velikost i náklad jsou v `paper/konfigurace.json`, počítá je `scripts/paper_ocekavani.py`.
 - Ověření: `tests/test_papir.py`, nezávislý přepis dá stejné obchody i výsledek.
+
+## 22. 12. 2026 – S28: zdroj dat tvrdil špatné časové pásmo
+Co: HistData píše „EST bez letního času“, ale letní čas přepíná (do 2018 podle USA, od 2019 podle Evropy). První běh měl v létě okna o hodinu vedle.
+Proč: věřil jsem popisu zdroje a časy jsem před zamčením neověřil proti nezávislým datům. Dopad: verdikt stejný (0/8), ale OOS se spustil třikrát.
+Změna: u každého nového zdroje nejdřív korelace hodinových výnosů s nezávislým trhem po týdnech s posunem −1/0/+1 h, teprve potom návrh a zámek.
