@@ -44,3 +44,9 @@ Každá chyba: datum, co se stalo, proč, co jsme změnili, jak jsme to ověřil
 - **Proč:** 1,5 ticku na stranu je při ceně ES 1 100–2 000 až 6,8 bp na obchod; skutečný spread ES je ~1 tick (ODHAD, neověřeno).
 - **Co změníme:** další předregistrace určí náklady podle ověřeného spreadu/komise v bp. Verdikt S14b se nemění (IS nerozhoduje).
 - **Také:** permutace po obchodech míchá korelované trhy; příště permutovat po dnech (audit: verdikt stejný).
+
+## 21. 12. 2026 – S14c varianta A: normalizace expozice před pákou
+- **Co:** předregistrace (po soudu) normalizovala násobky velikosti na průměr 1,0 **před** pákou min(4, 2 %/σ). Velké pohyby přicházejí ve dnech
+  s vysokou volatilitou, kdy je páka nízká, takže efektivní expozice na IS vyšla 0,93 a kritérium „0,95–1,05“ neprošlo.
+- **Proč:** nepromyšlená interakce dvou pravidel velikosti (násobek × volatilitní páka).
+- **Co měníme:** u každé změny velikosti normalizovat na **efektivní** expozici (po páce) a ověřit to na IS před zamčením.

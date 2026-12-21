@@ -201,6 +201,10 @@ Karty + souhrn: knihovna/studie-2026-12-20/. Žádná strategie; převzaty metod
 ## 20. 12. 2026 – Video „efficiency ratio + logistická regrese“ (NQ): ZAMÍTNUTO soudem
 Snímky od Duye; vzorce = Kaufman ER + logistická regrese. Kontrola na NQ 2010–11/2025 (scripts/er_nq_kontrola.py): OOS AUC 0,529, autokorelace ER −0,07.
 Zdroj sám: Sharpe 1,42 → 1,43 za celé období. Soud runs/ER-zdroj/ (obhájce, žalobce, soudce): zamítnout, jistota 80 %. Do N se nepočítá.
+## S17 simulace NQ + zlato pro 1 mil. USD ve FTMO (20. 12. 2026)
+Duy chtěl vidět „naše čísla“ vedle TikTok účtů NQ+zlato (N16, N17). Pravidla S14 beze změny i na zlatě, 1/2020–11/2025 (holdout zamčený,
+Duy zvolil na kartě). GC 1m stáhlo vlákno S9 (9,03 USD). Výsledek `docs/sim-s17-nq-zlato-ftmo.md`. Není to test s verdiktem
+(žádná předregistrace), jen popis; zlato přidává diverzifikaci (korelace ~0), ale samo je slabé.
 ## 20. 12. 2026 večer – úklid MOZEK.md, pravidlo jednoduchosti, odpovědi na Duyovy otázky
 - Zdroje ověřené přes OpenAlex: DeMiguel, Garlappi, Uppal 2009 (doi 10.1093/rfs/hhm075), Bailey, Borwein, López de Prado 2016
   (doi 10.21314/jcf.2016.322), Savor & Wilson 2013 (doi 10.1017/s002210901300015x), Moreira & Muir 2017 (doi 10.1111/jofi.12513),
@@ -209,3 +213,26 @@ Zdroj sám: Sharpe 1,42 → 1,43 za celé období. Soud runs/ER-zdroj/ (obhájce
 - MOZEK.md: zkrácena BTC éra (5.1, 5.3, 5.4) a prop firmy, doplněna S14b, PR 17/20, nová sekce 5.8, další krok S14c místo S14b.
 - CLAUDE.md: pravidlo jednoduchosti (málo parametrů, každá varianta je pokus do N).
 - Zamítnuto: přesun starých dokumentů do archivu (odkazují na ně POSTUP a předregistrace; historie musí zůstat dohledatelná).
+
+## 21. 12. 2026 – plán „co chybí“ bod 1 a 2
+- Bod 1: `docs/jak-backtest-lze.md` (16 způsobů, jak backtest lže; zdroje Bailey & López de Prado 2014, Bailey a kol. 2016,
+  Harvey, Liu, Zhu 2016, DeMiguel 2009, ověřeno přes OpenAlex). Nezávislý audit S14/S14b podle něj: `docs/audit-s14-podle-seznamu.md`
+  (verdikt beze změny; 5 oprav před S14c).
+- Bod 2: `docs/ftmo-naklady-us100.md` z oficiálního API FTMO (komise 0, swap, obchodní doba). Spread API neposílá → změřit v paper tradingu.
+  Zamítnuto: hledat spread v JS stránky FTMO (načítá se živě, ne z dat).
+
+## 21. 12. 2026 – bod 3: kalendář zpráv 2010–2026
+- `scripts/kalendar_zprav.py` → `config/kalendar_historie.csv`: FOMC z federalreserve.gov, CPI a NFP z ALFRED (vintage = den zveřejnění).
+- Zamítnuto: bls.gov (blokuje automatický přístup), FRED kalendář (načítá se jen v prohlížeči), FRASER (jiná struktura stránek).
+- Kontrola: 12 CPI a 12 NFP ročně (2025 jen 11 kvůli zastavení vlády), FOMC 8 ročně + mimořádná 2020; 5 nepolitických prohlášení Fedu označeno FED_jine.
+- Výsledky S14 ve dny zpráv záměrně nepočítány před předregistrací S14c.
+
+## 21. 12. 2026 – bod 4 a 5: stínový paper trading S14 + deník
+- `paper/s14_papir.py`: Yahoo 1m NQ=F → stejná funkce jako backtest → deník `/mnt/project-files/paper/denik.md` + CSV, srovnání s backtestem.
+- Ověření shody: 107 dní 2024 na Databento datech, rozdíl ≤ 0,15 bp. Prvních 3 dny (16.–18. 12. 2026): 3 obchody, účet +0,67 % (malý vzorek, nic neznamená).
+- Zamítnuto: yfinance knihovna (stačí přímé JSON API), MT5 v cloudu (běží jen na Windows) → MT5 až na Duyově počítači.
+
+## 21. 12. 2026 – S14c: velikost podle síly dne, dny zpráv, posun stopu (Duyovo zadání)
+- Předregistrace → soud (1 kolo + soudce, 7 povinných úprav) → zámek 3d6f368 → test `scripts/test_s14c.py` → `docs/test-s14c.md`.
+- A NEPROŠLA 7/10, ale zlepšila IS z 0,25 na 0,66 (p 0,0003) a OOS na 1,33; FTMO 12 m 3,0 → 10,6 %. B a C bez efektu.
+- Zamítnuto: přelaďovat A po testu (normalizace expozice) – pravidla zamčena; chyba zapsána do `journal/chyby.md`.

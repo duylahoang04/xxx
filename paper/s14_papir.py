@@ -1,0 +1,196 @@
+"""Stínový paper trading S14 (pásmo šumu, NQ) – bod 4 plánu, 21. 12. 2026.
+
+Každý obchodní den po 16:10 NY:
+  1. stáhne 1min data NQ=F z Yahoo (zdarma, max. 30 dní zpět) a přidá je do archivu,
+  2. přehraje S14 na dnešní seanci STEJNOU funkcí jako backtest (`scripts/test_s14_noise_area.den_obchody`),
+  3. zapíše obchody a den do deníku a porovná živé výsledky s očekáváním z backtestu.
+
+Neobchoduje, nepřipojuje se k žádnému účtu. Spread FTMO tím neměříme (Yahoo dává jen ceny, ne bid/ask);
+náklad = stejný model jako backtest (1,5 ticku na stranu, ODHAD do změření na FTMO MT5).
+
+Spuštění: python3 paper/s14_papir.py [--den YYYY-MM-DD] [--dopln]
+  --dopln  přehraje všechny dny v archivu, které v deníku chybí (první spuštění).
+"""
+from __future__ import annotations
+
+import argparse
+import json
+import subprocess
+import sys
+import time
+from pathlib import Path
+
+import numpy as np
+import pandas as pd
+
+K = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(K / "scripts"))
+import test_s14_noise_area as s14  # noqa: E402  (stejná logika jako backtest)
+import test_s14c as s14c  # noqa: E402  (varianta A: velikost podle síly dne)
+
+SLOZKA = Path("/mnt/project-files/paper")
+ARCHIV = SLOZKA / "nq_yahoo_1m.parquet"
+DENIK_OBCHODY = SLOZKA / "s14_obchody.csv"
+DENIK_DNY = SLOZKA / "s14_dny.csv"
+DENIK_MD = SLOZKA / "denik.md"
+KONFIG = K / "paper" / "konfigurace.json"
+NY = "America/New_York"
+
+
+def stahni_yahoo(od: int, do: int) -> pd.DataFrame:
+    url = (f"https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=1m&period1={od}&period2={do}"
+           "&includePrePost=false")
+    for i in range(4):
+        r = subprocess.run(["curl", "-s", "-m", "60", "-f", "-A", "Mozilla/5.0", url], capture_output=True)
+        if r.returncode == 0 and r.stdout:
+            break
+        time.sleep(3 * (i + 1))
+    else:
+        raise RuntimeError("Yahoo nedostupné")
+    res = json.loads(r.stdout)["chart"]["result"][0]
+    if not res.get("timestamp"):
+        return pd.DataFrame()
+    q = res["indicators"]["quote"][0]
+    df = pd.DataFrame({k[0]: q[k] for k in ("open", "high", "low", "close", "volume")},
+                      index=pd.to_datetime(res["timestamp"], unit="s", utc=True))
+    return df.dropna(subset=["c"])
+
+
+def aktualizuj_archiv() -> pd.DataFrame:
+    SLOZKA.mkdir(parents=True, exist_ok=True)
+    stary = pd.read_parquet(ARCHIV) if ARCHIV.exists() else pd.DataFrame()
+    ted = int(time.time())
+    od = ted - 29 * 86400 if stary.empty else int(stary.index.max().timestamp()) - 3600
+    kusy = []
+    while od < ted:  # Yahoo dává 1min data nejvýš po 7 dnech
+        do = min(od + 7 * 86400, ted)
+        kusy.append(stahni_yahoo(od, do))
+        od = do
+    novy = pd.concat([stary] + kusy)
+    novy = novy[~novy.index.duplicated(keep="last")].sort_index()
+    novy.to_parquet(ARCHIV)
+    return novy
+
+
+def matice_dnu(m: pd.DataFrame):
+    """Stejná příprava jako backtest: RTH 9:30–16:00 NY, 390 minut, doplnění mezer."""
+    ny = m.index.tz_convert(NY)
+    mins = ny.hour * 60 + ny.minute
+    keep = (ny.dayofweek < 5) & (mins >= 570) & (mins < 960)
+    m = m[keep].assign(den=ny[keep].tz_localize(None).normalize(), mn=np.asarray(mins[keep]))
+    idx = np.arange(570, 960)
+    dny, O, H, L, C, V = [], [], [], [], [], []
+    for d, g in m.groupby("den", sort=True):
+        if len(g) < 370 or g.mn.values[0] != 570:
+            continue  # neúplná seance (svátek, výpadek dat)
+        g = g.set_index("mn").reindex(idx)
+        g["c"] = g.c.ffill()
+        for col in ("o", "h", "l"):
+            g[col] = g[col].fillna(g.c)
+        g["v"] = g.v.fillna(0)
+        if g.c.isna().any():
+            continue
+        dny.append(d); O.append(g.o.values); H.append(g.h.values); L.append(g.l.values)
+        C.append(g.c.values); V.append(g.v.values)
+    return pd.DatetimeIndex(dny), np.array(O), np.array(H), np.array(L), np.array(C), np.array(V, float)
+
+
+def prehraj_den(D, i: int, k_ftmo: float):
+    dny, O, H, L, C, V = D
+    if i < 15:
+        return None, "málo historie (potřeba 15 dní)"
+    if abs(O[i][0] / C[i - 1, -1] - 1) > 0.03:
+        return None, "skok ceny > 3 % (pravděpodobně rolování kontraktu na Yahoo) – den vynechán"
+    rel = np.abs(C / O[:, :1] - 1)
+    dret = C[1:, -1] / C[:-1, -1] - 1
+    sig = rel[i - 14:i].mean(0)
+    sd = np.std(dret[i - 15:i - 1], ddof=1)
+    lev = min(4.0, 0.02 / sd) if sd > 0 else 0.0
+    expo = min(4.0, lev * k_ftmo)
+    gh, gn, w, n, ob = s14.den_obchody(O[i], H[i], L[i], C[i], V[i], C[i], sig, C[i - 1, -1], 0, 0.0)
+    # varianta A (S14c, prahy a k z IS, vysledky/s14c_vysledky.json): násobek 1,5 / 1,0 / 0,5 podle |vstup / včerejší close − 1|
+    a = konf_A()
+    obA = s14c.den(O[i], H[i], L[i], C[i], V[i], C[i], sig, C[i - 1, -1], 1.5, 0.0, False)
+    uA = 0.0; wA = 0.0
+    for t in obA:
+        mult = a["c"] * (1.5 if t["x"] > a["q2"] else (0.5 if t["x"] <= a["q1"] else 1.0))
+        e = min(4.0, lev * a["k"] * mult)
+        wA = min(wA, uA + e * t["adv"]); uA += e * t["n"]
+    return dict(ucet_A_pct=round(uA * 100, 4), nejhorsi_A_pct=round(min(wA, uA) * 100, 4),den=dny[i].date().isoformat(), obchodu=n, hrube_bp=round(gh * 1e4, 2), ciste_bp=round(gn * 1e4, 2),
+                nejhorsi_bp=round(w * 1e4, 2), sd=round(sd, 5), expozice=round(expo, 3),
+                ucet_pct=round(expo * gn * 100, 4), nejhorsi_ucet_pct=round(expo * w * 100, 4),
+                obchody=[dict(smer=int(p), hrube_bp=round(g * 1e4, 2), ciste_bp=round(c * 1e4, 2)) for p, g, c in ob]), "ok"
+
+
+def konf_A() -> dict:
+    r = json.loads((K / "vysledky" / "s14c_vysledky.json").read_text())
+    return dict(q1=r["A_hranice_tretin_IS"][0], q2=r["A_hranice_tretin_IS"][1], c=r["A_c_normalizace"], k=r["A"]["k"])
+
+
+def zapis(vysledek: dict) -> None:
+    radek = {k: v for k, v in vysledek.items() if k != "obchody"}
+    dny = pd.read_csv(DENIK_DNY) if DENIK_DNY.exists() else pd.DataFrame()
+    if not dny.empty and radek["den"] in set(dny.den):
+        return
+    pd.concat([dny, pd.DataFrame([radek])]).to_csv(DENIK_DNY, index=False)
+    ob = pd.DataFrame([dict(den=radek["den"], **o) for o in vysledek["obchody"]])
+    if not ob.empty:
+        ob.to_csv(DENIK_OBCHODY, mode="a", header=not DENIK_OBCHODY.exists(), index=False)
+
+
+def zapis_md(v: dict) -> None:
+    """Lidský deník: co se stalo, proč (pravidlo), výsledek. Řádek na den."""
+    if not DENIK_MD.exists():
+        DENIK_MD.write_text("# Deník paper tradingu S14 (stínový, NQ, data Yahoo)\n\n"
+                            "Pravidla: docs/strategie-s14-prereg.md. Vstup, když cena v půlhodině 10:00–15:30 NY vyjde z pásma šumu; "
+                            "výstup pod VWAP/hranicí pásma nebo v 16:00.\n\n| Den | Obchody (směr: čistě bp) | Den čistě bp | Účet S14 | Nejhorší bod dne | Účet varianta A |\n|---|---|---|---|---|---|\n")
+    if v["den"] in DENIK_MD.read_text():
+        return
+    ob = ", ".join(f"{'long' if o['smer'] > 0 else 'short'}: {o['ciste_bp']:+.1f}" for o in v["obchody"]) or "žádný signál"
+    with DENIK_MD.open("a") as f:
+        f.write(f"| {v['den']} | {ob} | {v['ciste_bp']:+.1f} | {v['ucet_pct']:+.3f} % | {v['nejhorsi_ucet_pct']:+.3f} % | {v['ucet_A_pct']:+.3f} % |\n")
+
+
+def srovnani(konf: dict) -> str:
+    """Živé výsledky vs očekávání z backtestu (S14 OOS 2019–11/2025)."""
+    if not DENIK_OBCHODY.exists():
+        return "Zatím žádné obchody."
+    t = pd.read_csv(DENIK_OBCHODY)
+    d = pd.read_csv(DENIK_DNY)
+    n = len(t)
+    win = (t.ciste_bp > 0).mean() * 100
+    prum = t.ciste_bp.mean()
+    se = t.ciste_bp.std(ddof=1) / np.sqrt(n) if n > 1 else float("nan")
+    ocek = konf["backtest"]
+    ucet = (1 + d.ucet_pct / 100).prod() - 1
+    uA = (1 + d.ucet_A_pct.fillna(0) / 100).prod() - 1 if "ucet_A_pct" in d else float("nan")
+    return (f"Paper S14: {len(d)} dní, {n} obchodů. Čistě {prum:.1f} bp/obchod (±{se:.1f}), backtest {ocek['ciste_bp_obchod']} bp. "
+            f"Úspěšnost {win:.0f} % (backtest {ocek['win_pct']} %). Virtuální FTMO účet {ucet * 100:+.2f} %, "
+            f"nejhorší den {d.nejhorsi_ucet_pct.min():+.2f} % (limit −3 %). Varianta A (stín): účet {uA * 100:+.2f} %.")
+
+
+def main() -> int:
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--den")
+    ap.add_argument("--dopln", action="store_true")
+    a = ap.parse_args()
+    konf = json.loads(KONFIG.read_text())
+    m = aktualizuj_archiv()
+    D = matice_dnu(m)
+    dny = [d.date().isoformat() for d in D[0]]
+    hotove = set(pd.read_csv(DENIK_DNY).den) if DENIK_DNY.exists() else set()
+    cil = dny if a.dopln else [a.den or dny[-1]]
+    for den in cil:
+        if den in hotove or den not in dny:
+            continue
+        v, duvod = prehraj_den(D, dny.index(den), konf["k_ftmo"])
+        print(den, duvod if v is None else f"{v['obchodu']} obchodů, čistě {v['ciste_bp']} bp, účet {v['ucet_pct']:+.3f} %")
+        if v:
+            zapis(v)
+            zapis_md(v)
+    print(srovnani(konf))
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())

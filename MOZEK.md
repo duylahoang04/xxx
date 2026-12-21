@@ -58,7 +58,7 @@
   (obchodovat jen když očekávaný zisk > 2× náklady).
 ### 5.2 Testy (stav 20. 12.)
 Všechny s náklady, OOS a Monte Carlo pro prop firmu. Detail v `docs/test-*.md`. Laťka (diagnóza 17. 12., `docs/diagnoza-backtestu.md`):
-FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektivní počet pokusů projektu N ≈ 113 → laťka náhody Sharpe ~0,98–1,0.
+FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektivní počet pokusů projektu N ≈ 116 → laťka náhody Sharpe ~0,98–1,0.
 | Strategie | Výsledek |
 |---|---|
 | S1 Shen večerní momentum (BTC 1 min) | NEPROŠLA: −7 až −8 bp/obchod, Sharpe ~−2 |
@@ -79,6 +79,7 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | S15 IBS / Turnaround Tuesday (NQ, Instagram) | NEPROŠLY (3/7, 4/7): čísla z reelu sedí, ale IBS = hlavně beta, TT malý výnos; FTMO ~0 % |
 | S16 zlato kanál 175 h / USD/JPY denní rozsah (Instagram) | NEPROŠLY (1/7, 3/7): PF 1,00 a 1,08, „10 z 11 let ziskových“ nesedí (4/10, 6/10) |
 | **S14b = S14 na NQ + ES, velikost pro FTMO** (`docs/test-s14b.md`) | **NEPROŠLA 7/10**, audit bez chyby. Portfolio OOS Sharpe 1,06 (t 2,78), ES jen 0,76 a v IS −1,10, DSR 0,59. FTMO bez termínu 99,5 %, ale do 6 měsíců 0,02 %, do roku 2,7 % → výhoda je malá a pomalá. Mechanismus: zisk hlavně long (4,9 vs 1,2 bp) a ve dnech s velkým pohybem od včerejška (horní třetina 7,4 bp vs dolní 0,3 bp) |
+| **S14c = S14 + A velikost podle síly dne / B dny zpráv / C posun stopu** (`docs/test-s14c.md`) | Všechny NEPROŠLY. **A nejsilnější stopa:** IS 0,25 → 0,66 (p 0,0003), OOS 1,33, FTMO do roka 3 → 10,6 %, ale DSR 0,80 a expozice IS 0,93 mimo pásmo. B (zprávy) a C (stop do zisku) beze změny |
 | Video ER + logistická regrese (PR 17) | zamítnuto soudem: OOS AUC 0,529 (≈ hod mincí) |
 | Simulace S14 na NQ + zlato 2020–11/2025 (PR 20, otevřený) | Sharpe 1,35 (pod laťkou ~1,6), ~1 %/měsíc, max. propad 7,6 %, 69 % zelených měsíců, FTMO do roka 43 %. Doporučení: challenge zatím nekupovat |
 **Závěr:** intradenní order flow na BTC i denní trend selhaly. Jediný kandidát nad laťkou mimo vzorek je **S14** na Nasdaqu.
@@ -131,6 +132,12 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - **Instagram @danielbuilds.ai:** 4 strategie → S15 a S16, všechny neprošly.
 - **Jiné AI (Gemini, ChatGPT, 18. 12.):** projekt „nejistý, ale smysluplný“; challenge zatím nekupovat, audit kódu, alternativa Topstep.
 
+- **Instagram/TikTok 20. 12. večer** (`knihovna/neoverene/REGISTR.md` N10–N17): 5 chyb backtestu (@jantje.algo, oficiální zdroj TradingView support 43000614705 + Pine Repainting), knihovny PySR/arch/MAPIE (arch = test SPA „nejlepší z N je štěstí?“), informační koeficient (Grinold 1989: IC 0,05 vydělá jen na tisících akcií), 6 typů strategií, datové zdroje (FRED). Žádná nová testovatelná výhoda.
+- **TikTok účty „NQ + zlato“ (Quantis, VNTR), N16–N17, známka C:** jen backtest, vyladěno na trend 2024–26, VNTR propad −20,7k a denní stop „není v kódu bota“.
+- **FTMO limit:** max. 400 000 USD na obchodníka/strategii, podíl na zisku až 90 % (ftmo.com/en/faq/how-many-accounts-can-i-have/, 20. 12.).
+- **Data:** zlato GC 1m 2019-11..2026-11 v `/mnt/project-files/data/s17/gc_1m.parquet` (9,03 USD; kredit Databento ~69 USD; klíč jen ve vlákně „Spustit test S9“). Holdout 12/2025–11/2026 stále zamčený (Duy potvrdil 20. 12.).
+- **PR:** 18, 19 sloučeny; 20 (S17) otevřený; konflikty PR 1, 2, 3, 13 vyřešeny 20. 12.
+
 ### 5.8 Lekce 20. 12. večer (Duyovy otázky)
 - **Jednoduchost vyhrává** (ověřeno): naivní 1/N porazilo 14 optimalizovaných modelů mimo vzorek (DeMiguel, Garlappi, Uppal 2009,
   https://doi.org/10.1093/rfs/hhm075). Čím víc parametrů a pokusů, tím víc přeučení (Bailey, Borwein, López de Prado 2016,
@@ -162,6 +169,11 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - Skills (18. 12.): 15 aktivních v `.claude/skills/` (vzorce quantdesk, riziko, Sharpe, Kelly, Monte Carlo, video). Přehled a katalog dalších: `docs/skills-prehled.md`.
 
 ## 8. Otevřené otázky na Duye
+- S17: zda zlepšovat S14 (vlastní filtry) dál; challenge zatím nekupovat (doporučení 20. 12.).
+- OK pro **S14b** (viz 9).
+- Sloučit otevřené PR (sekce 11) – dělá Duy na GitHubu.
+- Klíč Databento jako secret v cloudu + přegenerovat; swapy G10 z MT5 pro případné carry FX.
+
 - Který další krok ze sekce 9 (rozhoduje Duy).
 - Klíč Databento jako secret v cloudu + přegenerovat (unikl do chatu).
 - Zveřejnění repa pro kamaráda (veřejná kopie `mf-millionaire-trading-verejne`, odloženo).
