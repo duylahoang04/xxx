@@ -192,6 +192,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - Zveřejnění repa pro kamaráda (veřejná kopie `mf-millionaire-trading-verejne`, odloženo).
 
 ## 9. Další krok k cíli (stav 21. 12. 2026, 10:30)
+**Zabijácké testy S14f** (`docs/zabij-s14f.md`): přežije náklady do 3× (2019+), zpoždění, sousední parametry, krize; padá při plnění za nejhorší cenu minuty → měřit skluz na FTMO, laťka ≤ ~1,1 bodu/stranu.
 **Strážce dat** (`docs/strazce-dat.md`): každý test přes `scripts/strazce_dat.py`; NQ IS/OOS/HOLDOUT už viděné → nanejvýš KANDIDÁT, potvrdit v paperu.
 Základ = **S14f** (NQ, OOS 1,33, DSR 0,82; zamčený rok 12/2025–11/2026 Sharpe 1,19 = potvrzeno). Nezávislý druhý zdroj zisku zatím není (S18, carry, S19 zlato padly).
 FTMO 2-Step nemá časový limit: S14f s pojistkami R1+R2 při 0,50–0,75 % denní vol projde do 2 let ~58–64 %, medián 18–21 měsíců,

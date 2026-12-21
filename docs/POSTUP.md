@@ -318,3 +318,7 @@ největší obchod +1 038 bp (≈ 37× průměrná ztráta), největší ztráta
 ## 21. 12. 2026 – S22: S14f na zlatě (Duy: „nezkoušeli jsme nejlepší strategii na zlatě?“)
 S19 měla starou chybu vstupu → S22 = S19 s opraveným vstupem, 0 nových parametrů, zámek 190a00e, přes strážce. NEPROŠLO: čistě 0,22
 (poloviny −0,01 / 0,45), hrubě 0,88, 2× náklady −0,44, p 0,19. Holdout zlata neotevřen. N = 128. `docs/test-s22.md`.
+
+## 21. 12. 2026 – Pokus zabít S14f (Duy: „zkusit tu strategii zabít na Nasdaqu“)
+`scripts/zabij_s14f.py`: bez top dní, náklady 2–6×, nejhorší cena minuty, long/short, krize, MC propad. Přežila vše kromě plnění za nejhorší
+cenu minuty (−1,40) a nákladů ≥ 3× na celém období (2019+ drží i 3×: 1,00). Laťka pro FTMO: spread + skluz ≤ ~1,1 bodu/stranu. `docs/zabij-s14f.md`.
