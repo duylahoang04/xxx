@@ -14,11 +14,13 @@ Jako S14f (chyba lidí / trend dne, ODHAD; protistrana neznámá). Hypotéza fil
 peněz, ne šum jednoho indexu → průlom vydrží častěji. Riziko: ES s NQ koreluje ~0,9, filtr skoro nic nevyřadí, nebo vyřadí dobré dny.
 
 ## Kritéria (porovnání se S14f na stejných dnech)
-1. Sharpe S21 − S14f ≥ +0,10 v 2010–2018 **i** v 2019–11/2025.
-2. Párový stacionární bootstrap (bloky 20) p < 0,10 na celém období.
+1. Sharpe S21 − S14f ≥ +0,10 v 2010–2018, v 2019–11/2025 **i** v polovinách 2019–2022 a 2023–11/2025.
+2. Párový stacionární bootstrap (bloky 20) **p < 0,05** na celém období.
 3. 2× náklady: S21 ≥ S14f.
-4. Informace: podíl vyřazených rozhodnutí, počet obchodů, šance projít challenge do roka (`scripts/challenge_do_roka.py`, kandidát).
-Strážce: N = 127. Když 1–3 platí → KANDIDÁT (paper jako stín). Jinak S14f beze změny.
+4. Šance projít challenge do roka (fáze 1 1,25 % / fáze 2 0,75 % vol, stop −2 %, bootstrap 2019–11/2025) ≥ S14f + 10 p. b.
+0. Filtr vyřadí < 10 % rozhodnutí s pozicí → „bez efektu“, konec. Všechna kritéria musí platit zároveň.
+Informace: hrubý Sharpe, počet obchodů. Soud: `runs/S21-soud/verdikt.md`.
+Strážce: N = 127. Když 0–4 platí → KANDIDÁT (paper jako stín). Jinak S14f beze změny.
 
 ## Předpověď předem
 Filtr vyřadí málo (~10–20 % rozhodnutí), Sharpe podobný S14f (±0,1) → neprojde.
