@@ -89,6 +89,8 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | S14g walk-forward S14f (`docs/test-s14g.md`) | **pevná zůstává**: 2013–11/2025 WF 1,16 vs 1,01 (p 0,14), 2019+ 1,26 vs 1,33, 2020–11/2025 1,33 vs 1,48; klouzavé okno od 2022 honilo krátká okna. |
 | S20 S14f na Nikkei NKD, Tokio (`docs/test-s20.md`) | **neprošla**: čistě −1,03, hrubě 0,95 (nezávislé na NQ, korelace ~0); náklady NKD 2,7–4,2 bp/stranu. Bod nuly ~0,7 ticku → jen kdyby FTMO JP225 spread ≤ ~3 body. |
 | S21 S14f + potvrzení ES (`docs/test-s21.md`) | **neprošla**: IS 0,75 vs 0,46, ale OOS 1,21 vs 1,34, 2023–25 1,01 vs 1,50; challenge do roka 62 vs 70 %. Další filtry nezkoušet. |
+| Soulad S14f s FTMO (`docs/ftmo-soulad-s14f.md`, 21. 12. 12:10) | pravidlo „gap trading“: v pátek/před svátkem ≤ 2 h před zavřením US100 (22:50 CET) žádný vstup → bez vstupu 15:00/15:30 ET; v den FOMC flat od 13:30 ET. Cena Sharpe od 2020 1,44→1,40. Zapojeno do paperu. Consistency u výplat 2-Step nejasné (zeptat se podpory). |
+| Report S14f (Claude Doc https://claude.ai/artifact/EtBEghceBfbx4b2JYrGjb2, `scripts/report_s14f.py`) | 1 % denní vol, stop −2 %: 2010–26 Sharpe 0,83 (2× náklady 0,39), 2020+ 1,37 (1,24), 2010–19 0,46 (−0,20); max DD −29 % (2× −59 %), 2020+ −14 %; RR 2,0, úspěšnost 38 %, PF 1,22; měsíční tabulka `vysledky/report_s14f_mesice_*.csv`. |
 | S22 S14f (opravený vstup) na zlatě (`docs/test-s22.md`) | **neprošla**: čistě 0,22 (poloviny −0,01/0,45), hrubě 0,88, 2× náklady −0,44. Zlato i Nikkei mají hrubý signál, ale náklady ho sní → rozhodne spread na FTMO. |
 | **S14f na zamčeném roce 12/2025–11/2026** (`docs/test-s14f-holdout.md`) | **POTVRZENO**: Sharpe 1,19 (2× náklady 1,11; NQ držení 0,28), interval −0,17–2,29. FTMO 0,5–0,75 % s R1+R2: +7,5/+11,4 %, DD −4,1/−6,2 %, fáze 1 nedokončena. Holdout spotřebován. |
 | Video ER + logistická regrese (PR 17) | zamítnuto soudem: OOS AUC 0,529 (≈ hod mincí) |
@@ -191,7 +193,8 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - Klíč Databento jako secret v cloudu + přegenerovat (unikl do chatu). Kredit ~57 USD. Data nekupovat, dokud se strategie nedoladí (Duy 21. 12.).
 - Zveřejnění repa pro kamaráda (veřejná kopie `mf-millionaire-trading-verejne`, odloženo).
 
-## 9. Další krok k cíli (stav 21. 12. 2026, 10:30)
+## 9. Další krok k cíli (stav 21. 12. 2026, 12:20)
+**Pravidla FTMO v provozu S14f:** pátek/před svátkem bez vstupu od 15:00 ET, FOMC flat od 13:30 ET; stop jako příkaz v MT5; velikost ručně nepřifukovat. Slabina: dekáda 2010–19 slabá, propad trval ~4,7 roku → na FTMO malá velikost + R2.
 **Zabijácké testy S14f** (`docs/zabij-s14f.md`): přežije náklady do 3× (2019+), zpoždění, sousední parametry, krize; padá při plnění za nejhorší cenu minuty → měřit skluz na FTMO, laťka ≤ ~1,1 bodu/stranu.
 **Strážce dat** (`docs/strazce-dat.md`): každý test přes `scripts/strazce_dat.py`; NQ IS/OOS/HOLDOUT už viděné → nanejvýš KANDIDÁT, potvrdit v paperu.
 Základ = **S14f** (NQ, OOS 1,33, DSR 0,82; zamčený rok 12/2025–11/2026 Sharpe 1,19 = potvrzeno). Nezávislý druhý zdroj zisku zatím není (S18, carry, S19 zlato padly).

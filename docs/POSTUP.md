@@ -334,3 +334,9 @@ S14f při 2–2,5× nákladech: Sharpe 1,15–1,07, challenge do roka ~58–61 %
 - Oprava provozu (ne ladění): pátek/před svátkem bez vstupu 15:00+, v den FOMC flat od 13:30. Cena: Sharpe od 2020 1,44 → 1,40 (1×), 1,31 → 1,27 (2×).
 - Zapojeno do paperu (paper/s14_papir.py přes scripts/ftmo_soulad_s14f.py). Consistency pravidlo u výplat: nejasné u 2-Step, ověřit u podpory.
 - Podrobně docs/ftmo-soulad-s14f.md.
+
+## 21. 12. 2026 12:35 – Velké dny S14f a výsledky velkých firem (diagnostika, ne test)
+- Velké dny (≥ +2 % účtu při 1 % denní vol): od 2020 ~8 ročně (6–12), ≥ +4 % ~1 ročně. Dávají ~26 % ročně, celý rok 20,5 % → ostatní dny dohromady ~−5 %.
+- Výsledky 7 největších firem Nasdaqu (NVDA, AAPL, MSFT, AMZN, GOOGL, META, TSLA; data yfinance, den reakce = další seance po zveřejnění po zavření), 2015–11/2026:
+  244 dní, průměr S14f +0,13 % vs ostatní +0,07 %, velký den 7,4 % vs 3,3 %; rozdíl NEPRŮKAZNÝ (p 0,34).
+- Závěr: S14f už tyto dny chytá sama (jde po pohybu, nepotřebuje vědět proč). Případné „větší sázka v den výsledků“ = nový parametr na viděných datech → jen kandidát s preregistrací. Počítá se jako pohled do dat (N ≈ 129).
