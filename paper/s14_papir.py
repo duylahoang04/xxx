@@ -26,6 +26,7 @@ import pandas as pd
 K = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(K / "scripts"))
 import test_s14_noise_area as s14  # noqa: E402  (stejná logika jako backtest)
+import test_s14c as s14c  # noqa: E402  (varianta A: velikost podle síly dne)
 
 SLOZKA = Path("/mnt/project-files/paper")
 ARCHIV = SLOZKA / "nq_yahoo_1m.parquet"
@@ -107,10 +108,23 @@ def prehraj_den(D, i: int, k_ftmo: float):
     lev = min(4.0, 0.02 / sd) if sd > 0 else 0.0
     expo = min(4.0, lev * k_ftmo)
     gh, gn, w, n, ob = s14.den_obchody(O[i], H[i], L[i], C[i], V[i], C[i], sig, C[i - 1, -1], 0, 0.0)
-    return dict(den=dny[i].date().isoformat(), obchodu=n, hrube_bp=round(gh * 1e4, 2), ciste_bp=round(gn * 1e4, 2),
+    # varianta A (S14c, prahy a k z IS, vysledky/s14c_vysledky.json): násobek 1,5 / 1,0 / 0,5 podle |vstup / včerejší close − 1|
+    a = konf_A()
+    obA = s14c.den(O[i], H[i], L[i], C[i], V[i], C[i], sig, C[i - 1, -1], 1.5, 0.0, False)
+    uA = 0.0; wA = 0.0
+    for t in obA:
+        mult = a["c"] * (1.5 if t["x"] > a["q2"] else (0.5 if t["x"] <= a["q1"] else 1.0))
+        e = min(4.0, lev * a["k"] * mult)
+        wA = min(wA, uA + e * t["adv"]); uA += e * t["n"]
+    return dict(ucet_A_pct=round(uA * 100, 4), nejhorsi_A_pct=round(min(wA, uA) * 100, 4),den=dny[i].date().isoformat(), obchodu=n, hrube_bp=round(gh * 1e4, 2), ciste_bp=round(gn * 1e4, 2),
                 nejhorsi_bp=round(w * 1e4, 2), sd=round(sd, 5), expozice=round(expo, 3),
                 ucet_pct=round(expo * gn * 100, 4), nejhorsi_ucet_pct=round(expo * w * 100, 4),
                 obchody=[dict(smer=int(p), hrube_bp=round(g * 1e4, 2), ciste_bp=round(c * 1e4, 2)) for p, g, c in ob]), "ok"
+
+
+def konf_A() -> dict:
+    r = json.loads((K / "vysledky" / "s14c_vysledky.json").read_text())
+    return dict(q1=r["A_hranice_tretin_IS"][0], q2=r["A_hranice_tretin_IS"][1], c=r["A_c_normalizace"], k=r["A"]["k"])
 
 
 def zapis(vysledek: dict) -> None:
@@ -129,12 +143,12 @@ def zapis_md(v: dict) -> None:
     if not DENIK_MD.exists():
         DENIK_MD.write_text("# Deník paper tradingu S14 (stínový, NQ, data Yahoo)\n\n"
                             "Pravidla: docs/strategie-s14-prereg.md. Vstup, když cena v půlhodině 10:00–15:30 NY vyjde z pásma šumu; "
-                            "výstup pod VWAP/hranicí pásma nebo v 16:00.\n\n| Den | Obchody (směr: čistě bp) | Den čistě bp | Účet | Nejhorší bod dne |\n|---|---|---|---|---|\n")
+                            "výstup pod VWAP/hranicí pásma nebo v 16:00.\n\n| Den | Obchody (směr: čistě bp) | Den čistě bp | Účet S14 | Nejhorší bod dne | Účet varianta A |\n|---|---|---|---|---|---|\n")
     if v["den"] in DENIK_MD.read_text():
         return
     ob = ", ".join(f"{'long' if o['smer'] > 0 else 'short'}: {o['ciste_bp']:+.1f}" for o in v["obchody"]) or "žádný signál"
     with DENIK_MD.open("a") as f:
-        f.write(f"| {v['den']} | {ob} | {v['ciste_bp']:+.1f} | {v['ucet_pct']:+.3f} % | {v['nejhorsi_ucet_pct']:+.3f} % |\n")
+        f.write(f"| {v['den']} | {ob} | {v['ciste_bp']:+.1f} | {v['ucet_pct']:+.3f} % | {v['nejhorsi_ucet_pct']:+.3f} % | {v['ucet_A_pct']:+.3f} % |\n")
 
 
 def srovnani(konf: dict) -> str:
@@ -149,9 +163,10 @@ def srovnani(konf: dict) -> str:
     se = t.ciste_bp.std(ddof=1) / np.sqrt(n) if n > 1 else float("nan")
     ocek = konf["backtest"]
     ucet = (1 + d.ucet_pct / 100).prod() - 1
+    uA = (1 + d.ucet_A_pct.fillna(0) / 100).prod() - 1 if "ucet_A_pct" in d else float("nan")
     return (f"Paper S14: {len(d)} dní, {n} obchodů. Čistě {prum:.1f} bp/obchod (±{se:.1f}), backtest {ocek['ciste_bp_obchod']} bp. "
             f"Úspěšnost {win:.0f} % (backtest {ocek['win_pct']} %). Virtuální FTMO účet {ucet * 100:+.2f} %, "
-            f"nejhorší den {d.nejhorsi_ucet_pct.min():+.2f} % (limit −3 %).")
+            f"nejhorší den {d.nejhorsi_ucet_pct.min():+.2f} % (limit −3 %). Varianta A (stín): účet {uA * 100:+.2f} %.")
 
 
 def main() -> int:
