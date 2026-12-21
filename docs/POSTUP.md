@@ -229,3 +229,11 @@ Karty + souhrn: knihovna/studie-2026-12-20/. Žádná strategie; převzaty metod
 - Předregistrace → soud (1 kolo + soudce, 7 povinných úprav) → zámek 3d6f368 → test `scripts/test_s14c.py` → `docs/test-s14c.md`.
 - A NEPROŠLA 7/10, ale zlepšila IS z 0,25 na 0,66 (p 0,0003) a OOS na 1,33; FTMO 12 m 3,0 → 10,6 %. B a C bez efektu.
 - Zamítnuto: přelaďovat A po testu (normalizace expozice) – pravidla zamčena; chyba zapsána do `journal/chyby.md`.
+
+## 21. 12. 2026 – S14d: bez stopu (D) a A2 (Duyovo zadání 1:15)
+- Předregistrace `docs/strategie-s14d-prereg.md`, soud před testem (`runs/S14d-soud/`, 8 povinných úprav), zámek a461546.
+- Test `scripts/test_s14d.py`: základ shodný se S14 (4e-16). D: OOS 0,80 vs. 1,21, max DD 13,7 vs. 6,3 % (předpověď Kaminski & Lo splněna).
+  A2 (c = 1,0721, expozice IS 1,0): OOS 1,33, FTMO 10,6 % < 13 %, DSR 0,80 < 0,95 → NEPROŠLA 6/8, holdout zavřený.
+- Po testu: nezávislý audit (čísla sedí, bez look-ahead) + Býk ∥ Ďáblův advokát (`runs/S14d-soud/`). Shrnutí `docs/test-s14d.md`.
+- Zamítnuto: odstranit stop. Ponecháno: A jen jako stín v paperu. Nová hypotéza (netestovat na stejných datech): méně vstupů za den.
+- Risk management v1: `docs/risk-management.md` (5 úrovní, škálování; hodnoty ODHAD k testu).
