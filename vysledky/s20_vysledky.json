@@ -1,0 +1,65 @@
+{
+ "dni": 3087,
+ "obchodu_den": 0.67,
+ "sharpe": -1.027,
+ "sharpe_hrube": 0.945,
+ "sharpe_2013_2018": -0.869,
+ "sharpe_2019_2025": -1.196,
+ "sharpe_2x_naklady": -2.88,
+ "korelace_nq": -0.012,
+ "korelace_nq_t_minus_1": -0.007,
+ "korelace_nq_t_plus_1": -0.001,
+ "p_boot": 0.9999,
+ "long_sharpe": -0.645,
+ "short_sharpe": -0.794,
+ "roky": {
+  "2013": -1.46,
+  "2014": -0.7,
+  "2015": -0.93,
+  "2016": -0.57,
+  "2017": -0.8,
+  "2018": -0.95,
+  "2019": -2.94,
+  "2020": 0.3,
+  "2021": -0.3,
+  "2022": -0.29,
+  "2023": -2.12,
+  "2024": -1.18,
+  "2025": -2.09
+ },
+ "naklad_bp_strana": {
+  "2013_2018": 4.24,
+  "2019_2025": 2.65
+ },
+ "sharpe_podle_objemu": {
+  "nizky": -2.26,
+  "stredni": -2.64,
+  "vysoky": 0.28
+ },
+ "sharpe_seance_1530": -1.288,
+ "sharpe_0.5_ticku": 0.284,
+ "sharpe_1.0_ticku": -0.376,
+ "sharpe_2.0_ticku": -1.665,
+ "sharpe_3.0_ticku": -2.88,
+ "krit": {
+  "k1": false,
+  "k2": false,
+  "k3": true,
+  "k4": false
+ },
+ "krehke": false,
+ "strazce": {
+  "typ": "vysledek",
+  "strategie": "S20",
+  "dataset": "nkd_1m",
+  "zona": "OOS",
+  "prereg": "docs/strategie-s20-prereg.md",
+  "n": 126,
+  "sharpe": -1.027,
+  "latka_nahody": 0.746,
+  "dsr": 0.0,
+  "verdikt": "NEPROŠLO",
+  "cas": "2026-12-21T10:06:04+00:00"
+ },
+ "status": "NEPROŠLO"
+}
