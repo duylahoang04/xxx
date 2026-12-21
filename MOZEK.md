@@ -132,6 +132,12 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - **Instagram @danielbuilds.ai:** 4 strategie → S15 a S16, všechny neprošly.
 - **Jiné AI (Gemini, ChatGPT, 18. 12.):** projekt „nejistý, ale smysluplný“; challenge zatím nekupovat, audit kódu, alternativa Topstep.
 
+- **Instagram/TikTok 20. 12. večer** (`knihovna/neoverene/REGISTR.md` N10–N17): 5 chyb backtestu (@jantje.algo, oficiální zdroj TradingView support 43000614705 + Pine Repainting), knihovny PySR/arch/MAPIE (arch = test SPA „nejlepší z N je štěstí?“), informační koeficient (Grinold 1989: IC 0,05 vydělá jen na tisících akcií), 6 typů strategií, datové zdroje (FRED). Žádná nová testovatelná výhoda.
+- **TikTok účty „NQ + zlato“ (Quantis, VNTR), N16–N17, známka C:** jen backtest, vyladěno na trend 2024–26, VNTR propad −20,7k a denní stop „není v kódu bota“.
+- **FTMO limit:** max. 400 000 USD na obchodníka/strategii, podíl na zisku až 90 % (ftmo.com/en/faq/how-many-accounts-can-i-have/, 20. 12.).
+- **Data:** zlato GC 1m 2019-11..2026-11 v `/mnt/project-files/data/s17/gc_1m.parquet` (9,03 USD; kredit Databento ~69 USD; klíč jen ve vlákně „Spustit test S9“). Holdout 12/2025–11/2026 stále zamčený (Duy potvrdil 20. 12.).
+- **PR:** 18, 19 sloučeny; 20 (S17) otevřený; konflikty PR 1, 2, 3, 13 vyřešeny 20. 12.
+
 ### 5.8 Lekce 20. 12. večer (Duyovy otázky)
 - **Jednoduchost vyhrává** (ověřeno): naivní 1/N porazilo 14 optimalizovaných modelů mimo vzorek (DeMiguel, Garlappi, Uppal 2009,
   https://doi.org/10.1093/rfs/hhm075). Čím víc parametrů a pokusů, tím víc přeučení (Bailey, Borwein, López de Prado 2016,
@@ -163,6 +169,11 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - Skills (18. 12.): 15 aktivních v `.claude/skills/` (vzorce quantdesk, riziko, Sharpe, Kelly, Monte Carlo, video). Přehled a katalog dalších: `docs/skills-prehled.md`.
 
 ## 8. Otevřené otázky na Duye
+- S17: zda zlepšovat S14 (vlastní filtry) dál; challenge zatím nekupovat (doporučení 20. 12.).
+- OK pro **S14b** (viz 9).
+- Sloučit otevřené PR (sekce 11) – dělá Duy na GitHubu.
+- Klíč Databento jako secret v cloudu + přegenerovat; swapy G10 z MT5 pro případné carry FX.
+
 - Který další krok ze sekce 9 (rozhoduje Duy).
 - Klíč Databento jako secret v cloudu + přegenerovat (unikl do chatu).
 - Zveřejnění repa pro kamaráda (veřejná kopie `mf-millionaire-trading-verejne`, odloženo).

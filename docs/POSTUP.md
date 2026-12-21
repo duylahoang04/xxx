@@ -198,6 +198,10 @@ Poplatek FTMO Futures na ftmo.com nenalezen → ODHAD 5 USD/RT. Detail docs/test
 Duy poslal fotky 6 studií. Nalezeny přes OpenAlex, staženy z arXiv/ACL (zdarma), každou celou přečetl agent (sonnet).
 Karty + souhrn: knihovna/studie-2026-12-20/. Žádná strategie; převzaty metody (pásmo bez obchodování, skluz dle velikosti, N pro LLM kandidáty).
 
+## S17 simulace NQ + zlato pro 1 mil. USD ve FTMO (20. 12. 2026)
+Duy chtěl vidět „naše čísla“ vedle TikTok účtů NQ+zlato (N16, N17). Pravidla S14 beze změny i na zlatě, 1/2020–11/2025 (holdout zamčený,
+Duy zvolil na kartě). GC 1m stáhlo vlákno S9 (9,03 USD). Výsledek `docs/sim-s17-nq-zlato-ftmo.md`. Není to test s verdiktem
+(žádná předregistrace), jen popis; zlato přidává diverzifikaci (korelace ~0), ale samo je slabé.
 ## 20. 12. 2026 večer – úklid MOZEK.md, pravidlo jednoduchosti, odpovědi na Duyovy otázky
 - Zdroje ověřené přes OpenAlex: DeMiguel, Garlappi, Uppal 2009 (doi 10.1093/rfs/hhm075), Bailey, Borwein, López de Prado 2016
   (doi 10.21314/jcf.2016.322), Savor & Wilson 2013 (doi 10.1017/s002210901300015x), Moreira & Muir 2017 (doi 10.1111/jofi.12513),
