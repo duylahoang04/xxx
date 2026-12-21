@@ -9,7 +9,7 @@
 - Výstupy (sdílená složka projektu): `/mnt/project-files/paper/denik.md` (lidský deník), `s14_dny.csv`, `s14_obchody.csv`, archiv dat `nq_yahoo_1m.parquet`.
 - Archiv začíná 23. 11. 2026 jen kvůli 14denní historii pro pásmo šumu; obchody se počítají od 16. 12. 2026 (po konci holdoutu 11/2026).
 
-**Omezení:** Yahoo nedává bid/ask, takže spread FTMO neměří (náklad = ODHAD 1,5 ticku/stranu). Den se skokem > 3 % (rolování na Yahoo) se vynechá.
+**Omezení:** Yahoo nedává bid/ask, takže spread FTMO neměří (náklad 0,975 bodu/stranu = změřený spread FTMO 1,45/2 + skluz 0,25 ODHAD). Den se skokem > 3 % (rolování na Yahoo) se vynechá.
 Skutečný spread a plnění změří až FTMO Free Trial v MT5.
 
 Spuštění: `python3 paper/s14_papir.py` (dnešek) nebo `--dopln` (všechny chybějící dny). Potřebuje numba, scipy, pyarrow.
@@ -18,3 +18,10 @@ Spuštění: `python3 paper/s14_papir.py` (dnešek) nebo `--dopln` (všechny chy
 ## Pojistky R1 + R2 (od 21. 12. 2026, Duy schválil)
 Sloupce `ucet_R12_pct`, `R1_zasah`, `R2_polovina`: stejné obchody, ale R1 = denní stop −1,5 % účtu (zavřít vše, den končí),
 R2 = poloviční velikost, když je účet s pojistkami ≥ 3 % pod maximem. Ověřeno na S14e (`docs/test-s14e.md`).
+
+## Oprava 22. 12. 2026 (audit, Duy schválil 00:14)
+- Náklad 0,375 → **0,975 bodu/stranu** (`konfigurace.json`, platí pro všechny sloupce).
+- Režim challenge: velikost `lev × k_challenge` (1,427), aby denní vol 2019–11/2026 byla 1,25 % jako v plánu. Dřív strop 4× srážel na 0,88 %. Páka teď až 5,7× (limit FTMO Swing 1:15).
+- Srovnávací čísla z `scripts/paper_ocekavani.py`: 4,1 bp/obchod, úspěšnost 40,1 %, Sharpe 1,02 (S14f + pravidla FTMO).
+- Dny 16.–21. 12. přepočítány stejným modelem, původní deník je v `/mnt/project-files/paper/zaloha-2026-12-22/`. Režim challenge a pojistky jsou u 16.–18. 12. dopočtené zpětně.
+- Hlídá to `tests/test_papir.py` (nezávislý přepis výpočtu na umělých datech).

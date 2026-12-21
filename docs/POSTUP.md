@@ -383,3 +383,13 @@ S14f při 2–2,5× nákladech: Sharpe 1,15–1,07, challenge do roka ~58–61 %
 ## Nezávislý audit projektu (21. 12. 2026 večer)
 Jiný model přepsal S14f od nuly z minutových dat a dostal stejná čísla (1,326 / 1,193). Pak přepočet nákladů podle změřeného spreadu, období po zveřejnění
 studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučení: `docs/audit-nezavisly-2026-12-21.md`. Kód se neopravoval, čeká na Duye.
+
+## 21. 12. 2026 23:50 – Signály S14f na mobil (Duy: „ano jsem připravený“, bude dostupný 16–22 h)
+- Cesty: TradingView zdarma nemá technická upozornění, cloud má Yahoo se zpožděním 10 min → zvolen MT5 indikátor na Macu + push zprávy (0 Kč, ceny FTMO).
+- `mt5/S14f_signaly.mq5`: pravidla S14f + soulad FTMO, velikost jako paper, stop R1. Bez obchodních funkcí. VWAP bez objemu (shoda 99,4 % rozhodnutí).
+- Ověření: indikátor přehrán na NQ 2019–11/2026 (`mt5/test/`), 23 199/23 244 rozhodnutí shodných s Pythonem; přeložen v MetaEditoru bez chyb. Živý běh čeká na Duye.
+
+## 22. 12. 2026 00:30 – Oprava paperu podle auditu (Duy: „ano“)
+- Náklad 0,975 bodu/stranu, režim challenge na skutečných 1,25 % denní vol, nová srovnávací čísla (`scripts/paper_ocekavani.py`), test výpočtu `tests/test_papir.py`.
+  Pravidla vstupu a výstupu beze změny, N beze změny. Podrobně `paper/README.md`. Dny 16.–21. 12. přepočítány.
+- Duy nechce nic instalovat ani zadávat: signály v MT5 a měření skluzu odloženy do doby před koupí challenge, paper běží jen v cloudu.
