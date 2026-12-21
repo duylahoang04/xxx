@@ -2,7 +2,7 @@
 
 **Stínový paper trading v cloudu.** Neobchoduje a nepřipojuje se k žádnému účtu.
 - `s14_papir.py` po zavření burzy stáhne 1min NQ=F z Yahoo (zdarma), přehraje S14 **stejnou funkcí jako backtest**
-  (`scripts/test_s14_noise_area.den_obchody`) a zapíše výsledek.
+  (od 21. 12. 2026 opravená `scripts/test_s14f.den_obchody`, viz docs/test-s14f.md) a zapíše výsledek.
 - Kontrola shody s backtestem: na 107 dnech 3–8/2024 (data Databento) rozdíl čistého výsledku medián 0,04 bp, max 0,15 bp
   (rozdíl = náklad počítaný z upravené vs neupravené ceny).
 - Velikost: `konfigurace.json`, k = 0,401 (denní vol 0,40 % v IS 2010–2018, stejná metoda jako S14b). Účet = virtuální FTMO 100k.

@@ -261,3 +261,6 @@ Anekdoty: PTJ, Druckenmiller, čísla Millennia (jen z druhé ruky). Návrh prav
 ## 21. 12. 2026 – Rešerše: jak zlepšit S14
 4 agenti quant-researcher (navazující studie, protistrana, velikost, další trhy). Souhrn knihovna/vyzkum/2026-12-21-s14-souhrn.md.
 Zdroj peněz = nucený účastník (záporná gamma dealerů, pákové ETF). Kandidáti: šíře (GER40/UK100/JP225), NR4, GEX jako zesílení, ranní vol. Nic netestováno.
+## 21. 12. 2026 – S14f: plný test opravené S14 (Duy 10:10 „chci opravenou verzi“)
+- Prereg zámek bc248db (jediná změna = cílová pozice podle studie, N 121). Bez soudu: jde o opravu věrnosti studii, ne nový nápad.
+- Výsledek 6/8 (jako S14): OOS 1,33 t 3,41, DSR 0,82, FTMO 6 m 0 % (malá zamčená velikost), bez limitu 91 %. Paper trading přepnut na S14f. Detail `docs/test-s14f.md`.
