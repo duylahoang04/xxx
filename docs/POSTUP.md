@@ -224,3 +224,8 @@ Karty + souhrn: knihovna/studie-2026-12-20/. Žádná strategie; převzaty metod
 - `paper/s14_papir.py`: Yahoo 1m NQ=F → stejná funkce jako backtest → deník `/mnt/project-files/paper/denik.md` + CSV, srovnání s backtestem.
 - Ověření shody: 107 dní 2024 na Databento datech, rozdíl ≤ 0,15 bp. Prvních 3 dny (16.–18. 12. 2026): 3 obchody, účet +0,67 % (malý vzorek, nic neznamená).
 - Zamítnuto: yfinance knihovna (stačí přímé JSON API), MT5 v cloudu (běží jen na Windows) → MT5 až na Duyově počítači.
+
+## 21. 12. 2026 – S14c: velikost podle síly dne, dny zpráv, posun stopu (Duyovo zadání)
+- Předregistrace → soud (1 kolo + soudce, 7 povinných úprav) → zámek 3d6f368 → test `scripts/test_s14c.py` → `docs/test-s14c.md`.
+- A NEPROŠLA 7/10, ale zlepšila IS z 0,25 na 0,66 (p 0,0003) a OOS na 1,33; FTMO 12 m 3,0 → 10,6 %. B a C bez efektu.
+- Zamítnuto: přelaďovat A po testu (normalizace expozice) – pravidla zamčena; chyba zapsána do `journal/chyby.md`.
