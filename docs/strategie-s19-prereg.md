@@ -15,7 +15,7 @@ Páka min(4, 2 % / σ_d14). Náklad 1,5 ticku (0,10 USD) na stranu; zátěž 3 t
 Volba oken zlata je ODHAD z 20. 12. (nebyla laděna).
 
 ## Zdroj peněz
-Stejný jako S14: zajišťovací tok na konci dne (krátké gamma pozice dealerů, pákové a rebalancující fondy) tlačí cenu ve směru pohybu dne;
+**Po soudu: ODHAD „trend dne / odměna za riziko“; „nucený účastník“ je nepotvrzený** (na NQ/ES obchody ke konci dne nebyly lepší a short byl 4× slabší, `docs/test-s14b.md` ř. 40–41). Původní hypotéza: stejný jako S14: zajišťovací tok na konci dne (krátké gamma pozice dealerů, pákové a rebalancující fondy) tlačí cenu ve směru pohybu dne;
 Baltussen, Da, Lammers & Martens 2021, Journal of Financial Economics, https://doi.org/10.1016/j.jfineco.2021.04.029 (intradenní momentum
 napříč futures). Nucený účastník → slábnutí po zveřejnění menší, ale možné (zveřejněno 2021).
 
@@ -35,4 +35,12 @@ Velikost portfolia pro FTMO: k z období 2020–11/2025 (cíl 0,40 % denní vol)
 
 ## Předpověď předem
 GC samotné slabé (Sharpe 0,1–0,4, jako 0,41 v 2020–25), korelace s NQ ~0. Portfolio lepší než NQ samotné v Sharpe; zisk ve FTMO
-nejistý, protože NQ byl v 2010–2018 slabý (Sharpe 0,25). **Holdout** (portfolio NQ + GC) se otevře jednou, jen když projdou kritéria 1–5.
+nejistý, protože NQ byl v 2010–2018 slabý (Sharpe 0,25). ## Povinné úpravy ze soudu (`runs/S19-soud/verdikt.md`, mají přednost)
+1. Zdroj peněz viz výše; informace pro GC: výsledek obchodů ráno (vstup ≤ 10:30 ET) vs. později, long vs. short.
+2. Okna zlata vznikla po pohledu na 2020–25 → informace: posun rozhodovací mřížky o −30 / +30 min (neladí se, nerozhoduje).
+3. Verdikt dvakrát: **zlato samotné** = k1, k2, k3, k5; **portfolio** = k4, posuzuje se jen když zlato prošlo. Holdout jen při k1–5.
+4. Audit dat před zámkem (hotovo 21. 12.): 3 242 382 minut, 0 duplicitních časů, 47 kontraktů, 2 413 dnů se seancí, 51 zkrácených (vyřazeny), 0 dnů se dvěma kontrakty v seanci, začátek okna 8:20 ET v létě i v zimě.
+5. Informace: Sharpe GC při 1,5 / 3 / 4,5 / 6 ticích (bod nuly). Minimální odlišitelný Sharpe na ~9,4 roku ≈ 0,42 (t 1,28) → slabá výhoda nemusí být rozpoznatelná.
+6. Začátek nového vzorku 2010-06-06; NQ filtrovat při čtení; vypsat k a skutečnou denní vol; FTMO GC samotné jen informace.
+
+**Holdout** (portfolio NQ + GC) se otevře jednou, jen když projdou kritéria 1–5.
