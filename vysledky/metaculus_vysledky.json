@@ -1,0 +1,159 @@
+{
+ "stazeno_utc": "2026-12-22T13:49+00:00",
+ "vyplaty": {
+  "fall-aib-2025": {
+   "ukonceno": true,
+   "soutezicich": 71,
+   "s_cenou": 31,
+   "nejvyssi": 6859,
+   "median_s_cenou": 972,
+   "desaty": 1564
+  },
+  "spring-aib-2026": {
+   "ukonceno": true,
+   "soutezicich": 103,
+   "s_cenou": 30,
+   "nejvyssi": 5097,
+   "median_s_cenou": 1502,
+   "desaty": 2203
+  },
+  "summer-futureeval-2026": {
+   "ukonceno": true,
+   "soutezicich": 193,
+   "s_cenou": 41,
+   "nejvyssi": 3397,
+   "median_s_cenou": 854,
+   "desaty": 2122
+  },
+  "fall-futureeval-2026": {
+   "ukonceno": false,
+   "soutezicich": 1046,
+   "s_cenou": 135,
+   "nejvyssi": 1383,
+   "median_s_cenou": 267,
+   "desaty": 1026
+  },
+  "market-pulse-26q1": {
+   "ukonceno": true,
+   "soutezicich": 131,
+   "s_cenou": 25,
+   "nejvyssi": 716,
+   "median_s_cenou": 251,
+   "desaty": 322
+  },
+  "market-pulse-26q2": {
+   "ukonceno": true,
+   "soutezicich": 112,
+   "s_cenou": 26,
+   "nejvyssi": 1030,
+   "median_s_cenou": 160,
+   "desaty": 250
+  },
+  "market-pulse-26q3": {
+   "ukonceno": true,
+   "soutezicich": 140,
+   "s_cenou": 25,
+   "nejvyssi": 816,
+   "median_s_cenou": 199,
+   "desaty": 268
+  },
+  "market-pulse-26q4": {
+   "ukonceno": false,
+   "soutezicich": 373,
+   "s_cenou": 44,
+   "nejvyssi": 418,
+   "median_s_cenou": 126,
+   "desaty": 256
+  }
+ },
+ "vytrvalost": {
+  "fall-aib-2025 -> spring-aib-2026": {
+   "spolecnych": 29,
+   "poradova_korelace": 0.68,
+   "s_cenou": 23,
+   "s_cenou_znovu": 17
+  },
+  "spring-aib-2026 -> summer-futureeval-2026": {
+   "spolecnych": 34,
+   "poradova_korelace": 0.71,
+   "s_cenou": 16,
+   "s_cenou_znovu": 16
+  },
+  "summer-futureeval-2026 -> fall-futureeval-2026": {
+   "spolecnych": 37,
+   "poradova_korelace": 0.82,
+   "s_cenou": 24,
+   "s_cenou_znovu": 23
+  }
+ },
+ "zakladni_boti": {
+  "fall-aib-2025": {
+   "metac-asknews-deepnews[research-only]": 1721,
+   "metac-gpt-5+asknews": 1493,
+   "metac-gpt-5-high+asknews": 1437,
+   "metac-grok-4-live-search[research-only-bot]": 771,
+   "metac-claude-4-1-opus-high-16k+asknews": 609,
+   "metac-o3+asknews": 577,
+   "metac-o4-mini-high+asknews": 530,
+   "metac-gpt-4-1+asknews": 392,
+   "metac-claude-4-5-sonnet-high-32k+asknews": 391,
+   "metac-o1+asknews": 323,
+   "metac-grok-4+asknews": 312,
+   "metac-gemini-2-5-pro+asknews": 288,
+   "metac-deepseek-v3-1-reasoning+asknews": 288,
+   "metac-o4-mini+asknews": 285,
+   "metac-deepseek-r1+gpt-4o-search-preview": 232
+  },
+  "spring-aib-2026": {
+   "metac-gpt-5-1-high+asknews": 1302,
+   "metac-claude-4-5-sonnet-high-32k+asknews": 710,
+   "metac-o3+asknews": 654,
+   "metac-gpt-5-2-high+asknews": 630,
+   "metac-deepseek-3-2-reasoning+asknews": 477,
+   "metac-gpt-4-1+asknews[optimized-prompt]": 375,
+   "metac-grok-4-1-fast-high+asknews": 314,
+   "metac-gpt-5-2+asknews": 308,
+   "metac-o4-mini-high+asknews": 304,
+   "metac-grok-4+asknews": 279,
+   "metac-claude-4-5-sonnet+asknews": 260,
+   "metac-deepseek-v3-1-reasoning+asknews": 228,
+   "metac-kimi-k2-high+asknews": 157,
+   "metac-kimi-k2-5+asknews": 150,
+   "metac-claude-opus-4-5-high-32k+asknews": 145
+  },
+  "summer-futureeval-2026": {
+   "metac-autocast": 1828,
+   "metac-autocast-experimental": 1654,
+   "metac-claude-opus-4-8-high+asknews": 855,
+   "metac-gemini-3-5-flash+asknews": 642,
+   "metac-asknews-deepnews[research-only]": 595,
+   "metac-gpt-5-5-instant+asknews": 580,
+   "metac-claude-fable-5-high+asknews": 528,
+   "metac-gpt-5-5-high+asknews": 512,
+   "metac-claude-sonnet-4-6+asknews": 403,
+   "metac-claude-opus-4-7-high+asknews": 386,
+   "metac-gpt-5-4-high+asknews": 329,
+   "metac-gemini-3-1-pro-high+asknews": 284,
+   "metac-glm-5-1+asknews": 215,
+   "metac-kimi-k2-6+asknews": 188,
+   "metac-openrouter-fusion-general-budget": 149
+  },
+  "fall-futureeval-2026": {
+   "metac-autocast-experimental": 1027,
+   "metac-codex-latest": 816,
+   "metac-autocast": 805,
+   "metac-agent-gpt-6-astra": 749,
+   "metac-agent-claude-opus-5-5": 669,
+   "metac-agent-gpt-6-1-sol": 615,
+   "metac-claude-code-latest": 584,
+   "metac-agent-claude-fable-5-1": 477,
+   "metac-asknews-deepnews[research-only]": 389,
+   "metac-agent-grok-4-7": 328,
+   "metac-agent-gemini-4-argon": 273,
+   "metac-agent-gemini-3-8-flash": 251,
+   "metac-agent-kimi-k3": 168,
+   "metac-agent-qwen-3-8-max": 116,
+   "metac-agent-glm-5-3": 72
+  }
+ }
+}
