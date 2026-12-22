@@ -4,6 +4,7 @@ Postup a známky A–E: `POSTUP-OVERENI.md`. Nejnovější nahoře.
 
 | # | Datum | Odkud | Tvrzení | Známka | Kde je rozbor |
 |---|---|---|---|---|---|
+| N19 | 22. 12. 2026 | TikTok @williamgiskegjerde0 (14 obrázků, 22. 12. 2026) | 10 slavných signálů na BTC má pravdu 42–56 %, žádný nevydělá po poplatku; jeho AI „Theta“ 58,7–74,3 % | signály **A** (zopakováno, sedí na desetiny), AI **D** (podezření na únik dat, stejný obrázek jsme vyrobili únikem přes jiné mince) | `N19-giskegjerde-10-signalu.md` |
 | N18 | 21. 12. 2026 | Instagram Nishant (@nishantaqc, reel 24. 10. 2026) | 3 projekty pro kvantové firmy: povrch volatility, režimy trhu, backtester po událostech | **B** (správné, kariérní obsah); režimy už testovány (S25, 0/4) | `../../docs/audit-nezavisly-2026-12-21.md` |
 | N17 | 20. 12. 2026 | TikTok @vantor.quant (foto, 12/2026) | „VNTR algo“ NQ+zlato (2 MNQ + 10 MGC), 431 dní, +143 690 USD, Sharpe 2,34, 90 %+ zelených měsíců | **C** (jen backtest; OOS 2,6× lepší než IS; propad −20,7k; denní stop −1 500 zasažen 171/431 dní a „není v kódu bota“; Sharpe z 1,7 roku ±1,5) | tento soubor, N16–N17 |
 | N16 | 20. 12. 2026 | TikTok @arc.light2 („Quantis“, foto, 12/2026) | NQ+zlato, 3 225 obchodů 2020–10/2026, 22/22 zelených měsíců, Sharpe 2,89, t 7,8 | **C** (vnitřně konzistentní, ale 2025–26 = 0,47 R/obchod vs průměr 0,136 R; roky 2020–23 jen ~7k/rok, 2021 +1k; dvě různá čísla pro 2025/2026; MC míchá obchody nezávisle) | tento soubor, N16–N17 |

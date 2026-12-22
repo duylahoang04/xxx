@@ -105,3 +105,13 @@ Drobnost: zprávy CPI a NFP blokovat podle času New Yorku, ne pevně 14:30 Berl
 Co: chybějící roky DAX jsme odhadli z Francie, Británie a Euro Stoxx a vyvodili, že S30 je horší než S14f. Skutečná data DAX (FXOpen) daly v těch letech Sharpe 0,38, sousedé byli záporní. S30 a S14f vycházejí nastejno.
 Proč: hledání dat skončilo u prvního zdroje; sousední trh není náhrada za strategii na konkrétním trhu, i když se indexy hýbou spolu.
 Změna: než se díra odhaduje, projít aspoň Hugging Face, brokery a oficiální archivy burz. Odhad ze sousedů uvádět jen jako rozsah, ne jako závěr.
+
+## 22. 12. 2026 – S33: placebo mířilo mimo povolené mince
+Co: placebo u nákupu po likvidacích posouvalo obchody i do měsíců, kdy mince v top 10 nebyla. Část obchodů zmizela (medián 160 z 234) a p vyšlo 0,144 místo 0,0001.
+Proč: kód jsem spustil rovnou na OOS, nanečisto na vývojových datech jsem zkusil jen strategii, ne placebo.
+Změna: celý testovací skript včetně placeba spustit nejdřív na IS a vypsat, kolik obchodů placebo opravdu má. Oprava je zapsaná v docs/test-s33.md.
+
+## 22. 12. 2026 – Dnešní top 10 kryptoměn zkresluje minulost
+Co: první pohled na trend byl na dnešních deseti mincích, Sharpe 1,43. Na mincích, které byly v top 10 tehdy, jen 0,64.
+Proč: dnešní desítka jsou vítězové, propadlé mince (LUNA, EOS) v ní chybí.
+Změna: `krypto_vesmir.py` skládá desítku podle tehdejšího obratu, jiný výběr se nepoužívá.
