@@ -384,6 +384,11 @@ S14f při 2–2,5× nákladech: Sharpe 1,15–1,07, challenge do roka ~58–61 %
 Jiný model přepsal S14f od nuly z minutových dat a dostal stejná čísla (1,326 / 1,193). Pak přepočet nákladů podle změřeného spreadu, období po zveřejnění
 studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučení: `docs/audit-nezavisly-2026-12-21.md`. Kód se neopravoval, čeká na Duye.
 
+## 21. 12. 2026 – slepá místa, kolo 1 (soukromí repa)
+- Viditelnost ověřena přes GitHub API i otevřením bez přihlášení; soukromá repa projektu pro kontrolu vrátila 404.
+- Celá historie větví a PR prohledána podle vzorů klíčů a hesel: nic. Registr: `docs/slepa-mista.md`.
+- Kolo 2 (role AI): Duy vybral stínový zápis AI rozhodnutí před otevřením burzy. Pravidla zamčena předem v `docs/ai-rozhoduje-prereg.md`.
+
 ## 21. 12. 2026 23:50 – Signály S14f na mobil (Duy: „ano jsem připravený“, bude dostupný 16–22 h)
 - Cesty: TradingView zdarma nemá technická upozornění, cloud má Yahoo se zpožděním 10 min → zvolen MT5 indikátor na Macu + push zprávy (0 Kč, ceny FTMO).
 - `mt5/S14f_signaly.mq5`: pravidla S14f + soulad FTMO, velikost jako paper, stop R1. Bez obchodních funkcí. VWAP bez objemu (shoda 99,4 % rozhodnutí).
@@ -398,3 +403,33 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - `scripts/rok_2026.py` přehrál S14f + pravidla FTMO, náklad 0,975 b, 1. 1.–21. 12. 2026 (237 dní, 201 obchodů; prosinec z Yahoo, sedí s paperem). Není to nový test.
 - Velikost paperu: +6,7 %, propad −2,8 %, 8 z 12 měsíců v plusu. Prodeje +6,3 %, nákupy +0,3 %; 5 nejlepších dnů +7,4 % = víc než celý rok.
 - Velikost challenge: +19,6 %, ale 30. 1. by účet prorazil −10 % → challenge zahájená 1. 1. 2026 by skončila.
+## 22. 12. 2026 – návrh S27 (opční tok)
+- Duy chtěl nový kvantový model z order flow / option flow jako doplněk S14f. Nalezena veřejná řada GEX/DIX, ověřena jen předpověď velikosti pohybu, ne zisk.
+- Směr podle DIX, denní obrat při vysoké gammě, filtr S14f a noční drift zamítnuty bez testu, důvody v `docs/navrh-s27-tlak-zajisteni.md`.
+- Duy schválil soud a jeden test. Soud změnil signál z nejnižší pětiny GEX na GEX < 0, zpřísnil srovnání, swap, FTMO a DSR. Test jednou: 6/8, neprošla. Podrobně `docs/test-s27.md`, N = 134.
+
+## 22. 12. 2026 – S28 (Duy: „hledej dál zdroj zisku, který by obchodoval častěji“)
+- Zamítnuto bez testu: noční drift (NY Fed 7/2026: v letech 2021–25 plochý), hodinové vzory zlata (jen diplomka, zlato už dvakrát padlo na nákladech), páteční ORB na NQ (S10 padl, silný jen po 2018).
+- Vybrán návrat dolaru kolem fixingů (nucený účastník, JF 2024). Data HistData zdarma (Dukascopy server odmítal, limit neobcházen). Soud 1 kolo, zámek 00d68f9, výsledek 0/8. `docs/test-s28.md`.
+
+## 22. 12. 2026 – Studie roku 2026 (Duy 0:57, „swarm it“ 1:00)
+- 8 agentů (sonnet) paralelně po tématech, ≈1 500 titulů; klíčové abstrakty ověřeny přes Crossref/arXiv. Souhrn `knihovna/vyzkum/2026-12-22-rok2026-souhrn.md`.
+- Hlavní: S14f na SPY po zveřejnění slábne (9/25–8/26 Sharpe −0,46; u nás NQ 0,15 po nákladech FTMO ve stejném okně, 0,33 bylo před náklady), Delgado potvrdil naši opravu vstupu (VWAP při vstupu); provedení rozhoduje (1m vs 5m půl výhody); bez výhody strop challenge ~1/3; DSR díra s rozptylem pokusů; silná 2. strategie v 2026 nenalezena.
+
+## 22. 12. 2026 – strážce, S29 (DAX) a nový model S30 (Duy 1:27, „swarm it“ 1:31)
+- **Strážce:** laťka nikdy neklesá, každý jiný výsledek i varianta z návrhu zvedá N (`docs/strazce-dat.md`). Moje dřívější věta „podobné slabé pokusy laťku snižují“ byla nepřesná, vysvětleno tamtéž.
+- **Data zdarma:** HistData DAX, Francie, Británie, Euro Stoxx, Hongkong, Austrálie (`scripts/data_histdata_indexy.py`, `data_indexy_cisti.py`). Pod značkou GRXEUR je 6/2020–12/2023 Euro Stoxx; odhalilo porovnání s Yahoo.
+- **Návrh na 2010–2018, 54 variant (všechny do N):** skládání nastavení (27 členů) na NQ nic (0,92 vs 0,99), na S&P pomáhá (0,39 → 0,66), ale korelace s NQ 0,73; seance mimo domácí burzu a forex bez hrubého zisku;
+  denní obrat indexů (Baltussen a kol. 2019) po nákladech záporný; HAR předpoví volatilitu líp než σ14 (QLIKE −51 %), Sharpe ale nezmění. Nic z toho v modelu není.
+- **S29** zámek be810dc: DAX 5/5 (0,48), koš Evropa-3 neprošel, 6 indexů hrubě 0,85. `docs/test-s29.md`.
+- **Pravidla rizika** (agent, dynamické programování): 1,25 % / 1,00 %, poslední 2 % před cílem polovina, stop −2 %. `docs/politika-challenge-s30.md`, `docs/pravidla-rizika-s30.md`.
+- **S30** zámek 7a71c31: 5/5, KANDIDÁT, stín v paperu. `docs/test-s30.md`. N = 199.
+- **Audit druhým agentem:** čísla sedí, ale náskok S30 stojí na vyřazených letech 2020–2023. S doplněnou dírou má vyšší Sharpe S14f. Základ zůstává S14f + nová pravidla rizika.
+- **Správná data DAX (Duy 9:43):** Dukascopy stahování z cloudu blokuje („Bot blocked“, neobcházeno; oficiální archiv na AWS stojí centy, ale chce účet), archiv Deutsche Börse na AWS je zavřený, FirstRate placený. Nalezen FXOpen přes Hugging Face, bid i ask 2/2020–6/2026.
+- **S31** zámek 2e75dc2: DAX 5/5 (0,45), S30 proti S14f 1/4 → nastejno, základ zůstává S14f. `docs/test-s31.md`. N = 201.
+- **Report S30 pro Duye (9:53):** stejná podoba jako report S14f, `scripts/report_s30.py` → `vysledky/report_s30*`. Výpočet sedí se zamčeným testem (korelace dnů 1,0, liší se 1 den kvůli času zprávy v holdoutu). S30 14 z 16 let v zisku, 18,1 % ročně, propad −20,5 %; S14f 15 z 16, 17,6 %, −17,3 %. Náklady jsou dnešní v bp, starý report S14f je měl v bodech, proto se čísla starších let liší. https://claude.ai/artifact/NWavobpxGZ8HzBMhrbhY6S
+
+### S32: zlepšení S14f (Duy 10:04, volná ruka)
+- **Cíl:** vyšší ziskovost S14f bez ladění na viděném Nasdaqu. **Kroky:** plán s 8 variantami zamčen (aabbace) → výběr na 7 cizích trzích → potvrzení NQ do 2018 → ořez kvůli pravidlu FTMO o velikostech → prereg (807104a) → jeden běh na NQ 2019–11/2026 → přepis od nuly.
+- **Výsledek:** Sharpe 1,23 → 1,36, ale jen 3 ze 6 podmínek. Zůstává stín. **Zamítnuto:** výstup na VWAP (Maróy), RSI5, NR4, živá první půlhodina, kontrola po 15 a 60 minutách.
+- **Poznatek:** na challenge nerozhoduje jen Sharpe. Soustředěnější zisk ubere asi 3 p. b. šance při stejném Sharpe. `docs/test-s32.md`. N = 212.

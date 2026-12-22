@@ -65,3 +65,28 @@ def test_nahoda_neprojde(repo):
 def test_vic_pokusu_zvedne_latku(repo):
     x = dobre()
     assert SD.dsr(x, 1000)[1] > SD.dsr(x, 10)[1]
+
+
+def test_latka_neklesne_kdyz_je_vzorek_delsi(repo):
+    SD.otevri("d", "OOS", "p.md", "A"); a = SD.zapis("A", "d", "OOS", "p.md", dobre()[:500])
+    SD.otevri("d", "OOS", "p.md", "B"); b = SD.zapis("B", "d", "OOS", "p.md", dobre())
+    assert b["latka_nahody"] >= a["latka_nahody"]
+
+
+def test_spodni_mez_rozptylu(repo):
+    x = np.random.default_rng(3).normal(0.0005, 0.01, 20000)  # 79 let: bez meze by laťka spadla na ~0,3
+    assert SD.dsr(x, 100)[1] > 0.8
+
+
+def test_opakovany_beh_s_jinym_vysledkem_je_pokus(repo):
+    SD.otevri("d", "OOS", "p.md", "A")
+    a = SD.zapis("A", "d", "OOS", "p.md", dobre()); b = SD.zapis("A", "d", "OOS", "p.md", dobre())
+    c = SD.zapis("A", "d", "OOS", "p.md", dobre()[:-10])
+    assert (a["n"], b["n"], c["n"]) == (11, 11, 12)
+
+
+def test_navrh_zveda_n_a_n_neklesne(repo):
+    SD.navrh("A", 7, "varianty na IS"); assert SD.pocet_pokusu() == 17
+    SD.otevri("d", "OOS", "p.md", "A"); SD.zapis("A", "d", "OOS", "p.md", dobre())
+    c = json.loads(SD.CFG.read_text()); c["n_historie"] = 1; SD.CFG.write_text(json.dumps(c))
+    assert SD.pocet_pokusu() == 18

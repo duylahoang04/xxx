@@ -1,0 +1,228 @@
+{
+ "dnes": {
+  "vse": {
+   "S30": {
+    "dni": 2941,
+    "sharpe": 1.112,
+    "max_dd_pri_1pct_vol": 23.0,
+    "ztratove_mesice": 39.1,
+    "nejhorsi_den_sd": -3.73,
+    "dni_s_obchodem": 81.6,
+    "zisk_mesic_median": 1.29
+   },
+   "S14f": {
+    "dni": 2941,
+    "sharpe": 1.052,
+    "max_dd_pri_1pct_vol": 24.7,
+    "ztratove_mesice": 42.8,
+    "nejhorsi_den_sd": -4.23,
+    "dni_s_obchodem": 54.1,
+    "zisk_mesic_median": 1.13
+   },
+   "DAX": {
+    "dni": 2941,
+    "sharpe": 0.476,
+    "max_dd_pri_1pct_vol": 23.5,
+    "ztratove_mesice": 42.0,
+    "nejhorsi_den_sd": -4.72,
+    "dni_s_obchodem": 65.4,
+    "zisk_mesic_median": 0.89
+   }
+  },
+  "od2019": {
+   "S30": {
+    "dni": 865,
+    "sharpe": 0.907,
+    "max_dd_pri_1pct_vol": 20.3,
+    "ztratove_mesice": 34.1,
+    "nejhorsi_den_sd": -3.48,
+    "dni_s_obchodem": 82.1,
+    "zisk_mesic_median": 1.53
+   },
+   "S14f": {
+    "dni": 865,
+    "sharpe": 0.875,
+    "max_dd_pri_1pct_vol": 19.5,
+    "ztratove_mesice": 43.9,
+    "nejhorsi_den_sd": -3.68,
+    "dni_s_obchodem": 52.3,
+    "zisk_mesic_median": 0.94
+   },
+   "DAX": {
+    "dni": 865,
+    "sharpe": 0.359,
+    "max_dd_pri_1pct_vol": 18.5,
+    "ztratove_mesice": 39.0,
+    "nejhorsi_den_sd": -4.78,
+    "dni_s_obchodem": 65.9,
+    "zisk_mesic_median": 1.28
+   }
+  },
+  "korelace_noh": 0.087,
+  "rozdil_sharpe": {
+   "stred": 0.061,
+   "ci90": [
+    -0.142,
+    0.259
+   ],
+   "p_neni_lepsi": 0.307
+  },
+  "sance_do_roka": {
+   "S14f_stary_plan": {
+    "jeden": 51.9,
+    "se_jeden": 0.3,
+    "opak": 63.8,
+    "se_opak": 0.3,
+    "pokusu": 1.3,
+    "poplatky": 723.1,
+    "poruseni1": 31.3,
+    "z_toho_denni": 0.8,
+    "median_dni": 143.0
+   },
+   "S14f_nova_pravidla": {
+    "jeden": 56.3,
+    "se_jeden": 0.3,
+    "opak": 70.9,
+    "se_opak": 0.3,
+    "pokusu": 1.4,
+    "poplatky": 743.5,
+    "poruseni1": 34.4,
+    "z_toho_denni": 0.8,
+    "median_dni": 135.0
+   },
+   "S30_nova_pravidla": {
+    "jeden": 57.2,
+    "se_jeden": 0.3,
+    "opak": 73.3,
+    "se_opak": 0.3,
+    "pokusu": 1.4,
+    "poplatky": 756.2,
+    "poruseni1": 35.2,
+    "z_toho_denni": 0.8,
+    "median_dni": 130.0
+   }
+  },
+  "sance_po_srazce": {
+   "S14f_stary_plan": {
+    "jeden": 44.5,
+    "se_jeden": 0.3,
+    "opak": 56.4,
+    "se_opak": 0.3,
+    "pokusu": 1.4,
+    "poplatky": 765.1,
+    "poruseni1": 37.3,
+    "z_toho_denni": 0.9,
+    "median_dni": 147.0
+   },
+   "S14f_nova_pravidla": {
+    "jeden": 49.1,
+    "se_jeden": 0.3,
+    "opak": 64.6,
+    "se_opak": 0.3,
+    "pokusu": 1.5,
+    "poplatky": 788.8,
+    "poruseni1": 40.8,
+    "z_toho_denni": 0.9,
+    "median_dni": 139.0
+   },
+   "S30_nova_pravidla": {
+    "jeden": 47.9,
+    "se_jeden": 0.3,
+    "opak": 65.0,
+    "se_opak": 0.3,
+    "pokusu": 1.5,
+    "poplatky": 821.0,
+    "poruseni1": 43.8,
+    "z_toho_denni": 0.9,
+    "median_dni": 137.0
+   }
+  },
+  "sharpe_po_srazce": {
+   "S30": 0.856,
+   "S14f": 0.861
+  }
+ },
+ "strazce": {
+  "typ": "vysledek",
+  "strategie": "S30",
+  "dataset": "nq_1m",
+  "zona": "OOS",
+  "prereg": "docs/strategie-s30-prereg.md",
+  "n": 198,
+  "dni": 2941,
+  "sharpe": 1.112,
+  "latka_nahody": 1.028,
+  "dsr": 0.621,
+  "verdikt": "NEPROŠLO",
+  "cas": "2026-12-22T01:10:58+00:00"
+ },
+ "body": {
+  "vse": {
+   "S30": {
+    "dni": 2941,
+    "sharpe": 0.027,
+    "max_dd_pri_1pct_vol": 79.5,
+    "ztratove_mesice": 44.9,
+    "nejhorsi_den_sd": -3.95,
+    "dni_s_obchodem": 81.6,
+    "zisk_mesic_median": 0.44
+   },
+   "S14f": {
+    "dni": 2941,
+    "sharpe": -0.085,
+    "max_dd_pri_1pct_vol": 105.0,
+    "ztratove_mesice": 49.3,
+    "nejhorsi_den_sd": -4.46,
+    "dni_s_obchodem": 54.1,
+    "zisk_mesic_median": 0.06
+   },
+   "DAX": {
+    "dni": 2941,
+    "sharpe": 0.221,
+    "max_dd_pri_1pct_vol": 28.5,
+    "ztratove_mesice": 45.7,
+    "nejhorsi_den_sd": -4.73,
+    "dni_s_obchodem": 65.4,
+    "zisk_mesic_median": 0.64
+   }
+  },
+  "od2019": {
+   "S30": {
+    "dni": 865,
+    "sharpe": 0.633,
+    "max_dd_pri_1pct_vol": 20.6,
+    "ztratove_mesice": 36.6,
+    "nejhorsi_den_sd": -3.53,
+    "dni_s_obchodem": 82.1,
+    "zisk_mesic_median": 0.96
+   },
+   "S14f": {
+    "dni": 865,
+    "sharpe": 0.62,
+    "max_dd_pri_1pct_vol": 19.8,
+    "ztratove_mesice": 46.3,
+    "nejhorsi_den_sd": -3.69,
+    "dni_s_obchodem": 52.3,
+    "zisk_mesic_median": 0.35
+   },
+   "DAX": {
+    "dni": 865,
+    "sharpe": 0.232,
+    "max_dd_pri_1pct_vol": 23.1,
+    "ztratove_mesice": 41.5,
+    "nejhorsi_den_sd": -4.79,
+    "dni_s_obchodem": 65.9,
+    "zisk_mesic_median": 1.16
+   }
+  },
+  "korelace_noh": 0.082,
+  "rozdil_sharpe": {
+   "stred": 0.112,
+   "ci90": [
+    -0.098,
+    0.317
+   ],
+   "p_neni_lepsi": 0.185
+  }
+ }
+}

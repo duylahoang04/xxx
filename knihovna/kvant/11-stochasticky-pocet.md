@@ -3,6 +3,7 @@ kapitola: 11
 tema: Stochastický počet, modely volatility, realizovaná volatilita a statistické učení bez přeučení
 cyklus: 2
 datum: 2026-12-17
+overeno: cyklus 4 (2026-12-17)
 navazuje_na: 06 Hawkes (→ rough volatility); 09 statistika a přeučení (sekce Syntéza)
 dalsi: –
 ---
@@ -14,6 +15,7 @@ dalsi: –
 > **[ZDROJ]** = objevila se ve výtahu ze zdroje, který jsem skutečně stáhl;
 > **[ODVOZENO]** = odvodil jsem ji v textu z ověřených stavebních kamenů (odvození je vidět);
 > **[Z PAMĚTI – ověřit]** = znám jen z paměti, žádný zdroj jsem nečetl.
+> **Cyklus 4 (2026-12-17):** přímé stažení fungovalo jen pro arXiv; MIT, Imperial, NBER, CMU, hastie.su.domains jsou mimo povolené domény relace, proto značky u nich zůstávají. Čísla a identity ověřeny vlastním odvozením, symbolicky (sympy) a Monte Carlem.
 > **Důležité selhání:** zadaný hlavní zdroj *The Elements of Statistical Learning* (kap. 3 a 7) se mi **nepodařilo stáhnout**
 > (hastie.su.domains/Papers/ESLII.pdf, web.stanford.edu/~hastie/Papers/ESLII.pdf i printing12: všechny „client_error“). Kap. 3 a 7 ESL
 > jsem tedy **nečetl**. Sekce 9 stojí na CMU přednáškových poznámkách (Tibshirani) a na odvození; vše ostatní z ESL je označeno z paměti.
@@ -30,10 +32,10 @@ Kapitola je teorie a odvození. Nic netestuji ani nenavrhuji strategii.
 ---
 
 ## 1. Brownův pohyb: definice, kvadratická variace, nediferencovatelnost
-**Definice [Z PAMĚTI – ověřit]** (standardní; MIT poznámky ji předpokládají z předchozí přednášky, Jacquier ji formálně nedává, jen Lévyho charakterizaci).
+**Definice [Z PAMĚTI – ověřit; neověřitelné v cyklu 4: zdroj není na arXiv a relace smí jen arXiv]** (standardní; MIT poznámky ji předpokládají z předchozí přednášky, Jacquier ji formálně nedává, jen Lévyho charakterizaci).
 $W=(W_t)_{t\ge0}$ je standardní Brownův pohyb, pokud: $W_0=0$; přírůstky $W_t-W_s\sim N(0,t-s)$ pro $s<t$ jsou nezávislé na minulosti
 $\mathcal F_s$; trajektorie jsou spojité. **Lévyho charakterizace [ZDROJ: Jacquier, Thm 1.2.12]:** spojitý martingal $M$ s $M_0=0$ a $\langle M\rangle_t=t$ je Brownův pohyb.
-**Konstrukce [Z PAMĚTI – ověřit]:** (a) Lévy–Ciesielski: součet $\sum_k \xi_k \int_0^t h_k$ s Haarovými funkcemi a iid $N(0,1)$; (b) Donskerův princip invariance: škálovaná náhodná procházka
+**Konstrukce [Z PAMĚTI – ověřit; neověřitelné v cyklu 4: zdroj není na arXiv a relace smí jen arXiv]:** (a) Lévy–Ciesielski: součet $\sum_k \xi_k \int_0^t h_k$ s Haarovými funkcemi a iid $N(0,1)$; (b) Donskerův princip invariance: škálovaná náhodná procházka
 $n^{-1/2}\sum_{i\le nt}\xi_i\Rightarrow W$. Pro obchodníka je důležitá (b): BM je limita součtu mnoha malých nezávislých nárazů; pro tok příkazů s dlouhou pamětí (kap. 02, 06) limita **není** BM.
 
 **Kvadratická variace [ZDROJ: Jacquier Thm 1.1.16 + Př. 1.1.18: pro standardní BM $\langle W\rangle_t=t$; ODVOZENO elementární cestou]**
@@ -50,7 +52,7 @@ nelze definovat $\int f\,dW$ po trajektoriích (Riemann–Stieltjes) → potřeb
 ## 2. Itôův integrál
 **Problém:** dát smysl $\int_0^t g(s,\omega)\,dW_s$ pro adaptovaný proces $g$.
 **Definice [ZDROJ: MIT Def. 1.2 – formulace přes diferenciál]:** $F(t,B_t)=\int f\,dB+\int g\,dt \iff dF=f\,dB_t+g\,dt$.
-**Konstrukce [Z PAMĚTI – ověřit]:** pro jednoduché $g=\sum g_i \mathbf 1_{(t_i,t_{i+1}]}$ je $\int g\,dW=\sum g_i (W_{t_{i+1}}-W_{t_i})$ s hodnotou $g_i$ na **levém** konci (informace dostupná v $t_i$); pak limita v $L^2$.
+**Konstrukce [OVĚŘENO cyklus 4: vlastní odvození: levý konec dává $\sum W_i\Delta W_i\to\tfrac12(W_T^2-T)$, pravý konec $\tfrac12(W_T^2+T)$, protože $\sum W_{i+1}\Delta W_i=\sum W_i\Delta W_i+Q_n$; limita v $L^2$ jako obecná konstrukce zdrojem nepotvrzena]:** pro jednoduché $g=\sum g_i \mathbf 1_{(t_i,t_{i+1}]}$ je $\int g\,dW=\sum g_i (W_{t_{i+1}}-W_{t_i})$ s hodnotou $g_i$ na **levém** konci (informace dostupná v $t_i$); pak limita v $L^2$.
 Levý konec je klíčový: odpovídá strategii, která rozhoduje bez znalosti budoucnosti (u Stratonovicha by $g$ musela „vidět“ do budoucnosti).
 **Vlastnosti:**
 - Martingal [ZDROJ: MIT Thm 2.3, podmínka na $\int g^2$ v extrakci nečitelná]: pro adaptované $g$ s $E\int_0^t g^2ds<\infty$ je $\int_0^t g\,dW$ martingal.
@@ -75,8 +77,8 @@ Kontrola s MIT Př. 1.3(iii) [ZDROJ]: řešení $dX=\sigma X\,dB$ je $X_t=\exp(-
 Pro krypto s $\sigma\approx$ 60–80 % ročně (ODHAD, neměřeno zde) je $\sigma^2/2\approx$ 0,18–0,32 ročně: „volatility drag“ není zanedbatelný. Reálná omezení: skoky, tlusté chvosty, stochastická volatilita (sekce 7) – GBM je jen jazyk, ne model dat.
 
 ## 4. Martingaly, věta o volitelném zastavení, bariérové pravděpodobnosti
-**Definice [Z PAMĚTI – ověřit]:** $M$ je martingal vůči filtraci $(\mathcal F_t)$, pokud je adaptovaný, $E|M_t|<\infty$ a $E[M_t\mid\mathcal F_s]=M_s$ pro $s\le t$.
-**Věta o volitelném zastavení [Z PAMĚTI – ověřit; v obou přečtených zdrojích není]:** je-li $\tau$ zastavovací čas a platí $\tau\le T<\infty$ (nebo $M^\tau$ je stejnoměrně integrovatelný, nebo $\tau<\infty$ s omezenými přírůstky), pak $E[M_\tau]=E[M_0]$.
+**Definice [Z PAMĚTI – ověřit; standardní definice, neověřitelné v cyklu 4: zdroj není na arXiv a relace smí jen arXiv]:** $M$ je martingal vůči filtraci $(\mathcal F_t)$, pokud je adaptovaný, $E|M_t|<\infty$ a $E[M_t\mid\mathcal F_s]=M_s$ pro $s\le t$.
+**Věta o volitelném zastavení [OVĚŘENO cyklus 4 jen pro omezený případ: vlastní odvození + Monte Carlo bariéry (sekce níže); obecné podmínky stejnoměrné integrability zdrojem nepotvrzeny, neověřitelné v cyklu 4: zdroj není na arXiv a relace smí jen arXiv]:** je-li $\tau$ zastavovací čas a platí $\tau\le T<\infty$ (nebo $M^\tau$ je stejnoměrně integrovatelný, nebo $\tau<\infty$ s omezenými přírůstky), pak $E[M_\tau]=E[M_0]$.
 Podmínky jsou podstatné: bez nich věta neplatí. Protipříklad **[ODVOZENO]**: $\tau=\inf\{t:W_t=1\}$ je skoro jistě konečný, $W_\tau=1$, tedy $E[W_\tau]=1\ne0=E[W_0]$ (martingal není omezený).
 Obchodní podoba: „zdvojovací“ strategie (dvojnásobek sázky po ztrátě) je martingal bez omezení a obrovská rizika; v reálu brání omezení kapitálu/margin. Žádná zastavovací strategie nevyrobí kladné očekávání z martingalu, pokud věta platí.
 **Bariérová pravděpodobnost [ODVOZENO; důkaz vyžaduje větu o zastavení pro omezený martingal]:** $X_t=\mu t+\sigma W_t$ (log-cena nebo ekvita v GBM aproximaci), $\mu\ne0$.
@@ -96,24 +98,24 @@ směrodatná chyba odhadu $\mu$ z $T$ let je $\sigma/\sqrt T$ **[ODVOZENO: Var($
 U perpetuálních futures s funding rate a nekompletním trhem (skoky, stochastická vol) $Q$ **není** jednoznačné (jen existuje), dopočet dává interval cen; v kapitole netvrdím, jak funding vstupuje do $\Theta$ (nečteno).
 
 ## 6. Feynman–Kac
-**Tvrzení [Z PAMĚTI – ověřit; v Jacquierových poznámkách je v TOC jako sekce 3.2.1, tělo sekce jsem nečetl]:** $u(t,x)=E[e^{-\int_t^Tr\,ds}\,\phi(X_T)\mid X_t=x]$ pro $dX=\mu(X)dt+\sigma(X)dW$ řeší
+**Tvrzení [OVĚŘENO cyklus 4: vlastní odvození Itôovým lemmatem (viz níže); BS PDE vychází s reziduem 0 (sympy); Jacquier 3.2.1 nedostupný]:** $u(t,x)=E[e^{-\int_t^Tr\,ds}\,\phi(X_T)\mid X_t=x]$ pro $dX=\mu(X)dt+\sigma(X)dW$ řeší
 $$u_t+\mu u_x+\tfrac12\sigma^2u_{xx}-ru=0,\quad u(T,x)=\phi(x).$$
 **Odvození směru (PDR ⇒ očekávání) [ODVOZENO z Itôova lemmatu a martingalu]:** aplikuj Itô na $e^{-r(s-t)}u(s,X_s)$ (konstantní $r$): drift je $e^{-r(s-t)}(u_s+\mu u_x+\tfrac12\sigma^2u_{xx}-ru)=0$, zbývá stochastický integrál. Je-li to skutečný martingal
 (podmínky integrability, Itôova isometrie z sekce 2), pak $u(t,x)=E[e^{-r(T-t)}u(T,X_T)]=E[e^{-r(T-t)}\phi(X_T)]$. Potřebná je právě integrabilita – jinak jde jen o lokální martingal a identita může selhat (reálná past u modelů s nekonečnými momenty).
 **Použití:** ocenění přes PDR i simulaci jsou ekvivalentní; Black–Scholes dostaneme dosazením $\mu=rx$, $\sigma(x)=\sigma x$. U modelů s více faktory (Heston) je PDR 2D, jinde se používá charakteristická funkce.
 
 ## 7. Modely volatility
-### 7.1 GARCH(1,1) [Z PAMĚTI – ověřit; žádný zdroj čten]
+### 7.1 GARCH(1,1) [stacionarita a poločas: OVĚŘENO cyklus 4: vlastní odvození, $E[\sigma^2_{t+k}-\bar\sigma^2]=(\alpha+\beta)^k(\sigma_t^2-\bar\sigma^2)$; podmínky $\omega>0,\alpha,\beta\ge0$ a omezení modelu: Z PAMĚTI – neověřitelné, Bollerslev 1986 není na arXiv]
 Pro výnos $r_t=\sigma_t z_t$, $z_t$ iid, $E z=0$, $Ez^2=1$:
 $$\sigma_t^2=\omega+\alpha r_{t-1}^2+\beta\sigma_{t-1}^2,\qquad \omega>0,\ \alpha,\beta\ge0.$$
 Stacionarita (kovariančně) pro $\alpha+\beta<1$ s $E[r^2]=\omega/(1-\alpha-\beta)$ **[ODVOZENO: vezmi $E$ a dosaď stacionární hodnotu]**. Persistence $\alpha+\beta$ určuje poločas šoku $\ln 0{,}5/\ln(\alpha+\beta)$ (dnů při denních datech).
 Omezení: symetrický (nezachytí leverage – u kryptu vazba je nejasná, nečteno), exponenciální pokles autokorelace $r^2$, zatímco empiricky je pokles pomalejší (viz rough vol níže).
-### 7.2 Heston [Z PAMĚTI – ověřit]
+### 7.2 Heston [Z PAMĚTI – ověřit; neověřitelné v cyklu 4: zdroj není na arXiv a relace smí jen arXiv (Heston 1993)]
 $$dS=\mu S\,dt+\sqrt v\,S\,dW^{(1)},\quad dv=\kappa(\theta-v)\,dt+\xi\sqrt v\,dW^{(2)},\quad d\langle W^{(1)},W^{(2)}\rangle=\rho\,dt.$$
-$\kappa$ rychlost návratu, $\theta$ dlouhodobý rozptyl, $\xi$ vol-of-vol, $\rho$ korelace (pro akcie záporná = leverage). Feller: $2\kappa\theta\ge\xi^2$ ⇒ $v$ nedosáhne nuly **[Z PAMĚTI – ověřit]**.
+$\kappa$ rychlost návratu, $\theta$ dlouhodobý rozptyl, $\xi$ vol-of-vol, $\rho$ korelace (pro akcie záporná = leverage). Feller: $2\kappa\theta\ge\xi^2$ ⇒ $v$ nedosáhne nuly **[OVĚŘENO cyklus 4: vlastní odvození přes scale funkci $s'(v)=v^{-2\kappa\theta/\xi^2}e^{2\kappa v/\xi^2}$ (sympy); $\int_0 s'=\infty\iff2\kappa\theta/\xi^2\ge1$; Fellerův test jako takový nečten]**.
 Vlastnost: afinní model, charakteristická funkce log-ceny je v uzavřené formě (proto kalibrace na opce). Nevýhoda: $v$ je Markov, ergo hladká a s pamětí jen exponenciální; empirická hrubost (7.3) v modelu chybí.
 ### 7.3 Rough volatility (odkaz na kap. 06)
-Gatheral–Jaisson–Rosenbaum (arXiv:1410.3394, **jen abstrakt přes WebFetch-souhrn**) [ZDROJ]: log-volatilita se chová jako zlomkový Brownův pohyb s Hurstovým exponentem $H$ „řádu 0,1“ na libovolné rozumné škále;
+Gatheral–Jaisson–Rosenbaum (arXiv:1410.3394, **cyklus 4: abstrakt ověřen v plném PDF, text shodný; zbytek nečten**) [ZDROJ, OVĚŘENO cyklus 4: abstrakt PDF]: log-volatilita se chová jako zlomkový Brownův pohyb s Hurstovým exponentem $H$ „řádu 0,1“ na libovolné rozumné škále;
 model RFSV se zlepšuje předpovědi realizované volatility; klasické testy persistence mohou na RFSV datech falešně ukazovat dlouhou paměť. Spojitost s HFT a štěpením objednávek je v abstraktu tvrzena.
 Mikrostrukturní základ (Hawkesovy procesy blízko kritičnosti → hrubé trajektorie volatility) je v kapitole 06 (El Euch–Fukasawa–Rosenbaum 2016, jen abstrakt); zde nic nového netvrdím.
 **Nepřečteno:** přesná definice RFSV, odhady $H$ po aktivech, a zda platí pro BTC/ETH.
@@ -124,11 +126,11 @@ Mikrostrukturní základ (Hawkesovy procesy blízko kritičnosti → hrubé traj
 **Zkreslení naivní RV [ZDROJ: eq. 10–12]:**
 $$E([Y,Y]_T\mid X)=[X,X]_T+2n\eta^2,\qquad \mathrm{Var}([Y,Y]_T\mid X)=4nE\varepsilon^4+O_p(1).$$
 Zkreslení roste lineárně s počtem pozorování $n$: čím častěji vzorkujeme, tím hůř. (Intuice **[ODVOZENO]**: přírůstek $\varepsilon_{i+1}-\varepsilon_i$ má rozptyl $2\eta^2$, $n$ přírůstků.)
-Odhad šumu [ZDROJ]: $\hat\eta^2=[Y,Y]_T/(2n)$, $\sqrt n(\hat\eta^2-\eta^2)\to N(0,E\varepsilon^4)$. (V extrakci je symbol $\eta$; správně je pravděpodobně $\eta^2$, viz Nesrovnalosti.)
+Odhad šumu [ZDROJ]: $\hat\eta^2=[Y,Y]_T/(2n)$, $\sqrt n(\hat\eta^2-\eta^2)\to N(0,E\varepsilon^4)$. **[OVĚŘENO cyklus 4: vlastní odvození + simulace: $E[Y,Y]=[X,X]+2n\eta^2$ (6000 vs 5998), $\mathrm{Var}=4nE\varepsilon^4$ (36 000 vs 36 990); odhadovaný parametr je tedy $\eta^2$, ne $\eta$]**
 **Two-scale estimátor (TSRV) [ZDROJ: eq. 13, 31–33]:** rozdělit mřížku na $K$ podmřížek, průměr $[Y,Y]^{(avg)}=\frac1K\sum_k[Y,Y]^{(k)}$, s $\bar n=(n-K+1)/K$:
 $$\widehat{\langle X,X\rangle}_T=[Y,Y]^{(avg)}_T-\frac{\bar n}{n}[Y,Y]^{(all)}_T.$$
 Druhý člen odhaduje a odečítá šumové zkreslení $2\bar n\hat\eta^2$.
-**Chyby [ZDROJ: Thm 1–4]:** šumová chyba $\sqrt{K/n}(\dots)\to 2\sqrt{E\varepsilon^4}\,Z$; diskretizační chyba $\to N(0,\sigma^2)$ s $\sigma^2=\tfrac83\int\sigma_t^4dt$ pro ekvidistantní mřížku. Optimum $K=c\,n^{2/3}$, rychlost $n^{1/6}$ (tedy $n^{-1/6}$ pro chybu), limita smíšeně normální.
+**Chyby [ZDROJ: Thm 1–4]:** šumová chyba $\frac{K}{\sqrt n}(\dots)\to 2\sqrt{E\varepsilon^4}\,Z$ **[OPRAVENO cyklus 4: bylo $\sqrt{K/n}$; vlastní odvození: $\mathrm{Var}([\varepsilon,\varepsilon]^{avg})\approx4nE\varepsilon^4/K^2$, simulace 39,6 vs 40,0; platí pro průměr podmřížek, u plného TSRV se $\varepsilon^2$ členy ruší a zbývá rozptyl $\approx8n\eta^4/K^2$, simulace 26,6 vs 26,7]**; diskretizační chyba $\to N(0,\sigma^2)$ s $\sigma^2=\tfrac83\int\sigma_t^4dt$ pro ekvidistantní mřížku **[NEPOTVRZENO cyklus 4: vlastní Monte Carlo (σ=1, n=6000, K=30, 2000 běhů) dává pro průměr podmřížek $\mathrm{Var}\approx\tfrac43\tfrac Kn\int\sigma^4$ (0,00645 vs 0,00667), ne $\tfrac83$; $\tfrac83$ je patrně chyba výtahu; ZMA text nedostupný, NBER mimo povolené domény]**. Optimum $K=c\,n^{2/3}$, rychlost $n^{1/6}$ (tedy $n^{-1/6}$ pro chybu), limita smíšeně normální.
 Konstanty optimálního $c$ jsou v extrakci nečitelné; nepřevádím je.
 **Reálná omezení:** (a) ZMA předpokládají iid šum nezávislý na $X$ – u řádných LOB s priority-based dynamikou to neplatí (šum závisí na spreadu, objemu, směru obchodu; hlavní omezení, v textu rozšířeno až v pozdějších studiích, které jsem nečetl);
 (b) žádná empirická data ZMA, jen simulace/konstanty; pro krypto nic spočítáno; (c) kapitola nerozhoduje o vzorkování 5 min vs. 1 min, to je empirická otázka (cyklus 3).
@@ -139,21 +141,21 @@ Konstanty optimálního $c$ jsou v extrakci nečitelné; nepřevádím je.
 Pro $y=r(x)+\epsilon$, $E\epsilon=0$, $\mathrm{Var}\,\epsilon=\sigma^2$, nezávislý odhad $\hat r$:
 $$E\big[(y-\hat r(x))^2\big]=\sigma^2+\big(E\hat r(x)-r(x)\big)^2+\mathrm{Var}(\hat r(x)).$$
 [ZDROJ: CMU Sec. 1.2 eq. 2]; důkaz [ODVOZENO]: přičti a odečti $E\hat r$, křížové členy mají nulovou střední hodnotu (nezávislost $\epsilon$ na $\hat r$; $E[\hat r-E\hat r]=0$).
-Trénovací chyba je „příliš optimistická“ [ZDROJ: CMU Sec. 1.3], protože model je fitován na týchž datech. Rozdíl (optimismus) pro lineární model s $d$ parametry: $E[\mathrm{Err}_{in}]-E[\mathrm{err}_{train}]=2d\sigma^2/N$ **[Z PAMĚTI – ověřit]** (ESL; z odvození $\frac2N\sum_i\mathrm{Cov}(\hat y_i,y_i)$ a $\mathrm{tr}(H)=d$).
-Tím vzniká $C_p=\mathrm{err}+2d\hat\sigma^2/N$ a AIC **[Z PAMĚTI – ověřit]** (CMU poznámky tyto vzorce neobsahují).
+Trénovací chyba je „příliš optimistická“ [ZDROJ: CMU Sec. 1.3], protože model je fitován na týchž datech. Rozdíl (optimismus) pro lineární model s $d$ parametry: $E[\mathrm{Err}_{in}]-E[\mathrm{err}_{train}]=2d\sigma^2/N$ **[OVĚŘENO cyklus 4: vlastní odvození $\tfrac2N\sum\mathrm{Cov}(\hat y_i,y_i)=2\sigma^2\mathrm{tr}(H)/N$ a simulace $N=40,d=6$, 20 000 opakování: 0,296 vs 0,300; ESL nedostupný]** (ESL; z odvození $\frac2N\sum_i\mathrm{Cov}(\hat y_i,y_i)$ a $\mathrm{tr}(H)=d$).
+Tím vzniká $C_p=\mathrm{err}+2d\hat\sigma^2/N$ a AIC **[$C_p$: OVĚŘENO cyklus 4: vlastní odvození z optimismu výše; AIC: Z PAMĚTI – neověřitelné, Akaike není na arXiv]** (CMU poznámky tyto vzorce neobsahují).
 ### 9.2 Ridge a lasso
-Ridge: $\hat\beta=\arg\min\|y-X\beta\|^2+\lambda\|\beta\|^2=(X^TX+\lambda I)^{-1}X^Ty$ [Z PAMĚTI – ověřit; standardní, snadno ověřitelné derivací].
+Ridge: $\hat\beta=\arg\min\|y-X\beta\|^2+\lambda\|\beta\|^2=(X^TX+\lambda I)^{-1}X^Ty$ [OVĚŘENO cyklus 4: vlastní odvození derivací; SVD tvar $X\hat\beta=\sum u_j\frac{d_j^2}{d_j^2+\lambda}u_j^Ty$ číselně potvrzen].
 Pro $X=UDV^T$ (SVD) **[ODVOZENO]** je $X\hat\beta_{ridge}=\sum_j u_j\frac{d_j^2}{d_j^2+\lambda}u_j^Ty$: směry s malou $d_j$ (kolineární, málo informace) se potlačí nejvíc. Zkreslení roste, rozptyl klesá.
 Lasso: $\min\tfrac12\|y-X\beta\|^2+\lambda\|\beta\|_1$; pro ortonormální $X$ **[ODVOZENO]** řešení je soft-thresholding $\hat\beta_j=\mathrm{sign}(\hat\beta^{ols}_j)\,(|\hat\beta^{ols}_j|-\lambda)_+$ (výběr proměnných). Ridge škáluje, lasso nuluje.
-Bayesovské čtení **[Z PAMĚTI – ověřit]**: ridge = MAP s Gaussovým priorem, lasso = MAP s Laplaceovým priorem.
+Bayesovské čtení **[OVĚŘENO cyklus 4: vlastní odvození, $-\log$ posterioru $=\|y-X\beta\|^2/2\sigma^2+\|\beta\|^2/2\tau^2$, tedy $\lambda=\sigma^2/\tau^2$; Laplace prior dá $\ell_1$]**: ridge = MAP s Gaussovým priorem, lasso = MAP s Laplaceovým priorem.
 **Poznámka k finančním datům:** $\lambda$ se ladí na datech → je to další stupeň volnosti a započítává se do počtu pokusů $N$ z kap. 09. Regularizace snižuje rozptyl odhadu, ale nechrání proti výběru nejlepšího z mnoha modelů.
 ### 9.3 Křížová validace a její selhání v časových řadách
 K-fold [ZDROJ: CMU Sec. 2.3]: $CV_k=\frac1{n_k}\sum_{i\in F_k}(y_i-\hat r^{(-k)}(x_i))^2$, $CV=\frac1K\sum_kCV_k$. Aproximace $\mathrm{Var}(CV)\approx\frac1K\mathrm{Var}(CV_1)$ platí jen pro malé $K$ a nezávislé foldy [ZDROJ: CMU Sec. 2.4] (u $K=n$ jsou foldy silně korelované).
 CMU poznámky časové řady **neřeší** [ZDROJ].
-**Selhání u časových řad [ODVOZENO logikou + Z PAMĚTI – ověřit konkrétní velikost]:** (i) náhodné foldy míchají minulost a budoucnost → trénuje se na datech po testovacím bodě (look-ahead); (ii) sériová závislost a překrývající se štítky (např. $h$-denní výnos) → testovací pozorování jsou korelovaná s trénovacími sousedy → CV podhodnotí chybu;
+**Selhání u časových řad [ODVOZENO logikou + Z PAMĚTI – ověřit konkrétní velikost; v cyklu 4 neověřitelné: ESL/de Prado nejsou na arXiv]:** (i) náhodné foldy míchají minulost a budoucnost → trénuje se na datech po testovacím bodě (look-ahead); (ii) sériová závislost a překrývající se štítky (např. $h$-denní výnos) → testovací pozorování jsou korelovaná s trénovacími sousedy → CV podhodnotí chybu;
 (iii) nestacionarita → budoucnost nepodobná průměru minulosti. Léčení: purged CV a embargo (kap. 09), walk-forward.
 **Protisměr [ZDROJ: Bergmeir–Hyndman–Koo 2018, CSDA 120, jen abstrakt/souhrn přes ideas.repec]:** pro **čistě autoregresní** modely s nekorelovanými chybami (model obsahuje správný) je standardní K-fold CV platné a podle simulací lepší než out-of-sample hold-out. Platí tedy podmíněně; u modelů se skrytou strukturou nebo selháním specifikace se důvody (i)–(iii) vrací.
-Doplněk **[Z PAMĚTI – ověřit]** (ESL kap. 7): pravidlo jedné směrodatné chyby, a hlavně že **výběr proměnných musí proběhnout uvnitř smyčky CV** (jinak optimistický zkreslený odhad).
+Doplněk **[Z PAMĚTI – ověřit; v cyklu 4 neověřitelné: ESL (hastie.su.domains) nedostupný, host mimo povolené domény]** (ESL kap. 7, patrně §7.10): pravidlo jedné směrodatné chyby, a hlavně že **výběr proměnných musí proběhnout uvnitř smyčky CV** (jinak optimistický zkreslený odhad).
 
 ---
 
@@ -188,7 +190,7 @@ Doplněk **[Z PAMĚTI – ověřit]** (ESL kap. 7): pravidlo jedné směrodatné
 | MIT OCW 18.S096 (Fall 2013), Lecture 18 „Itô calculus“ (lecture notes) | https://ocw.mit.edu/courses/18-s096-topics-in-mathematics-with-applications-in-finance-fall-2013/ef2c66c8079ba656210ad1fd4a5e2fa8_MIT18_S096F13_lecnote18.pdf | Celé přes WebFetch výtah (Itô, isometrie, Girsanov); nečteno doslova |
 | Jacquier, *Advanced Mathematical Dev. of Probability* (Imperial) | https://www.ma.imperial.ac.uk/~ajacquie/IC_AMDP/IC_AMDP_Docs/AMDP.pdf | Prvních 100 000 z 120 000 znaků, výtah (QV, Itô, Girsanov, RN); FK a Heston nečteny |
 | Zhang, Mykland, Aït-Sahalia (2005), JASA 100: „A Tale of Two Time Scales“ (NBER w10111) | https://www.nber.org/papers/w10111.pdf | Výtah (model, TSRV, Thm 1–4); konstanty nečitelné |
-| Gatheral, Jaisson, Rosenbaum (2014/2018): „Volatility is rough“ | https://arxiv.org/abs/1410.3394 | Jen abstrakt (přes souhrn) |
+| Gatheral, Jaisson, Rosenbaum (2014/2018): „Volatility is rough“ | https://arxiv.org/abs/1410.3394 | Cyklus 4: plný PDF staženo (pdftotext), ověřen abstrakt a $H\approx0{,}1$; zbytek nečten |
 | Bergmeir, Hyndman, Koo (2018), CSDA 120: validita CV pro AR | https://ideas.repec.org/a/eee/csdana/v120y2018icp70-83.html | Jen abstrakt/souhrn |
 | Tibshirani, CMU „Error and validation“ (poznámky) | https://www.stat.cmu.edu/~ryantibs/advmethods/notes/errval.pdf | Celé přes výtah (bias–variance, CV) |
 | Hastie, Tibshirani, Friedman, *ESL* 2nd ed., kap. 3, 7 | https://hastie.su.domains/ElemStatLearn/ | **Nepřečteno** (PDF nedostupné, viz začátek) |
@@ -198,5 +200,5 @@ Doplněk **[Z PAMĚTI – ověřit]** (ESL kap. 7): pravidlo jedné směrodatné
 2. Rough Heston a rough Bergomi: El Euch–Rosenbaum (2019), Bayer–Friz–Gatheral (2016); odhad $H$ pro BTC/ETH.
 3. Konzistentní odhad integrované volatility při šumu závislém na LOB: Barndorff-Nielsen–Hansen–Lunde–Shephard (2008, realised kernels), Jacod–Li–Mykland–Podolskij–Vetter (2009, pre-averaging).
 4. Girsanov v nekompletních trzích a perpetuálních futures s funding rate: ocenění perp (např. Ackerer–Hugonnier–Jermann 2023) – ověřit.
-5. Optional stopping a bariéry při diskrétním hlídání: Broadie–Glasserman–Kou (1997) korekce $e^{\pm0{,}5826\sigma\sqrt{\Delta t}}$ [Z PAMĚTI – ověřit].
+5. Optional stopping a bariéry při diskrétním hlídání: Broadie–Glasserman–Kou (1997) korekce $e^{\pm0{,}5826\sigma\sqrt{\Delta t}}$ [OVĚŘENO cyklus 4 jen konstanta: $-\zeta(1/2)/\sqrt{2\pi}=0{,}58260$ (mpmath); znění věty a směr posunu bariéry nečteny].
 6. Cross-validation v závislých datech: Racine (2000), Burman–Chow–Nolan (1994, h-block CV); porovnání s purged/embargo z kap. 09.

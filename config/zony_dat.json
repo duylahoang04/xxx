@@ -1,6 +1,6 @@
 {
  "_popis": "Zóny dat pro strážce (scripts/strazce_dat.py). 'videno' = zóna už použitá k testu; výsledek na ní nemůže nic potvrdit. Mění se jen přes strážce nebo ručně s důvodem v POSTUP.md. PAPER = budoucí data z paper tradingu (jediná čistá zóna NQ od 21. 12. 2026).",
- "n_historie": 124,
+ "n_historie": 128,
  "nq_1m": {
   "soubor": "/mnt/project-files/data/nq_1m_2010-2026_adj.parquet",
   "zony": {
@@ -99,6 +99,126 @@
   "videno": {
    "IS": "vždy (ladění)",
    "OOS": "S24 21. 12. 2026"
+  }
+ },
+ "_n_historie_pozn": "124 → 128 dne 22. 12. 2026: 4 varianty prohlédnuté na FX 2012–2019 při návrhu S28 (bez filtru, obrat proti pohybu, filtr volatility, výběr noh).",
+ "fx_1m": {
+  "soubor": "/mnt/project-files/data/s28/*_1m_2012_2026.parquet",
+  "zony": {
+   "IS": [
+    "2012-01-01",
+    "2019-12-31"
+   ],
+   "OOS": [
+    "2020-01-01",
+    "2025-11-30"
+   ],
+   "HOLDOUT": [
+    "2025-12-01",
+    "2026-11-30"
+   ]
+  },
+  "videno": {
+   "IS": "vždy (ladění)",
+   "OOS": "S28 22. 12. 2026",
+   "HOLDOUT": "S28 22. 12. 2026"
+  }
+ },
+ "ger40_1m": {
+  "soubor": "/mnt/project-files/data/s29/ger40_1m_utc.parquet (HistData bid, scripts/data_indexy_cisti.py)",
+  "zony": {
+   "OOS": [
+    "2010-12-01",
+    "2025-11-30"
+   ],
+   "HOLDOUT": [
+    "2025-12-01",
+    "2026-11-30"
+   ]
+  },
+  "videno": {
+   "OOS": "S29 22. 12. 2026",
+   "HOLDOUT": "S30 22. 12. 2026"
+  }
+ },
+ "fra40_1m": {
+  "soubor": "/mnt/project-files/data/s29/fra40_1m_utc.parquet (HistData bid, scripts/data_indexy_cisti.py)",
+  "zony": {
+   "OOS": [
+    "2010-12-01",
+    "2025-11-30"
+   ],
+   "HOLDOUT": [
+    "2025-12-01",
+    "2026-11-30"
+   ]
+  },
+  "videno": {
+   "OOS": "S29 22. 12. 2026"
+  }
+ },
+ "uk100_1m": {
+  "soubor": "/mnt/project-files/data/s29/uk100_1m_utc.parquet (HistData bid, scripts/data_indexy_cisti.py)",
+  "zony": {
+   "OOS": [
+    "2010-12-01",
+    "2025-11-30"
+   ],
+   "HOLDOUT": [
+    "2025-12-01",
+    "2026-11-30"
+   ]
+  },
+  "videno": {
+   "OOS": "S29 22. 12. 2026"
+  }
+ },
+ "eu50_1m": {
+  "soubor": "/mnt/project-files/data/s29/eu50_1m_utc.parquet (HistData bid, scripts/data_indexy_cisti.py)",
+  "zony": {
+   "OOS": [
+    "2010-12-01",
+    "2025-11-30"
+   ],
+   "HOLDOUT": [
+    "2025-12-01",
+    "2026-11-30"
+   ]
+  },
+  "videno": {
+   "OOS": "S29 22. 12. 2026"
+  }
+ },
+ "hk50_1m": {
+  "soubor": "/mnt/project-files/data/s29/hk50_1m_utc.parquet (HistData bid, scripts/data_indexy_cisti.py)",
+  "zony": {
+   "OOS": [
+    "2010-12-01",
+    "2025-11-30"
+   ],
+   "HOLDOUT": [
+    "2025-12-01",
+    "2026-11-30"
+   ]
+  },
+  "videno": {
+   "OOS": "S29 22. 12. 2026"
+  }
+ },
+ "aus200_1m": {
+  "soubor": "/mnt/project-files/data/s29/aus200_1m_utc.parquet (HistData bid, scripts/data_indexy_cisti.py)",
+  "zony": {
+   "OOS": [
+    "2010-12-01",
+    "2025-11-30"
+   ],
+   "HOLDOUT": [
+    "2025-12-01",
+    "2026-11-30"
+   ]
+  },
+  "videno": {
+   "OOS": "S29 22. 12. 2026"
   }
  }
 }

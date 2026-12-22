@@ -3,6 +3,7 @@ kapitola: 04
 tema: Optimální market making (Avellaneda–Stoikov, Guéant–Lehalle–Fernandez-Tapia, Cartea et al.)
 cyklus: 2
 datum: 2026-12-17
+overeno: cyklus 4 (2026-12-17)
 navazuje_na: 01 anatomie LOB a tvorba ceny
 dalsi: 05
 ---
@@ -25,7 +26,7 @@ a obchoduje s protistranami, z nichž část je informovaná. Otázky:
 ---
 
 ## 1. Avellaneda & Stoikov (2008), Quantitative Finance 8(3), 217–224
-Hloubka čtení: celé PDF z autorovy stránky (NYU) přes extrakci WebFetch; výsledky tabulek 1–3 jsem přepočetl.
+Hloubka čtení: celé PDF z autorovy stránky (NYU) přes extrakci WebFetch; výsledky tabulek 1–3 jsem přepočetl. **Cyklus 4: originální PDF se nepodařilo stáhnout (host math.nyu.edu zablokován, HTTP 403) – číslování rovnic a překlepy NEOVĚŘITELNÉ.** Samotné vzorce (rezervační ceny, spread, spready 1,49/1,35/3,02) jsou v cyklu 4 znovu ověřeny nezávislým symbolickým/numerickým výpočtem (sympy): $r^a,r^b$ souhlasí přesně; průměrné spready vycházejí 1,4908 / 1,3489 / 3,0217.
 
 ### 1.1 Model
 - Mid cena: $dS_u=\sigma\,dW_u$, $S_t=s$ (aritmetický Brownův pohyb bez driftu; geometrickou verzi autoři zavrhují, protože
@@ -86,14 +87,14 @@ v modelu, který sám generuje data (stejná $A,k$, Brown, Poisson) – nejde o 
 - Intenzity jsou deterministické, konstantní, závislé jen na vzdálenosti; nezávislé na volatilitě, denní době, stavu knihy.
 - Kotace lze měnit spojitě a zdarma; jedna akcie; bez poplatků; MM nemá vlastní dopad na cenu.
 - Žádný limit zásoby (viz §2), likvidace v $S_T$ bez nákladů, konečný horizont $T$ (u nepřetržitě obchodovaného trhu umělý; AS nabízejí i variantu
-  s nekonečným horizontem a diskontem $\omega$, kterou jsem nemohl z poškozené extrakce spolehlivě rekonstruovat – **[Z PAMĚTI – ověřit]** podmínka $\omega>\tfrac12\gamma^2\sigma^2(q_{max}+1)^2$ uvedená extrakcí).
+  s nekonečným horizontem a diskontem $\omega$, kterou jsem nemohl z poškozené extrakce spolehlivě rekonstruovat – **[Z PAMĚTI – ověřit]** podmínka $\omega>\tfrac12\gamma^2\sigma^2(q_{max}+1)^2$ uvedená extrakcí; **NEOVĚŘITELNÉ cyklus 4: PDF AS nedostupné (403)**).
 - Časový krok musí být větší než typický tick a dost malý, aby dvojitá plnění byla vzácná (AS sekce 3.3).
 - Nemodeluje se **priorita ve frontě, latence ani tick** (diskrétní ceny); optimální kotace je spojitá, reálná je na mřížce.
 
 ---
 
 ## 2. Guéant, Lehalle, Fernandez-Tapia (2013), Math. Financ. Econ. 7(4), 477–507 (arXiv 1105.3115 v5)
-Hloubka čtení: PDF arXiv v5 přes extrakci WebFetch (model, věty, asymptotika, extenze, backtest); důkazy nečteny.
+Hloubka čtení: PDF arXiv v5 přes extrakci WebFetch (model, věty, asymptotika, extenze, backtest); důkazy nečteny. [OVĚŘENO cyklus 4: PDF arXiv 1105.3115v5 doslovně: Prop. 1–5, Věty 1–2, Prop. 3, sekce 5.1, 5.2, 6.6, 7; kontrola vzorců níže.]
 
 ### 2.1 Problém a změna
 Stejný základ jako AS (mid $dS=\sigma dW$, $\lambda(\delta)=Ae^{-k\delta}$, CARA), ale **zásoba je omezená $|q|\le Q$**: na hranici se
@@ -103,7 +104,7 @@ kotace na straně, která by limit porušila, zruší. HJB je pak soustava $2Q+1
 Substituce $u(t,x,q,s)=-\exp(-\gamma(x+qs))\,v_q(t)^{-\gamma/k}$ s
 $$\alpha=\tfrac{k}{2}\gamma\sigma^2,\qquad \eta=A\Big(1+\tfrac\gamma k\Big)^{-(1+k/\gamma)}$$
 dává lineární systém $\dot v_q=\alpha q^2 v_q-\eta(v_{q-1}+v_{q+1})$, $v_q(T)=1$, tj. $v(t)=\exp(-M(T-t))\mathbf 1$ s třídiagonální maticí $M$
-(diagonála $\alpha q^2$, mimo-diagonála $-\eta$) [formu ODE jsem dosadil z uvedené matice $M$; extrakce uvádí jen maticovou formu]. Optimální kotace (Věta 1):
+(diagonála $\alpha q^2$, mimo-diagonála $-\eta$) [OVĚŘENO cyklus 4: GLF Prop. 1–2; ODE $\dot v_q=\alpha q^2v_q-\eta(v_{q-1}+v_{q+1})$ s okrajovými rovnicemi pro $\pm Q$ je v originále doslova, $\alpha=\tfrac k2\gamma\sigma^2$, $\eta=A(1+\gamma/k)^{-(1+k/\gamma)}$, $u=-\exp(-\gamma(x+qs))v_q^{-\gamma/k}$]. Optimální kotace (Věta 1 [OVĚŘENO cyklus 4: GLF Thm 1, platí pro $q\ne Q$ (bid), $q\ne-Q$ (ask)]):
 $$\delta^{b*}(t,q)=\tfrac1k\ln\frac{v_q}{v_{q+1}}+\tfrac1\gamma\ln\!\big(1+\tfrac\gamma k\big),\quad
 \delta^{a*}(t,q)=\tfrac1k\ln\frac{v_q}{v_{q-1}}+\tfrac1\gamma\ln\!\big(1+\tfrac\gamma k\big),$$
 spread $\psi^*=\delta^{a*}+\delta^{b*}=-\tfrac1k\ln\frac{v_{q+1}v_{q-1}}{v_q^2}+\tfrac2\gamma\ln(1+\tfrac\gamma k)$.
@@ -111,7 +112,7 @@ spread $\psi^*=\delta^{a*}+\delta^{b*}=-\tfrac1k\ln\frac{v_{q+1}v_{q-1}}{v_q^2}+
 ### 2.3 Asymptotika $T\to\infty$ (Věta 2) a uzavřená aproximace
 Kvótace konvergují k časově nezávislým limitám, které závisí na $f^0$ – kladném vlastním vektoru nejmenšího vlastního čísla $M$:
 $\delta^{b}_\infty(q)=\tfrac1\gamma\ln(1+\tfrac\gamma k)+\tfrac1k\ln\frac{f^0_q}{f^0_{q+1}}$ (ask symetricky).
-Spojitá aproximace (Prop. 3): $\tilde f^0(x)\propto\exp(-\tfrac12\sqrt{\alpha/\eta}\,x^2)$ (gaussián v $q$), tedy
+Spojitá aproximace (Prop. 3): $\tilde f^0(x)\propto\exp(-\tfrac12\sqrt{\alpha/\eta}\,x^2)$ (gaussián v $q$) [OVĚŘENO cyklus 4: GLF Prop. 3 a následující aproximace – vzorec s $(2q\pm1)/2$ a odmocninou je v originále totožný], tedy
 $$\delta^b_\infty(q)\approx\tfrac1\gamma\ln\!\big(1+\tfrac\gamma k\big)+\tfrac{2q+1}{2}\sqrt{\frac{\sigma^2\gamma}{2kA}\Big(1+\frac\gamma k\Big)^{1+k/\gamma}},\quad
 \delta^a_\infty(q)\approx\tfrac1\gamma\ln\!\big(1+\tfrac\gamma k\big)-\tfrac{2q-1}{2}\sqrt{\cdots},$$
 $$\psi_\infty(q)\approx\tfrac2\gamma\ln(1+\tfrac\gamma k)+\sqrt{\cdots}.$$
@@ -121,16 +122,16 @@ $\tfrac1\gamma\ln(1+\gamma/k)\approx3{,}28$ tick, odmocnina $\approx0{,}068$ tic
 (~0,07 ticku na jednotku $q$) je řádově menší než tick**. To je důležité: v praxi zaokrouhlení na tick řízení zásoby často zcela maskuje (GLF ve svém backtestu zaokrouhlují).
 
 ### 2.4 Extenze v GLF
-- **Drift $\mu$:** ODE získá člen $-\beta q$, $\beta=k\mu$; limitní bid se posune o ≈ $-\mu/(\gamma\sigma^2)$ a ask o $+\mu/(\gamma\sigma^2)$ (aproximace, dle extrakce).
+- **Drift $\mu$:** ODE získá člen $-\beta q$, $\beta=k\mu$; limitní bid se posune o ≈ $-\mu/(\gamma\sigma^2)$ a ask o $+\mu/(\gamma\sigma^2)$ (aproximace) [OVĚŘENO cyklus 4: GLF sekce 5.1, Prop. 4, $\beta=k\mu$; bid $-\mu/(\gamma\sigma^2)$, ask $+\mu/(\gamma\sigma^2)$].
 - **Adverse selection / dopad (parametr $\xi$):** $dS=\sigma dW+\xi dN^a-\xi dN^b$ (cena skočí o $\xi$ po každém plnění). Kvótace se posunou o $\xi/2$, spread se rozšíří o $\xi$,
-  $\eta\to\eta e^{-k\xi/2}$. Je to jednoduchý, ale **parametrický** model informovaného toku.
+  $\eta\to\eta e^{-k\xi/2}$ [OVĚŘENO cyklus 4: GLF Prop. 5, i terminální podmínka $v_q(T)=e^{-k\xi q^2/2}$, kterou kapitola neuvádí]. Je to jednoduchý, ale **parametrický** model informovaného toku.
 - **Srovnávací statika (GLF §6):** vyšší $\sigma^2$ rozšiřuje spread; vyšší $A$ ho zužuje; vyšší $k$ ho zužuje; vliv $\gamma$ je nejednoznačný.
 - **Backtest (§7):** France Telecom, 15. 3. 2012; velikost příkazu = průměrná velikost obchodu (1105 akcií), kvótace zaokrouhlené na tick, obnova po $\Delta t$.
-  Autoři uvádějí P&L ≈ 1400 EUR vs. cca −600 až 800 EUR u naivní strategie 1. úrovně, ale výslovně že jde jen o ilustraci modelu, ne o hodnocení. **Jeden titul, jeden den, in-sample – bez statistické vypovídací hodnoty.**
+  Autoři uvádějí P&L ≈ 1400 EUR (osa Obr. 11 do 1400, přesná koncová hodnota nečitelná z textové vrstvy) vs. naivní strategie 1. úrovně (Obr. 12, osa −600 až 200 EUR; [OPRAVENO cyklus 4: bylo „−600 až 800“, horní mez osy naivní strategie je 200, ne 800; přesná koncová hodnota z textu PDF nezjistitelná]), ale výslovně že jde jen o ilustraci modelu, ne o hodnocení. [OVĚŘENO cyklus 4: FT 15. 3. 2012, 10:00–16:00, ATS = 1105, kvótace zaokrouhleny na tick; $\gamma$ zvoleno libovolně tak, aby zásoba zůstala v ±10 ATS.] **Jeden titul, jeden den, in-sample – bez statistické vypovídací hodnoty.**
 
 ### 2.5 Vztah k AS (podle GLF)
 AS kvótace jsou podle GLF jen Taylorovým rozvojem 1. řádu v čase u $T$; daleko od $T$ jsou optimální kvótace téměř nezávislé na $t$ (konvergence k §2.3).
-GLF tvrdí, že u AS bez limitu zásoby je optimalita a přípustnost kvótací **otevřený problém** (extrakce; tvrzení autorů, neověřoval jsem).
+GLF tvrdí, že u AS bez limitu zásoby je optimalita a přípustnost kvótací **otevřený problém** [OVĚŘENO cyklus 4: GLF závěr, doslova „no proof of optimality is available … admissibility … open problem“].
 
 ---
 
@@ -155,7 +156,7 @@ Pro exponenciální plnění je optimum přesně $\delta^\pm=\max\{\tfrac1{\kapp
 Obecně je rozvoj v malých parametrech ($\phi$, $\alpha$, $E\varepsilon$):
 $\delta^{\pm*}=\delta^\pm_0+\alpha\delta^\pm_\alpha+\ldots$; rizikově neutrální půl-spread $\delta_0>0$ řeší $\delta h'(\delta)+h(\delta)=0$.
 Pro $h=e^{-\kappa\delta}$ vychází $\delta_0=1/\kappa$ (vlastní odvození) – **shoduje se s AS/GLF limitou $\gamma\to0$**, kde půl-spread je $1/k$.
-Uzavřené vzorce (Cor. 4, rov. 16–17) pro symetrické parametry obsahují $E[\int\alpha]$ a člen $(1\mp2q)(T-t)$ – extrakce u koeficientu $B(\delta_0;\kappa)$ nespolehlivá, vzorec zde nepřepisuji **[Z PAMĚTI – ověřit v originále]**.
+Uzavřené vzorce (Cor. 4, rov. 16–17) pro symetrické parametry obsahují $E[\int\alpha]$ a člen $(1\mp2q)(T-t)$ – extrakce u koeficientu $B(\delta_0;\kappa)$ nespolehlivá, vzorec zde nepřepisuji **NEOVĚŘITELNÉ cyklus 4: Oxford ORA zablokováno (403), originál CJR nelze stáhnout; na arXiv tato práce není (hledáno API)**.
 Kvalitativně: kladná alfa → ask se rozšíří (ochrana proti vyzobnutí) a bid se zúží (směrový vstup); člen zásoby tlačí $q$ k nule.
 
 Simulace (5 min, 5000 replikací, cena 100, $\phi\in\{10^{-5},2\cdot10^{-5},4\cdot10^{-5}\}$, náklad likvidace 1 bp a 10 bp): s alfou správně specifikovanou
@@ -176,9 +177,9 @@ Hloubka čtení: extrakce abstraktu, modelu, popisu dat; HJB-QVI zmíněno, nume
 
 ---
 
-## 5. Ho & Stoll (1981), J. Financial Economics 9, 47–73
-**Nečteno** (zdroj není volně dostupný; nezkoušel jsem pirátské kopie). Z paměti **[Z PAMĚTI – ověřit]**: první model dealera jako
-optimalizátora zásoby s rizikovou averzí, spread = kompenzace za držení zásoby a za adverse selection; GLF a AS se na něj odvolávají (GLF abstrakt: „based on Ho and Stoll and AS“ – čteno).
+## 5. Ho & Stoll (1981), J. Financial Economics 9, 47–73 [OVĚŘENO cyklus 4: GLF ref. [17], „Optimal dealer pricing under transactions and return uncertainty“, JFE 9(1), 47–73]
+**Nečteno** (zdroj není volně dostupný; nezkoušel jsem pirátské kopie). Z paměti **[Z PAMĚTI – ověřit; obsah studie cyklus 4 stále nečten, citace ověřena jen přes GLF]**: první model dealera jako
+optimalizátora zásoby s rizikovou averzí, spread = kompenzace za držení zásoby a za adverse selection; GLF a AS se na něj odvolávají (GLF abstrakt: „similar to the one introduced by Ho and Stoll [17] and formalized mathematically by Avellaneda and Stoikov [3]“ – [OVĚŘENO cyklus 4]).
 
 ---
 
@@ -207,6 +208,8 @@ Latenci, frontovou prioritu a tick v těchto čtyřech zdrojích nenacházím mo
 4. **Různé účelové funkce:** AS/GLF = CARA užitek; CJR/Cartea–Wang = riziko-neutrální + $\phi q^2$. $\gamma$ a $\phi$ nejsou přímo převoditelné; GLF to v pozn. pod čarou zmiňují. Srovnávat „optimální spread“ napříč pracemi proto bez převodu nelze.
 5. **CJR – datování:** soubor má na první straně „published July 22, 2014“, ale Příloha A uvádí kalibraci na datech **29. 1. 2018** (INTC). Časově to nemůže být konzistentní s publikací z 2014; buď jde o pozdější revizi/chybně nahraný soubor, nebo překlep. Nelze rozhodnout bez originálu. **Pozn. hlavního výzkumníka [Z PAMĚTI – ověřit]:** práce s tímto názvem vyšla podle mé paměti v *SIAM Review* 60(3), 2018; „Buy low, sell high: a high frequency trading perspective“ je jiná práce ze *SIAM J. Financial Mathematics* 5 (2014). Datování 2018 by tedy sedělo a chyba je spíš v přiřazení časopisu a roku.
 6. **Identifikace práce:** uživatelem zadaná „Buy low sell high“ vs. skutečně přečtená SIFIN 2014 (viz §3); čísla z jedné nelze připisovat druhé.
+8. **GLF vnitřní nesrovnalost (nalezeno cyklus 4):** sekce 6.6 říká, že přímý efekt $\xi$ je „přidat $2\xi$ ke každé kvótě“, ale vzorce v Prop. 5 a v téže sekci dávají $+\xi/2$ ke každé kvótě (spread $+\xi$); správně je $\xi/2$ (konzistentní s Prop. 5 a s kapitolou), „2ξ“ je pravděpodobně překlep autorů.
+9. **Kapitola vs. AS tabulky:** hodnoty zisků/sm. odchylek z Tab. 1–3 AS NEOVĚŘITELNÉ (PDF nedostupné); ověřeny jen spready.
 7. **CJR – koeficient $B(\delta_0;\kappa)$** v extrakci neúplný (čitatel nejasný); neopisuji.
 
 ## Syntéza
@@ -227,16 +230,16 @@ parametr $k$ musí být odhadnut na datech burzy (ne z těchto prací).
 ## Prostudované zdroje
 | Zdroj | URL | Hloubka čtení |
 |---|---|---|
-| Avellaneda & Stoikov (2008), *High-frequency trading in a limit order book*, Quantitative Finance 8(3) | https://math.nyu.edu/~avellane/HighFrequencyTrading.pdf | celé (extrakce WebFetch, symboly poškozené); tab. 1–3 přepočteny |
-| Guéant, Lehalle, Fernandez-Tapia (2013), *Dealing with the inventory risk*, Math. Financ. Econ. 7 | https://arxiv.org/abs/1105.3115 , https://arxiv.org/pdf/1105.3115v5 | abstrakt + model, věty 1–2, Prop. 3, extenze, backtest (extrakce); důkazy nečteny |
-| Cartea, Jaimungal, Ricci, *Algorithmic Trading, Stochastic Control, and Mutually-Exciting Processes* (pravděpodobně SIAM Review 60(3), 2018 [Z PAMĚTI – ověřit]; soubor uvádí 2014) | https://ora.ox.ac.uk/objects/uuid:a43beae7-ed40-4848-b092-6aa1aef4ae96/files/m1969a15b75797755bb674aaeeb4db70b | model, HJB, věty o kvótech, příloha A, tab. 1 (extrakce); důkazy nečteny |
-| Cartea & Wang, *Market Making with Alpha Signals* (preprint 2020) | https://ora.ox.ac.uk/objects/uuid:c2ba6656-8eab-4b2e-a24a-e9e842d1378f/files/s41687h481 | abstrakt, model, data (extrakce); numerické výsledky nečteny |
-| Ho & Stoll (1981), JFE 9 | – | nečteno (jen z paměti) |
+| Avellaneda & Stoikov (2008), *High-frequency trading in a limit order book*, Quantitative Finance 8(3) | https://math.nyu.edu/~avellane/HighFrequencyTrading.pdf | celé (extrakce WebFetch, symboly poškozené); tab. 1–3 přepočteny; **cyklus 4: PDF nedostupné (403), vzorce ověřeny sympy** |
+| Guéant, Lehalle, Fernandez-Tapia (2013), *Dealing with the inventory risk*, Math. Financ. Econ. 7 | https://arxiv.org/abs/1105.3115 , https://arxiv.org/pdf/1105.3115v5 | PDF doslovně (cyklus 4): abstrakt, Prop. 1–5, Věty 1–2, Prop. 3, sekce 5.1, 5.2, 6.6, 7, závěr, reference; důkazy nečteny |
+| Cartea, Jaimungal, Ricci, *Algorithmic Trading, Stochastic Control, and Mutually-Exciting Processes* (pravděpodobně SIAM Review 60(3), 2018 [Z PAMĚTI – ověřit; cyklus 4 NEOVĚŘITELNÉ – ORA zablokováno]; soubor uvádí 2014) | https://ora.ox.ac.uk/objects/uuid:a43beae7-ed40-4848-b092-6aa1aef4ae96/files/m1969a15b75797755bb674aaeeb4db70b | model, HJB, věty o kvótech, příloha A, tab. 1 (extrakce); důkazy nečteny; **cyklus 4: NEOVĚŘITELNÉ (host zablokován, HTTP 403)** |
+| Cartea & Wang, *Market Making with Alpha Signals* (preprint 2020) | https://ora.ox.ac.uk/objects/uuid:c2ba6656-8eab-4b2e-a24a-e9e842d1378f/files/s41687h481 | abstrakt, model, data (extrakce); numerické výsledky nečteny; **cyklus 4: NEOVĚŘITELNÉ (host zablokován, HTTP 403)** |
+| Ho & Stoll (1981), JFE 9(1), 47–73 | – | nečteno; citace ověřena přes GLF ref. [17] (cyklus 4) |
 
 ## Otevřené otázky → další cyklus
 1. **Doslovné čtení originálu AS** (rov. 7, 16–17, 25, 30, infinite-horizon) – ověřit překlepy zjištěné z extrakce.
 2. **Cartea, Jaimungal, Ricci (2014), „Buy low, sell high: a high frequency trading perspective“, SIAM J. Financial Math. 5** – skutečně přečíst, ověřit vazbu na přečtený soubor a datování (nesrovnalost 5).
-3. **Kalibrace $A,k$**: hledat volné práce o odhadu intenzity plnění v LOB; kandidát Cont, Kukanov, Stoikov (2014) „The price impact of order book events“, arXiv 1011.6402 **[Z PAMĚTI – ověřit]**. Učebnice Cartea–Jaimungal–Penalva není volná – nepoužita.
-4. **Priorita fronty a latence v MM**: Moallemi & Yuan (2017) *A model for queue position valuation in a limit order book* **[Z PAMĚTI – ověřit]**; Huang, Lehalle, Rosenbaum (2015) *Simulating and analyzing order book data: the queue-reactive model* (JASA, arXiv 1312.0563 **[Z PAMĚTI – ověřit]**).
+3. **Kalibrace $A,k$**: hledat volné práce o odhadu intenzity plnění v LOB; kandidát Cont, Kukanov, Stoikov (2014) „The price impact of order book events“, arXiv 1011.6402 [OVĚŘENO cyklus 4: arXiv API, J. Financial Econometrics 12(1), 47–88; metadata, text nečten]. Učebnice Cartea–Jaimungal–Penalva není volná – nepoužita.
+4. **Priorita fronty a latence v MM**: Moallemi & Yuan (2017) *A model for queue position valuation in a limit order book* **[Z PAMĚTI – ověřit; cyklus 4 nehledáno]**; Huang, Lehalle, Rosenbaum (2015) *Simulating and analyzing order book data: the queue-reactive model* (arXiv 1312.0563 [OVĚŘENO cyklus 4: arXiv API, název souhlasí; časopis JASA neověřen]).
 5. **MM v kryptu / perpetuálech**: empirické studie fill-rate a adverse selection na krypto burzách (hledat arXiv q-fin.TR) – zatím nic nečteno.
 6. **Převod $\gamma\leftrightarrow\phi$** mezi CARA a kvadratickou penalizací (Cartea–Jaimungal–Penalva, kap. o MM – kniha nepoužita; hledat volný ekvivalent).

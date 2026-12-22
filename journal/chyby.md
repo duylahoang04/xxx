@@ -76,3 +76,32 @@ a kritéria se filtrují podle data. Změna: test nastavuje `S.OOS_END` po impor
 - Proč: plán (simulace) strop 4× po násobení neměl, paper ano; náklad se po změření spreadu neaktualizoval.
 - Změna: velikost i náklad jsou v `paper/konfigurace.json`, počítá je `scripts/paper_ocekavani.py`.
 - Ověření: `tests/test_papir.py`, nezávislý přepis dá stejné obchody i výsledek.
+
+## 22. 12. 2026 – S28: zdroj dat tvrdil špatné časové pásmo
+Co: HistData píše „EST bez letního času“, ale letní čas přepíná (do 2018 podle USA, od 2019 podle Evropy). První běh měl v létě okna o hodinu vedle.
+Proč: věřil jsem popisu zdroje a časy jsem před zamčením neověřil proti nezávislým datům. Dopad: verdikt stejný (0/8), ale OOS se spustil třikrát.
+Změna: u každého nového zdroje nejdřív korelace hodinových výnosů s nezávislým trhem po týdnech s posunem −1/0/+1 h, teprve potom návrh a zámek.
+
+## 22. 12. 2026 – Hrubá čísla vydávaná za výsledek (rešerše roku 2026)
+Co: v souhrnu studií stálo pro S14f 5/2024–8/2025 Sharpe 1,53 a 9/2025–8/2026 0,33. Byla to čísla před náklady; s náklady FTMO je to 1,28 a 0,15.
+Proč: číslo se převzalo z výpočtu agenta bez poznámky o nákladech. Změna: u každého Sharpe v dokumentu musí být, s jakým nákladem je počítaný.
+
+## 22. 12. 2026 – HistData podvrhla jiný index
+Co: soubor GRXEUR (DAX) obsahuje 15. 6. 2020–3. 12. 2023 Euro Stoxx 50. Proč: zdroj zdarma bez kontroly. Dopad: žádný, zachyceno před testem.
+Změna: `scripts/data_indexy_cisti.py` porovnává každý den s oficiálním zavřením z Yahoo a cizí dny vyřadí.
+
+## 22. 12. 2026 – S29 spadl na zápisu do strážce, nepřesné tvrzení o strážci
+Co: první spuštění S29 skončilo chybou dřív, než vypsalo výsledek (jiné jméno testu v `otevri` a v `zapis`). Opraveno, spuštěno znovu, pravidla beze změny.
+A Duyovi jsme řekli, že podobné slabé pokusy laťku nepozorovaně snižují. V našem kódu to neplatilo; skutečné díry byly nezapočtené varianty z návrhu, nezapočtená opakování a chybějící zámek proti poklesu.
+Změna: před zámkem spustit kód nanečisto na umělých datech až po zápis; tvrzení o vlastním kódu nejdřív ověřit v kódu.
+
+## 22. 12. 2026 – S30: porovnání jen na dnech, kde má DAX data
+Co: kritéria S30 srovnávala modely jen mimo díru DAX. Zrovna v díře se S14f dařilo (Sharpe 1,58), takže srovnání S30 lichotilo. S doplněnou dírou je S30 horší v 6 z 6 srovnání.
+Proč: díru jsme brali jako problém DAX, ne jako výběr dnů pro celé portfolio. Našel to nezávislý audit před zprávou Duyovi.
+Změna: když jedné noze chybí data, zamknout i srovnání s doplněnou dírou a ukázat výsledek základního modelu v chybějících dnech. Audit druhým agentem patří do každého testu portfolia.
+Drobnost: zprávy CPI a NFP blokovat podle času New Yorku, ne pevně 14:30 Berlína (opraveno v paperu).
+
+## 22. 12. 2026 – Díra v DAX odhadnutá ze sousedních trhů
+Co: chybějící roky DAX jsme odhadli z Francie, Británie a Euro Stoxx a vyvodili, že S30 je horší než S14f. Skutečná data DAX (FXOpen) daly v těch letech Sharpe 0,38, sousedé byli záporní. S30 a S14f vycházejí nastejno.
+Proč: hledání dat skončilo u prvního zdroje; sousední trh není náhrada za strategii na konkrétním trhu, i když se indexy hýbou spolu.
+Změna: než se díra odhaduje, projít aspoň Hugging Face, brokery a oficiální archivy burz. Odhad ze sousedů uvádět jen jako rozsah, ne jako závěr.

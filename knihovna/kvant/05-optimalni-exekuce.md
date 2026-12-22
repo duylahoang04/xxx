@@ -3,6 +3,7 @@ kapitola: 05
 tema: Optimální exekuce, dopad metapříkazů a konzistence modelů dopadu
 cyklus: 2
 datum: 2026-12-17
+overeno: cyklus 4 (2026-12-17)
 navazuje_na: 01 (sekce 4.2, zákon druhé odmocniny, Tóth 2011), 02 (propagátor)
 ---
 
@@ -155,24 +156,24 @@ OW penalizuje akumulovaný zbytkový dopad, a proto jsou bloky optimální. **Mo
 
 ## 5. Empirie metapříkazů: Bacry, Iuga, Lasnier, Lehalle (2015)
 
-**Data.** Cca 400 000 metapříkazů (398 812), evropské trhy, rok 2010, jeden velký broker (~5 % toku evropských investorů); jen plně provedené v jednom dni.
+**Data.** Cca 400 000 metapříkazů (398 812), evropské trhy, rok 2010, jeden velký broker (~5 % toku evropských investorů); jen plně provedené v jednom dni [OVĚŘENO cyklus 4: Bacry a kol. 2015, Sec. 1, 2.3, Tab. 1].
 Metapříkaz = velký příkaz investora provedený posloupností menších.
 
 **Definice (autoři).** Dočasný dopad = dopad na konci provedení ($t_0+T$); „transientní“ = během provedení (konkávní); rozpad po provedení (konvexní);
 trvalý = limita na extradenním horizontu.
 
 **Odmocninová regrese.** $\Delta P_T=aR^{\gamma}+\varepsilon$, $R$ = denní participace. Odhady: log-log $\gamma\approx0{,}54$ (Tab. 2, R.1), L2 $\approx0{,}45$, L1 $\approx0{,}40$.
-S délkou provedení vychází faktor $1/T^{\gamma}$ s $\gamma\approx0{,}25$ (R.2: koeficienty $-0{,}23$, $-0{,}35$, $-0{,}23$ pro log-log, L2, L1); autoři píšou $\eta\approx\sqrt{R/T}^{\,0{,}25}$ [formulace z výtahu, nejasný zápis].
+S délkou provedení vychází faktor $1/T^{\gamma}$ s $\gamma\approx0{,}25$ (R.2: koeficienty $-0{,}23$, $-0{,}35$, $-0{,}23$ pro log-log, L2, L1); autoři píšou $\eta\simeq\sqrt R\,/\,T^{0{,}25}$ **[OPRAVENO cyklus 4: bylo $\eta\approx\sqrt{R/T}^{\,0{,}25}$; originál Bacry a kol. 2015, §3.2 pod Tab. 2 (R.2), str. 9: „$\eta\simeq\sqrt R/T^{0.25}$“, a ekvivalentně přes rychlost $r\simeq R/T$ (R'.2): $\eta\simeq\sqrt r\times T^{0.25}$]**. [OVĚŘENO cyklus 4: Bacry a kol. 2015, Tab. 2, R.1–R.2, str. 9: koeficienty 0,54/0,45/0,40 a −0,23/−0,35/−0,23 sedí.]
 R² autoři neuvádějí a poznamenávají, že po průměrování bývá zavádějícně vysoké.
 
-**Transientní dopad (během provedení).** $\eta_s\propto s^{\gamma_{tr}}$, $\gamma_{tr}=0{,}64$ celkově; podle délky od ≈0,80 (3–15 min) po ≈0,54 (90–300 min).
-**Rozpad.** Pomalý bezprostředně po skončení, potom rychlejší (dva režimy „nelze vyloučit“, těžko identifikovat); v závěru zmíněn exponent rozpadu kolem 0,6 [kontext z extraktu nejasný, nepoužívat jako Gatheralovo $\gamma$].
+**Transientní dopad (během provedení).** $\eta_s\propto s^{\gamma_{tr}}$, $\gamma_{tr}=0{,}64$ celkově; podle délky od ≈0,80 (3–15 min) po ≈0,54 (90–300 min) [OVĚŘENO cyklus 4: Bacry a kol. 2015, rce (7), Fig. 5, Tab. 3; v originále je překlep: v závorce u rce (7) stojí „$\gamma_{(tr)}=0.68$“, v rovnici a popisku Fig. 5 0,64].
+**Rozpad.** Pomalý bezprostředně po skončení, potom rychlejší (dva režimy „nelze vyloučit“, těžko identifikovat); exponent rozpadu kolem 0,6 **[OVĚŘENO cyklus 4: Bacry a kol. 2015, Závěr: „We fit power laws on the decay of the impact, and find power around 0.6“]**; je to exponent rozpadu v čase po skončení metapříkazu, nezaměňovat s Gatheralovým $\gamma$ (jinak definovaným kontextem; Bacry jejich srovnání neprovádějí).
 Rozpad podle autorů začíná i u velmi dlouhých metapříkazů ještě před koncem provedení (neumějí vysvětlit).
-**Denní měřítko.** Po odstranění tržní (beta) složky žádný trvalý dopad na idiosynkratickou složku; zbytkový trvalý efekt „jde k nule do tuctu dnů“.
+**Denní měřítko.** Po odstranění tržní (beta) složky žádný trvalý dopad na idiosynkratickou složku; zbytkový trvalý efekt „jde k nule do tuctu dnů“ [OVĚŘENO cyklus 4: Bacry a kol. 2015, Závěr, „goes to zero in a dozen of days“; Sec. 5 tuto metodiku přebírá od Brokmann a kol. 2014].
 **Antcipace:** trh neanticipuje velikost metapříkazu.
 
 **Hawkesův model dopadu (HIM).** Intenzity nákupů/prodejů: $\lambda^+_t=\mu+\phi*dJ^-_t+f(r_t)$, $\lambda^-_t=\mu+\phi*dJ^+_t+C\int_{t_0}^tf(r_s)\phi(s-t_0)ds$;
-jádro $\phi(t)=\alpha(\gamma+t)^b$, $b\approx-1{,}5$, $\|\phi\|_1\approx0{,}8456$; $C\in\{0{,}5;0{,}70;0{,}80;0{,}85\}$ pro čtyři skupiny délek.
+jádro $\phi(t)=\alpha(\gamma+t)^b$ ($\gamma=0{,}25$ fixováno), $b\approx-1{,}5$, $\|\phi\|_1\approx0{,}8456$ [OVĚŘENO cyklus 4: Bacry a kol. 2015, Sec. 6, str. 19–20, rce (13)–(14), (18)]; $C\in\{0{,}5;0{,}70;0{,}80;0{,}85\}$ pro čtyři skupiny délek.
 Trvalý efekt konstantního toku: $\eta_\infty=f(r)T(1-C)/(1+\|\phi\|_1)$. $C$ = poměr kontrariánské reakce (rozpad) k reakci stádové (zesílení).
 
 **Omezení (autoři).** „Informační znečištění“ (rozhodnutí obchodovat koreluje s exogenním pohybem ceny, odhad je zkreslen); jeden broker, rok, region, hlavně VWAP/TWAP/PoV;
@@ -207,7 +208,7 @@ Možná vysvětlení (ODHAD, netestováno): Almgren mísí trvalou složku, kter
 6. **Gatheral a empirie:** u autora je $\gamma+\delta\approx1$ „téměř rovnost“, což znamená, že empirické odhady leží přímo na hranici; malá chyba v exponentu ($\gamma=0{,}4$ vs. 0,415) by znamenala porušení. Autor vysvětluje slippage; neověřeno.
 7. **Označení:** $\gamma$ ve třech zdrojích znamená tři různé věci (koeficient trvalého dopadu / exponent rozpadu / exponent participace); $\kappa$ u AC (urgentnost) vs. $r$ u OW (odolnost) nejsou totéž, i když oba jsou „rychlost relaxace“.
 8. **Extrakce Obizhaeva–Wang:** koeficienty Prop. 3 a „konvenční“ náklad v extraktu poškozené; nepoužívat bez ověření v PDF.
-9. **Bacry:** zápis $\eta\approx\sqrt{R/T}^{\,0{,}25}$ je v extraktu nejasný (pravděpodobně $\sqrt R\,/\,T^{0{,}25}$); nutno ověřit v originále.
+9. **Bacry:** zápis $\eta\approx\sqrt{R/T}^{\,0{,}25}$ byl chyba výtahu; originál: $\eta\simeq\sqrt R/T^{0{,}25}$ (**ověřeno cyklus 4**). Překlep v originále: $\gamma_{(tr)}$ 0,64 vs. 0,68 (viz §5). Bacry cituje AC jako Almgren & Chriss (2000), J. Risk 3(2):5–39 a Almgren a kol. (2005b) jako Risk 18:57–62.
 
 ---
 
@@ -229,17 +230,17 @@ Možná vysvětlení (ODHAD, netestováno): Almgren mísí trvalou složku, kter
 ## Prostudované zdroje
 | Zdroj | URL | Hloubka čtení |
 |---|---|---|
-| Almgren, Chriss (2001, prac. verze 2000), *Optimal execution of portfolio transactions*, J. Risk 3(2) | https://www.smallake.kr/wp-content/uploads/2016/03/optliq.pdf (kopie; DOI 10.21314/JOR.2001.041) | extrakce celého textu nástrojem (model, hranice, trajektorie, příklad, omezení); odvození a příklad jsem přepočetl; ne doslova |
-| Almgren, Thum, Hauptmann, Li (2005), *Direct estimation of equity market impact*, Risk | https://www.cis.upenn.edu/~mkearns/finread/costestim.pdf | extrakce (data, odhady, finální rovnice); ne doslova |
-| Obizhaeva, Wang (2013), *Optimal trading strategy and supply/demand dynamics*, J. Financial Markets 16(1) | https://pages.nes.ru/aobizhaeva/OW-2013.pdf | extrakce (model, Prop. 1–3, Tab. 1–2); koeficienty částečně poškozené; čísla Tab. 1 jsem přepočetl |
-| Gatheral (2010), *No-dynamic-arbitrage and market impact*, Quantitative Finance 10(7), 749–759 | https://scispace.com/pdf/no-dynamic-arbitrage-and-market-impact-qft5di1fh4.pdf (kopie; DOI přes RePEc) | extrakce Sec. 2–7; neověřena kopie vůči vydané verzi |
-| Bacry, Iuga, Lasnier, Lehalle (2015), *Market impacts and the life cycle of investors orders*, Market Microstructure and Liquidity | https://arxiv.org/abs/1412.0217 (PDF: https://arxiv.org/pdf/1412.0217) | abstrakt + extrakce celého textu (data, regrese, HIM, omezení); ne doslova |
+| Almgren, Chriss (2001, prac. verze 2000), *Optimal execution of portfolio transactions*, J. Risk 3(2) | https://www.smallake.kr/wp-content/uploads/2016/03/optliq.pdf (kopie; DOI 10.21314/JOR.2001.041) | extrakce celého textu nástrojem (model, hranice, trajektorie, příklad, omezení); odvození a příklad jsem přepočetl; ne doslova; **cyklus 4: originál nedostupný (host zablokován), NEOVĚŘENO proti PDF** |
+| Almgren, Thum, Hauptmann, Li (2005), *Direct estimation of equity market impact*, Risk | https://www.cis.upenn.edu/~mkearns/finread/costestim.pdf | extrakce (data, odhady, finální rovnice); ne doslova; **cyklus 4: originál nedostupný (host zablokován), NEOVĚŘENO proti PDF; pouze vedlejší potvrzení: Bacry 2015 uvádí Almgren a kol. 2005b s mocninou 0,6 a Risk 18:57–62** |
+| Obizhaeva, Wang (2013), *Optimal trading strategy and supply/demand dynamics*, J. Financial Markets 16(1) | https://pages.nes.ru/aobizhaeva/OW-2013.pdf | extrakce (model, Prop. 1–3, Tab. 1–2); koeficienty částečně poškozené; čísla Tab. 1 jsem přepočetl; **cyklus 4: originál nedostupný (host zablokován), NEOVĚŘENO proti PDF** |
+| Gatheral (2010), *No-dynamic-arbitrage and market impact*, Quantitative Finance 10(7), 749–759 | https://scispace.com/pdf/no-dynamic-arbitrage-and-market-impact-qft5di1fh4.pdf (kopie; DOI přes RePEc) | extrakce Sec. 2–7; neověřena kopie vůči vydané verzi; **cyklus 4: originál nedostupný (host zablokován); jediné potvrzení: Bacry 2015 cituje Quantitative Finance 10(7):749–759** |
+| Bacry, Iuga, Lasnier, Lehalle (2015), *Market impacts and the life cycle of investors orders*, Market Microstructure and Liquidity | https://arxiv.org/abs/1412.0217 (PDF: https://arxiv.org/pdf/1412.0217) | abstrakt + extrakce celého textu (data, regrese, HIM, omezení); **cyklus 4: ověřeno proti originálnímu arXiv PDF (pdftotext, Tab. 1–3, rce 7, 11–18, závěr), kromě Appendixů A–B (důkazy, definice algoritmů)** |
 | Tóth a kol. (2011), PRX 1, 021006 | viz kap. 01 | převzato z kap. 01, ne znovu čteno |
 
 ## Otevřené otázky → další cyklus
-1. **Doslovné ověření** poškozených rovnic OW (Prop. 3, Eq. 26) a zápisu $\eta\approx\sqrt{R/T}^{0{,}25}$ v Bacry (originální PDF).
+1. **Doslovné ověření** poškozených rovnic OW (Prop. 3, Eq. 26) v originálním PDF (**cyklus 4: nesplněno**: síť sandboxu zablokovala pages.nes.ru, cis.upenn.edu, smallake.kr, math/courant.nyu.edu, mfe.baruch.cuny.edu; je nutné jiné povolené zrcadlo nebo povolení hostu). Zápis u Bacry je v cyklu 4 vyřešen (viz oprava výše).
 2. **Nelineární dopad a exekuce:** Almgren (2003), *Optimal execution with nonlinear impact functions and trading-enhanced risk*, Appl. Math. Finance 10(1) [citace jen z Wikipedie; neověřeno].
 3. **Transientní dopad a optimální exekuce:** Gatheral, Schied (2013), *Dynamical models of market impact and algorithms for order execution* (Handbook on Systemic Risk) a Alfonsi, Schied, Schulz (2007/2010) [jen jméno z reference u Gatherala; neověřeno].
-4. **Krypto empirie:** studie *A Million Metaorder Analysis of Market Impact on the Bitcoin* (arXiv 1412.4503; autoři neověřeni; objevila se ve výsledcích vyhledávání, nečtena) – ověřit exponent a koeficient na BTC.
-5. **Tři různé exponenty $T$:** nová studie Bouchaud a kol. / Zarinelli, Treccani, Farmer, Lillo (2015), *Beyond the square root: evidence for logarithmic dependence of market impact on size and participation rate* [**Z PAMĚTI – ověřit**] – testuje odmocninu proti logaritmu.
-6. Bouchaud, Bonart, Donier, Gould (2018), *Trades, Quotes and Prices* (kniha, kapitoly o dopadu) – jen pokud je dostupná volná verze; **Z PAMĚTI – ověřit**.
+4. **Krypto empirie:** studie *A Million Metaorder Analysis of Market Impact on the Bitcoin* (arXiv 1412.4503; Donier a Bonart, v3 září 2015 [OVĚŘENO cyklus 4: titulní strana PDF]; v cyklu 4 čten jen abstrakt: čtvercový zákon „na čtyři dekády“, bez čísel koeficientu) – ověřit exponent a koeficient na BTC.
+5. **Tři různé exponenty $T$:** nová studie Bouchaud a kol. / Zarinelli, Treccani, Farmer, Lillo (2015), *Beyond the square root: evidence for logarithmic dependence of market impact on size and participation rate* [**OVĚŘENO cyklus 4: Bacry a kol. 2015, seznam literatury, uvádí „In preparation“; obsah studie dosud nečten, tedy tvrzení „testuje odmocninu proti logaritmu“ vychází jen z názvu**] – testuje odmocninu proti logaritmu.
+6. Bouchaud, Bonart, Donier, Gould (2018), *Trades, Quotes and Prices* (kniha, kapitoly o dopadu) – jen pokud je dostupná volná verze; **Z PAMĚTI – ověřit** [cyklus 4: NEOVĚŘITELNÉ, zdroj nebyl stahován (kniha, neexistuje oficiální volné PDF dohledané v tomto cyklu)].
