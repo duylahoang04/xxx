@@ -57,3 +57,13 @@ Riziko akcie 2 %/σ14, stejným dílem (dělí se nejméně 10), součet pozic n
 
 **Výsledek F (22. 12.): neprošlo nic.** Čistý Sharpe 2005–2018: F1 −2,72, F2 −9,67, F3 −2,54, F4 −1,00, F5 −0,45. Jediná stopa je F5 (průlom první pětiminutovky u akcií s velkým objemem): hrubě 2,20, od 2012 hrubě 3,15, ale vydělá 1,66 bp na stranu a náklad je 2 bp.
 **Dodatek F6 (před výpočtem):** studie tvrdí, že čím větší relativní objem, tím větší zisk. Když to platí, musí zisk na obchod růst s objemem. Zkusím F5 s objemem první pětiminutovky aspoň 1,5×, 2× a 3× průměru (počítá se jako 3 pokusy). Kontroly, které výběr nemění: bez stopu, stop s plněním o 5 bp horším, vstup o minutu později. Pokračuje se jen tehdy, když zisk na stranu roste a u některé hranice přesáhne 4 bp (dvojnásobek nákladu).
+
+**Výsledek F6: neprošlo.** Zisk na stranu roste jen do 1,5× (1,66 → 2,10 → 2,21 → 2,42 bp), pod hranicí 4 bp. Kontroly to potvrdily: 83 % obchodů skončí na stopu, stop s plněním jen o 2 bp horším sebere 40 % zisku, o 5 bp horším všechen, vstup o 5 minut později taky většinu. Zisk stojí na přesném plnění v první minutách po otevření, a to CFD nedá. Rodina F uzavřena (8 pokusů).
+
+## Rodina G: prémie za pojištění proti pohybu (22. 12., před výpočtem)
+Rodiny A–F ukázaly totéž: vsadit na klid přes samotnou cenu (nakupovat propady, prodávat růsty) nic nevydělává, protože za to nikdo neplatí. **Za klid platí jen ten, kdo si kupuje pojištění: kupci opcí.** Jejich cena je dlouhodobě vyšší než skutečné pohyby (Carr a Wu 2009, [Variance Risk Premiums](https://doi.org/10.1093/rfs/hhn038); Israelov a Nielsen 2015, Covered Calls Uncovered). Fondy pojištění kupovat musí, proto prémie nemizí jako chyba lidí.
+**Omezení předem:** opce ani VIX FTMO nemá. Kdyby rodina prošla, je to model mimo FTMO (vlastní účet), a rozhodnout o tom může jen Duy. Test je zdarma a řekne, jestli ty dveře stojí za to.
+Data: denní indexy strategií burzy [Cboe](https://www.cboe.com/us/indices/) (zdarma), od výnosu odečtený úrok z pokladničních poukázek. Do 2018, poloviny do 2004 a od 2005 (G4 a G5 kratší, poloviny podle délky).
+Varianty (5): G1 iron condor CNDR; G2 iron butterfly BFLY; G3 prodej putů PUT bez podílu trhu (beta z předchozích 60 dní); G4 totéž týdně WPUT; G5 prodej krátkých futures VIX (XIV, Yahoo) bez podílu trhu.
+Náklady (ODHAD): 4 bp za měsíční obnovu, 2 bp za týdenní, G5 5 bp za den obratu 5 %. Kritéria stejná jako u ostatních rodin, navíc ukázat nejhorší den a nejhlubší propad, protože prodej pojištění má malé zisky a velké ztráty.
+Předpověď (ODHAD): G3 čistý Sharpe 0,4–0,7, kladné ve dnech, kdy S14f ztrácí; nejhorší den horší než 5 denních odchylek.
