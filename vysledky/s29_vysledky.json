@@ -1,0 +1,235 @@
+{
+ "naklad_bp_strana": {
+  "GER40": 0.34,
+  "FRA40": 0.77,
+  "UK100": 0.56,
+  "EU50": 1.33,
+  "HK50": 2.12,
+  "AUS200": 1.79
+ },
+ "GER40": {
+  "dni": 2877,
+  "sharpe": 0.48,
+  "pol1": 0.533,
+  "pol2": 0.349,
+  "sharpe_2x": 0.208,
+  "sharpe_body": 0.22,
+  "p_boot": 0.0333,
+  "korelace_nq": 0.088,
+  "korelace_nq_vcera": -0.008,
+  "roky": {
+   "2010": -7.57,
+   "2011": 0.39,
+   "2012": 0.94,
+   "2013": 0.23,
+   "2014": 1.02,
+   "2015": 1.47,
+   "2016": -0.53,
+   "2017": -0.17,
+   "2018": 0.96,
+   "2019": -0.32,
+   "2020": -0.28,
+   "2023": -10.61,
+   "2024": 1.12,
+   "2025": 0.83
+  },
+  "krit": {
+   "k1": true,
+   "k2": true,
+   "k3": true,
+   "k4": true,
+   "k5": true
+  },
+  "proslo": true
+ },
+ "EVROPA3": {
+  "dni": 3570,
+  "sharpe": -0.224,
+  "pol1": -0.027,
+  "pol2": -0.48,
+  "sharpe_2x": -0.836,
+  "sharpe_body": -0.55,
+  "p_boot": 0.8054,
+  "korelace_nq": 0.087,
+  "korelace_nq_vcera": -0.033,
+  "roky": {
+   "2011": 0.09,
+   "2012": 1.25,
+   "2013": 0.0,
+   "2014": -0.88,
+   "2015": 1.0,
+   "2016": -1.58,
+   "2017": -1.18,
+   "2018": 1.14,
+   "2019": 0.08,
+   "2020": -0.13,
+   "2021": -1.81,
+   "2022": -0.59,
+   "2023": -3.61,
+   "2024": 0.09,
+   "2025": 0.14
+  },
+  "krit": {
+   "k1": false,
+   "k2": false,
+   "k3": false,
+   "k4": false,
+   "k5": true
+  },
+  "proslo": false
+ },
+ "trhy": {
+  "GER40": {
+   "hrube": 0.753,
+   "dni": 2877,
+   "sharpe": 0.48,
+   "pol1": 0.533,
+   "pol2": 0.349,
+   "sharpe_2x": 0.208,
+   "sharpe_body": 0.22,
+   "obrat_den": 2.23,
+   "bp_na_obrat": 0.77
+  },
+  "FRA40": {
+   "hrube": 0.152,
+   "dni": 3643,
+   "sharpe": -0.502,
+   "pol1": -0.286,
+   "pol2": -0.785,
+   "sharpe_2x": -1.144,
+   "sharpe_body": -0.841,
+   "obrat_den": 2.32,
+   "bp_na_obrat": 0.19
+  },
+  "UK100": {
+   "hrube": 0.245,
+   "dni": 3592,
+   "sharpe": -0.331,
+   "pol1": -0.092,
+   "pol2": -0.623,
+   "sharpe_2x": -0.898,
+   "sharpe_body": -0.587,
+   "obrat_den": 2.23,
+   "bp_na_obrat": 0.25
+  },
+  "EU50": {
+   "hrube": -0.548,
+   "dni": 954,
+   "sharpe": -1.4,
+   "pol1": -1.598,
+   "pol2": -1.239,
+   "sharpe_2x": -2.224,
+   "sharpe_body": -2.005,
+   "obrat_den": 2.22,
+   "bp_na_obrat": -0.88
+  },
+  "HK50": {
+   "hrube": 1.166,
+   "dni": 3406,
+   "sharpe": -0.097,
+   "pol1": -0.096,
+   "pol2": -0.099,
+   "sharpe_2x": -1.328,
+   "sharpe_body": -0.041,
+   "obrat_den": 1.5,
+   "bp_na_obrat": 1.82
+  },
+  "AUS200": {
+   "hrube": 0.271,
+   "dni": 2038,
+   "sharpe": -1.408,
+   "pol1": -0.777,
+   "pol2": -1.618,
+   "sharpe_2x": -2.973,
+   "sharpe_body": -1.92,
+   "obrat_den": 1.65,
+   "bp_na_obrat": 0.23
+  }
+ },
+ "svet_hrube": {
+  "dni": 3753,
+  "sharpe": 0.848,
+  "pol1": 0.916,
+  "pol2": 0.765,
+  "p_boot": 0.0001,
+  "kladnych": 5
+ },
+ "korelace_trhu": {
+  "GER40": {
+   "GER40": 1.0,
+   "FRA40": 0.62,
+   "UK100": 0.36,
+   "EU50": 0.67,
+   "HK50": 0.0,
+   "AUS200": 0.01
+  },
+  "FRA40": {
+   "GER40": 0.62,
+   "FRA40": 1.0,
+   "UK100": 0.43,
+   "EU50": 0.76,
+   "HK50": 0.02,
+   "AUS200": 0.02
+  },
+  "UK100": {
+   "GER40": 0.36,
+   "FRA40": 0.43,
+   "UK100": 1.0,
+   "EU50": 0.4,
+   "HK50": -0.0,
+   "AUS200": 0.04
+  },
+  "EU50": {
+   "GER40": 0.67,
+   "FRA40": 0.76,
+   "UK100": 0.4,
+   "EU50": 1.0,
+   "HK50": 0.05,
+   "AUS200": 0.02
+  },
+  "HK50": {
+   "GER40": 0.0,
+   "FRA40": 0.02,
+   "UK100": -0.0,
+   "EU50": 0.05,
+   "HK50": 1.0,
+   "AUS200": -0.03
+  },
+  "AUS200": {
+   "GER40": 0.01,
+   "FRA40": 0.02,
+   "UK100": 0.04,
+   "EU50": 0.02,
+   "HK50": -0.03,
+   "AUS200": 1.0
+  }
+ },
+ "strazce_S29-GER40": {
+  "typ": "vysledek",
+  "strategie": "S29-GER40",
+  "dataset": "ger40_1m",
+  "zona": "OOS",
+  "prereg": "docs/strategie-s29-prereg.md",
+  "n": 196,
+  "dni": 2877,
+  "sharpe": 0.48,
+  "latka_nahody": 0.956,
+  "dsr": 0.049,
+  "verdikt": "NEPROŠLO",
+  "cas": "2026-12-22T01:07:45+00:00"
+ },
+ "strazce_S29-EVROPA3": {
+  "typ": "vysledek",
+  "strategie": "S29-EVROPA3",
+  "dataset": "ger40_1m",
+  "zona": "OOS",
+  "prereg": "docs/strategie-s29-prereg.md",
+  "n": 197,
+  "dni": 3570,
+  "sharpe": -0.224,
+  "latka_nahody": 0.956,
+  "dsr": 0.0,
+  "verdikt": "NEPROŠLO",
+  "cas": "2026-12-22T01:07:45+00:00"
+ }
+}
