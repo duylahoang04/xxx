@@ -21,7 +21,7 @@ ztrátových měsíců 34 proti 28 z 83, šance FTMO do roka 42 proti 62 %.
 | S28 | 0,0 | −0,9 | −0,4 | −4,4 | −0,8 | 0,6 | −0,2 | 0,0 | 1,9 | 1,4 | 0,3 | **−2,6** |
 | Spolu | −7,7 | 0,5 | 4,2 | −5,0 | −0,7 | 5,0 | −0,3 | 2,0 | 1,7 | 7,3 | 2,2 | **9,2** |
 
-S28 má data jen do 13. 11. 2026 (HistData), za rok 269 obchodů.
+Oba řádky končí 13. 11. 2026, protože data měn (HistData) dál nejsou. S14f za celý listopad má +3,9 % a za leden–listopad +13,7 %. S28 udělala za rok 269 obchodů.
 
 ## Chyba nalezená během testu
 První běh (také 0/8, Sharpe −0,73, `vysledky/s28_vysledky_chybny_cas.json`) měl v létě okna posunutá o hodinu. HistData tvrdí „EST bez letního času“, ve skutečnosti

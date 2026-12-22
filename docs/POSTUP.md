@@ -429,3 +429,7 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Cíl:** vyšší ziskovost S14f bez ladění na viděném Nasdaqu. **Kroky:** plán s 8 variantami zamčen (aabbace) → výběr na 7 cizích trzích → potvrzení NQ do 2018 → ořez kvůli pravidlu FTMO o velikostech → prereg (807104a) → jeden běh na NQ 2019–11/2026 → přepis od nuly.
 - **Výsledek:** Sharpe 1,23 → 1,36, ale jen 3 ze 6 podmínek. Zůstává stín. **Zamítnuto:** výstup na VWAP (Maróy), RSI5, NR4, živá první půlhodina, kontrola po 15 a 60 minutách.
 - **Poznatek:** na challenge nerozhoduje jen Sharpe. Soustředěnější zisk ubere asi 3 p. b. šance při stejném Sharpe. `docs/test-s32.md`. N = 212.
+
+## 22. 12. 2026 10:25 – S27 na roce 2026 (Duy: „Ano, jednou a beze změny pravidel“)
+- Čtení výsledku zamčeno předem (ca7e262), jeden běh, kontrola minulosti i druhý výpočet sedí. 5 nocí, −0,8 %, součet se S14f 0,98 vs 1,06. Uzavřeno jako doplněk. `docs/test-s27.md`.
+- Opravena drobná chyba v `strazce_dat.py stav` (padal na záznamech bez zóny).

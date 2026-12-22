@@ -41,7 +41,7 @@ def main():
                maxdd_pct=[dd(a), dd(b), dd(z)], tri_nejlepsi_noci_pct=round(float(noc.nlargest(3).sum() * s * 100), 2), nejhorsi_noc_pct=round(float(noc.min() * s * 100), 2) if len(noc) else None,
                mesice={str(k): [round(float(x), 2) for x in (m(a)[k], m(b)[k], m(z)[k])] for k in m(a).index}, noci_v_mesici={str(k): int(v) for k, v in akt.groupby(akt.den.dt.to_period("M")).size().items()},
                od_2019=dict(s14f=Z.sh(cel), s27=Z.sh(cz), soucet=Z.sh(cel + cz), ztratove_mesice=[int((x.groupby(x.index.to_period("M")).sum() < 0).sum()) for x in (cel, cel + cz)]),
-               seznam=[dict(vstup=str(t.vstup.date()), gex_mld=round(t.gex / 1e9, 2), pozice=round(t.w0, 2), vynos_pct=round(float(b[t.den] * s * 100), 2)) for t in akt.itertuples()])
+               seznam=[dict(vstup=str(t.vstup.date()), pozice=round(t.w0, 2), vynos_pct=round(float(b[t.den] * s * 100), 2)) for t in akt.itertuples()])
     res["strazce"] = SD.zapis("S27", "nq_1m", "HOLDOUT", PREREG, b.values)
     cteni = "bez závěru (málo nocí)" if len(akt) < 10 else ("zůstává na seznamu" if b.sum() > 0 and res["soucet"] > res["s14f"] else "končí")
     res["cteni"] = cteni
