@@ -56,3 +56,16 @@ for n, k in A.items():
             out[f"{n} | cíl {tp} | {ob}"] = dict(obchodu=N, vyher_pes=round((p > 0).mean() * 100, 1), vyher_opt=round((q > 0).mean() * 100, 1), nula_futures=round(nula(1.3), 1), nula_ftmo=round(nula(2.4), 1),
                 hrube_ticku_pes=round(p.mean(), 2), hrube_ticku_opt=round(q.mean(), 2), ciste_futures=round(f.mean(), 2), ciste_ftmo=round(ft.mean(), 2), t_futures=round(f.mean() / f.std() * N ** .5, 1), t_opt_futures=round((q - 1.3).mean() / q.std() * N ** .5, 1))
 T = pd.DataFrame(out).T; print(T.to_string()); (V / "sv1_vwap.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, default=float))
+
+# Doplněk 22. 12. (prereg docs/strategie-sv2-regrese-prereg.md): jeho filtr VIX < 20 (zavření předchozího dne), cíl 11, stop 10. Spouští se s argumentem "vix" a SV1_DATA.
+import os, sys
+if sys.argv[1:] == ["vix"]:
+    r = json.load(open(Path(os.environ["SV1_DATA"]) / "y_%5EVIX.json"))["chart"]["result"][0]
+    x = pd.Series(r["indicators"]["quote"][0]["close"], pd.to_datetime(r["timestamp"], unit="s", utc=True).tz_convert("America/New_York").normalize().tz_localize(None)).dropna(); x = x[~x.index.duplicated()]
+    vx = x.shift(1).reindex(dny, method="ffill").values; out = {}
+    for n, k in A.items():
+        P, O, S = beh(dn, mm, h, l, c, v, iid, k, 11 * TICK, 10 * TICK, 20 * TICK, 930, 1305, len(dny))
+        for ob, z in {"2010–2018": dny < "2019", "2019–11/2025": dny >= "2019"}.items():
+            p, q = P[z & (vx < 20)] / TICK, O[z & (vx < 20)] / TICK; p, q = p[~np.isnan(p)], q[~np.isnan(q)]; N = len(p); f = p - 1.3
+            out[f"{n} | {ob}"] = dict(obchodu=N, vyher_pes=round((p > 0).mean() * 100, 1), vyher_opt=round((q > 0).mean() * 100, 1), nula_futures=round(11.3 / 21 * 100, 1), nula_ftmo=round(12.4 / 21 * 100, 1), ciste_pes=round(f.mean(), 2), ciste_opt=round((q - 1.3).mean(), 2), t_pes=round(f.mean() / f.std() * N ** .5, 1))
+    print(pd.DataFrame(out).T.to_string()); (V / "sv1_vwap_vix.json").write_text(json.dumps(out, ensure_ascii=False, indent=1, default=float))
