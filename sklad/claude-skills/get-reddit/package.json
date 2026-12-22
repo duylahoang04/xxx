@@ -1,0 +1,10 @@
+{
+  "name": "codex-get-reddit-skill",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Reddit thread browser fallback for the Codex get-reddit skill.",
+  "dependencies": {
+    "playwright-core": "1.58.2"
+  }
+}

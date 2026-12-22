@@ -94,3 +94,8 @@ ODHAD 4 tisíce tokenů) se načítají do každého vlákna, i když je nepouž
 **První použití `residual-edge-analyzer` na S14f** (2019–11/2026, 1 907 dní, čisté výnosy `vysledky/s14f_dny_2010_2026.csv` s nízkým modelem
 nákladů, už viděná data, žádná nová varianta, N se nemění): beta −0,01, alfa 11,4 % ročně, HAC t 4,5, R² 0,002. Stejný závěr jako nezávislý
 audit (beta −0,04, t 3,1): zisk není jen růst Nasdaqu. Není to důkaz do budoucna.
+
+## Doplnění 23. 12. 2026: Duy chce uložit i zbytek
+Verdikty výše zůstávají jako doporučení, ale Duy rozhodl stáhnout vše. Skills jsou ve `sklad/` (rejstřík `sklad/INDEX.md`, nenačítají se do vláken),
+úplné kopie všech 7 repozitářů a modely Kronos v souborech projektu `/mnt/project-files/sklad/`. Omniroute je jen uložený, nespouští se a žádné účty
+se k němu nepřipojují. Kronos: běží v cloudu na procesoru, první test předpovědi volatility viz `docs/kronos-volatilita-prereg.md`.
