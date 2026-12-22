@@ -30,7 +30,7 @@ def vysledky(nq, od=OD):
 
 def main():
     import s14_papir as P
-    v = vysledky(pd.read_parquet(P.ARCHIV)); st = pd.read_csv(DENIK, index_col="den") if DENIK.exists() else pd.DataFrame()
+    v = vysledky(P.bez_rolovani(pd.read_parquet(P.ARCHIV))); st = pd.read_csv(DENIK, index_col="den") if DENIK.exists() else pd.DataFrame()
     x = pd.concat([st, v[~v.index.isin(st.index)]]) if len(st) else v; x.to_csv(DENIK); e = lambda c: ((1 + x[c] / 100).prod() - 1) * 100
     print(f"Stín S32: {len(x)} dní, S32 {e('s32_pct'):+.2f} %, S14f stejným kódem {e('s14f_pct'):+.2f} %, s obchodem {int(x.obchod.sum())} dní.")
 
