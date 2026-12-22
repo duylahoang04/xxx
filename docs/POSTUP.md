@@ -424,3 +424,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Správná data DAX (Duy 9:43):** Dukascopy stahování z cloudu blokuje („Bot blocked“, neobcházeno; oficiální archiv na AWS stojí centy, ale chce účet), archiv Deutsche Börse na AWS je zavřený, FirstRate placený. Nalezen FXOpen přes Hugging Face, bid i ask 2/2020–6/2026.
 - **S31** zámek 2e75dc2: DAX 5/5 (0,45), S30 proti S14f 1/4 → nastejno, základ zůstává S14f. `docs/test-s31.md`. N = 201.
 - **Report S30 pro Duye (9:53):** stejná podoba jako report S14f, `scripts/report_s30.py` → `vysledky/report_s30*`. Výpočet sedí se zamčeným testem (korelace dnů 1,0, liší se 1 den kvůli času zprávy v holdoutu). S30 14 z 16 let v zisku, 18,1 % ročně, propad −20,5 %; S14f 15 z 16, 17,6 %, −17,3 %. Náklady jsou dnešní v bp, starý report S14f je měl v bodech, proto se čísla starších let liší. https://claude.ai/artifact/NWavobpxGZ8HzBMhrbhY6S
+
+### S32: zlepšení S14f (Duy 10:04, volná ruka)
+- **Cíl:** vyšší ziskovost S14f bez ladění na viděném Nasdaqu. **Kroky:** plán s 8 variantami zamčen (aabbace) → výběr na 7 cizích trzích → potvrzení NQ do 2018 → ořez kvůli pravidlu FTMO o velikostech → prereg (807104a) → jeden běh na NQ 2019–11/2026 → přepis od nuly.
+- **Výsledek:** Sharpe 1,23 → 1,36, ale jen 3 ze 6 podmínek. Zůstává stín. **Zamítnuto:** výstup na VWAP (Maróy), RSI5, NR4, živá první půlhodina, kontrola po 15 a 60 minutách.
+- **Poznatek:** na challenge nerozhoduje jen Sharpe. Soustředěnější zisk ubere asi 3 p. b. šance při stejném Sharpe. `docs/test-s32.md`. N = 212.
