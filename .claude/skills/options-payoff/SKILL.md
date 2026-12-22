@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: options-payoff
 description: >
   Render an interactive options payoff chart — expiry P&L plus Black-Scholes theoretical
