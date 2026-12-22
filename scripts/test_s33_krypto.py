@@ -15,9 +15,17 @@ def placebo_t(O, Q, F, od, do, n=1000):
     return (1 + sum(sr(g(np.roll(sm, k, 0))) >= z for k in rng.integers(20, len(sm) - 20, n))) / (n + 1)
 
 
-def placebo_l(x, e, n=1000):
-    rng = np.random.default_rng(1); p = {s: g.v4.values for s, g in x.groupby("s")}; m = e.hrube.mean()
-    return (1 + sum(np.mean(np.concatenate([rng.choice(p[s], k) for s, k in e.s.value_counts().items()])) >= m for _ in range(n))) / (n + 1)
+def placebo_l(x, e, n=10000):
+    """Celý den s událostmi se přesune na náhodný jiný den, kdy byly všechny jeho mince také v top 10 (stejné hodiny, shluky zůstanou).
+    OPRAVA 22. 12. 2026 po prvním běhu OOS: původní společný posun mířil i do měsíců, kdy mince v top 10 nebyla (medián 160 platných obchodů
+    z 234, někdy 0), a vyšlo p 0,144. Obě čísla jsou v docs/test-s33.md."""
+    rng = np.random.default_rng(1); W = x.pivot_table(index="t", columns="s", values="v4").resample("15min").first(); A = W.values; T = len(A)
+    den = W.index.floor("D"); D = den.unique(); vd = W.notna().groupby(den).mean() > .95; M = []
+    for d, g in e.groupby(e.t.dt.floor("D")):
+        off = (D[vd[g.s.unique()].all(axis=1).values] - d).days.values; i = W.index.get_indexer(g.t); j = W.columns.get_indexer(g.s)
+        M.append(np.array([np.nansum(A[np.clip(i + o * 96, 0, T - 1), j]) for o in off if o]))
+    nul = sum(rng.choice(m, n) for m in M) / len(e)
+    return (1 + (nul >= e.hrube.mean()).sum()) / (n + 1)
 
 
 def shluky_t(e):
@@ -41,7 +49,7 @@ if __name__ == "__main__":
     sl, zona = sys.argv[1:3]; nohy = sys.argv[3] if len(sys.argv) > 3 else "TLNK"
     dny = {}
     for j in nohy: dny[j] = SD.otevri("krypto_top10", zona, PR, f"S33{j}")
-    od, do = next(iter(dny.values())); konec = pd.Timestamp(do, tz="UTC") + pd.Timedelta("1D"); O, Q, F = nacti(sl, konec + pd.Timedelta("1D") if zona == "OOS" else None); U = vesmir(O, Q)
+    od, do = next(iter(dny.values())); konec = pd.Timestamp(do, tz="UTC") + pd.Timedelta("1D"); O, Q, F = nacti(sl, str((konec + pd.Timedelta("1D")).date()) if zona == "OOS" else None); U = vesmir(O, Q)
     x = likvidace_priprav(sl, U, od, konec.tz_localize(None), okna=(1, 4)); e = likvidace_udalosti(x)
     f = lambda nas: pd.DataFrame(dict(T=trend(O, Q, F, nas=nas)[od:do], N=novacci(O, Q, F, nas=nas)[od:do], L=likvidace_denne(e, od, konec.tz_localize(None), naklady=16e-4 * nas)))
     D, D2, D0 = f(1), f(2), f(0)
