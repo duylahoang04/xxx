@@ -67,3 +67,13 @@ Data: denní indexy strategií burzy [Cboe](https://www.cboe.com/us/indices/) (z
 Varianty (5): G1 iron condor CNDR; G2 iron butterfly BFLY; G3 prodej putů PUT bez podílu trhu (beta z předchozích 60 dní); G4 totéž týdně WPUT; G5 prodej krátkých futures VIX (XIV, Yahoo) bez podílu trhu.
 Náklady (ODHAD): 4 bp za měsíční obnovu, 2 bp za týdenní, G5 5 bp za den obratu 5 %. Kritéria stejná jako u ostatních rodin, navíc ukázat nejhorší den a nejhlubší propad, protože prodej pojištění má malé zisky a velké ztráty.
 Předpověď (ODHAD): G3 čistý Sharpe 0,4–0,7, kladné ve dnech, kdy S14f ztrácí; nejhorší den horší než 5 denních odchylek.
+
+**Výsledek G: neprošlo, ale poučné.** Prodej pojištění má přesně ten tvar, který hledáme: ve dnech, kdy S14f ztrácí, vydělává (+0,08 denní odchylky, t 2,5) a korelace je −0,15 až −0,21. Jenže od roku 2011 za něj trh neplatí: čistý Sharpe od 12/2010 je −0,15 (CNDR), −0,41 (BFLY), −0,25 (PUT), −0,74 (WPUT) a −0,34 (VIX). Do roku 2004 byl u CNDR 0,52. Denní data PUT začínají až rokem 2007 a místo XIV (Yahoo ho už nemá) je SVXY.
+Dveře „vlastní účet s opcemi“ tedy zatím nestojí za peníze.
+
+## Rodina H: ropa, stříbro a plyn uvnitř dne (22. 12., před výpočtem)
+Když klid sám nevydělává, zbývá druhá cesta: zdroj zisku, který s Nasdaqem nesouvisí a vydělává i ve dnech, kdy S14f ztrácí. Komodity byly dřív odmítnuté jen odhadem nákladů, bez testu.
+Kdo platí: producenti a spotřebitelé, kteří se musí zajistit hned po zprávě o zásobách, a pomalí účastníci; u ropy je pohyb uvnitř dne doložený (Wen, Gong, Ma, Xu 2021, [Intraday momentum and return predictability: Evidence from the crude oil market](https://doi.org/10.1016/j.econmod.2020.03.004)).
+Data: minutové ceny fondů USO, SLV a UNG 2006–2018 (stejný zdroj jako F), 9:30–16:00 New York. Poloviny do 2012 a od 2013.
+Varianty (5): H1 pravidla S14f na ropě, H2 na stříbře, H3 na plynu, H4 ropa jen ve středu po zprávě EIA (směr 10:30–10:35, vstup 10:35, držet do 16:00, bez týdnů s pondělním svátkem), H5 průměr H1–H3 stejným rizikem.
+Náklad na stranu (ODHAD): ropa 3 bp, stříbro 3 bp, plyn 10 bp. Kritéria stejná. Předpověď (ODHAD): H1 hrubě 0,5–1, čistě pod 0,5.
