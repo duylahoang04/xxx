@@ -445,3 +445,7 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Zdroje videí:** YouTube z cloudu chce ověření proti botům, neobcházeno. Pravidla z textových verzí (Elite Trader, youmind, Bookmap) a z výtahu XWJlBBikUc0 v repu.
 - **SV1** zámek 025c430: výběr na 1993–2009, test 2010–11/2026, 5/7 neprošlo; VWAP scalping 0 z 6 variant. `docs/test-sv1-videa.md`. N = 233. První spuštění testu spadlo na chybě ve výpisu A1 před zápisem výsledku, registr vrácen, pravidla beze změny.
 - **Spready FTMO** jsou veřejně živě na ftmo.com/en/symbols (našli agenti). Medián zapsán v `docs/ftmo-spready.md`.
+- **Videa přes Gemini (Duy 14:45):** Duy dal klíč jen na tahle videa, v repu není. Tier List je žebříček nástrojů, ne strategií. Z Rothera vyšel navíc filtr VIX < 20 → doplněk 3 varianty, dál ztrátové (44–49 % výher, potřeba 53,8 %).
+- **SV2** zámek 0e6c832: lineární regrese tří slabých signálů, učení jen z minulosti, 2/7 neprošlo (čistý Sharpe 0,09, 98 % dnů long). `docs/test-sv2-regrese.md`. N = 237.
+- **Matematika doplňku** (`knihovna/vyzkum/2026-12-22-doplnek-matematika.md`): při nulové korelaci pomáhá doplněk od Sharpe ~0,22 a +5 p. b. šance přidá od ~0,54; „vydělává, když S14f ztrácí“ samo skoro nic nepřidá, pomáhá až záporná korelace.
+- **Komodity a praktici:** nula kandidátů, `…-doplnek-komodity.md`, `…-doplnek-praktici.md`. Ropa stojí na FTMO 7–10 bp tam i zpět, vzory dávají 1–5 bp hrubě.

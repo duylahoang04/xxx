@@ -1,7 +1,7 @@
 # Test SV1: strategie z videí od Duye (22. 12. 2026) – nic neprošlo, nejblíž je nákup propadu v USA (5/7)
 
 Prereg `docs/strategie-sv1-videa-prereg.md` (zámek 025c430), skripty `scripts/test_sv1_videa.py`, `scripts/test_sv1_vwap.py`, čísla `vysledky/sv1_*.json`.
-Video z cloudu nejde přehrát (YouTube chce ověření, neobcházíme). Pravidla jsou z textových verzí a z našeho dřívějšího výtahu sesterského videa.
+Pravidla jsou z textových verzí a z našeho dřívějšího výtahu sesterského videa. Odpoledne videa celá zhlédl Gemini (popis níže je jeho, ne můj); co se tím změnilo, je v oddílech 3 až 5.
 
 ## 1. „8 Quant Trading Strategies“ (Quantified Strategies)
 Dvě z osmi jsou placené bez pravidel, jedna potřebuje dluhopisy (FTMO nemá), přelom měsíce už u nás neprošel. Zbylé čtyři na skutečných datech, po spreadu a swapu FTMO:
@@ -47,12 +47,27 @@ ES, minutová data 6/2010–11/2025 (zamčený rok zůstal zavřený, proti zám
 | USA 2019+ | 47,7–53,8 % | 56,5 / 62 % | −1,8 ticku |
 
 Všech 18 oken (6 variant × 3 období) je po nákladech záporných i v optimistickém čtení. **Bez jeho čtení likvidity je to hod mincí mínus poplatky.** To čtení otestovat neumíme (nemáme data hloubky knihy) a doložený výpis
-obchodů neukazuje. Kdo mluví: podle vlastního rozhovoru ([Bookmap](https://bookmap.com/blog/30-years-with-robert-rother)) spravoval v Číně přes 100 mil. USD, v roce 2011 byl zatčen za smluvní podvod
+obchodů neukazuje.
+
+**Doplněno po zhlédnutí (Gemini):** cíl má 11 ticků, stop 10, bere 1–2 obchody denně a jeho hlavní filtr je VIX (ideál 16–18, nad 20 mění pravidla). S tímhle filtrem (jen dny s VIX pod 20) a jeho cílem
+vychází úspěšnost od roku 2019 44–49 % pesimisticky a 49–51 % optimisticky, potřeba je 53,8 % (futures) nebo 59 % (FTMO). **Prodělává to i s filtrem** (`vysledky/sv1_vwap_vix.json`). Výpis z účtu ani backtest ve videu není.
+
+Kdo mluví: podle vlastního rozhovoru ([Bookmap](https://bookmap.com/blog/30-years-with-robert-rother)) spravoval v Číně přes 100 mil. USD, v roce 2011 byl zatčen za smluvní podvod
 a odsouzen k 8 letům; vinu popírá. Dnes prodává kurz a má slevový kód na prop firmu. Těch 150 mil. není výsledek téhle strategie.
 
 ## 4. „I Re-Created A Quant Trading Strategy“ (Miles Deutscher)
 Není to strategie, ale velikost pozice podle odhadu volatility (GARCH, Nobelova cena 2003 pro R. Engla za ARCH). Směr neurčuje, autor to sám píše ([text](https://youmind.com/landing/x-viral-articles/claude-code-garch-trading-strategy)).
-Jeho důkaz: křížení průměrů na Bitcoinu za 15 let, 21 205 místo 17 957 USD. **U nás už totéž běží** (velikost podle 14denní volatility). Lepší odhad volatility (HAR, `docs/vol-har-kontrola.md`) jsme už zkusili: volatilitu předpoví přesněji, Sharpe S14f ale nezměnil (POSTUP, S29/S30).
+Jeho důkaz: křížení průměrů na Bitcoinu za 15 let, 21 205 místo 17 957 USD a propad 63 místo 81 %; na akciích ho to stálo 1 p. b. ročního výnosu. Poplatky ani test na neviděných datech ve videu nejsou (Gemini). **U nás už totéž běží** (velikost podle 14denní volatility). Lepší odhad volatility (HAR, `docs/vol-har-kontrola.md`) jsme už zkusili: volatilitu předpoví přesněji, Sharpe S14f ale nezměnil (POSTUP, S29/S30).
 
 ## 5. „The ULTIMATE Quant Model Tier List“ (Roman Paolucci)
-Obsah se nepodařilo získat (video blokované, textová verze nenalezena). Nehodnoceno.
+Zhlédl Gemini, dvakrát, pořadí se shodlo. Žebříček **nástrojů**, ne strategií; žádná pravidla ani výsledky, nic neprodává.
+
+| Třída | Modely | U nás |
+|---|---|---|
+| S | lineární regrese, Markovovy řetězce, Black-Scholes, Bachelier, Heston/SABR, transformery | regrese → test SV2 (neprošla); oceňování opcí na FTMO nemá využití |
+| A | GARCH, PCA | velikost podle volatility máme; PCA je na mnoho trhů najednou |
+| B | ARIMA, Kalmanův filtr, autoenkodéry | podle něj Kalman oceňuje, nepředpovídá |
+| C | skryté Markovovy modely (přeskakují mezi režimy), VAE/GAN | HMM na S14f neprošel 0/4 (S25) |
+| D | binomické stromy, Nelson-Siegel | nepoužíváme |
+
+Test regrese: `docs/test-sv2-regrese.md`.

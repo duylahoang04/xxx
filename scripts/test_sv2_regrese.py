@@ -27,7 +27,7 @@ def predpovedi(konst=True):
         A, B = np.vstack(A), np.concatenate(B); M = np.c_[np.ones(len(A)), A] if konst else A
         b = np.linalg.lstsq(M, B, rcond=None)[0]; rms = np.sqrt(np.mean((M @ b) ** 2)); K[rok] = b
         for t, (X, s, y) in F.items():
-            x = X[str(rok)].values; P[t][str(rok)] = (np.c_[np.ones(len(x)), x] if konst else x) @ b / rms
+            x = X.loc[str(rok)].values; P[t].loc[str(rok)] = (np.c_[np.ones(len(x)), x] if konst else x) @ b / rms
     return P, pd.DataFrame(K, index=(["konstanta"] if konst else []) + JM).T
 
 def model(P, nas=1.0, zpozd=False, hrube=False):
