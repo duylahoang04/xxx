@@ -435,3 +435,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Data zdarma:** data.binance.vision, 5min svíčky, funding, otevřené pozice, denní panel 935 trhů i zrušených (`scripts/data_krypto.py`). Bez klíče, api.binance.com z cloudu nejde (451).
 - **Vesmír:** top 10 podle tehdejšího obratu (`scripts/krypto_vesmir.py`). Akcie a kovy, které Binance přidává od konce 2025, jsou ručně vyřazené.
 - **KR1** (při zámku S33) zámek 684d2d9: nohy neprošly, součet K KANDIDÁT. Zamítnuto při vývoji: funding (3 % ročně v 2026), carry mezi mincemi, denní obrat, hodiny dne. `docs/test-kr1.md`. N = 348 před sloučením vláken.
+
+## Druhá várka skills (23. 12. 2026)
+- Zadání Duye: projít 7 repozitářů a začít používat to, co šetří tokeny, zrychlí práci a pomůže projektu.
+- Postup: klon → licence a bezpečnost → čtení kandidátů → měření (headroom na našich souborech, SkillEvaluator, velikost načítaných pravidel)
+  → 2 skills přidány, 3 pravidla úspory do CLAUDE.md, 4 málo používané skills skryty. Verdikty a čísla: `docs/skills-prehled.md`.

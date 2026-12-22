@@ -24,6 +24,9 @@
 - Architektura: kód = motor (každý tick), Claude = mozek (jen v rozhodovacích bodech). Viz `docs/ARCHITEKTURA.md`.
 - Nejdřív čti `docs/` a `config/`, teprve potom hledej na webu. Nové zjištění hned zapiš do `docs/`.
 - Opakované úkoly převeď na skript, nedělej je ručně znovu.
+- Velké soubory nečti celé: nejdřív `grep -n '^#'`, pak jen potřebnou kapitolu. `MOZEK.md` (~12 tis. tokenů): začni §2, §3 a §9.
+- Výstup příkazů zkracuj u zdroje (`| tail`, `| head`, `--stat`, `-q`), dlouhý log do souboru a z něj jen chyby a souhrn.
+- Hledání faktu ve 3+ velkých souborech dej jednomu levnému agentovi (Haiku), ať vrátí jen odpověď. Úsudek a ladění nech hlavnímu modelu.
 - Subagenti: viz sekce Skills níže (Duy je povolil pro velkou práci).
 
 ## Skills: u každé odpovědi (Duy 18. 12. 2026)
@@ -40,8 +43,9 @@
   - je to náhoda? bootstrap, testy, korelace → `statistics-fundamentals`
   - volatilita, GARCH, VIX, implikovaná vol → `volatility-modeling`
   - YouTube/video → `watch`; krypto/BTC základy → `digital-assets`; emoce, chyby v deníku → `finance-psychology`
-  - korelace mezi trhy → `stock-correlation`; opční pozice → `options-payoff`
-  - web bez API → `reverse-api-engineer`; chybí schopnost → `find-skills`
+  - korelace mezi trhy → `stock-correlation`
+  - psaní nebo oprava kódu → `ponytail`; backtest prošel → `residual-edge-analyzer` (alfa vs. pouhé držení trhu)
+  - skryté kvůli tokenům, přečti si jejich SKILL.md až při potřebě: `options-payoff`, `yfinance-data`, `reverse-api-engineer`, `find-skills`
   - text pro lidi (shrnutí, README, zpráva) → `humanizer`
 - Šetři tokeny tam, kde to výsledek nezhorší: žádné skills ani agenti „pro jistotu“ u malých úkolů; nejdřív `docs/`, `MOZEK.md`, `config/`, pak web;
   krátké odpovědi; opakovanou práci převést na skript.
