@@ -41,3 +41,16 @@ Kdo platí: kdo chce hned po otevření provést příkazy nahromaděné přes n
 Trhy: americké akcie z nabídky FTMO. Data Yahoo denně, výběr 2005–2018, poloviny 2005–2011 a 2012–2018. Páka na akcie je u FTMO Swing jen 1:1, součet pozic tedy nejvýš 100 % účtu.
 Náklad 2 bp na stranu (komise 0,4 bp z ftmo.com + půl spreadu a skluz 1,6 bp ODHAD). Varianty: E1 váha úměrná odchylce noci od průměru; E2 pět nejslabších proti pěti nejsilnějším; E3 = E1 vydělená vol noci za 60 dní; E4 = E3 bez akcií s pohybem nad 3 σ (zprávy).
 Slabina předem: otevírací cena z Yahoo je aukce, CFD se plní o chvíli později za horší spread. Výběr akcií je dnešní (přežily), u neutrálního portfolia to vadí méně.
+
+## Výsledky rodin B–E a dodatek s rodinou F (22. 12., před výpočtem rodiny F)
+- **B (měny a zlato v noci), C (rozdíl dvou indexů), D (návrat v klidných dnech):** neprošlo nic, 18 variant, všechny po nákladech záporné. Noční návrat měn i nočního rozdílu indexů existuje, ale je menší než náklady. D2 je jen zrcadlo S14f.
+- **E (obrat nočního pohybu akcií):** na denních datech E2 čistě 1,64 a E4 1,54, **ale je to klam**. Signál i nákup tam byly za stejnou otevírací cenu. Na minutových datech (signál před otevřením, nákup o minutu později) od roku 2012 čistě −0,1 až −0,9; po 15 minutách nezbyde nic ani hrubě. Zamítnuto.
+- Nová data zdarma: minutové ceny všech amerických akcií 1992–3/2026 ([Hugging Face mito0o852/OHLCV-1m](https://huggingface.co/datasets/mito0o852/OHLCV-1m)), licence neuvedena → jen výzkum, do repa se nedávají.
+
+**Rodina F: pohyb jednotlivých akcií, když index stojí.** S14f prodělává, když se nehýbe index. Jednotlivé akcie se ale hýbou i tehdy (výsledky firem, zprávy). Proto pravidlo S14f na akciích, u F2 a F3 očištěné o pohyb trhu (akcie proti SPY).
+Kdo platí: kdo na zprávu reaguje pomalu, a velký fond, který musí nakoupit nebo prodat dnes a rozkládá to do celého dne. Velký objem na začátku dne = informace, pohyb pokračuje; malý objem = tlak bez informace, pohyb se vrací (Llorente a kol. 2002). Akcie „ve hře“: Zarattini, Barbon, Aziz 2024 ([SSRN 4729284](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4729284)).
+**Výběr bez akcií FTMO:** každý rok 100 akcií s nejvyšším obratem v předchozím prosinci (tedy i ty, které později zkrachovaly), bez fondů a bez titulů z nabídky FTMO. 2005–2018, poloviny do 2011 a od 2012.
+Akcie z nabídky FTMO uvidí model až v zamčeném testu 2019–3/2026.
+Varianty (5): F1 pásmo šumu S14f na každé akcii; F2 totéž na poměru akcie/SPY; F3 = F2 jen u akcií s objemem prvních 30 minut ≥ 1,5násobek 14denního průměru; F4 = F1 se stejným filtrem objemu;
+F5 směr první pětiminutovky, vstup 9:35, stop 10 % ATR(14), držet do konce, 20 akcií s nejvyšším relativním objemem.
+Riziko akcie 2 %/σ14, stejným dílem (dělí se nejméně 10), součet pozic nejvýš 100 % účtu. Náklad 2 bp na stranu, SPY 0,5 bp (ODHAD). Kritéria stejná jako výše. Předpověď (ODHAD): F3 nejlepší, čistý Sharpe 0,3–0,8.
