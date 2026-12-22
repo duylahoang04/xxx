@@ -52,6 +52,7 @@ def beh(D, kody=(), objem=True, nove=None, zavrit=None, zpozdit=0):
     krok = 15 if "V7" in kody else 60 if "V8" in kody else 30; dec = np.arange(30, n - 30 + 1, krok); nic = np.tile([10 ** 6, -1], (nd, 1)); nove = nic if nove is None else nove; zavrit = nic if zavrit is None else zavrit
     lev = np.minimum(4.0, 0.02 / M.sd14(D)); X = np.ones((nd, len(dec)))
     for k in kody: X = X * nasobky(D, k, dec)
+    if "C" in kody: X = np.clip(X, 0.5, 1.5)   # souhrnný násobek kvůli pravidlu FTMO o velikostech
     X = np.minimum(X, 4.0 / np.where(np.isfinite(lev), lev, 4.0)[:, None])
     P = pozice(D["C"], D["O"][:, 0], PC, S, W, D["TR"], X, dec, nove[:, 0], nove[:, 1], zavrit[:, 0], zavrit[:, 1], "V1" in kody)
     if zpozdit: P = np.concatenate([np.zeros((nd, zpozdit)), P[:, :-zpozdit]], 1)

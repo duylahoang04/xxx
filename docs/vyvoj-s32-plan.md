@@ -27,3 +27,9 @@ Násobek velikosti se určí při vstupu a drží se do výstupu.
 | V8 | kontrola každých 60 minut | citlivost pravidla ze studie | – |
 
 Čísla 0,5 / 1,5 / 5 / 14 jsou pevná a neladí se. Předpověď (ODHAD): projde V2, možná V1 nebo V5; čekaný zisk Sharpe +0,05 až +0,20.
+
+## Dodatek po stupni 1 a 2 (22. 12., před dalším výpočtem)
+Prošly V2 (p 0,0005, 6 ze 7 trhů) a V6 (p 0,044, 5 ze 7), obě i na Nasdaqu do 2018. Spojení V2+V6 prošlo také (p 0,0075).
+**Úprava kvůli FTMO, ne kvůli výnosu:** součin obou násobků sahá od 0,25 do 2,25, tedy 9násobný rozdíl velikostí. FTMO zakazuje „substantially larger position sizes“ proti ostatním obchodům
+([zakázané praktiky](https://ftmo.com/en/forbidden-trading-practices/)). Součin proto ořežu na stejné meze 0,5 až 1,5 (rozdíl nejvýš 3×). Kód `C` ve skriptu.
+Tahle verze platí pro S32, i kdyby na cizích trzích vyšla o něco hůř, pokud pořád splní stupeň 1 a 2. Když nesplní, použije se samotná V2. Počet prohlédnutých variant 10.
