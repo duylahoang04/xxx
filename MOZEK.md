@@ -2,7 +2,7 @@
 
 > **Pro jakoukoli AI, která tento projekt přebírá (Claude, GPT, Gemini…):** přečti tento soubor celý jako první.
 > Pak `CLAUDE.md` (pravidla), `mozek/prepis-chatu.md` (celý rozhovor s Duyem) a soubory, na které tu odkazuji.
-> Stav k 21. 12. 2026, 20:40 (Praha). Aktualizuj ho na konci každé session.
+> Stav k 22. 12. 2026, 10:00 (Praha). Aktualizuj ho na konci každé session.
 > Repo se na GitHubu jmenuje `duylahoang04/xxx` (dříve `mf-millionaire-trading`). Otevřené PR viz sekce 11.
 > Starší podrobnosti z období BTC (16.–17. 12.) jsou zkrácené; plné znění v historii gitu a v `docs/POSTUP.md`.
 
@@ -93,6 +93,12 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | Report S14f (Claude Doc https://claude.ai/artifact/EtBEghceBfbx4b2JYrGjb2, `scripts/report_s14f.py`) | 1 % denní vol, stop −2 %: 2010–26 Sharpe 0,83 (2× náklady 0,39), 2020+ 1,37 (1,24), 2010–19 0,46 (−0,20); max DD −29 % (2× −59 %), 2020+ −14 %; RR 2,0, úspěšnost 38 %, PF 1,22; měsíční tabulka `vysledky/report_s14f_mesice_*.csv`. |
 | S24 S14f na Dow YM a Russell RTY (`docs/test-s24.md`) | **neprošla**: OOS YM 0,04 (hrubě 0,41), RTY −0,71; motor ověřen na NQ (1,32). Výhoda S14f je specifická pro Nasdaq. Komodity zamítnuty předem (náklady 1,3–2 % denního rozpětí). N = 131, kredit Databento ~12 USD. |
 | S26 návrat do value area po neúspěšném průrazu, NQ (video IQ Capital, `docs/test-s26.md`) | **neprošla 0/5**: OOS −0,01 (hrubě 0,48), IS −2,57, 2× náklady −0,49, korelace s S14f −0,03, portfolio horší (0,51 vs 1,19). Mean reversion po průrazu na NQ nefunguje. N = 133. |
+| **S27 obrat po dni se zápornou gammou dealerů, NQ přes noc** (opční tok, `docs/test-s27.md`) | **neprošla 6/8**, ale nejslibnější druhý zdroj zisku: OOS 0,88 (2× náklady 0,83), IS 0,21, korelace s S14f 0,12, součet 1,18 vs 1,05. Chybí DSR (0,34) a FTMO (víc porušení). Jen ~30 epizod, 10 nocí nese většinu zisku, od 2023 slabá. Žádné varianty. N = 134. |
+| **S28 návrat dolaru kolem denních fixingů** (EUR, JPY, GBP; Krohn a kol. 2024, `docs/test-s28.md`) | **neprošla 0/8**: 2013–19 Sharpe 1,61, ale 2020–26 −0,38 (hrubě 0,15). Efekt po konci vzorku studie zmizel. ~470 obchodů/rok, korelace s S14f 0, součet horší (0,74 vs 1,22). N = 139. Minutová data měn 2012–11/2026 v `/mnt/project-files/data/s28/` (UTC, zóny už viděné). |
+| **S29 pásmo šumu na DAX a dalších indexech** (data zdarma HistData, `docs/test-s29.md`) | **DAX prošel 5/5, těsně**: čistě 0,48 (od 2019 0,35, 2× náklady 0,21, p 0,033), korelace s NQ 0,09. S dopočtem díry 2020–23 spíš 0,27–0,38. Koš DAX + Francie + Británie neprošel (−0,22). Hrubě 6 indexů 0,85 (p 0,0001). Hongkong hrubě 1,17, čistě −0,10 při odhadnutém spreadu 9 b → má smysl jen při spreadu ≤ ~4 b. |
+| **S30 „Frankfurt + New York“** = S14f na NQ (⅔) + DAX (⅓) + pravidla rizika (`docs/test-s30.md`) | **KANDIDÁT 5/5**: Sharpe 1,11 vs 1,05, od 2019 0,91 vs 0,88, ztrátové měsíce od 2019 34 vs 44 %, rok 12/2025–11/2026 1,23 vs 1,12. Challenge do roka s opakováním po srážce 65,0 % (S14f starý plán 56,4, S14f nová pravidla 64,6). **Audit: lepší než S14f prokazatelně není**, bez dat DAX chybí 6/2020–12/2023, kdy S14f měla 1,58; s doplněnou dírou od 2019 S30 0,93–1,08 vs S14f 1,20. Jen stín v paperu. **N = 199.** |
+| **S31 = DAX a S30 na úplných datech** (díra 2020–23 z brokera FXOpen, `docs/test-s31.md`) | DAX sám 5/5: 0,45 (doplněná léta 0,38). **S30 vs S14f 1/4: nastejno** (1,20 vs 1,15, od 2019 1,21 vs 1,20, propad od 2019 21,2 vs 20,1 %, challenge po srážce 64,6 vs 63,1 %). Základ zůstává S14f, S30 jen stín. Platí místo odhadu díry v řádku S30. **N = 201.** |
+| **S32 = S14f s velikostí podle síly dne a směru noci** (0,5× až 1,5×, `docs/test-s32.md`) | Vybráno na 7 cizích trzích (p 0,002), ne na Nasdaqu. NQ 2019–11/2026 Sharpe **1,36 vs 1,23**, celé 1,43 vs 1,19, lepší i při 2× nákladech a po zveřejnění studie. **Zamčený test ale 3/6 → neprošla** (p 0,14, propad 20,7 vs 19,7 %, challenge po srážce 62,4 vs 63,4 %; rok 2025 −0,59 vs 0,30). Základ zůstává S14f, S32 stín v paperu, nepřelaďovat. **N = 212.** Nižší náklady (0,375 b místo 0,975 b, futures) by S14f zvedly na 1,35. |
 | S23 větší pozice ×1,5 v den reakce na výsledky 7 megafirem (`docs/test-s23.md`) | **KANDIDÁT**: 5/5 srovnání (2019+ 1,11→1,18 při 2× nákladech, challenge 61→63,5 %), DSR 0,68. Jen stín v paperu (`ucet_S23_pct`), rozhodne paper. N = 129. |
 | S22 S14f (opravený vstup) na zlatě (`docs/test-s22.md`) | **neprošla**: čistě 0,22 (poloviny −0,01/0,45), hrubě 0,88, 2× náklady −0,44. Zlato i Nikkei mají hrubý signál, ale náklady ho sní → rozhodne spread na FTMO. |
 | **S14f na zamčeném roce 12/2025–11/2026** (`docs/test-s14f-holdout.md`) | **POTVRZENO**: Sharpe 1,19 (2× náklady 1,11; NQ držení 0,28), interval −0,17–2,29. FTMO 0,5–0,75 % s R1+R2: +7,5/+11,4 %, DD −4,1/−6,2 %, fáze 1 nedokončena. Holdout spotřebován. |
@@ -171,7 +177,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 ### 5.9 Lekce 21. 12.
 - **Zprávy (Duy 20:02):** S14f zprávy nečte, vidí je v ceně. Velké dny (např. 9. 4. 2025 cla, +10,4 %) jsou dny zpráv a nesou zisk. Velikost podle
   zpráv: S14c (dny CPI/Fed) nic, S23 (výsledky top-7 firem 1,5×) malé zlepšení, běží jako stín. Ruční zásahy podle titulků = největší riziko (vynechá velký den).
-- **Order flow / option flow:** S14f nepoužívá (jen 1m OHLCV + VWAP). OFI (Cont 2011) na NQ předpovídá jen okamžitě; gamma dealerů = teorie, proč S14f funguje, netestováno (placená opční data).
+- **Order flow / option flow:** S14f nepoužívá (jen 1m OHLCV + VWAP). OFI (Cont 2011) na NQ předpovídá jen okamžitě; gamma dealerů: denní historie GEX od 2011 je veřejná (SqueezeMetrics, podmínky omezují soustavné stahování), test S27 viz §5.2.
 - **Videa (6 kanálů, 180/308 zhlédnuto):** do pravidel nic nového, jen potvrzení postupu (živě ~3× horší než backtest, velikost rozhoduje, kill pravidla předem).
   Jediný kandidát S26 (návrat do value area) NEPROŠEL → mean reversion po průrazu na NQ nefunguje; průrazy spíš pokračují (proto funguje S14f).
 - Velikost pozice nemění Sharpe; zvyšuje zisk i riziko stejně. FTMO projití zvedne jen silnější/další výhoda nebo pojistky, které dovolí větší velikost bez porušení (R1+R2).
@@ -201,18 +207,25 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - Spread US100: **Duy změřil sám na webové platformě FTMO (Free Trial 200K) 21. 12. 20:15 = 1,45 bodu** (≈ 0,73/stranu = náš test 2× nákladů, Sharpe 2020+ ~1,24).
   Kontrola 21:32 = znovu 1,45 → spread hotový. Skluz změří až paper/první obchody. Platforma ukazuje čas serveru UTC+2 (o 1 h víc než Praha).
 - **Bezpečnost:** Duy poslal do chatu heslo ke Googlu (přihlášení FTMO) → doporučeno změnit + 2FA. NIKDY se nepřihlašovat za něj, hesla nikam neukládat.
-- Pravidlo konzistence 50 % u výplat 2-Step funded → zeptat se podpory FTMO.
+- ~~Konzistence u 2-Step~~ vyřešeno: 2-Step se netýká ([ftmo.com](https://ftmo.com/en/faq/how-does-your-consistency-rule-work/)).
+- Spread HK50 a GER40 na FTMO (stačí snímek z webové platformy) a skluz US100. Chce Duy někdy automat na DAX (9:00–17:30)? Sám je dostupný 16–22 h.
 - Klíč Databento jako secret v cloudu + přegenerovat (unikl do chatu). Kredit ~57 USD. Data nekupovat, dokud se strategie nedoladí (Duy 21. 12.).
 - Zveřejnění repa pro kamaráda (veřejná kopie `mf-millionaire-trading-verejne`, odloženo).
 
-## 9. Další krok k cíli (stav 21. 12. 2026, 20:40)
+## 9. Další krok k cíli (stav 22. 12. 2026, 2:30)
+**Nejnovější (22. 12. noc):** přehled roku a model S30 pro Duye https://claude.ai/artifact/PTncr8juYvd5j8Vg6svckV. S30 běží jako stín vedle S14f (`paper/s30_papir.py`).
+Report S30 po letech a měsících (22. 12., stejná podoba jako report S14f): https://claude.ai/artifact/NWavobpxGZ8HzBMhrbhY6S (`scripts/report_s30.py`).
+**Základ zůstává S14f s novými pravidly rizika** (56 → 63 % do roka s opakováním po srážce, úplná data S31), S30 je jen stín: 1,25 % / 1,00 %, polovina na posledních 2 % před cílem, stop −2 % (`docs/pravidla-rizika-s30.md`). Váhy ani okna nepřelaďovat.
+**S32 (22. 12. dopoledne):** zvětšení silných dnů vypadá líp, zamčený test neprošlo, rozhodne paper (`paper/s32_papir.py`). Nové úpravy S14f vybírat jen na cizích trzích (`docs/vyvoj-s32-plan.md`).
+Štěstí bez výhody do roka s opakováním je 31–38 %, ne 15 % (`docs/politika-challenge-s30.md`).
+Strážce: laťka nikdy neklesá, varianty z návrhu se počítají do N přes `navrh()`.
 **Dokumenty pro Duye:** report S14f https://claude.ai/artifact/EtBEghceBfbx4b2JYrGjb2, kompletní popis strategie + verze pro kamaráda
 https://claude.ai/artifact/7icTHboT48ZikbMhwz99pt, graf obchodů na svíčkách https://claude.ai/artifact/QhNgewiLQDEup25FomhW9q
 (zdroj `/mnt/project-files/vizualizace/`). Víc prop účtů a časové limity: `docs/prop-firmy-vice-uctu.md`.
 **Živé signály (21. 12. 23:50):** `mt5/S14f_signaly.mq5` = indikátor pro MT5 na Duyově Macu, jen push zprávy na mobil, nic neobchoduje. Návod
 `docs/mt5-signaly-navod.md`. ODLOŽENO (22. 12.): Duy teď nechce nic instalovat ani zadávat; vrátit se k tomu i k měření skluzu před koupí challenge.
 **Paper opraven 22. 12.** (náklad 0,975 b/stranu, challenge 1,25 % vol, očekávání 4,1 bp a Sharpe 1,02): `paper/README.md`.
-**Pořadí teď:** (1) spread ověřen 1,45 (20:15 i 21:32) → HOTOVO; (2) paper S14f ≥ 100 obchodů; (3) dotaz FTMO na konzistenci;
+**Pořadí teď:** (1) spread ověřen 1,45 (20:15 i 21:32) → HOTOVO; (2) paper S14f ≥ 100 obchodů; (3) ~~dotaz na konzistenci~~ vyřešeno;
 (4) druhá nezávislá strategie jen ze studií (drift před FOMC, noc vs den, obrat po extrémních dnech), žádné další filtry na S14f;
 (5) challenge až po paperu, rozhoduje Duy. Volitelně: simulace S14f podle pravidel futures prop firem (Topstep, Tradeify, Lucid).
 **Pravidla FTMO v provozu S14f:** pátek/před svátkem bez vstupu od 15:00 ET, FOMC flat od 13:30 ET; stop jako příkaz v MT5; velikost ručně nepřifukovat. Slabina: dekáda 2010–19 slabá, propad trval ~4,7 roku → na FTMO malá velikost + R2.

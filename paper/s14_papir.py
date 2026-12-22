@@ -43,8 +43,8 @@ s14.TICKY = NAKLAD_TICKY  # stejný modul používají i s14f a fs
 NY = "America/New_York"
 
 
-def stahni_yahoo(od: int, do: int) -> pd.DataFrame:
-    url = (f"https://query1.finance.yahoo.com/v8/finance/chart/NQ=F?interval=1m&period1={od}&period2={do}"
+def stahni_yahoo(od: int, do: int, symbol: str = "NQ=F") -> pd.DataFrame:
+    url = (f"https://query1.finance.yahoo.com/v8/finance/chart/{symbol}?interval=1m&period1={od}&period2={do}"
            "&includePrePost=false")
     for i in range(4):
         r = subprocess.run(["curl", "-s", "-m", "60", "-f", "-A", "Mozilla/5.0", url], capture_output=True)
@@ -239,6 +239,16 @@ def main() -> int:
             zapis(v)
             zapis_md(v)
     print(srovnani(konf))
+    try:  # stín S30 (NQ + DAX); jeho chyba nesmí shodit paper S14f
+        import s30_papir
+        s30_papir.main()
+    except Exception as e:  # noqa: BLE001
+        print("Stín S30 se nespočítal:", repr(e)[:300])
+    try:  # stín S32 (velikost podle síly dne a směru noci); jeho chyba nesmí shodit paper S14f
+        import s32_papir
+        s32_papir.main()
+    except Exception as e:  # noqa: BLE001
+        print("Stín S32 se nespočítal:", repr(e)[:300])
     return 0
 
 

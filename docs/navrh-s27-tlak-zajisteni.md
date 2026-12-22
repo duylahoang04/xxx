@@ -1,6 +1,6 @@
 # Návrh S27: „tlak zajištění“ (opční tok), 22. 12. 2026
 
-**Stav: návrh, žádný obchodní výsledek neznáme.** Test až po souhlasu Duye, soudu a zamčené předregistraci. Doplněk k S14f, ne její filtr.
+**Stav: otestováno 22. 12. 2026, neprošla 6/8 (`docs/test-s27.md`).** Níže je původní návrh; platná pravidla po soudu jsou v `docs/strategie-s27-prereg.md`.
 
 ## Co jsme přehlédli
 V dokumentech stálo, že historická opční data zdarma nejsou, a gamma hypotéza proto zůstala netestovaná. Denní řada je přitom veřejně ke stažení:

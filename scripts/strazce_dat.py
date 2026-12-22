@@ -6,6 +6,10 @@ Tři pojistky:
    se počítá sám, nikdo ho „nezapomene“.
 3. Automatická laťka: verdikt jen přes deflated Sharpe s N z registru (Bailey & López de Prado 2014). Výsledek na zóně,
    která už byla viděná, může dát nanejvýš „KANDIDÁT“ – potvrdit se musí na čistých datech (paper, nový trh). Změna předregistrace po otevření dat = neplatné.
+4. Laťka nikdy neklesá (22. 12. 2026, podle Gençay 2026, arXiv 2611.14539, rovnice 1 a oddíl 3.3):
+   a) spodní mez rozptylu V_MEZ, takže delší vzorek nebo spousta podobných pokusů laťku nesrazí,
+   b) high-water mark: N ani laťka na stejném trhu a zóně nesmí klesnout pod dřívější zapsanou hodnotu,
+   c) opakovaný běh s jiným výsledkem = nový pokus; pokusy prohlédnuté při návrhu zapisuje navrh().
 
 Použití v testu:
     import strazce_dat as SD
@@ -27,6 +31,7 @@ K = Path(__file__).resolve().parent.parent
 CFG = K / "config" / "zony_dat.json"
 REG = K / "vysledky" / "registr_pokusu.jsonl"
 DSR_PRAH = 0.95
+V_MEZ = 0.12  # spodní mez rozptylu ročního Sharpe mezi pokusy; hodnota z arXiv 2611.14539 (oddíl 4), pevná, neladí se
 
 
 class Zakazano(Exception):
@@ -68,9 +73,18 @@ def _pripis(z):
 
 
 def pocet_pokusu():
-    """N = historie projektu před strážcem + každá nová strategie (různé jméno) zapsaná výsledkem."""
-    nove = {z["strategie"] for z in _zaznamy() if z["typ"] == "vysledek"}
-    return _cfg()["n_historie"] + len(nove)
+    """N = historie před strážcem + každý různý zapsaný výsledek + pokusy z návrhů. Nikdy neklesne pod dřív zapsané N."""
+    r = _zaznamy(); v = [z for z in r if z["typ"] == "vysledek"]
+    nove = {(z["strategie"], z["dataset"], z["zona"], z["sharpe"]) for z in v}
+    n = _cfg()["n_historie"] + len(nove) + sum(z["pocet"] for z in r if z["typ"] == "navrh")
+    return max([n] + [z["n"] for z in v])
+
+
+def navrh(strategie, pocet, duvod):
+    """Zapíše varianty prohlédnuté při návrhu (i na volné zóně IS). Každá zvedá N."""
+    if pocet < 1:
+        raise Zakazano("Počet prohlédnutých variant musí být aspoň 1.")
+    _pripis(dict(typ="navrh", strategie=strategie, pocet=int(pocet), duvod=duvod))
 
 
 def otevri(dataset, zona, prereg=None, strategie="?"):
@@ -90,12 +104,13 @@ def otevri(dataset, zona, prereg=None, strategie="?"):
     return od, do
 
 
-def dsr(x, n):
-    """Deflated Sharpe (Bailey & López de Prado 2014), rozptyl Sharpe mezi pokusy ~1/T (ODHAD, jako v projektu)."""
+def dsr(x, n, latka_min=0.0):
+    """Deflated Sharpe (Bailey & López de Prado 2014). Rozptyl Sharpe mezi pokusy = max(1/T, V_MEZ/252); laťka ≥ latka_min (roční)."""
     x = np.asarray(x, float); x = x[~np.isnan(x)]; T = len(x)
     sr = x.mean() / x.std(ddof=1)
     em = 0.5772156649
-    sr0 = np.sqrt(1 / T) * ((1 - em) * stats.norm.ppf(1 - 1 / n) + em * stats.norm.ppf(1 - 1 / (n * np.e)))
+    sr0 = np.sqrt(max(1 / T, V_MEZ / 252)) * ((1 - em) * stats.norm.ppf(1 - 1 / n) + em * stats.norm.ppf(1 - 1 / (n * np.e)))
+    sr0 = max(sr0, latka_min / np.sqrt(252))
     g3 = stats.skew(x); g4 = stats.kurtosis(x, fisher=False)
     z = (sr - sr0) * np.sqrt(T - 1) / np.sqrt(max(1e-12, 1 - g3 * sr + (g4 - 1) / 4 * sr ** 2))
     return float(stats.norm.cdf(z)), float(sr0 * np.sqrt(252)), float(sr * np.sqrt(252))
@@ -114,15 +129,19 @@ def zapis(strategie, dataset, zona, prereg, denni_vynosy):
             problemy.append("předregistrace změněna po otevření dat")
     if zona == "IS":
         problemy.append("IS = ladění, nic nepotvrzuje")
-    n = pocet_pokusu() + (0 if any(z["typ"] == "vysledek" and z["strategie"] == strategie for z in _zaznamy()) else 1)
-    p, latka, sr = dsr(denni_vynosy, n)
+    x = np.asarray(denni_vynosy, float); x = x[~np.isnan(x)]; sr_nyni = round(float(x.mean() / x.std(ddof=1) * np.sqrt(252)), 3)
+    drive = [z for z in _zaznamy() if z["typ"] == "vysledek"]
+    stejny = any((z["strategie"], z["dataset"], z["zona"], z["sharpe"]) == (strategie, dataset, zona, sr_nyni) for z in drive)
+    n = pocet_pokusu() + (0 if stejny else 1)
+    hwm = max([z["latka_nahody"] for z in drive if z["dataset"] == dataset and z["zona"] == zona] + [0.0])
+    p, latka, sr = dsr(x, n, hwm)
     if problemy:
         verdikt = "NEPLATNÝ DŮKAZ: " + "; ".join(problemy)
     else:
         verdikt = "PROŠLO" if p >= DSR_PRAH else "NEPROŠLO"
         if verdikt == "PROŠLO" and otevreni[0]["uz_videno"]:
             verdikt = f"KANDIDÁT: prošlo na viděné zóně {zona} – potvrdit na čistých datech (paper / nový trh)"
-    z = dict(typ="vysledek", strategie=strategie, dataset=dataset, zona=zona, prereg=str(prereg), n=n,
+    z = dict(typ="vysledek", strategie=strategie, dataset=dataset, zona=zona, prereg=str(prereg), n=n, dni=len(x),
              sharpe=round(sr, 3), latka_nahody=round(latka, 3), dsr=round(p, 3), verdikt=verdikt)
     _pripis(z)
     return z
