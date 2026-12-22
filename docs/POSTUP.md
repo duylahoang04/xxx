@@ -440,3 +440,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Metaculus** (`knihovna/vyzkum/2026-12-22-jina-hra.md`): nejlepší nová cesta k důkazu, že AI něco umí. Zdarma, peníze malé (medián vyplacených 267 USD za sezonu). Čeká na Duye.
 - **S40 počasí → plyn** zámek 6d7005b, jeden běh: 4/6, NEPROŠLA. Hrubý Sharpe 0,76 → 0,75, na FTMO −0,12 kvůli swapu. `docs/test-s40.md`. N = 221 (jen registr téhle větve).
 - **Zamítnuto bez testu:** trojúhelníky swapů FTMO (nejlepší −2,6 % ročně), pozice spekulantů COT (čekaný čistý Sharpe 0,2–0,3), příplatek za extrémní počasí (zisk je z přechodu mezi kontrakty).
+
+## Druhá várka skills (23. 12. 2026)
+- Zadání Duye: projít 7 repozitářů a začít používat to, co šetří tokeny, zrychlí práci a pomůže projektu.
+- Postup: klon → licence a bezpečnost → čtení kandidátů → měření (headroom na našich souborech, SkillEvaluator, velikost načítaných pravidel)
+  → 2 skills přidány, 3 pravidla úspory do CLAUDE.md, 4 málo používané skills skryty. Verdikty a čísla: `docs/skills-prehled.md`.

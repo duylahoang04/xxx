@@ -202,6 +202,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
   Binance, Bybit, Deribit, YouTube. Navíc nepoužívané „Obchodní výzkum (data + YouTube)“ (Duy ho může smazat).
 - Notion deník: odkaz výše. Paměť projektu (Claude): `/channel_private/` (project-goal, preferences, vysledky-testu).
 - Skills (18. 12.): 15 aktivních v `.claude/skills/` (vzorce quantdesk, riziko, Sharpe, Kelly, Monte Carlo, video). Přehled a katalog dalších: `docs/skills-prehled.md`.
+- Skills (23. 12.): přibyly `ponytail` (nejmenší změna kódu) a `residual-edge-analyzer` (alfa vs. držení trhu), 4 málo používané skryty kvůli tokenům. Headroom, omniroute a Kronos nepřidány, důvody v `docs/skills-prehled.md`.
 
 ## 8. Otevřené otázky na Duye (stav 21. 12. 20:40)
 - Otevřít zamčený rok 12/2025–11/2026 pro walk-forward? (doporučeno: zatím ne)
