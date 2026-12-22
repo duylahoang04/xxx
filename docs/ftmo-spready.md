@@ -48,3 +48,8 @@ Závěr: HK50 nesplní laťku ≤ 4 body (S29), Nikkei je nad bodem nuly ~3,5 b 
 
 Stejných 1,45 bodu naměřil Duy 21. 12. ve 20:15 a 21:32. Spread US100 v čase, kdy S14f obchoduje, tedy odpovídá našemu nákladu 0,975 b na stranu (0,725 b půl spreadu + 0,25 b rezerva na skluz).
 Skluz zůstává neměřený. Jeden den měření; při velkých zprávách čekej spread širší (ODHAD).
+
+### Večer 22. 12. 2026: měření se nepovedlo
+Plán byl odečet po 5 minutách od 16:16 do 22:00 Prahy. Skript se po dvou odečtech zastavil (cloudový stroj se nejspíš uspal), takže **večer 16:22–22:00 změřený není**.
+Oba odečty (16:16 a 16:21): US100 **1,45**, US30 2,10, US500 0,60, GER40 1,23, UK100 0,75, EU50 1,66, US2000 1,00 a 0,80, AUS200 1,00, JP225 10,0, HK50 9,84 bodu.
+Pro večer zatím platí jen dvě Duyova měření z 21. 12. (20:15 a 21:32, obě 1,45). Příště měřit přes naplánované krátké běhy, ne přes proces na pozadí.
