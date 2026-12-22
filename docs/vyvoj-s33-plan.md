@@ -32,3 +32,12 @@ Dividendy se nepočítají (mírně proti nám).
 
 Potom soud, předregistrace S33 a **jeden** zamčený běh na 2019–11/2026, pak pokus o zabití a nezávislý přepis. Když nic nepostoupí, řeknu to.
 Předpověď (ODHAD): postoupí A1 nebo A2, Sharpe v testu 0,4–0,8. B–D spíš padnou na nákladech.
+
+## Dodatek po rodině A (22. 12., před výpočtem rodiny E)
+**Rodina A neprošla:** koš 13 indexů po nákladech A1 −0,65, A2 −0,63, A3 −0,41, A4 0,07, A5 −0,37, A6 −1,53. Po roce 2005 je obrat po slabém zavření jen v USA (18–23 bp) a v Japonsku, v Evropě není. Samotné USA (dodatečný pohled, 4 varianty navíc do N): A1 0,69 za 2005–2018, ale ve ztrátových dnech S14f nevydělává (−0,02 sd) a společný účet zlepší jen 1,16 → 1,24. Nepostupuje.
+
+**Rodina E: obrat nočního pohybu u velkých akcií, tržně neutrální.** Každý den na otevření koupit akcie, které přes noc nejvíc klesly proti ostatním, a prodat ty, které nejvíc vzrostly; zavřít tentýž den. Bez swapu, bez sázky na směr trhu, obchod každý den.
+Kdo platí: kdo chce hned po otevření provést příkazy nahromaděné přes noc; market makeři za to chtějí odměnu (Della Corte, Kosowski, Wang: Market Closure and Short-Term Reversal, shrnutí [CXO Advisory](https://www.cxoadvisory.com/technical-trading/overnightintraday-return-reversal-trading/)).
+Trhy: americké akcie z nabídky FTMO. Data Yahoo denně, výběr 2005–2018, poloviny 2005–2011 a 2012–2018. Páka na akcie je u FTMO Swing jen 1:1, součet pozic tedy nejvýš 100 % účtu.
+Náklad 2 bp na stranu (komise 0,4 bp z ftmo.com + půl spreadu a skluz 1,6 bp ODHAD). Varianty: E1 váha úměrná odchylce noci od průměru; E2 pět nejslabších proti pěti nejsilnějším; E3 = E1 vydělená vol noci za 60 dní; E4 = E3 bez akcií s pohybem nad 3 σ (zprávy).
+Slabina předem: otevírací cena z Yahoo je aukce, CFD se plní o chvíli později za horší spread. Výběr akcií je dnešní (přežily), u neutrálního portfolia to vadí méně.
