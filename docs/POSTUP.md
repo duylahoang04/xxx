@@ -450,3 +450,7 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Matematika doplňku** (`knihovna/vyzkum/2026-12-22-doplnek-matematika.md`): při nulové korelaci pomáhá doplněk od Sharpe ~0,22 a +5 p. b. šance přidá od ~0,54; „vydělává, když S14f ztrácí“ samo skoro nic nepřidá, pomáhá až záporná korelace.
 - **Komodity a praktici:** nula kandidátů, `…-doplnek-komodity.md`, `…-doplnek-praktici.md`. Ropa stojí na FTMO 7–10 bp tam i zpět, vzory dávají 1–5 bp hrubě.
 - **„8 strategií“ přes Gemini (16:15):** pravidla sedí s textovou verzí, výsledek SV1 platí. Klíč smazán. **Spread US100 v 16:00–16:15 Prahy 1,45 b** (stejně jako Duyovo měření 21. 12. ve 20:15 a 21:32), `docs/ftmo-spready.md`.
+
+## 22. 12. 2026 17:00–17:30: jedna stránka v Notionu a MOZEK
+- Deník, jeho podstránky a MOZEK spojeny do jedné stránky v Notionu, původních 11 podstránek přesunuto do soukromého archivu (nic nesmazáno). Nové zápisy patří na konec hlavní stránky.
+- MOZEK.md: nová sekce 5.10 se závěry dne ze všech vláken (podklad: `docs/test-*.md` ve větvích PR 55, 57, 58 a větvi `vd2ih0`), opraveny sekce 3, 8, 9 a 11.
