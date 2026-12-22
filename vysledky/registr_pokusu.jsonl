@@ -86,3 +86,4 @@
 {"typ": "otevreni", "dataset": "nq_1m", "zona": "HOLDOUT", "strategie": "S32", "prereg": "docs/strategie-s32-prereg.md", "commit": "807104acc2ba7c234e075a6880a39c0247532f31", "uz_videno": true, "cas": "2026-12-22T09:11:06+00:00"}
 {"typ": "navrh", "strategie": "S32-vyvoj", "pocet": 10, "duvod": "8 variant velikosti a výstupu + 2 složení na 7 cizích trzích a NQ do 2018 (docs/vyvoj-s32-plan.md)", "cas": "2026-12-22T09:12:21+00:00"}
 {"typ": "vysledek", "strategie": "S32", "dataset": "nq_1m", "zona": "OOS", "prereg": "docs/strategie-s32-prereg.md", "n": 212, "dni": 1666, "sharpe": 1.33, "latka_nahody": 1.083, "dsr": 0.76, "verdikt": "NEPROŠLO", "cas": "2026-12-22T09:12:21+00:00"}
+{"typ": "navrh", "strategie": "S33", "pocet": 130, "duvod": "krypto vývoj do 2023: hodiny dne, trend 7–60 dní, carry, obrat, likvidace z/OI/doba, nové mince (docs/strategie-s33-prereg.md)", "cas": "2026-12-22T13:55:20+00:00"}
