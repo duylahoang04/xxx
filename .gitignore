@@ -6,3 +6,4 @@ data/raw/
 knihovna/texty/*.pdf
 data/*.parquet
 vysledky/*.parquet
+*.pkl
