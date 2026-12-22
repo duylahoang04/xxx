@@ -54,3 +54,6 @@ Akcie z nabídky FTMO uvidí model až v zamčeném testu 2019–3/2026.
 Varianty (5): F1 pásmo šumu S14f na každé akcii; F2 totéž na poměru akcie/SPY; F3 = F2 jen u akcií s objemem prvních 30 minut ≥ 1,5násobek 14denního průměru; F4 = F1 se stejným filtrem objemu;
 F5 směr první pětiminutovky, vstup 9:35, stop 10 % ATR(14), držet do konce, 20 akcií s nejvyšším relativním objemem.
 Riziko akcie 2 %/σ14, stejným dílem (dělí se nejméně 10), součet pozic nejvýš 100 % účtu. Náklad 2 bp na stranu, SPY 0,5 bp (ODHAD). Kritéria stejná jako výše. Předpověď (ODHAD): F3 nejlepší, čistý Sharpe 0,3–0,8.
+
+**Výsledek F (22. 12.): neprošlo nic.** Čistý Sharpe 2005–2018: F1 −2,72, F2 −9,67, F3 −2,54, F4 −1,00, F5 −0,45. Jediná stopa je F5 (průlom první pětiminutovky u akcií s velkým objemem): hrubě 2,20, od 2012 hrubě 3,15, ale vydělá 1,66 bp na stranu a náklad je 2 bp.
+**Dodatek F6 (před výpočtem):** studie tvrdí, že čím větší relativní objem, tím větší zisk. Když to platí, musí zisk na obchod růst s objemem. Zkusím F5 s objemem první pětiminutovky aspoň 1,5×, 2× a 3× průměru (počítá se jako 3 pokusy). Kontroly, které výběr nemění: bez stopu, stop s plněním o 5 bp horším, vstup o minutu později. Pokračuje se jen tehdy, když zisk na stranu roste a u některé hranice přesáhne 4 bp (dvojnásobek nákladu).
