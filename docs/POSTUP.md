@@ -454,3 +454,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 ## 22. 12. 2026 17:00–17:30: jedna stránka v Notionu a MOZEK
 - Deník, jeho podstránky a MOZEK spojeny do jedné stránky v Notionu, původních 11 podstránek přesunuto do soukromého archivu (nic nesmazáno). Nové zápisy patří na konec hlavní stránky.
 - MOZEK.md: nová sekce 5.10 se závěry dne ze všech vláken (podklad: `docs/test-*.md` ve větvích PR 55, 57, 58 a větvi `vd2ih0`), opraveny sekce 3, 8, 9 a 11.
+
+## Druhá várka skills (23. 12. 2026)
+- Zadání Duye: projít 7 repozitářů a začít používat to, co šetří tokeny, zrychlí práci a pomůže projektu.
+- Postup: klon → licence a bezpečnost → čtení kandidátů → měření (headroom na našich souborech, SkillEvaluator, velikost načítaných pravidel)
+  → 2 skills přidány, 3 pravidla úspory do CLAUDE.md, 4 málo používané skills skryty. Verdikty a čísla: `docs/skills-prehled.md`.
