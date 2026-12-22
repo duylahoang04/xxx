@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: yfinance-data
 description: >
   Fetch financial and market data with the yfinance Python library (Yahoo Finance).
