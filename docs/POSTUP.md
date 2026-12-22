@@ -410,4 +410,13 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 
 ## 22. 12. 2026 – Studie roku 2026 (Duy 0:57, „swarm it“ 1:00)
 - 8 agentů (sonnet) paralelně po tématech, ≈1 500 titulů; klíčové abstrakty ověřeny přes Crossref/arXiv. Souhrn `knihovna/vyzkum/2026-12-22-rok2026-souhrn.md`.
-- Hlavní: S14f na SPY po zveřejnění slábne (9/25–8/26 Sharpe −0,46; u nás NQ 0,33 ve stejném okně), Delgado potvrdil naši opravu vstupu (VWAP při vstupu); provedení rozhoduje (1m vs 5m půl výhody); bez výhody strop challenge ~1/3; DSR díra s rozptylem pokusů; silná 2. strategie v 2026 nenalezena.
+- Hlavní: S14f na SPY po zveřejnění slábne (9/25–8/26 Sharpe −0,46; u nás NQ 0,15 po nákladech FTMO ve stejném okně, 0,33 bylo před náklady), Delgado potvrdil naši opravu vstupu (VWAP při vstupu); provedení rozhoduje (1m vs 5m půl výhody); bez výhody strop challenge ~1/3; DSR díra s rozptylem pokusů; silná 2. strategie v 2026 nenalezena.
+
+## 22. 12. 2026 – strážce, S29 (DAX) a nový model S30 (Duy 1:27, „swarm it“ 1:31)
+- **Strážce:** laťka nikdy neklesá, každý jiný výsledek i varianta z návrhu zvedá N (`docs/strazce-dat.md`). Moje dřívější věta „podobné slabé pokusy laťku snižují“ byla nepřesná, vysvětleno tamtéž.
+- **Data zdarma:** HistData DAX, Francie, Británie, Euro Stoxx, Hongkong, Austrálie (`scripts/data_histdata_indexy.py`, `data_indexy_cisti.py`). Pod značkou GRXEUR je 6/2020–12/2023 Euro Stoxx; odhalilo porovnání s Yahoo.
+- **Návrh na 2010–2018, 54 variant (všechny do N):** skládání nastavení (27 členů) na NQ nic (0,92 vs 0,99), na S&P pomáhá (0,39 → 0,66), ale korelace s NQ 0,73; seance mimo domácí burzu a forex bez hrubého zisku;
+  denní obrat indexů (Baltussen a kol. 2019) po nákladech záporný; HAR předpoví volatilitu líp než σ14 (QLIKE −51 %), Sharpe ale nezmění. Nic z toho v modelu není.
+- **S29** zámek be810dc: DAX 5/5 (0,48), koš Evropa-3 neprošel, 6 indexů hrubě 0,85. `docs/test-s29.md`.
+- **Pravidla rizika** (agent, dynamické programování): 1,25 % / 1,00 %, poslední 2 % před cílem polovina, stop −2 %. `docs/politika-challenge-s30.md`, `docs/pravidla-rizika-s30.md`.
+- **S30** zámek 7a71c31: 5/5, KANDIDÁT, stín v paperu. `docs/test-s30.md`. N = 199.
