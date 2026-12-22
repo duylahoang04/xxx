@@ -51,3 +51,11 @@ def test_dira_v_datech_ma_novy_rozjezd():
     a = data(60); d = a.index.tz_convert("America/New_York").tz_localize(None).normalize(); u = d.unique()
     b = a[(d < u[25])]; c = a[d >= u[25]].copy(); c.index = (c.index.tz_convert("America/New_York").tz_localize(None) + pd.Timedelta(days=364)).tz_localize("America/New_York").tz_convert("UTC"); r, _ = M.rada(M.matice(pd.concat([b, c]), **M.NY), [(0, 14, 1.0)])
     po = r[r.index > "2015-12-01"]; assert len(po) == 35 - 14 and po.lev.min() > 0.3 * po.lev.median()
+
+
+def test_spolecna_cesta_sedi_s_jednou_nohou_a_souctem():
+    a = data(40, 5); D = M.matice(a, **M.NY); r, P = M.rada(D, [(0, 14, 1.0)], nbp=1e-4); g = D["dny"].get_indexer(r.index); n = len(r); X = [P] + [D[k][g] for k in ("O", "H", "L", "C")]
+    nul, jed, nak, pos = np.zeros(n), np.ones(n), np.full(n, 1e-4), np.full(n, 390)
+    R = M.spolecna_cesta(*X, nul, nak, *X, jed, nak, pos); assert np.allclose(R[:, 0], r.ciste) and np.allclose(R[:, 1], np.minimum(r.worst, r.ciste), atol=2e-4)
+    R = M.spolecna_cesta(*X, jed, nak, *X, jed, nak, pos); assert np.allclose(R[:, 0], 2 * r.ciste)  # nohy za sebou, nepřekrývají se
+    R = M.spolecna_cesta(*X, jed, nak, *X, jed, nak, np.full(n, 100)); assert np.allclose(R[:, 0], 2 * r.ciste)

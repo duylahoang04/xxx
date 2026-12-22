@@ -53,8 +53,8 @@ def sd14(D, okno=14):
 
 
 @njit
-def hlasy(C, O0, PC, S, W, TR, m, dec, pozdni, zavrit):
-    """Hlas člena držený od minuty k+1 (int8 matice dny × minuty). pozdni[d]: od této minuty nic nového neotvírat; zavrit[d]: od této minuty 0.
+def hlasy(C, O0, PC, S, W, TR, m, dec, nov_od, nov_do, zav_od, zav_do):
+    """Hlas člena držený od minuty k+1 (int8 matice dny × minuty). nov_od–nov_do: v těchto minutách nic nového neotvírat; zav_od–zav_do: pozice 0.
     Bez obchodu v minutě rozhodnutí se pozice nemění (jako S20)."""
     nd, n = C.shape; P = np.zeros((nd, n), np.int8)
     for d in range(nd):
@@ -64,13 +64,13 @@ def hlasy(C, O0, PC, S, W, TR, m, dec, pozdni, zavrit):
         for t in range(n):
             P[d, t] = p
             if j < len(dec) and t == dec[j] - 1:
-                if not TR[d, t] and dec[j] < zavrit[d]:
+                if not TR[d, t] and not (zav_od[d] <= dec[j] <= zav_do[d]):
                     j += 1; continue
                 x = C[d, t]; u = max(a * (1 + m * S[d, t]), W[d, t]); l = min(b * (1 - m * S[d, t]), W[d, t])
                 c = 1 if x > u else (-1 if x < l else 0)
-                if dec[j] >= zavrit[d]:
+                if zav_od[d] <= dec[j] <= zav_do[d]:
                     c = 0
-                elif dec[j] >= pozdni[d] and c != p:
+                elif nov_od[d] <= dec[j] <= nov_do[d] and c != p:
                     c = 0
                 p = c; j += 1
     return P
@@ -96,18 +96,45 @@ def ucet(P, O, H, L, C, CR, npts, nbp):
     return R
 
 
-def rada(D, cleny, npts=0.0, nbp=0.0, objem=True, prvni=30, krok=30, posledni=None, pozdni=None, zavrit=None, pc=None):
-    """cleny: seznam (posun_minut, okno, šířka) s váhou 1/N. pc: vlastní „včerejší zavření“ (jinak konec minulé stejné seance). Vrací DataFrame po platných dnech (páka 1) a průměrnou pozici."""
+def rada(D, cleny, npts=0.0, nbp=0.0, objem=True, prvni=30, krok=30, posledni=None, nove=None, zavrit=None, pc=None):
+    """cleny: seznam (posun_minut, okno, šířka) s váhou 1/N. nove, zavrit: pole dny × (od, do) v minutách od otevření (pravidla FTMO). pc: vlastní „včerejší zavření“ (jinak konec minulé stejné seance). Vrací DataFrame po platných dnech (páka 1) a průměrnou pozici."""
     n = D["n"]; posledni = posledni or n - 30; nd = len(D["dny"]); W = vwap(D, objem)
-    PC = np.r_[np.nan, D["C"][:-1, -1]] if pc is None else np.asarray(pc, float); big = np.full(nd, 10 ** 6); pozdni = big if pozdni is None else pozdni; zavrit = big if zavrit is None else zavrit
+    PC = np.r_[np.nan, D["C"][:-1, -1]] if pc is None else np.asarray(pc, float); nic = np.tile([10 ** 6, -1], (nd, 1)); nove = nic if nove is None else nove; zavrit = nic if zavrit is None else zavrit
     okna = {L for _, L, _ in cleny}; S = {L: sigma(D, L) for L in okna}; P = np.zeros(D["C"].shape)
     for h, L, m in cleny:
-        P += hlasy(D["C"], D["O"][:, 0], PC, S[L], W, D["TR"], float(m), np.arange(prvni + h, posledni + h + 1, krok), pozdni, zavrit)
+        P += hlasy(D["C"], D["O"][:, 0], PC, S[L], W, D["TR"], float(m), np.arange(prvni + h, posledni + h + 1, krok), nove[:, 0], nove[:, 1], zavrit[:, 0], zavrit[:, 1])
     P /= len(cleny); g = platne(D, max(okna | {14}))
     R = ucet(P[g], D["O"][g], D["H"][g], D["L"][g], D["C"][g], D["CR"][g], npts, nbp)
     r = pd.DataFrame(R, index=D["dny"][g], columns=["hrube", "obrat", "obrat_cena", "worst", "cas"])
     r["ciste"] = r.hrube - npts * r.obrat_cena - nbp * r.obrat; r["sd"] = sd14(D)[g]; r["lev"] = np.minimum(4.0, 0.02 / r.sd)
     return r, P[g]
+
+
+@njit
+def spolecna_cesta(P1, O1, H1, L1, C1, k1, n1, P2, O2, H2, L2, C2, k2, n2, posun):
+    """Dvě nohy v jednom dni na společné ose minut. k = váha·páka (podíl účtu), n = náklad na jednotku obratu, posun[d] = o kolik minut začíná noha 2 později.
+    Vrací (výnos dne, nejhorší průběh dne); v každé minutě se bere nejhorší cena obou nohou zároveň (přísnější)."""
+    nd = len(posun); R = np.zeros((nd, 2)); T1 = P1.shape[1]; T2 = P2.shape[1]
+    for d in range(nd):
+        g1 = g2 = w = 0.0; q1 = q2 = 0.0; po = posun[d]
+        for t in range(po + T2):
+            a = b = 0.0
+            if t < T1 and k1[d] > 0:
+                if P1[d, t] != q1: g1 -= abs(P1[d, t] - q1) * n1[d] * k1[d]; q1 = P1[d, t]
+                if q1 != 0: a = k1[d] * q1 * ((L1[d, t] if q1 > 0 else H1[d, t]) - O1[d, t]) / O1[d, 0]
+            j = t - po
+            if j >= 0 and k2[d] > 0:
+                if P2[d, j] != q2: g2 -= abs(P2[d, j] - q2) * n2[d] * k2[d]; q2 = P2[d, j]
+                if q2 != 0: b = k2[d] * q2 * ((L2[d, j] if q2 > 0 else H2[d, j]) - O2[d, j]) / O2[d, 0]
+            w = min(w, g1 + g2 + a + b)
+            if t < T1 and k1[d] > 0:
+                g1 += k1[d] * q1 * ((O1[d, t + 1] if t + 1 < T1 else C1[d, t]) - O1[d, t]) / O1[d, 0]
+                if t == T1 - 1: g1 -= abs(q1) * n1[d] * k1[d]; q1 = 0.0
+            if j >= 0 and k2[d] > 0:
+                g2 += k2[d] * q2 * ((O2[d, j + 1] if j + 1 < T2 else C2[d, j]) - O2[d, j]) / O2[d, 0]
+                if j == T2 - 1: g2 -= abs(q2) * n2[d] * k2[d]; q2 = 0.0
+        R[d] = (g1 + g2, min(w, g1 + g2))
+    return R
 
 
 def sh(x):
