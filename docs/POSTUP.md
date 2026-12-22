@@ -407,3 +407,7 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 ## 22. 12. 2026 – S28 (Duy: „hledej dál zdroj zisku, který by obchodoval častěji“)
 - Zamítnuto bez testu: noční drift (NY Fed 7/2026: v letech 2021–25 plochý), hodinové vzory zlata (jen diplomka, zlato už dvakrát padlo na nákladech), páteční ORB na NQ (S10 padl, silný jen po 2018).
 - Vybrán návrat dolaru kolem fixingů (nucený účastník, JF 2024). Data HistData zdarma (Dukascopy server odmítal, limit neobcházen). Soud 1 kolo, zámek 00d68f9, výsledek 0/8. `docs/test-s28.md`.
+
+## 22. 12. 2026 – Studie roku 2026 (Duy 0:57, „swarm it“ 1:00)
+- 8 agentů (sonnet) paralelně po tématech, ≈1 500 titulů; klíčové abstrakty ověřeny přes Crossref/arXiv. Souhrn `knihovna/vyzkum/2026-12-22-rok2026-souhrn.md`.
+- Hlavní: S14f na SPY po zveřejnění slábne (9/25–8/26 Sharpe −0,46; u nás NQ 0,33 ve stejném okně), Delgado potvrdil naši opravu vstupu (VWAP při vstupu); provedení rozhoduje (1m vs 5m půl výhody); bez výhody strop challenge ~1/3; DSR díra s rozptylem pokusů; silná 2. strategie v 2026 nenalezena.
