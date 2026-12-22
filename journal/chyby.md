@@ -110,3 +110,13 @@ Změna: než se díra odhaduje, projít aspoň Hugging Face, brokery a oficiáln
 Co: Duyovi jsem napsal, že futures firmy zvednou Sharpe S14f z 1,23 na 1,35 (0,375 bodu/stranu). To platí pro velký kontrakt NQ, na účet prop firmy se ale vejdou jen mikro kontrakty s poplatkem 0,25–0,305 bodu/stranu; celkem asi 0,8 bodu a zisk jen +0,03.
 Proč: náklad se vzal z modelu a neověřilo se, jak velký kontrakt se na účet vejde. Druhá chyba: simulace dala FTMO 2-Step pravidlo nejlepšího dne, které tam není (šance o 3 body níž), našlo to porovnání se starším výpočtem.
 Změna: náklady počítat od velikosti účtu a počtu kontraktů; každou novou simulaci srovnat s už ověřenou na stejném případu.
+
+## 22. 12. 2026 – Obrat akcií po noci: denní data ukázala zisk, který neexistuje
+Co: na denních datech Yahoo měl obrat nočního pohybu 41 akcií čistý Sharpe 1,64. Na minutových datech od 2012 nejvýš 0,04.
+Proč: signál (noční pohyb do otevření) i nákup používaly stejnou otevírací cenu z aukce. Kdo ji zná, už za ni nakoupit nemůže. Část „zisku“ je jen rozptyl té ceny.
+Změna: strategii se signálem z otevření testovat jen na minutových datech, signál z ceny před otevřením, nákup nejdřív o minutu později.
+
+## 22. 12. 2026 – Náklad ropy dosazený až po výsledku
+Co: ropa neprošla se zamčeným odhadem 3 bp, pak jsem ji přepočítal na 1,3 centu na barel a Duyovi na checklistu napsal, že splnila všechny podmínky. Jistota u WTI ale chyběla (t 1,8 místo 2,5). Opraveno do pár minut.
+Proč: skutečný spread jsem začal hledat až po výpočtu. Veřejná stránka FTMO ho přitom ukazuje živě.
+Změna: před každou rodinou nejdřív změřit spread (`scripts/ftmo_spready_zapis.js`), teprve potom zamykat náklad.

@@ -434,3 +434,9 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - Pravidla a poplatky staženy z webů Topstep, Lucid a FTMO Futures (`docs/futures-prop-pravidla.md`), plán napsán před výpočtem. Simulace na celé mikro kontrakty, s výplatami a poplatky, 24 měsíců.
 - **Výsledek:** FTMO 2-Step 100k vychází lépe než všech 12 futures účtů, i při drahých nákladech a nejlepší velikosti (`docs/sim-futures-prop.md`). Ověřeno nezávislým přepisem. Signály se neměnily, N zůstává 212.
 - Duy 10:37: stíny S30 a S32 z paperu pryč, hledá se model na klidné dny.
+
+### S33: model, který doplní S14f (Duy 10:37 a 10:42, „maximum effort“)
+- **Kroky:** podmínky zamčené předem, 8 rodin po 4–10 variantách, každá rodina zapsaná v gitu před výpočtem, jen data do 2018. Tři rodiny počítali agenti, zbytek hlavní relace. Soud (obhájce, žalobce, soudce) nad jedinou stopou, ropou.
+- **Výsledek:** neprošlo nic, 53 variant, `docs/test-s33.md`. Ropa odložena, data od 2019 neotevřena. N = 265.
+- **Nová data zdarma:** minutové ceny všech amerických akcií a fondů 1992–3/2026 (Hugging Face mito0o852/OHLCV-1m, licence neuvedena, jen výzkum), denní indexy opčních strategií Cboe, ropa HistData od 11/2010, živé spready FTMO na ftmo.com/en/symbols.
+- **Zamítnuto:** otevřít data ropy 2019+ bez účtu, kde by se dala obchodovat.
