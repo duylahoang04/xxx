@@ -100,3 +100,8 @@ Co: kritéria S30 srovnávala modely jen mimo díru DAX. Zrovna v díře se S14f
 Proč: díru jsme brali jako problém DAX, ne jako výběr dnů pro celé portfolio. Našel to nezávislý audit před zprávou Duyovi.
 Změna: když jedné noze chybí data, zamknout i srovnání s doplněnou dírou a ukázat výsledek základního modelu v chybějících dnech. Audit druhým agentem patří do každého testu portfolia.
 Drobnost: zprávy CPI a NFP blokovat podle času New Yorku, ne pevně 14:30 Berlína (opraveno v paperu).
+
+## 22. 12. 2026 – Díra v DAX odhadnutá ze sousedních trhů
+Co: chybějící roky DAX jsme odhadli z Francie, Británie a Euro Stoxx a vyvodili, že S30 je horší než S14f. Skutečná data DAX (FXOpen) daly v těch letech Sharpe 0,38, sousedé byli záporní. S30 a S14f vycházejí nastejno.
+Proč: hledání dat skončilo u prvního zdroje; sousední trh není náhrada za strategii na konkrétním trhu, i když se indexy hýbou spolu.
+Změna: než se díra odhaduje, projít aspoň Hugging Face, brokery a oficiální archivy burz. Odhad ze sousedů uvádět jen jako rozsah, ne jako závěr.

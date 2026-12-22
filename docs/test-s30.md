@@ -2,6 +2,8 @@
 
 **Splnil všech 5 předem zapsaných kritérií, ale lepší než S14f prokazatelně není.** Nezávislý audit ukázal, že náskok stojí na vynechaných letech 2020–2023 (níže).
 Základem zůstává S14f, nově s pravidly rizika. S30 běží jen jako stín.
+> **Novější výsledek:** na úplných datech DAX (`docs/test-s31.md`, 22. 12. dopoledne) vychází S30 a S14f nastejno. Odhad díry níže byl pro DAX moc přísný.
+
 Zámek 7a71c31, `vysledky/s30_vysledky.json` a `s30_vysledky_holdout.json`, kód `scripts/test_s30.py`, `scripts/motor_s30.py`, `scripts/politika_s30.py`.
 
 Model: S14f na Nasdaqu (⅔ rizika) + totéž pravidlo na DAX (⅓), vše zavřené týž den, společný denní stop −2 %, velikost podle fáze challenge (`docs/pravidla-rizika-s30.md`).

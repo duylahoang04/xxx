@@ -2,7 +2,7 @@
 
 > **Pro jakoukoli AI, která tento projekt přebírá (Claude, GPT, Gemini…):** přečti tento soubor celý jako první.
 > Pak `CLAUDE.md` (pravidla), `mozek/prepis-chatu.md` (celý rozhovor s Duyem) a soubory, na které tu odkazuji.
-> Stav k 22. 12. 2026, 2:30 (Praha). Aktualizuj ho na konci každé session.
+> Stav k 22. 12. 2026, 10:00 (Praha). Aktualizuj ho na konci každé session.
 > Repo se na GitHubu jmenuje `duylahoang04/xxx` (dříve `mf-millionaire-trading`). Otevřené PR viz sekce 11.
 > Starší podrobnosti z období BTC (16.–17. 12.) jsou zkrácené; plné znění v historii gitu a v `docs/POSTUP.md`.
 
@@ -97,6 +97,7 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | **S28 návrat dolaru kolem denních fixingů** (EUR, JPY, GBP; Krohn a kol. 2024, `docs/test-s28.md`) | **neprošla 0/8**: 2013–19 Sharpe 1,61, ale 2020–26 −0,38 (hrubě 0,15). Efekt po konci vzorku studie zmizel. ~470 obchodů/rok, korelace s S14f 0, součet horší (0,74 vs 1,22). N = 139. Minutová data měn 2012–11/2026 v `/mnt/project-files/data/s28/` (UTC, zóny už viděné). |
 | **S29 pásmo šumu na DAX a dalších indexech** (data zdarma HistData, `docs/test-s29.md`) | **DAX prošel 5/5, těsně**: čistě 0,48 (od 2019 0,35, 2× náklady 0,21, p 0,033), korelace s NQ 0,09. S dopočtem díry 2020–23 spíš 0,27–0,38. Koš DAX + Francie + Británie neprošel (−0,22). Hrubě 6 indexů 0,85 (p 0,0001). Hongkong hrubě 1,17, čistě −0,10 při odhadnutém spreadu 9 b → má smysl jen při spreadu ≤ ~4 b. |
 | **S30 „Frankfurt + New York“** = S14f na NQ (⅔) + DAX (⅓) + pravidla rizika (`docs/test-s30.md`) | **KANDIDÁT 5/5**: Sharpe 1,11 vs 1,05, od 2019 0,91 vs 0,88, ztrátové měsíce od 2019 34 vs 44 %, rok 12/2025–11/2026 1,23 vs 1,12. Challenge do roka s opakováním po srážce 65,0 % (S14f starý plán 56,4, S14f nová pravidla 64,6). **Audit: lepší než S14f prokazatelně není**, bez dat DAX chybí 6/2020–12/2023, kdy S14f měla 1,58; s doplněnou dírou od 2019 S30 0,93–1,08 vs S14f 1,20. Jen stín v paperu. **N = 199.** |
+| **S31 = DAX a S30 na úplných datech** (díra 2020–23 z brokera FXOpen, `docs/test-s31.md`) | DAX sám 5/5: 0,45 (doplněná léta 0,38). **S30 vs S14f 1/4: nastejno** (1,20 vs 1,15, od 2019 1,21 vs 1,20, propad od 2019 21,2 vs 20,1 %, challenge po srážce 64,6 vs 63,1 %). Základ zůstává S14f, S30 jen stín. Platí místo odhadu díry v řádku S30. **N = 201.** |
 | S23 větší pozice ×1,5 v den reakce na výsledky 7 megafirem (`docs/test-s23.md`) | **KANDIDÁT**: 5/5 srovnání (2019+ 1,11→1,18 při 2× nákladech, challenge 61→63,5 %), DSR 0,68. Jen stín v paperu (`ucet_S23_pct`), rozhodne paper. N = 129. |
 | S22 S14f (opravený vstup) na zlatě (`docs/test-s22.md`) | **neprošla**: čistě 0,22 (poloviny −0,01/0,45), hrubě 0,88, 2× náklady −0,44. Zlato i Nikkei mají hrubý signál, ale náklady ho sní → rozhodne spread na FTMO. |
 | **S14f na zamčeném roce 12/2025–11/2026** (`docs/test-s14f-holdout.md`) | **POTVRZENO**: Sharpe 1,19 (2× náklady 1,11; NQ držení 0,28), interval −0,17–2,29. FTMO 0,5–0,75 % s R1+R2: +7,5/+11,4 %, DD −4,1/−6,2 %, fáze 1 nedokončena. Holdout spotřebován. |
@@ -212,7 +213,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 
 ## 9. Další krok k cíli (stav 22. 12. 2026, 2:30)
 **Nejnovější (22. 12. noc):** přehled roku a model S30 pro Duye https://claude.ai/artifact/PTncr8juYvd5j8Vg6svckV. S30 běží jako stín vedle S14f (`paper/s30_papir.py`).
-**Základ zůstává S14f s novými pravidly rizika** (56 → 65 % do roka s opakováním po srážce), S30 je jen stín: 1,25 % / 1,00 %, polovina na posledních 2 % před cílem, stop −2 % (`docs/pravidla-rizika-s30.md`). Váhy ani okna nepřelaďovat.
+**Základ zůstává S14f s novými pravidly rizika** (56 → 63 % do roka s opakováním po srážce, úplná data S31), S30 je jen stín: 1,25 % / 1,00 %, polovina na posledních 2 % před cílem, stop −2 % (`docs/pravidla-rizika-s30.md`). Váhy ani okna nepřelaďovat.
 Štěstí bez výhody do roka s opakováním je 31–38 %, ne 15 % (`docs/politika-challenge-s30.md`).
 Strážce: laťka nikdy neklesá, varianty z návrhu se počítají do N přes `navrh()`.
 **Dokumenty pro Duye:** report S14f https://claude.ai/artifact/EtBEghceBfbx4b2JYrGjb2, kompletní popis strategie + verze pro kamaráda

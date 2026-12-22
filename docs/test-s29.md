@@ -1,6 +1,6 @@
 # Test S29: pásmo šumu na DAX a dalších indexech (22. 12. 2026)
 
-**DAX prošel všech 5 kritérií, těsně. Koš DAX + Francie + Británie neprošel.** Pravidla S14f beze změny, zámek be810dc, výsledky `vysledky/s29_vysledky.json`.
+**DAX prošel všech 5 kritérií, těsně. Koš DAX + Francie + Británie neprošel.** Na úplných datech bez díry 0,45, znovu 5/5 (`docs/test-s31.md`). Pravidla S14f beze změny, zámek be810dc, výsledky `vysledky/s29_vysledky.json`.
 
 | Trh (12/2010–11/2025) | Hrubý Sharpe | Čistý | do 2018 / od 2019 | 2× náklady | Hrubý zisk na obrat vs. náklad (bp) |
 |---|---|---|---|---|---|

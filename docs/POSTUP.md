@@ -421,3 +421,5 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Pravidla rizika** (agent, dynamické programování): 1,25 % / 1,00 %, poslední 2 % před cílem polovina, stop −2 %. `docs/politika-challenge-s30.md`, `docs/pravidla-rizika-s30.md`.
 - **S30** zámek 7a71c31: 5/5, KANDIDÁT, stín v paperu. `docs/test-s30.md`. N = 199.
 - **Audit druhým agentem:** čísla sedí, ale náskok S30 stojí na vyřazených letech 2020–2023. S doplněnou dírou má vyšší Sharpe S14f. Základ zůstává S14f + nová pravidla rizika.
+- **Správná data DAX (Duy 9:43):** Dukascopy stahování z cloudu blokuje („Bot blocked“, neobcházeno; oficiální archiv na AWS stojí centy, ale chce účet), archiv Deutsche Börse na AWS je zavřený, FirstRate placený. Nalezen FXOpen přes Hugging Face, bid i ask 2/2020–6/2026.
+- **S31** zámek 2e75dc2: DAX 5/5 (0,45), S30 proti S14f 1/4 → nastejno, základ zůstává S14f. `docs/test-s31.md`. N = 201.
