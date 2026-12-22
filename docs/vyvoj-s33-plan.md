@@ -77,3 +77,7 @@ Kdo platí: producenti a spotřebitelé, kteří se musí zajistit hned po zprá
 Data: minutové ceny fondů USO, SLV a UNG 2006–2018 (stejný zdroj jako F), 9:30–16:00 New York. Poloviny do 2012 a od 2013.
 Varianty (5): H1 pravidla S14f na ropě, H2 na stříbře, H3 na plynu, H4 ropa jen ve středu po zprávě EIA (směr 10:30–10:35, vstup 10:35, držet do 16:00, bez týdnů s pondělním svátkem), H5 průměr H1–H3 stejným rizikem.
 Náklad na stranu (ODHAD): ropa 3 bp, stříbro 3 bp, plyn 10 bp. Kritéria stejná. Předpověď (ODHAD): H1 hrubě 0,5–1, čistě pod 0,5.
+
+**Výsledek H (22. 12.):** podle zamčených nákladů neprošlo nic, ale **ropa je první nezávislá stopa**: hrubý Sharpe 1,44 (do 2012 1,28, od 2013 1,60), korelace s S14f 0,05. Při nákladu 3 bp na stranu zbude 0,27, při 2 bp 0,66 a s S14f dohromady 1,49 proti 1,25, při 1,5 bp 0,86 a dohromady 1,62. Stříbro hrubě 1,10 (čistě −0,17), plyn −1,80, středeční EIA −0,33.
+O ropě tedy rozhoduje skutečný náklad na FTMO, a ten neznáme (3 bp byl ODHAD). Laťka: spread a skluz dohromady nejvýš 2 bp na stranu.
+**Dodatek H6–H8 (před výpočtem):** ověřit ropu na jiných datech a v jejích domácích hodinách. Data HistData (WTI a Brent, minutově, 11/2010–2018). H6 WTI 9:30–16:00 (kontrola H1 na skutečné ropě), H7 WTI v domácích hodinách burzy NYMEX 9:00–14:30, H8 Brent 9:30–16:00. Objem v datech není, VWAP se počítá stejnou vahou každé minuty. Pravidla S14f beze změny. Potvrzeno jen tehdy, když H6 i H8 mají hrubý Sharpe aspoň 1 a při 2 bp aspoň 0,5.
