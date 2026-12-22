@@ -86,3 +86,8 @@
 {"typ": "otevreni", "dataset": "nq_1m", "zona": "HOLDOUT", "strategie": "S32", "prereg": "docs/strategie-s32-prereg.md", "commit": "807104acc2ba7c234e075a6880a39c0247532f31", "uz_videno": true, "cas": "2026-12-22T09:11:06+00:00"}
 {"typ": "navrh", "strategie": "S32-vyvoj", "pocet": 10, "duvod": "8 variant velikosti a výstupu + 2 složení na 7 cizích trzích a NQ do 2018 (docs/vyvoj-s32-plan.md)", "cas": "2026-12-22T09:12:21+00:00"}
 {"typ": "vysledek", "strategie": "S32", "dataset": "nq_1m", "zona": "OOS", "prereg": "docs/strategie-s32-prereg.md", "n": 212, "dni": 1666, "sharpe": 1.33, "latka_nahody": 1.083, "dsr": 0.76, "verdikt": "NEPROŠLO", "cas": "2026-12-22T09:12:21+00:00"}
+{"typ": "navrh", "strategie": "SV1", "pocet": 10, "duvod": "10 variant kombinace vybíraných na indexech 1993–2009", "cas": "2026-12-22T13:39:08+00:00"}
+{"typ": "navrh", "strategie": "SV1", "pocet": 4, "duvod": "A1, A2, A3, A5 jednotlivě podle videa", "cas": "2026-12-22T13:39:08+00:00"}
+{"typ": "otevreni", "dataset": "us_indexy_1d", "zona": "OOS", "strategie": "SV1", "prereg": "docs/strategie-sv1-videa-prereg.md", "commit": "025c430d35f1012f496c9cef9c54015721274e4f", "uz_videno": false, "cas": "2026-12-22T13:39:09+00:00"}
+{"typ": "vysledek", "strategie": "SV1", "dataset": "us_indexy_1d", "zona": "OOS", "prereg": "docs/strategie-sv1-videa-prereg.md", "n": 227, "dni": 4253, "sharpe": 0.436, "latka_nahody": 0.972, "dsr": 0.019, "verdikt": "NEPROŠLO", "cas": "2026-12-22T13:39:12+00:00"}
+{"typ": "navrh", "strategie": "SV1-VWAP", "pocet": 6, "duvod": "6 variant odrazu od VWAP na ES 2010–11/2025 (Rother), všechny ztrátové", "cas": "2026-12-22T13:41:17+00:00"}

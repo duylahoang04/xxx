@@ -438,3 +438,10 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - `scripts/spojeni_s30_s32.py`, 50:50 při stejné vol, bez hledání vah, jen z už spočítaných řad (přehled, ne test). 2019–11/2026: Sharpe 1,28 (S32 1,24, S30 1,15, S14f 1,13), 19,7 %/rok, propad −16,0 %.
 - Lepší než S14f s p 0,12, než S32 s p 0,34 → neprokázáno. Základ zůstává S14f.
 - Čísla jsou o ~5 % nižší než v docs/test-s32.md: řady NQ mají ~240 dní za rok (chybí rolování), přepočet přes 252 dní výnos i Sharpe nadsazuje. Roky 2025 a 2026 jsou u S32 citlivé na pár dnů se stopem (2025: −3 až −8 % podle měřítka 4 %).
+
+## 22. 12. 2026 – Videa od Duye (SV1) a široký průzkum doplňku (Duy 10:42, 12:22–12:25)
+- **Průzkum:** 11 agentů, po dvanácti minutách narazili na limit účtu, zbytek běžel po skupinách po 14:30. Hotové soubory `knihovna/vyzkum/2026-12-22-doplnek-*.md`: volatilita, události, noc a seance, vlastní knihovna, oponent = nula kandidátů.
+  Hlavní poznatek oponenta: ztráta v klidných dnech je tvar výplaty pásma šumu (náhodná cena bez výhody dá −446 p. b.), takže doplněk se musí soudit podle společného účtu.
+- **Zdroje videí:** YouTube z cloudu chce ověření proti botům, neobcházeno. Pravidla z textových verzí (Elite Trader, youmind, Bookmap) a z výtahu XWJlBBikUc0 v repu.
+- **SV1** zámek 025c430: výběr na 1993–2009, test 2010–11/2026, 5/7 neprošlo; VWAP scalping 0 z 6 variant. `docs/test-sv1-videa.md`. N = 233. První spuštění testu spadlo na chybě ve výpisu A1 před zápisem výsledku, registr vrácen, pravidla beze změny.
+- **Spready FTMO** jsou veřejně živě na ftmo.com/en/symbols (našli agenti). Medián zapsán v `docs/ftmo-spready.md`.

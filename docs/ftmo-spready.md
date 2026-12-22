@@ -22,3 +22,16 @@ FTMO spready oficiálně nezveřejňuje (živě jen v MT5/na stránce symbolů);
 Sedí s veřejnými čísly a s naším testem 2× nákladů. Spread je stabilní i v rozhodovací čas (21:30). Měření spreadu je tím hotové. Skluz zatím neměřen.
 
 Ověřit vlastním měřením v MT5 v 10:00–15:30 ET (spread i skluz tržních příkazů) před nákupem challenge.
+
+## Oficiální živé spready FTMO (22. 12. 2026) – veřejná stránka [ftmo.com/en/symbols](https://ftmo.com/en/symbols/), bez přihlášení
+100 odečtů po minutě 10:50–12:30 Prahy, medián, bez skluzu. Nahrazuje odhady výše. HK50, JP225 a AUS200 jsou mimo domácí seanci. Indexy bez komise.
+
+| Trh | Spread (body) | bp tam i zpět | | Trh | Spread (body) | bp tam i zpět |
+|---|---|---|---|---|---|---|
+| GER40 | 1,13 | 0,43 | | AUS200 | 1,00 | 1,12 |
+| US30 | 2,28 | 0,46 | | JP225 | 10,0 | 1,65 |
+| US100 | 1,65 (1,45–1,95) | 0,60 | | EU50 | 1,36 | 2,20 |
+| UK100 | 0,65 | 0,60 | | HK50 | 6,79 | 3,05 |
+| US500 | 0,60 | 0,82 | | US2000 | 1,04 | 3,86 |
+
+Závěr: HK50 nesplní laťku ≤ 4 body (S29), Nikkei je nad bodem nuly ~3,5 b na stranu (S20). Dřívější verdikty platí.

@@ -117,7 +117,7 @@ if __name__ == "__main__" and sys.argv[1] == "test":
         q = d[f"{y}-06-24":f"{y}-07-10"]; z = q[q.index.month == 7]
         if len(q) and len(z): a1.append((y, q.close.iloc[0], z.close.iloc[0], (z.index[0] - q.index[0]).days))
     a1 = pd.DataFrame(a1, columns=["rok", "vstup", "vystup", "noci"]).set_index("rok"); a1["ciste"] = (a1.vystup / a1.vstup - 1) * 100 - (4.5 + 1.92 * a1.noci) / 100
-    out["A1"] = {k: dict(let=len(z), prumer_pct=round(z.ciste.mean(), 2), vyher=round((z.ciste > 0).mean() * 100), t=round(z.ciste.mean() / z.ciste.std() * len(z) ** .5, 2)) for k, z in {"1990–5/2023": a1[:2022], "2010–2026": a1[2010:], "2023–2026": a1[2023:]}.items()}
+    out["A1"] = {k: dict(let=len(z), prumer_pct=round(z.ciste.mean(), 2), vyher=round((z.ciste > 0).mean() * 100), t=round(z.ciste.mean() / z.ciste.std() * len(z) ** .5, 2)) for k, z in {"1990–2022": a1.loc[:2022], "2010–2026": a1.loc[2010:], "2023–2026": a1.loc[2023:]}.items()}
     # doplněk S14f
     s = pd.read_csv(V / "s32_dny.csv", index_col=0, parse_dates=True).s14f; i = s.index.intersection(b.index); s, q = s[i], b[i]
     s, q = s * .01 / s.std(), q * .01 / q.std(); u = (s + q); u = u * .01 / u.std(); z19 = i >= "2019"
