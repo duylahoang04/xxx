@@ -429,3 +429,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Cíl:** vyšší ziskovost S14f bez ladění na viděném Nasdaqu. **Kroky:** plán s 8 variantami zamčen (aabbace) → výběr na 7 cizích trzích → potvrzení NQ do 2018 → ořez kvůli pravidlu FTMO o velikostech → prereg (807104a) → jeden běh na NQ 2019–11/2026 → přepis od nuly.
 - **Výsledek:** Sharpe 1,23 → 1,36, ale jen 3 ze 6 podmínek. Zůstává stín. **Zamítnuto:** výstup na VWAP (Maróy), RSI5, NR4, živá první půlhodina, kontrola po 15 a 60 minutách.
 - **Poznatek:** na challenge nerozhoduje jen Sharpe. Soustředěnější zisk ubere asi 3 p. b. šance při stejném Sharpe. `docs/test-s32.md`. N = 212.
+
+### Futures prop firmy (Duy 10:04 přes HLAVNÍ CHAT)
+- Pravidla a poplatky staženy z webů Topstep, Lucid a FTMO Futures (`docs/futures-prop-pravidla.md`), plán napsán před výpočtem. Simulace na celé mikro kontrakty, s výplatami a poplatky, 24 měsíců.
+- **Výsledek:** FTMO 2-Step 100k vychází lépe než všech 12 futures účtů, i při drahých nákladech a nejlepší velikosti (`docs/sim-futures-prop.md`). Ověřeno nezávislým přepisem. Signály se neměnily, N zůstává 212.
+- Duy 10:37: stíny S30 a S32 z paperu pryč, hledá se model na klidné dny.

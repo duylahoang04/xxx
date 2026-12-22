@@ -26,10 +26,6 @@ R2 = poloviční velikost, když je účet s pojistkami ≥ 3 % pod maximem. Ov�
 - Dny 16.–21. 12. přepočítány stejným modelem, původní deník je v `/mnt/project-files/paper/zaloha-2026-12-22/`. Režim challenge a pojistky jsou u 16.–18. 12. dopočtené zpětně.
 - Hlídá to `tests/test_papir.py` (nezávislý přepis výpočtu na umělých datech).
 
-## Stín S30 „Frankfurt + New York“ (od 22. 12. 2026)
-`s30_papir.py` se volá na konci `s14_papir.py`. Stáhne minutový DAX (^GDAXI, Yahoo), přehraje S30 podle `docs/strategie-s30-prereg.md` a zapíše `/mnt/project-files/paper/s30_dny.csv`.
-Když selže, deník S14f běží dál a chyba se jen vypíše. S14f zůstává základem beze změny (audit 22. 12.: S30 není prokazatelně lepší). Zprávy se blokují podle času New Yorku. Velikost: násobek 1,87 na páku nohy, aby denní vol účtu byla 1,25 % jako v plánu fáze 1.
-
-## Stín S32 (velikost podle síly dne a směru noci, od 22. 12. 2026)
-`s32_papir.py` se volá po S30 a zapisuje `/mnt/project-files/paper/s32_dny.csv`: S32 a S14f stejným kódem a se stejným rizikem (1,25 % denní vol). Signály jsou totožné, liší se jen velikost (0,5× až 1,5×).
-V testu nesplnila 3 ze 6 podmínek (`docs/test-s32.md`), proto jen sledování. Nic se nepřelaďuje.
+## S30 a S32 vypnuté (22. 12. 2026)
+Duy 10:37: do paperu jde jen model, který projde testem a přežije pokus o zabití. S30 (nastejno se S14f) ani S32 (3 ze 6 podmínek) to nesplnily, proto se nepočítají.
+Skripty `s30_papir.py` a `s32_papir.py` zůstávají jen kvůli dohledatelnosti výsledků.

@@ -213,10 +213,12 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - Zveřejnění repa pro kamaráda (veřejná kopie `mf-millionaire-trading-verejne`, odloženo).
 
 ## 9. Další krok k cíli (stav 22. 12. 2026, 2:30)
-**Nejnovější (22. 12. noc):** přehled roku a model S30 pro Duye https://claude.ai/artifact/PTncr8juYvd5j8Vg6svckV. S30 běží jako stín vedle S14f (`paper/s30_papir.py`).
+**Nejnovější (22. 12. noc):** přehled roku a model S30 pro Duye https://claude.ai/artifact/PTncr8juYvd5j8Vg6svckV. 
 Report S30 po letech a měsících (22. 12., stejná podoba jako report S14f): https://claude.ai/artifact/NWavobpxGZ8HzBMhrbhY6S (`scripts/report_s30.py`).
 **Základ zůstává S14f s novými pravidly rizika** (56 → 63 % do roka s opakováním po srážce, úplná data S31), S30 je jen stín: 1,25 % / 1,00 %, polovina na posledních 2 % před cílem, stop −2 % (`docs/pravidla-rizika-s30.md`). Váhy ani okna nepřelaďovat.
-**S32 (22. 12. dopoledne):** zvětšení silných dnů vypadá líp, zamčený test neprošlo, rozhodne paper (`paper/s32_papir.py`). Nové úpravy S14f vybírat jen na cizích trzích (`docs/vyvoj-s32-plan.md`).
+**S32 (22. 12. dopoledne):** zvětšení silných dnů vypadá líp, zamčený test neprošlo.
+**S30 a S32 vypnuté z paperu (Duy 22. 12. 10:37):** do paperu jde jen model, který projde testem, přežije pokus o zabití a doplňuje slabiny S14f (klidné dny).
+**Futures firmy (`docs/sim-futures-prop.md`):** pro S14f horší než FTMO 2-Step 100k (nejlepší +1,7 tis. vs. +8,7 tis. USD za 24 měsíců na účet). Nové úpravy S14f vybírat jen na cizích trzích (`docs/vyvoj-s32-plan.md`).
 Štěstí bez výhody do roka s opakováním je 31–38 %, ne 15 % (`docs/politika-challenge-s30.md`).
 Strážce: laťka nikdy neklesá, varianty z návrhu se počítají do N přes `navrh()`.
 **Dokumenty pro Duye:** report S14f https://claude.ai/artifact/EtBEghceBfbx4b2JYrGjb2, kompletní popis strategie + verze pro kamaráda
@@ -227,7 +229,7 @@ https://claude.ai/artifact/7icTHboT48ZikbMhwz99pt, graf obchodů na svíčkách 
 **Paper opraven 22. 12.** (náklad 0,975 b/stranu, challenge 1,25 % vol, očekávání 4,1 bp a Sharpe 1,02): `paper/README.md`.
 **Pořadí teď:** (1) spread ověřen 1,45 (20:15 i 21:32) → HOTOVO; (2) paper S14f ≥ 100 obchodů; (3) ~~dotaz na konzistenci~~ vyřešeno;
 (4) druhá nezávislá strategie jen ze studií (drift před FOMC, noc vs den, obrat po extrémních dnech), žádné další filtry na S14f;
-(5) challenge až po paperu, rozhoduje Duy. Volitelně: simulace S14f podle pravidel futures prop firem (Topstep, Tradeify, Lucid).
+(5) challenge až po paperu, rozhoduje Duy.
 **Pravidla FTMO v provozu S14f:** pátek/před svátkem bez vstupu od 15:00 ET, FOMC flat od 13:30 ET; stop jako příkaz v MT5; velikost ručně nepřifukovat. Slabina: dekáda 2010–19 slabá, propad trval ~4,7 roku → na FTMO malá velikost + R2.
 **Zabijácké testy S14f** (`docs/zabij-s14f.md`): přežije náklady do 3× (2019+), zpoždění, sousední parametry, krize; padá při plnění za nejhorší cenu minuty → měřit skluz na FTMO, laťka ≤ ~1,1 bodu/stranu.
 **Strážce dat** (`docs/strazce-dat.md`): každý test přes `scripts/strazce_dat.py`; NQ IS/OOS/HOLDOUT už viděné → nanejvýš KANDIDÁT, potvrdit v paperu.

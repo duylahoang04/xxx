@@ -105,3 +105,8 @@ Drobnost: zprávy CPI a NFP blokovat podle času New Yorku, ne pevně 14:30 Berl
 Co: chybějící roky DAX jsme odhadli z Francie, Británie a Euro Stoxx a vyvodili, že S30 je horší než S14f. Skutečná data DAX (FXOpen) daly v těch letech Sharpe 0,38, sousedé byli záporní. S30 a S14f vycházejí nastejno.
 Proč: hledání dat skončilo u prvního zdroje; sousední trh není náhrada za strategii na konkrétním trhu, i když se indexy hýbou spolu.
 Změna: než se díra odhaduje, projít aspoň Hugging Face, brokery a oficiální archivy burz. Odhad ze sousedů uvádět jen jako rozsah, ne jako závěr.
+
+## 22. 12. 2026 – Futures náklady podle velkého kontraktu
+Co: Duyovi jsem napsal, že futures firmy zvednou Sharpe S14f z 1,23 na 1,35 (0,375 bodu/stranu). To platí pro velký kontrakt NQ, na účet prop firmy se ale vejdou jen mikro kontrakty s poplatkem 0,25–0,305 bodu/stranu; celkem asi 0,8 bodu a zisk jen +0,03.
+Proč: náklad se vzal z modelu a neověřilo se, jak velký kontrakt se na účet vejde. Druhá chyba: simulace dala FTMO 2-Step pravidlo nejlepšího dne, které tam není (šance o 3 body níž), našlo to porovnání se starším výpočtem.
+Změna: náklady počítat od velikosti účtu a počtu kontraktů; každou novou simulaci srovnat s už ověřenou na stejném případu.
