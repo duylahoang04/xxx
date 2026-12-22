@@ -433,3 +433,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Cíl:** vyšší ziskovost S14f bez ladění na viděném Nasdaqu. **Kroky:** plán s 8 variantami zamčen (aabbace) → výběr na 7 cizích trzích → potvrzení NQ do 2018 → ořez kvůli pravidlu FTMO o velikostech → prereg (807104a) → jeden běh na NQ 2019–11/2026 → přepis od nuly.
 - **Výsledek:** Sharpe 1,23 → 1,36, ale jen 3 ze 6 podmínek. Zůstává stín. **Zamítnuto:** výstup na VWAP (Maróy), RSI5, NR4, živá první půlhodina, kontrola po 15 a 60 minutách.
 - **Poznatek:** na challenge nerozhoduje jen Sharpe. Soustředěnější zisk ubere asi 3 p. b. šance při stejném Sharpe. `docs/test-s32.md`. N = 212.
+
+## 22. 12. 2026 10:40 – Spojení S30 + S32 (Duy: „jak vypadají výsledky obou modelů, kdybychom je sloučili“)
+- `scripts/spojeni_s30_s32.py`, 50:50 při stejné vol, bez hledání vah, jen z už spočítaných řad (přehled, ne test). 2019–11/2026: Sharpe 1,28 (S32 1,24, S30 1,15, S14f 1,13), 19,7 %/rok, propad −16,0 %.
+- Lepší než S14f s p 0,12, než S32 s p 0,34 → neprokázáno. Základ zůstává S14f.
+- Čísla jsou o ~5 % nižší než v docs/test-s32.md: řady NQ mají ~240 dní za rok (chybí rolování), přepočet přes 252 dní výnos i Sharpe nadsazuje. Roky 2025 a 2026 jsou u S32 citlivé na pár dnů se stopem (2025: −3 až −8 % podle měřítka 4 %).
