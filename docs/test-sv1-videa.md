@@ -4,6 +4,7 @@ Prereg `docs/strategie-sv1-videa-prereg.md` (zámek 025c430), skripty `scripts/t
 Pravidla jsou z textových verzí a z našeho dřívějšího výtahu sesterského videa. Odpoledne videa celá zhlédl Gemini (popis níže je jeho, ne můj); co se tím změnilo, je v oddílech 3 až 5.
 
 ## 1. „8 Quant Trading Strategies“ (Quantified Strategies)
+Video zhlédl Gemini (16:15): pravidla i čísla sedí s textovou verzí, ze které jsme testovali. Náklady ani test na neviděných datech ve videu nejsou; u měsíční rotace autor sám říká, že od zveřejnění v roce 2015 funguje hůř.
 Dvě z osmi jsou placené bez pravidel, jedna potřebuje dluhopisy (FTMO nemá), přelom měsíce už u nás neprošel. Zbylé čtyři na skutečných datech, po spreadu a swapu FTMO:
 
 | Pravidlo | Tvrzení autora | S&P 500 2010–5/2023 | S&P 500 6/2023–11/2026 | Nasdaq 6/2023–11/2026 |

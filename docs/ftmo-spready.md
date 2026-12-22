@@ -35,3 +35,16 @@ Ověřit vlastním měřením v MT5 v 10:00–15:30 ET (spread i skluz tržních
 | US500 | 0,60 | 0,82 | | US2000 | 1,04 | 3,86 |
 
 Závěr: HK50 nesplní laťku ≤ 4 body (S29), Nikkei je nad bodem nuly ~3,5 b na stranu (S20). Dřívější verdikty platí.
+
+### Při otevření New Yorku (22. 12. 2026, stejná stránka, odečet po 30 s)
+| Trh | 14:41–15:29 Prahy | 15:30–15:59 | **16:00–16:15 (první rozhodnutí S14f)** |
+|---|---|---|---|
+| **US100** | 1,85 (nejvýš 1,95) | 1,45 (do 15:35 nejvýš 1,95) | **1,45 (nejvýš 1,45), 0,53 bp** |
+| US30 | 2,48 | 2,10 | 2,10 |
+| US500 | 0,60 | 0,60 | 0,60 |
+| GER40 | 1,13 | 1,23–1,33 | 1,23–1,28 |
+| UK100 | 0,65 | 0,75–0,85 | 0,75–0,85 |
+| US2000 | 0,94 | 0,99–1,00 | 0,95–1,00 |
+
+Stejných 1,45 bodu naměřil Duy 21. 12. ve 20:15 a 21:32. Spread US100 v čase, kdy S14f obchoduje, tedy odpovídá našemu nákladu 0,975 b na stranu (0,725 b půl spreadu + 0,25 b rezerva na skluz).
+Skluz zůstává neměřený. Jeden den měření; při velkých zprávách čekej spread širší (ODHAD).
