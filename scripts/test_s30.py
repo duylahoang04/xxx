@@ -26,9 +26,11 @@ def noha_nq(d=None):
     r, P = M.rada(D, [(0, 14, 1.0)], nove=nove, zavrit=zav); return D, r, P
 
 
-def noha_dax(d=None):
+def noha_dax(d=None, zprava_dle_ny=False):
+    """zprava_dle_ny: v týdnech s jiným posunem času USA a Evropy vychází zpráva v Berlíně 13:30, blokuje se 13:00 a 13:30. Zamčený test má False (vždy 14:00 a 14:30), paper True."""
     _, _, tz, a, b = DC.TRHY["GER40"]; D = M.matice(pd.read_parquet(DC.S / "ger40_1m_utc.parquet") if d is None else d, tz, a, b, min_podil=0.9, tol_start=5)
-    nove = np.array([(300, 330) if x in ZPR else (10 ** 6, -1) for x in D["dny"]]); r, P = M.rada(D, [(0, 14, 1.0)], objem=False, nove=nove); return D, r, P
+    dny = pd.DatetimeIndex(D["dny"]); m = ((zacatek(dny, "America/New_York", 510) - zacatek(dny, "Europe/Berlin", 540)).total_seconds() // 60).astype(int) if zprava_dle_ny else np.full(len(dny), 330)
+    nove = np.array([(z - 30, z) if x in ZPR else (10 ** 6, -1) for x, z in zip(dny, m)]); r, P = M.rada(D, [(0, 14, 1.0)], objem=False, nove=nove); return D, r, P
 
 
 def zacatek(dny, tz, mn):

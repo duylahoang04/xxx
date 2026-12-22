@@ -1,6 +1,7 @@
 # Test S30: „Frankfurt + New York“, nový model s pravidly rizika (22. 12. 2026)
 
-**Splnil všech 5 předem zapsaných kritérií, status KANDIDÁT.** Většina zlepšení je z pravidel rizika, menší část z DAX. Samotné zlepšení Sharpe není průkazné.
+**Splnil všech 5 předem zapsaných kritérií, ale lepší než S14f prokazatelně není.** Nezávislý audit ukázal, že náskok stojí na vynechaných letech 2020–2023 (níže).
+Základem zůstává S14f, nově s pravidly rizika. S30 běží jen jako stín.
 Zámek 7a71c31, `vysledky/s30_vysledky.json` a `s30_vysledky_holdout.json`, kód `scripts/test_s30.py`, `scripts/motor_s30.py`, `scripts/politika_s30.py`.
 
 Model: S14f na Nasdaqu (⅔ rizika) + totéž pravidlo na DAX (⅓), vše zavřené týž den, společný denní stop −2 %, velikost podle fáze challenge (`docs/pravidla-rizika-s30.md`).
@@ -23,6 +24,20 @@ Model: S14f na Nasdaqu (⅔ rizika) + totéž pravidlo na DAX (⅓), vše zavře
 | bez jakékoli výhody (jen štěstí, S14f) | 24 % | 31 % | neměřeno |
 
 SE do 0,3 p. b. Štěstí podle `docs/politika-challenge-s30.md`, průměr dvou půlek dat; realističtěji 31–38 %.
+
+## Audit: díra v datech DAX zvýhodnila S30
+Dny bez dat DAX (6/2020–12/2023) jsme z porovnání vyřadili u obou modelů. S14f v nich ale měla Sharpe **1,58**, mimo ně od 2019 jen 0,87. Doplnění díry z Francie, Británie nebo Euro Stoxx s náklady DAX (ODHAD, `scripts/s30_dira.py`):
+
+| Díra doplněná | S14f | S30 |
+|---|---|---|
+| Sharpe 12/2010–11/2025 | **1,16** | 1,08–1,14 |
+| Sharpe od 2019 | **1,20–1,21** | 0,93–1,08 |
+| Ztrátové měsíce od 2019 | 36,1 % | **31,3–33,7 %** |
+| Největší propad od 2019 při 1% denní vol | **19,9–20,1 %** | 21,1–21,8 % |
+
+S30 má nižší Sharpe ve všech 6 srovnáních. Aby vyhrál, musel by mít DAX v díře Sharpe aspoň asi 0,0 (celé období) nebo 0,45 (od 2019). Kritéria jsme zamkli s touto chybou v návrhu, verdikt podle nich platí, závěr ne.
+Čísla samotná sedí: přepis obou noh od nuly dal S30 1,116, S14f 1,054, DAX 0,484, denní řady korelace 0,9994 a víc, bez pohledu do budoucnosti (`docs/audity/audit-s29-s30-2026-12-22.md`).
+**Malá chyba:** v týdnech, kdy se čas USA a Evropy liší, vychází zpráva v Berlíně 13:30, test blokoval 14:00 a 14:30 (mění 10 dnů, DAX 0,480 → 0,473). V paperu opraveno, zamčený test zůstává.
 
 ## Jak to číst
 - Rozdíl Sharpe S30 − S14f je +0,06, 90% interval −0,14 až +0,26 (p 0,31). **Jistotu, že DAX pomáhá, nemáme.** Po srážce nepřidá na šanci nic měřitelného (65,0 vs 64,6 %).

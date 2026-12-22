@@ -28,4 +28,4 @@ R2 = poloviční velikost, když je účet s pojistkami ≥ 3 % pod maximem. Ov�
 
 ## Stín S30 „Frankfurt + New York“ (od 22. 12. 2026)
 `s30_papir.py` se volá na konci `s14_papir.py`. Stáhne minutový DAX (^GDAXI, Yahoo), přehraje S30 podle `docs/strategie-s30-prereg.md` a zapíše `/mnt/project-files/paper/s30_dny.csv`.
-Když selže, deník S14f běží dál a chyba se jen vypíše. S14f zůstává beze změny. Velikost: násobek 1,87 na páku nohy, aby denní vol účtu byla 1,25 % jako v plánu fáze 1.
+Když selže, deník S14f běží dál a chyba se jen vypíše. S14f zůstává základem beze změny (audit 22. 12.: S30 není prokazatelně lepší). Zprávy se blokují podle času New Yorku. Velikost: násobek 1,87 na páku nohy, aby denní vol účtu byla 1,25 % jako v plánu fáze 1.

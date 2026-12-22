@@ -94,3 +94,9 @@ Změna: `scripts/data_indexy_cisti.py` porovnává každý den s oficiálním za
 Co: první spuštění S29 skončilo chybou dřív, než vypsalo výsledek (jiné jméno testu v `otevri` a v `zapis`). Opraveno, spuštěno znovu, pravidla beze změny.
 A Duyovi jsme řekli, že podobné slabé pokusy laťku nepozorovaně snižují. V našem kódu to neplatilo; skutečné díry byly nezapočtené varianty z návrhu, nezapočtená opakování a chybějící zámek proti poklesu.
 Změna: před zámkem spustit kód nanečisto na umělých datech až po zápis; tvrzení o vlastním kódu nejdřív ověřit v kódu.
+
+## 22. 12. 2026 – S30: porovnání jen na dnech, kde má DAX data
+Co: kritéria S30 srovnávala modely jen mimo díru DAX. Zrovna v díře se S14f dařilo (Sharpe 1,58), takže srovnání S30 lichotilo. S doplněnou dírou je S30 horší v 6 z 6 srovnání.
+Proč: díru jsme brali jako problém DAX, ne jako výběr dnů pro celé portfolio. Našel to nezávislý audit před zprávou Duyovi.
+Změna: když jedné noze chybí data, zamknout i srovnání s doplněnou dírou a ukázat výsledek základního modelu v chybějících dnech. Audit druhým agentem patří do každého testu portfolia.
+Drobnost: zprávy CPI a NFP blokovat podle času New Yorku, ne pevně 14:30 Berlína (opraveno v paperu).

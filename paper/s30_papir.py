@@ -19,7 +19,7 @@ def priprav(d):
 
 
 def vysledky(nq, dax, od=OD, k=K_CH):
-    A, B = S30.noha_dax(priprav(dax)), S30.noha_nq(priprav(nq)); dny = A[1].index.union(B[1].index); dny = dny[dny >= od]
+    A, B = S30.noha_dax(priprav(dax), zprava_dle_ny=True), S30.noha_nq(priprav(nq)); dny = A[1].index.union(B[1].index); dny = dny[dny >= od]
     if not len(dny):
         return pd.DataFrame()
     c = {n: S30.slozeni(A, B, v, "body", dny) for n, v in (("r", S30.VAHY), ("dax", (S30.VAHY[0], 0.0)), ("nq", (0.0, S30.VAHY[1])))}

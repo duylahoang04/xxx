@@ -420,3 +420,4 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **S29** zámek be810dc: DAX 5/5 (0,48), koš Evropa-3 neprošel, 6 indexů hrubě 0,85. `docs/test-s29.md`.
 - **Pravidla rizika** (agent, dynamické programování): 1,25 % / 1,00 %, poslední 2 % před cílem polovina, stop −2 %. `docs/politika-challenge-s30.md`, `docs/pravidla-rizika-s30.md`.
 - **S30** zámek 7a71c31: 5/5, KANDIDÁT, stín v paperu. `docs/test-s30.md`. N = 199.
+- **Audit druhým agentem:** čísla sedí, ale náskok S30 stojí na vyřazených letech 2020–2023. S doplněnou dírou má vyšší Sharpe S14f. Základ zůstává S14f + nová pravidla rizika.

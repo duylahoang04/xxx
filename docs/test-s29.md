@@ -22,6 +22,8 @@ DAX: p 0,033, korelace s S14f na NQ 0,09, náklady v bodech po celou historii 0,
 3. **Hongkong** má silný hrubý efekt a náklad jen odhadnutý. Podle předregistrace se nevybírá. Další krok má smysl jen po změření spreadu HK50 na FTMO (bod nuly asi 1,9 bp na stranu,
    tedy spread ~8 bodů; rozumná rezerva je ≤ 4 body) a s novou předregistrací na zamčeném roce 12/2025–11/2026, který zůstal zavřený.
 
+4. **DAX je křehký na plnění a náklady** (audit): zpoždění o 1 minutu dá Sharpe 0,16, o 2 minuty 0,31, o 5 minut 0,47. Při nákladu 1,0 bp na stranu vyjde −0,04, bod nuly je 0,95 bp. Bez 10 nejlepších dnů má 0,16.
+
 ## Postup a chyby
 První spuštění spadlo na zápisu do strážce dřív, než cokoli vypsalo (jiné jméno při otevření a zápisu); opraveno a spuštěno znovu bez změny pravidel.
 HistData podává pod značkou GRXEUR 15. 6. 2020–3. 12. 2023 Euro Stoxx 50. Odhalila to kontrola proti Yahoo, bez ní by test DAX byl neplatný.
