@@ -161,7 +161,7 @@ def stav():
             for zn, (od, do) in v["zony"].items():
                 print(f"  {ds} {zn} {od}..{do}: {'VIDĚNO – ' + v['videno'][zn] if zn in v.get('videno', {}) else 'čisté'}")
     for z in r[-10:]:
-        print("  ", z["cas"], z["typ"], z["strategie"], z["zona"], z.get("verdikt", ""))
+        print("  ", z["cas"], z["typ"], z["strategie"], z.get("zona", "-"), z.get("verdikt", ""))
 
 
 if __name__ == "__main__":
