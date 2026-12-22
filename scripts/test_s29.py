@@ -1,10 +1,11 @@
 """Test S29: pásmo šumu S14f beze změny na indexech v domácí seanci (DAX hlavní, koš Evropa-3, svět jako kontrola mechanismu).
 Prereg docs/strategie-s29-prereg.md. Data HistData přes scripts/data_indexy_cisti.py. Spouští se jednou: python3 scripts/test_s29.py [holdout]"""
-import json, sys
+import json, sys, warnings
 from pathlib import Path
 import numpy as np, pandas as pd
 
 K = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(K / "scripts"))
+warnings.filterwarnings("ignore")
 import motor_s30 as M, strazce_dat as SD, data_indexy_cisti as DC  # noqa: E402
 import test_s14c as s14c  # noqa: E402  (boot_p)
 
@@ -58,7 +59,8 @@ def main(holdout=False):
     zona = "HOLDOUT" if holdout else "OOS"; od, do = (DO + pd.Timedelta(days=1), HO) if holdout else (OD, DO)
     trhy = list(SPREAD) if not holdout else list(EVROPA)
     for t in trhy:
-        SD.otevri(f"{t.lower()}_1m", zona, PREREG, "S29")
+        for n in (["S29-GER40", "S29-EVROPA3"] if t == "GER40" else ["S29"]):
+            SD.otevri(f"{t.lower()}_1m", zona, PREREG, n)
     R = {t: dny(t) for t in trhy}; nq = nq_s14f(); o = {}
     rez = lambda x: x[(x.index >= od) & (x.index <= do)]
     C1 = {t: cisty(R[t], BP[t]) for t in trhy}; C2 = {t: cisty(R[t], 2 * BP[t]) for t in trhy}
