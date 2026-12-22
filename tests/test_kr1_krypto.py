@@ -1,4 +1,4 @@
-"""S33 krypto: žádný pohled do budoucnosti u všech tří noh, ruční přepočet obchodu po likvidaci, placebo 10 signálů."""
+"""KR1 krypto: žádný pohled do budoucnosti u všech tří noh, ruční přepočet obchodu po likvidaci, placebo 10 signálů."""
 import sys
 from pathlib import Path
 import numpy as np, pandas as pd

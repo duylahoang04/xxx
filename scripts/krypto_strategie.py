@@ -1,4 +1,4 @@
-"""Tři nové krypto strategie na 10 největších mincích podle tehdejšího stavu trhu (docs/strategie-s33-prereg.md).
+"""Tři nové krypto strategie na 10 největších mincích podle tehdejšího stavu trhu (docs/strategie-kr1-prereg.md).
 T trend, L nákup po likvidacích, N short nově uvedených mincí. Všechno vrací denní výnosy (UTC) po nákladech."""
 import numpy as np, pandas as pd
 from krypto_vesmir import MIMO, je_krypto, nacti, vesmir

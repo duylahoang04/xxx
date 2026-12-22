@@ -1,9 +1,11 @@
-# S33: krypto, top 10 mincí (22. 12. 2026)
+# KR1: krypto, top 10 mincí (22. 12. 2026)
 
-Předregistrace `docs/strategie-s33-prereg.md` (zámek 684d2d9), kód `scripts/krypto_strategie.py`, `scripts/test_s33_krypto.py`, `scripts/zabij_s33k.py`, testy `tests/test_s33_krypto.py`.
+Předregistrace `docs/strategie-kr1-prereg.md` (zámek 684d2d9), kód `scripts/krypto_strategie.py`, `scripts/test_kr1_krypto.py`, `scripts/zabij_kr1.py`, testy `tests/test_kr1_krypto.py`.
+Jméno: při zámku a v registru pokusů se test jmenuje S33 (S33T, S33L, S33N, S33K). Souběžné vlákno použilo S33 pro ropu, proto přejmenováno na KR1, obsah předregistrace se nezměnil.
+N = 348 platí pro tuto větev. Po sloučení s ostatními vlákny vzroste asi na 420, laťka se tím jen zvedne.
 Data v `/mnt/project-files/data/krypto/`, zdarma z data.binance.vision.
 
-**Verdikt:** jednotlivé nohy neprošly. Součet K splnil předem zamčené podmínky pro **KANDIDÁTA**, ne pro PROŠLO (DSR 0,08 a 0,03 místo 0,95). Do paperu ho nedoporučuji jako hotovou strategii, jen jako stín.
+**Verdikt:** jednotlivé nohy neprošly. Součet K splnil předem zamčené podmínky pro **KANDIDÁTA**, ne pro PROŠLO (DSR 0,08 a 0,03 místo 0,95). Pokus o zabití nepřežil: bez 10 nejlepších dnů skoro nic nezbude a důvod jedné nohy neplatí. Podle Duyova pravidla z 22. 12. proto **nepatří do paperu**.
 Na FTMO se obchodovat nedá.
 
 ## Výsledky (Sharpe po nákladech)

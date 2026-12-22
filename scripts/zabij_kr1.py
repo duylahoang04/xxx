@@ -1,5 +1,5 @@
-"""Pokus o zabití kandidáta S33 K (trend + likvidace + nové mince), 1/2024–11/2026. Jen kontroly, nic se nevybírá.
-python scripts/zabij_s33k.py <složka dat>"""
+"""Pokus o zabití kandidáta KR1 K (trend + likvidace + nové mince), 1/2024–11/2026. Jen kontroly, nic se nevybírá.
+python scripts/zabij_kr1.py <složka dat>"""
 import sys
 import numpy as np, pandas as pd
 from krypto_strategie import *
@@ -31,4 +31,4 @@ radek("N bez zajištění BTC → co dělá BTC", R.BTCUSDT[OD:DO])
 rng = np.random.default_rng(1); v = z.values; n = len(v); b = np.array([sharpe(v[(rng.integers(0, n, n // 20 + 1)[:, None] + np.arange(20)).ravel()[:n] % n]) for _ in range(5000)])
 print("90% interval Sharpe K 2024–11/2026:", np.quantile(b, [.05, .95]).round(2), " podíl ≤ 0:", (b <= 0).mean())
 print("měsíce K v %:", (100 * z.groupby(z.index.tz_localize(None).to_period("M")).sum()).round(1).to_dict())
-z.to_csv("vysledky/s33k_denne_2024_2026.csv")
+z.to_csv("vysledky/kr1_denne_2024_2026.csv")

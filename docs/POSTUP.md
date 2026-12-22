@@ -430,8 +430,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Výsledek:** Sharpe 1,23 → 1,36, ale jen 3 ze 6 podmínek. Zůstává stín. **Zamítnuto:** výstup na VWAP (Maróy), RSI5, NR4, živá první půlhodina, kontrola po 15 a 60 minutách.
 - **Poznatek:** na challenge nerozhoduje jen Sharpe. Soustředěnější zisk ubere asi 3 p. b. šance při stejném Sharpe. `docs/test-s32.md`. N = 212.
 
-## 22. 12. 2026 – S33 krypto a TikTok N19 (Duy 11:30: „model čistě na krypto, top 10“)
+## 22. 12. 2026 – KR1 krypto a TikTok N19 (Duy 11:30: „model čistě na krypto, top 10“)
 - **TikTok:** obrázky staženy přes adresu /video/, 10 signálů zopakováno na BTC (sedí), pak na 10 mincích a 5 trzích. AI „Theta“ napodobena třemi modely, únik přes jiné mince dává stejná čísla. `knihovna/neoverene/N19-giskegjerde-10-signalu.md`.
 - **Data zdarma:** data.binance.vision, 5min svíčky, funding, otevřené pozice, denní panel 935 trhů i zrušených (`scripts/data_krypto.py`). Bez klíče, api.binance.com z cloudu nejde (451).
 - **Vesmír:** top 10 podle tehdejšího obratu (`scripts/krypto_vesmir.py`). Akcie a kovy, které Binance přidává od konce 2025, jsou ručně vyřazené.
-- **S33** zámek 684d2d9: nohy neprošly, součet K KANDIDÁT. Zamítnuto při vývoji: funding (3 % ročně v 2026), carry mezi mincemi, denní obrat, hodiny dne. `docs/test-s33.md`. N = 348.
+- **KR1** (při zámku S33) zámek 684d2d9: nohy neprošly, součet K KANDIDÁT. Zamítnuto při vývoji: funding (3 % ročně v 2026), carry mezi mincemi, denní obrat, hodiny dne. `docs/test-kr1.md`. N = 348 před sloučením vláken.
