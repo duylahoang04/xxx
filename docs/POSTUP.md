@@ -402,3 +402,7 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 ## 22. 12. 2026 – návrh S27 (opční tok)
 - Duy chtěl nový kvantový model z order flow / option flow jako doplněk S14f. Nalezena veřejná řada GEX/DIX, ověřena jen předpověď velikosti pohybu, ne zisk.
 - Směr podle DIX, denní obrat při vysoké gammě, filtr S14f a noční drift zamítnuty bez testu, důvody v `docs/navrh-s27-tlak-zajisteni.md`.
+
+## 22. 12. 2026 – Studie roku 2026 (Duy 0:57, „swarm it“ 1:00)
+- 8 agentů (sonnet) paralelně po tématech, ≈1 500 titulů; klíčové abstrakty ověřeny přes Crossref/arXiv. Souhrn `knihovna/vyzkum/2026-12-22-rok2026-souhrn.md`.
+- Hlavní: S14f na SPY po zveřejnění slábne (9/25–8/26 Sharpe −0,46; u nás NQ 0,33 ve stejném okně), Delgado potvrdil naši opravu vstupu (VWAP při vstupu); provedení rozhoduje (1m vs 5m půl výhody); bez výhody strop challenge ~1/3; DSR díra s rozptylem pokusů; silná 2. strategie v 2026 nenalezena.
