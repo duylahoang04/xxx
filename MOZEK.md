@@ -226,6 +226,8 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - Druhý model pomůže až od Sharpe ~0,5 při korelaci 0,19; při 0 škodí.
 - **Rok 2026 se „Středem“** (`scripts/report_2026.py`, přehrání, ne test): S14f +14,7 % (propad −5,7), 5× Vader +9,9 % (−6,0), S14f + Vader +11,7 % (−4,9), s S43 +14,9 % (−5,3). Všech 15 strategií Vader v průměru +0,3 %. Challenge s S14f od 2. 1.: 2. fáze +4,1 %, se starou velikostí padla 30. 1. Report: https://claude.ai/artifact/GouNLGgjhpkdP74vonmYNW
 
+- **Plán krok za krokem:** `docs/plan-challenge.md` (Free Trial 4.–31. 1. 2027, podmínky koupě, pravidla za běhu, nejvýš 2 pokusy). Se „Středem“ je šance do půl roku jen 3–11 %, do roka 25–39 %, do 3 let se 2 pokusy 85–87 % (ODHAD). FTMO může účet zrušit po 30 dnech bez obchodu nebo při ztrátě 8–10 % déle než 30 dní. Koupi zatím Duy neschválil.
+
 ## 6. Data
 - V souboru NQ 1 min chybí 4 pátky ročně, kdy končí kontrakt (zjištěno 23. 12. při N21, 1,6 % dnů). Týká se všech testů na něm, zatím nedoplněno.
 - **NQ 1m 2010–11/2026** (Databento, zpětně upravené rolování): `/mnt/project-files/data/nq_1m_2010-2026_adj.parquet`, `docs/data-nasdaq-1m.md`.

@@ -20,6 +20,8 @@ Hesla zadávej jen přímo do MT5, nikdy do chatu.
 4. V MT5 vlevo v **Navigator → Indicators** přetáhni `S14f_signaly` na graf US100.cash M1 a dej **OK**.
 5. Na mobil přijde zkušební zpráva. Vlevo nahoře v grafu je text „S14f – jen signály, nic neobchoduje“.
 
+> **Pro Free Trial a challenge (23. 12. 2026):** v nastavení indikátoru změň `InpVelikost` na 0.8564, jinak bude pozice poloviční. Viz `docs/plan-challenge.md`.
+
 ## Každý všední den
 - Do 15:50 zapni Mac a MT5. Mac v nabíječce, víko otevřené, automatické uspání vypnuté.
 - **15:55** přijde „S14f běží, data v pořádku“. **Když nepřijde, indikátor neběží.**
