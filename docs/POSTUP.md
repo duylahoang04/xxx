@@ -522,6 +522,11 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Kroky:** popis příspěvku → hledání balíku a náhrad → studie → měření zpoždění na 175 hlášeních → malý skript `scripts/kdo_nakupuje.py`.
 - **Výsledek:** jen přehled, ne signál. Podrobně zápis N23 v `knihovna/neoverene/REGISTR.md`.
 
+## 23. 12. 2026 – hlídač důležitých osob (Duy 18:50)
+- **Kroky:** ověření zdrojů zdarma → filtr podle slov → měření na 619 příspěvcích Trumpa z roku 2025 → spouštění přes GitHub. Vše v `docs/hlidac-osob.md`.
+- **Výsledek:** upozorňuje, ale typické upozornění trhem nepohne (1,00× obvyklého pohybu). Slouží k přehledu, ne ke vstupům.
+- **Zamítnuto:** AI hodnocení zpráv (placené), obchodování podle upozornění, starší zpravodajský bot z PR 2 (musel by běžet na Duyově počítači).
+
 ## 23. 12. 2026 – Číselný model pro Metaculus Market Pulse (Duy 3:51 „ano“)
 - **Kroky:** rešerše (`knihovna/vyzkum/2026-12-23-presny-predpovidac.md`) → data Yahoo, Treasury, SEC → ladění na 2008–2018 (4 varianty) → zámek 2e9a1f9 → jeden test 2019–2026.
 - **Výsledek:** prošel 4/4, náskok malý, ale stálý (t 4,4 a 3,9). `docs/market-pulse-model.md`. Směr nepředpovídá.
