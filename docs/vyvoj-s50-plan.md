@@ -60,3 +60,20 @@ Nabídka: 1 000 akcií s nejvyšším mediánem obratu za 60 dní, cena nad 5 US
 - **G6** = G5 na 60 dnech.
 
 Náklad 3 bp na stranu (velké akcie v 10:00, ODHAD). **Laťka:** čistý Sharpe ≥ 1,0 na 2005–2018, obě poloviny kladné, hrubý zisk ≥ 4 bp na stranu, korelace s S14f pod 0,3. Do N +6.
+
+### Výsledek rodiny G na 2005–2018: laťku nesplnilo nic
+| | Hrubě | Čistě (3 bp) | Poloviny čistě | Hrubý zisk na stranu (od 2012) |
+|---|---|---|---|---|
+| G1 zpráva pokračuje | 1,21 | −0,15 | 0,31 / −0,84 | 2,8 bp (1,6) |
+| G2 + mezera souhlasí | 1,43 | −0,07 | 0,55 / −0,88 | 3,0 bp (1,6) |
+| G3 od 9:35 | 0,27 | 0,21 | 0,30 / −0,04 | nespolehlivé, vadné ceny (3,0) |
+| **G4 pohyb bez objemu se vrací** | **2,40** | 0,55 | 0,81 / 0,21 | **4,2 bp (3,6)** |
+| G5, G6 vytrvalost denní složky | — | −0,7 od 2012 | | od 2012 −2,2 bp |
+
+G4 je skutečný efekt (odměna za poskytnutí likvidity), ale skoro stejně velký jako náklady. Známý je i ze studie Brogaard, Han, Kim ([SSRN 4731947](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4731947)).
+
+## Dodatek 2 (před výpočtem): rodina H, dá se G4 dostat tam, kde jsou nízké náklady?
+Stejné pravidlo, pohyb se ale měří očištěný o trh (beta z 60 dní) a obchoduje se levnější nabídka. Denní výnosy akcie nad ±50 % uvnitř dne se vynechají (vadné ceny).
+- **H1** 200 nejlikvidnějších akcií, 10 pozic; **H2** 60 nejlikvidnějších, 6 pozic (velikost nabídky FTMO); **H3** 1 000 akcií, 20 pozic, očištěno o trh.
+- **H4** = H3, výstup už ve 12:00; **H5** = H3 a jen pohyby nad 2násobek běžné denní volatility.
+Náklady: H1, H2 2 bp na stranu, ostatní 3 bp (ODHAD). Laťka stejná. Do N +5.
