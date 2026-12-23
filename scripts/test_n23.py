@@ -2,7 +2,8 @@
 Pravidla jsou přepsaná z kódu a obchodů ve videu. Časy jsou Chicago (CT), minuta = začátek svíčky (autor značí konec, jeho 9:01 = naše 9:00).
   python3 scripts/test_n23.py autor  -> sedí na 13 obchodů z videa a jak se liší souhrn 2018–10/2026 od jeho tabulky (bez nákladů, jako u něj)
   python3 scripts/test_n23.py sucho  -> zamíchané minuty bez výhody: hledá chyby v kódu, nic neříká o strategii
-  python3 scripts/test_n23.py test   -> jeden běh, jen se zamčenou předregistrací -> vysledky/n23.json, n23_dny.csv"""
+  python3 scripts/test_n23.py test   -> jeden běh, jen se zamčenou předregistrací -> vysledky/n23.json, n23_dny.csv
+  python3 scripts/test_n23.py trhy   -> popis: stejný průlom swingu beze změny na S&P, Dow a Russellu (docs/test-n23-trhy-prereg.md)"""
 import itertools, json, sys
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -10,6 +11,7 @@ from numba import njit
 K = Path(__file__).resolve().parent.parent; sys.path.insert(0, str(K / "scripts"))
 import strazce_dat as SD  # noqa: E402
 P = "docs/test-n23-prereg.md"; NQ = "/mnt/project-files/data/nq_1m_2010-2026_adj.parquet"; BP = 1.95 / 25000; CIL, STOP_BO, KON_MO, KON_BO = 2., 8., 890, 944
+JINE = {"es_1m": "/mnt/project-files/data/s14b/es_1m_bez_holdoutu.parquet", "ym_1m": "/mnt/project-files/data/s24/ym_1m.parquet", "rty_1m": "/mnt/project-files/data/s24/rty_1m.parquet"}
 ZAKLAD = (78, "pct", .0025, 1020); OKOLI = list(itertools.product((60, 69, 78), ("pct", "sum"), (.0025, .005), (1020, 1080)))
 OB = {"2010-17": slice("2010", "2017"), "2018+": slice("2018", "2026"), "2023+": slice("2023", "2026")}
 AUTOR = [("MO", 1, "09-21 09:01", 30416.5, 30823), ("MO", -1, "09-23 09:11", 30769, 30770), ("BO", -1, "09-28 09:48", 30370, 30551), ("BO", 1, "10-01 00:05", 30999.5, 31070.25), ("BO", 1, "10-02 07:56", 31151.5, 31251), ("BO", 1, "10-05 12:26", 31282.5, 31337), ("BO", -1, "10-08 05:31", 31143, 31063),
@@ -104,6 +106,24 @@ def test():
     pd.DataFrame(dict(celek=d, prulom=X.serie(C["jen průlom swingu"])[d.index], momentum=X.serie(C["jen ranní momentum"])[d.index])).round(6).to_csv(K / "vysledky/n23_dny.csv"); (K / "vysledky/n23.json").write_text(json.dumps(o, ensure_ascii=False, indent=1)); print(json.dumps({k: v for k, v in o.items() if k != "okoli_vse"}, ensure_ascii=False, indent=1))
 
 
+def nacti_jiny(soubor):
+    """Jiný index: při změně kontraktu se starší ceny vynásobí tak, aby na sebe navázaly (jako u NQ)."""
+    x = pd.read_parquet(soubor); x = x if "ts_event" not in x else x.set_index("ts_event"); x = x[~x.index.duplicated()].sort_index()[:"2025-11-30"]; x.index = x.index.tz_convert("America/Chicago"); x = x.rename(columns=dict(open="o", high="h", low="l", close="c")); x["c_raw"] = x.c; k = np.flatnonzero(np.diff(x.instrument_id.values)) + 1; f = np.ones(len(x))
+    for i in k: f[:i] *= x.o.values[i] / x.c_raw.values[i - 1]
+    for z in "ohlc": x[z] = x[z] * f
+    return x
+
+
+def trhy():
+    P2 = "docs/test-n23-trhy-prereg.md"; SD.zamek(P2); [SD.otevri(t, "OOS", P2, "N23T") for t in JINE]; SD.navrh("N23T", 3, "stejný průlom swingu na ES, YM a RTY, popis"); o = {}
+    for t, f in JINE.items():
+        X = Data(nacti_jiny(f)); T = X.obchody(*ZAKLAD, mo=False); o[t] = {}
+        for k, j in {"2010-17": slice("2010", "2017"), "2018-11/2025": slice("2018", "2025")}.items():
+            r = T.r[(T.den >= j.start) & (T.den < str(int(j.stop) + 1))]
+            if len(r) > 200: o[t][k] = dict(obchodu=len(r), uspesnost_pct=round(float((r > 0).mean() * 100), 1), hrube_bp=round(float(r.mean() * 1e4), 2), t_hrube=round(float(r.mean() / r.std() * len(r) ** .5), 2), sharpe_bez_nakladu=sh(X.serie(T, 0.)[j]))
+    p = K / "vysledky/n23.json"; q = json.loads(p.read_text()); q["jine_trhy_prulom"] = o; p.write_text(json.dumps(q, ensure_ascii=False, indent=1)); print(json.dumps(o, ensure_ascii=False, indent=1))
+
+
 def autor():
     X = Data(nacti("2017-06-01"))
     for v in (ZAKLAD, (78, "sum", .0025, 1020), (69, "pct", .0025, 1080), (60, "pct", .0025, 1020)):
@@ -121,4 +141,4 @@ def sucho():
 
 
 if __name__ == "__main__":
-    a = sys.argv[1:]; globals()[a[0]]() if a in (["autor"], ["sucho"], ["test"]) else print(__doc__)
+    a = sys.argv[1:]; globals()[a[0]]() if a in (["autor"], ["sucho"], ["test"], ["trhy"]) else print(__doc__)
