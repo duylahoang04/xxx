@@ -630,3 +630,7 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Kroky:** 5 modelů s různým zdrojem zisku → zámek 38194d5 (dvě pravidla skládání) → jeden běh → mapa mezer podle typu dne → vizuální report `scripts/report_tym2.py`.
 - **Výsledek:** neprošlo (`docs/test-tym2.md`). Od 2019 Sharpe 1,72 proti 1,10, v letech 2011–18 0,93 proti 1,12, p 0,165. N +3.
 - **Zamítnuto:** vypínání modelů podle posledních 12 měsíců; tvrdit, že tým je lepší než S14f. Nekrytá mezera jsou klidné dny.
+
+## 23. 12. 2026, 20:10 – aktualizace MOZKU ze všech vláken
+- **Kroky:** projity všechny dnešní vlákna, PR 55–81, paměť a Notion → nová sekce 0 „Stav teď“ v `MOZEK.md`, zastaralé seznamy úkolů a PR opraveny.
+- **Chybí:** výsledek VD1/VD2, v tu chvíli ještě běžel.

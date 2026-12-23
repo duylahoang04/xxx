@@ -2,11 +2,49 @@
 
 > **Pro jakoukoli AI, která tento projekt přebírá (Claude, GPT, Gemini…):** přečti tento soubor celý jako první.
 > Pak `CLAUDE.md` (pravidla), `mozek/prepis-chatu.md` (celý rozhovor s Duyem) a soubory, na které tu odkazuji.
-> Stav k 23. 12. 2026, 1:40 (Praha). Aktualizuj ho na konci každé session.
+> Stav k 23. 12. 2026, 20:10 (Praha). Když máš málo času, stačí sekce 0. Aktualizuj ho na konci každé session.
 > Repo se na GitHubu jmenuje `duylahoang04/xxx` (dříve `mf-millionaire-trading`). Otevřené PR viz sekce 11.
 > Starší podrobnosti z období BTC (16.–17. 12.) jsou zkrácené; plné znění v historii gitu a v `docs/POSTUP.md`.
 
 ---
+
+## 0. Stav teď (23. 12. 2026, 20:10): kde se liší od textu níž, platí tohle
+**Kde jsme:** jediná strategie, která po nákladech vydělala i na datech, na kterých se neladila, je **S14f** na Nasdaqu. Nic jiného testem neprošlo, celkem N = 578 pokusů.
+**Co chce Duy (23. 12. 19:47):** nevěří žádnému jednomu modelu, ani S14f. Chce **sadu modelů, které si navzájem kryjí mezery**. Změny trhu bere jako normální věc.
+
+**Nanečisto běží (po–pá 22:17, report https://claude.ai/artifact/JjsuoE12jhoBkEnkKzwcak):**
+| Model | Od | Kdy se rozhodne |
+|---|---|---|
+| S14f (účet +2,70 % po 22. 12., 3 obchody) | 16. 12. | po 100 obchodech |
+| S43, upravený vantxr, riziko 0,5 % | 23. 12. | konec při −24,2 R od vrcholu nebo v mínusu po 50 obchodech, hodnocení po 100 |
+| Twin, věrná kopie a verze s malým stopem | 24. 12. | konec při −8,1 % / −6,1 %, hodnocení po 100 obchodech (~9 měsíců), první výsledek 28. 12. |
+| AI volí velikost (14:43) | 22. 12. | první pohled po 60 dnech, závěr po 250 |
+
+S43 a Twin jsou výjimky z Duyova pravidla (do paperu jen model, který projde testem), schválil je sám.
+
+**Riziko platí „Střed“ (Duy 16:16):** 0,75 % denní vol v obou fázích, stop obchodu i dne −1,5 %, týden −4 %, pauza −6 %, poloviční velikost 2 % před cílem, nejvýš 2 pokusy, funded 0,50 %. Zapsal ho i do `ai-obchodni-tym/config/pravidla.yaml`.
+
+**Mapa mezer (od 2019, `docs/test-tym2.md`):** střední dny kryjí Twin a S43. **Klidné dny (42 % dní) nekryje nikdo**, dny s obratem (2 %) jen slabě S27 a S43.
+Tým 5 modelů od 2019 +20,5 % ročně proti 13,2 % u S14f, ale v letech 2011–18 horší, p 0,165 → neprošel. Report https://claude.ai/artifact/WSDyaKLSWAufs9mEm75ZpH.
+Model na klidné dny (S51) neprošel: chybí lepší předpověď klidného dne (AUC 0,71, potřeba asi 0,8).
+
+**Právě běží (výsledek 23. 12. kolem 21:00):** pozná starší AI ráno velký den (VD1) a pomůže S14f poloviční velikost v čekaném klidu (VD2)? `docs/velky-den-prereg.md`, `docs/velky-den-s14f-prereg.md`. S51 se znovu otevře jen tehdy, když AI jasně porazí čísla.
+
+**Hlavní poznatky 23. 12.:**
+1. S14f vydělává v pár velkých dnech. Bez 5 nejlepších dnů v roce je v mínusu (−2,9 % ročně od 2019). Je to cena za tvar strategie, ne chyba.
+2. Modely s různým zdrojem zisku spolu skoro nechodí (korelace od 2019 0–0,19). To je cennější než další filtr. Přidání dobře vypadajících modelů ale zpětně přikrášlí čísla.
+3. Vypínat modely podle posledních 12 měsíců nepomáhá, stejný díl je stejně dobrý.
+4. Strategie z TikToku a reelů (Vader 0/15, N21, N22, N23 Twin) vypadají skvěle od 2018–2020, ve starších letech prodělávají. Autoři starší roky neukazují.
+5. Úspěšnost bez stopu klame: Twin má stop 4× dál než cíl, menší stop pomohl na NQ i S&P (0,12 / 1,11).
+6. Stovky akcií (S50, J1) nepřidaly nic proti samotnému indexu. Nový zdroj dat vždy porovnat se stejným pravidlem bez něj.
+7. Větší šance na challenge = menší sázka a trpělivost, projití do půl roku = velká sázka. Oboje najednou nejde.
+8. Zprávy a lidé: po označených příspěvcích Trumpa se NQ za 30 minut typicky hýbe jako jindy (619 příspěvků), výjimky jsou velké (9. 4. 2025 4,1 %). Obchody politiků se zveřejní za ~27 dní. Obojí jen přehled, ne signál.
+9. AI na své minulosti nejde poctivě testovat, protože ji zná. Starší AI na dnech po jejím vydání ano.
+
+**Hlídač osob (PR 74 sloučen, PR 81 čeká):** Trump, Bílý dům, Fed, Musk, Huang, Bessent. Zprávy čte Claude po–pá v 15:12 a 19:12 a Duyovi píše jen důležité. V prosinci hýbe Nvidií kauza kolem jejího šéfa, čekat prudké pohyby Nasdaqu.
+
+**Další kroky:** (1) výsledek VD1/VD2; (2) Duy rozhodne, jestli tým S14f + Twin + S43 sledovat nanečisto jako jeden účet (karta 23. 12.); (3) Free Trial FTMO 4.–31. 1. 2027 kvůli skluzu, indikátor MT5 do 3. 1. s `InpVelikost` 0,8564 (`docs/plan-challenge.md`); (4) koupě challenge nejdřív začátkem února a jen po Duyově schválení; (5) bot Metaculus čeká na otevření žádosti o kredit.
+**Čeká na Duye:** sloučit PR 79 a 81, karta o týmu, rozhodnout, jestli má být repo dál veřejné, a vyměnit staré klíče.
 
 ## 1. Kdo je Duy a jak s ním mluvit
 - **Duy Hoang La**, ekonom/trader, neprogramuje (kód píše a spouští AI). Mluví česky. Piš česky, jednoduše, celými větami, bez žargonu
@@ -124,8 +162,7 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | **S14f na zamčeném roce 12/2025–11/2026** (`docs/test-s14f-holdout.md`) | **POTVRZENO**: Sharpe 1,19 (2× náklady 1,11; NQ držení 0,28), interval −0,17–2,29. FTMO 0,5–0,75 % s R1+R2: +7,5/+11,4 %, DD −4,1/−6,2 %, fáze 1 nedokončena. Holdout spotřebován. |
 | Video ER + logistická regrese (PR 17) | zamítnuto soudem: OOS AUC 0,529 (≈ hod mincí) |
 | Simulace S14 na NQ + zlato 2020–11/2025 (PR 20, otevřený) | Sharpe 1,35 (pod laťkou ~1,6), ~1 %/měsíc, max. propad 7,6 %, 69 % zelených měsíců, FTMO do roka 43 %. Doporučení: challenge zatím nekupovat |
-**Závěr:** intradenní order flow na BTC i denní trend selhaly. Jediný kandidát nad laťkou mimo vzorek je **S14** na Nasdaqu.
-S14b ji na druhém trhu potvrdila jen slabě. Další krok viz sekce 9.
+**Závěr:** intradenní order flow na BTC i denní trend selhaly. Jediná potvrzená strategie je **S14f** na Nasdaqu. Další krok viz sekce 0.
 ### 5.3 Nástroje order flow / gamma (16. 12.)
 - Slovník a manuály: `knihovna/slovnik-nastroju.md`, `knihovna/v5-manual-nastroju.md`, `knihovna/nastroje-prakticky.md`.
 - Hlavní poznatek: prodejci nástrojů úspěšnost nedokládají. Nástroje použít jako **filtr režimu a místa vstupu**, ne jako signál.
@@ -240,7 +277,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - V souboru NQ 1 min chybí 4 pátky ročně, kdy končí kontrakt (zjištěno 23. 12. při N21, 1,6 % dnů). Týká se všech testů na něm, zatím nedoplněno.
 - **NQ 1m 2010–11/2026** (Databento, zpětně upravené rolování): `/mnt/project-files/data/nq_1m_2010-2026_adj.parquet`, `docs/data-nasdaq-1m.md`.
 - **30 futures trhů denně** (S9): `/mnt/project-files/data/s9/`. **ES + ZN 1h**: `data/s12f/`. **Zlato GC + 6J 1h**: `data/s16/`.
-- **Databento:** z kreditu 125 USD utraceno ~26 USD, zbývá **~99 USD**. Klíč je jen v `.env` vlákna „Spustit test S9“, v cloudu
+- **Databento:** z kreditu 125 USD zbývá **~12 USD** (21. 12.). Klíč je jen v `.env` vlákna „Spustit test S9“, v cloudu
   chybí (dodat jako secret). Klíč dvakrát unikl do chatu → **přegenerovat**. Každý nákup dat jen se souhlasem Duye a cenou předem.
 - **Binance** (BTC/ETH 1m, aggTrades → vlastní CVD), **Deribit**, **Hyperliquid**, OpenAlex, arXiv, nber.org: zdarma.
 - **YouTube** z cloudu nejde přímo → skill `watch` přes Gemini (GEMINI_API_KEY) nebo Duyův počítač.
@@ -251,26 +288,22 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - Sdílená data projektu: `/mnt/project-files/data/` (mimo git).
 - Cloudové prostředí projektu: „mf-millionaire-trading“ (env_0137xpGY7LwKmpMsAK174LSa), povoleno: OpenAlex, arXiv,
   Binance, Bybit, Deribit, YouTube. Navíc nepoužívané „Obchodní výzkum (data + YouTube)“ (Duy ho může smazat).
-- Notion deník: odkaz výše. Paměť projektu (Claude): `/channel_private/` (project-goal, preferences, vysledky-testu).
+- Notion deník: odkaz výše. Paměť projektu (Claude): `/channel_private/`, rejstřík `MEMORY.md`.
 - Skills (18. 12.): 15 aktivních v `.claude/skills/` (vzorce quantdesk, riziko, Sharpe, Kelly, Monte Carlo, video). Přehled a katalog dalších: `docs/skills-prehled.md`.
 - Skills (23. 12.): přibyly `ponytail` (nejmenší změna kódu) a `residual-edge-analyzer` (alfa vs. držení trhu), 4 málo používané skryty kvůli tokenům. Headroom, omniroute a Kronos nepřidány, důvody v `docs/skills-prehled.md`.
 - Kronos (23. 12.): předpověď volatility NQ NEPROŠLA proti HAR (`docs/test-kronos-volatilita.md`), směr netestován. Soud: teď nedoučovat (85 %). Ostatní stažené skills: `sklad/INDEX.md`.
 - Market Pulse (23. 12.): číselný model šířky výsledků za 10 dní PROŠEL 4/4 (`docs/market-pulse-model.md`, `prognozy/ciselny_model.py`). Předpovídá šířku, ne směr; čeká na turnaj 27Q1.
 
-## 8. Otevřené otázky na Duye (stav 22. 12. 17:30)
-- Sloučit PR 57 a 58 (sekce 11)? Má být repo veřejné, nebo soukromé? Spustit bota na Metaculus?
-- Připravit plán challenge (rozpočet na dva pokusy, počáteční velikost, pravidlo kdy přestat)? Nabídnuto, nic se nekupuje.
+## 8. Otevřené otázky na Duye (starší, aktuální seznam je v sekci 0)
 - Spread US100: **Duy změřil sám na webové platformě FTMO (Free Trial 200K) 21. 12. 20:15 = 1,45 bodu** (≈ 0,73/stranu = náš test 2× nákladů, Sharpe 2020+ ~1,24).
   Kontrola 21:32 = znovu 1,45 → spread hotový. Skluz změří až paper/první obchody. Platforma ukazuje čas serveru UTC+2 (o 1 h víc než Praha).
-- **Bezpečnost:** Duy poslal do chatu heslo ke Googlu (přihlášení FTMO) → doporučeno změnit + 2FA. NIKDY se nepřihlašovat za něj, hesla nikam neukládat.
+- **Bezpečnost:** za Duye se NIKDY nepřihlašovat, hesla z chatu nepoužívat ani neukládat, doporučit změnu + 2FA.
 - ~~Konzistence u 2-Step~~ vyřešeno: 2-Step se netýká ([ftmo.com](https://ftmo.com/en/faq/how-does-your-consistency-rule-work/)).
 - Spread HK50 a GER40 na FTMO (stačí snímek z webové platformy) a skluz US100. Chce Duy někdy automat na DAX (9:00–17:30)? Sám je dostupný 16–22 h.
-- Klíč Databento jako secret v cloudu + přegenerovat (unikl do chatu). Kredit ~57 USD. Data nekupovat, dokud se strategie nedoladí (Duy 21. 12.).
+- Klíč Databento jako secret v cloudu + přegenerovat (unikl do chatu). Kredit ~12 USD. Data nekupovat, dokud se strategie nedoladí (Duy 21. 12.).
 - Zveřejnění repa pro kamaráda (veřejná kopie `mf-millionaire-trading-verejne`, odloženo).
 
-## 9. Další krok k cíli (stav 22. 12. 2026, 17:30)
-**Platí teď:** (1) S14f dál v paperu do ≥ 100 obchodů; (2) hledání druhého modelu zastavit (doporučení, viz 5.10); (3) napsat plán challenge na dva pokusy;
-(4) před koupí změřit skluz; (5) koupi rozhoduje Duy. Níže jsou starší poznámky, kde se liší, platí tento odstavec a 5.10.
+## 9. Historie rozhodování o dalším kroku (platí sekce 0)
 **Rok 2026 přehraný jako challenge (23. 12., `docs/challenge-2026.md`):** S14f první pokus od 2. 1. propadla 30. 1. (−10,9 %), druhý od 2. 2. prošla 3. 8.; rok +19,7 % ve velikosti challenge. S43 +10,7 % při riziku 0,5 %, fáze 1 nedokončená. Leden 2019–2026 na první pokus: 4 z 8. Návrh Duyovi: 4–6 týdnů Free Trial kvůli skluzu, pak jeden pokus s rozpočtem na dva; na rok papíru nečekat.
 **Nejnovější (22. 12. noc):** přehled roku a model S30 pro Duye https://claude.ai/artifact/PTncr8juYvd5j8Vg6svckV.
 Report S30 po letech a měsících (22. 12., stejná podoba jako report S14f): https://claude.ai/artifact/NWavobpxGZ8HzBMhrbhY6S (`scripts/report_s30.py`).
@@ -314,7 +347,7 @@ porušení ~0–0,5 % (ODHAD z OOS, `docs/ftmo-cas-projiti-s14f.md`). Bez pojist
    Pokračuj sekcí 9.“*
 3. Všechno podstatné je v souborech, ne v hlavě AI. Proto vše nové hned zapisovat do repa a Notionu.
 
-## 11. Otevřené PR v `duylahoang04/xxx` (stav 23. 12. 1:40)
-- **PR 58** videa od Duye (SV1, SV2), průzkum doplňku, tento MOZEK. **PR 57** krypto KR1. Slučuje se jen na slovo Duye.
-- Sloučené: PR 55 (S40, S27 na roce 2026, vypnutý bot na Metaculus), 56 (S33, futures firmy, S30 a S32 vypnuté z paperu), 59 a 60 (skills), 62 (ropa a S41).
+## 11. Otevřené PR v `duylahoang04/xxx` (stav 23. 12. 20:10)
+- **PR 79** tým modelů a tento MOZEK. **PR 81** hlídač bez e-mailů. Slučuje se jen na slovo Duye.
+- Všechny ostatní z 22. a 23. 12. (55–77) jsou sloučené.
 - Starší otevřené: PR 2 (zpravodajský bot), PR 1 a 13 (staré BTC, lze zavřít).
