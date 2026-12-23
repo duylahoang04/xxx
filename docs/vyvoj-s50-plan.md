@@ -107,3 +107,12 @@ Tři signály jdou stejným směrem z různých hodin dne, takže se jejich chyb
 - **J1** = průměr I1, I2, I4 na SPY a QQQ. **J2** = totéž na SPY, QQQ, DIA (levné indexy FTMO: US500, US100, US30).
 - Společný účet se S14f při stejném riziku obou (50:50), a kontrolně 2:1.
 Laťka: čistě ≥ 1,0; poloviny kladné; 2× náklady ≥ 0,7; společný Sharpe 50:50 aspoň o 0,1 nad S14f ve stejných dnech. Do N +2. Když projde, zamkne se test na 2019–3/2026.
+
+### Výsledek rodiny J na 2005–2018: dobrá sama, ale skoro nic nepřidá
+J1 čistě **1,13** (hrubě 1,48; poloviny 1,50 / 0,77; 2× náklady 0,77), J2 1,11. Korelace s S14f 0,42. Ve společných dnech od 12/2010: S14f 1,16, J1 0,86, 50:50 1,20, 2:1 1,23. Přínos 0,04–0,07, laťka byla 0,1. **Nepostupuje, data 2019+ se neotvírají.**
+I nejlepší možné váhy dají při těchto číslech jen 1,23: oba modely vydělávají ve stejných, silných dnech.
+
+## Dodatek 5 (před výpočtem): rodina K, klidné dny podle šíře trhu
+Zrcadlo I4: když se index pohnul, ale akcie nejdou společně (|B| v dolní třetině za 250 dní), nestojí za pohybem velký tok a měl by se vrátit. Platí ten, kdo v tenkém trhu spěchal. To by vydělávalo právě v klidných dnech, kdy S14f ztrácí.
+- **K1** proti směru indexu od 12:00 do zavření při |B| v dolní třetině; **K2** totéž od 10:00. SPY a QQQ, náklad 0,5 bp na stranu.
+Laťka: čistě ≥ 0,5; poloviny kladné; společný účet se S14f 50:50 nebo 2:1 aspoň +0,1. Do N +2. Další varianty šíře trhu už nezkoušet.
