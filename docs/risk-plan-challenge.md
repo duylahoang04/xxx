@@ -3,10 +3,11 @@ Zadání Duy 23. 12. 2026 12:04. Mění se jen velikost sázky, signály S14f z�
 Skript `scripts/risk_challenge.py` (pravidlo výběru commitnuté před výpočtem: 9ce6d50), čísla `vysledky/risk_challenge.json` a `vysledky/risk_dodatek.json`.
 „Vol“ = plánovaná denní volatilita v % účtu. „Směs“ = vážený průměr přes Sharpe 0 / 0,5 / 0,86 / 1,1 / 1,3 (15 / 25 / 30 / 20 / 10 %, ODHAD z `docs/pravidla-rizika-s30.md`).
 
-## Závěr (čeká na Duyovo rozhodnutí)
+## Závěr
+**Rozhodnuto: Duy 23. 12. 2026 16:16 vybral „Střed“**, tedy bod 2 níže: 0,75 % vol v obou fázích, stop obchodu i dne −1,5 % (1 500 USD). Platí i pro režim challenge v paperu.
 1. Hlavní páka na propad je **menší sázka**. FTMO 2-Step nemá časový limit, takže se platí hlavně čekáním a rizikem, že výhoda mezitím zeslábne.
 2. **Návrh po kontrole risk manažerem: 0,75 % vol v obou fázích, stop obchodu i dne −1,5 %**, týdenní stop −4 %, pauza a kontrola na −6 %, polovina velikosti ≤ 2 % před cílem, nejvýš 2 pokusy.
-   Má nejvyšší šanci prvního pokusu v horizontu 3 let. Stop 1,5 % je nad Duyovým pravidlem 1 % na obchod, změnit ho může jen on.
+   Má nejvyšší šanci prvního pokusu v horizontu 3 let. Stop 1,5 % je nad dosavadním pravidlem 1 % na obchod. Duy ho mění sám v `ai-obchodni-tym/config/pravidla.yaml` (`riziko_na_obchod_pct` a `max_otevrene_riziko_pct` na 1.5).
 3. **Varianta podle dnešních pravidel: 0,50 % vol, stop −1 %.** Bez časového limitu nejvyšší šance, ale medián asi 2 roky.
 4. **Financovaný účet 0,50 % místo 0,75 % vol**: zavření účtu do roka 3,2 → 0,2 % (Sharpe 0,86), 18 → 2,6 % (bez výhody); průměrný výsledek 8,7 → 6,4 % ročně.
 5. Brzdy po propadu (polovina pod −4 %, velikost podle vzdálenosti k podlaze) v žebříčku 192 nastavení nepřidaly nic nad stálou velikost.

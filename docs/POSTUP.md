@@ -565,10 +565,15 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 
 ## 23. 12. 2026 – jak zmenšit propad a zvednout šanci challenge (Duy 12:04)
 - **Kroky:** pravidlo výběru do gitu (9ce6d50) → 192 nastavení na 2010–19 → ověření na 2020–26 → doplněk bez časového limitu a funded → nezávislý přepočet a veto risk manažera → upravený návrh. `docs/risk-plan-challenge.md`, `scripts/risk_challenge.py`.
-- **Výsledek:** návrh 0,75 % vol v obou fázích, stop −1,5 %, funded 0,50 %. První pokus do 3 let 67–74 % proti 56–63 % u dosavadních 1,25 / 1,00 % (Sharpe 0,86, ODHAD). Čeká na Duye. N se nemění (jen velikost).
+- **Výsledek:** návrh 0,75 % vol v obou fázích, stop −1,5 %, funded 0,50 %. První pokus do 3 let 67–74 % proti 56–63 % u dosavadních 1,25 / 1,00 % (Sharpe 0,86, ODHAD). Duy vybral v 16:16 („Střed“). N se nemění (jen velikost).
 - **Zamítnuto:** vítěz předem zapsaného pravidla (1,00 % a stop −1,5 %; na 2020–26 60,7 proti 72,6 %), 1,00 % se stopem −2 % (veto: 2 % na obchod), brzdy po propadu (nic nepřidaly).
 
 ## 23. 12. 2026 – N21: průlom prvních 30 minut z reelu (Duy 16:02)
 - **Kroky:** přepis zvuku a obrazu → mřížka 100 000 verzí na 2023–24, kontrola proti 6 číslům z videa → zkouška nanečisto na zamíchaných dnech → zámek d958e8a → jeden běh na 2010–22 a 2025–26.
 - **Výsledek:** 0 z 5, `docs/test-n21.md`. Čísla autora sedí, strategie ne. N 383 → 384.
 - **Zamítnuto:** hledat v mřížce jinou verzi. Byl by to výběr ze 100 000 pokusů na viděných datech.
+
+## 23. 12. 2026 – rok 2026 po dnech: S14f a Vader s rizikem „Střed“ (Duy 16:17)
+- **Kroky:** modely a váhy z `docs/test-tym.md` → prosinec doplněný z Yahoo (na 24., 25. a 30. 11. dalo Yahoo u 37 ze 45 kontrol tytéž obchody jako Databento) → účet po minutách se stopem −1,5 % → S14f sedí den po dni s `rok_2026.json`, ostatní korelace > 0,999 s dřívějšími testy → stránka s kalendáři.
+- **Výsledek:** čísla v `vysledky/report_2026.json`, souhrn v MOZEK 5.12. Je to přehrání viděných dat, N se nemění a nic se podle něj nevybírá.
+- **Pozor:** pětice Vader byla vybraná podle let 2020–2026, letošek jí lichotí. Rozdíl 3 % proti S14f je menší než jeho běžné roční kolísání (~8 %).

@@ -20,12 +20,12 @@ S.den_obchody = wrap
 d, t = S.beh(D, naklad_x=NAKLAD / (S.TICKY * S.TICK))
 d = d[d.index >= "2019-01-01"]; t = t[t.den >= "2019-01-01"]; r = d.lev * d.ciste
 sh = r.mean() / r.std() * np.sqrt(252)
-k_ch = 0.0125 / r.std()
+k_ch = 0.0075 / r.std()
 p = S.K / "paper/konfigurace.json"; k = json.loads(p.read_text())
 k["naklad_bodu_na_stranu"] = NAKLAD
 k["naklad"] = "0,975 bodu NQ na stranu = polovina změřeného spreadu FTMO 1,45 (docs/ftmo-spready.md) + skluz 0,25 (ODHAD)"
 k["k_challenge"] = round(float(k_ch), 4)
-k["k_challenge_poznamka"] = "páka S14f × k dá denní vol 1,25 % na 2019–11/2026 při nákladu 0,975 (docs/challenge-do-roka.md, fáze 1), strop 4× jen před násobením"
+k["k_challenge_poznamka"] = "páka S14f × k dá denní vol 0,75 % na 2019–11/2026 při nákladu 0,975 (docs/risk-plan-challenge.md, „Střed“, obě fáze), strop 4× jen před násobením"
 k["backtest"] = dict(ciste_bp_obchod=round(float(t.ciste.mean() * 1e4), 1), win_pct=round(float((t.ciste > 0).mean() * 100), 1), sharpe=round(float(sh), 2),
                      zdroj=f"scripts/paper_ocekavani.py: S14f + pravidla FTMO, 2019–11/2026, {len(t)} obchodů, náklad {NAKLAD}")
 p.write_text(json.dumps(k, ensure_ascii=False, indent=1) + "\n")
