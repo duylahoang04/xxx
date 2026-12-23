@@ -231,7 +231,7 @@ proto smí rozhodovat jen tam, kde jedno rozhodnutí platí hodiny až dny (denn
 „Brutální zrychlení“ pro nás znamená zrychlit **výzkum**: nápad z TikToku → pravidla → test → verdikt za minuty,
 ne za den. To je návrh další práce (viz MOZEK §5.6).
 
-## N23: Instagram @hanzikvx, „11 skillů pro Claude pohřbilo tradery“ (23. 12. 2026)
+## N24: Instagram @hanzikvx, „11 skillů pro Claude pohřbilo tradery“ (23. 12. 2026)
 Zadání Duye: stáhnout a najít nástroje na obchody politiků a významných osob. Přečten jen popis příspěvku, video Instagram bez přihlášení nepustil.
 - **Balík samotný:** autor ho posílá za komentář „TRADER“, veřejný odkaz jsem nenašel. Známka **D** (nejde ověřit). Funkce z popisu máme jinde zdarma.
 - **Tvrzení „uvidíš, co kupují politici“:** pravda, ale pozdě. Zákon dává 45 dní. Ve vzorku 175 obchodů zveřejněných 17. 8.–3. 9. 2026 byl medián 27 dní,

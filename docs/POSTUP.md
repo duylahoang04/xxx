@@ -520,7 +520,7 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 
 ## 23. 12. 2026 – Obchody politiků a vedení firem (Duy 18:42, Instagram)
 - **Kroky:** popis příspěvku → hledání balíku a náhrad → studie → měření zpoždění na 175 hlášeních → malý skript `scripts/kdo_nakupuje.py`.
-- **Výsledek:** jen přehled, ne signál. Podrobně zápis N23 v `knihovna/neoverene/REGISTR.md`.
+- **Výsledek:** jen přehled, ne signál. Podrobně zápis N24 v `knihovna/neoverene/REGISTR.md`.
 
 ## 23. 12. 2026 – hlídač důležitých osob (Duy 18:50)
 - **Kroky:** ověření zdrojů zdarma → filtr podle slov → měření na 619 příspěvcích Trumpa z roku 2025 → spouštění přes GitHub. Vše v `docs/hlidac-osob.md`.
