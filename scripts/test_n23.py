@@ -31,7 +31,7 @@ def pivoty(H, S):
 
 
 @njit
-def beh(o, h, l, c, m, nova, sig, lh, ll, at, od, stop_mo, bo=True, mo=True, kon=900):
+def beh(o, h, l, c, m, nova, sig, lh, ll, at, od, stop_mo, bo=True, mo=True, kon=900, cil=CIL, stop_bo=STOP_BO):
     """Jedna pozice naráz. sig: ranní signál známý na začátku minuty (vstup na otevření). lh, ll, at: hladiny a ATR z poslední uzavřené 15min svíčky.
     Hladina platí jednou; dotyk během jiné pozice ji taky spotřebuje. V minutě vstupu na hladině se stop neřeší (je daleko), jinak má stop přednost.
     Vrací (vstup, výstup, směr, 1 = momentum, cena vstupu, cena výstupu)."""
@@ -51,7 +51,7 @@ def beh(o, h, l, c, m, nova, sig, lh, ll, at, od, stop_mo, bo=True, mo=True, kon
                 a, b = lh[k], ll[k]
                 if c[k - 1] < a <= h[k] and a != uh: s = 1; e = max(a, o[k]); uh = a
                 elif c[k - 1] > b >= l[k] and b != ul: s = -1; e = min(b, o[k]); ul = b
-                if s: typ = 0; i = k; t = e + s * CIL * at[k]; z = e - s * STOP_BO * at[k]; ted = True
+                if s: typ = 0; i = k; t = e + s * cil * at[k]; z = e - s * stop_bo * at[k]; ted = True
         if not s: continue
         if not ted and (l[k] <= z if s > 0 else h[k] >= z): R.append((i, k, s, typ, e, z if i == k else (min(z, o[k]) if s > 0 else max(z, o[k])))); s = 0
         elif h[k] >= t if s > 0 else l[k] <= t: R.append((i, k, s, typ, e, t if ted else (max(t, o[k]) if s > 0 else min(t, o[k])))); s = 0
