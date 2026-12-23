@@ -46,7 +46,7 @@ Výpočet bez AI (VIX, noční pohyb) 0,70, laťku těsně netrefil, jen stopa. 
 **Hlídač osob (PR 74 sloučen, PR 81 čeká):** Trump, Bílý dům, Fed, Musk, Huang, Bessent. Zprávy čte Claude po–pá v 15:12 a 19:12 a Duyovi píše jen důležité. V prosinci hýbe Nvidií kauza kolem jejího šéfa, čekat prudké pohyby Nasdaqu.
 
 **Další kroky:** (1) klidné dny: hledat zdroj zisku, který nepotřebuje předpověď dne; (2) tým S14f + Twin + S43 se sleduje nanečisto jako jeden účet (Duy schválil 23. 12.), podíly neladit; (3) Free Trial FTMO 4.–31. 1. 2027 kvůli skluzu, indikátor MT5 do 3. 1. s `InpVelikost` 0,8564 (`docs/plan-challenge.md`); (4) koupě challenge nejdřív začátkem února a jen po Duyově schválení; (5) bot Metaculus čeká na otevření žádosti o kredit.
-**Čeká na Duye:** sloučit PR 79 (obsahuje i PR 82 a společný účet Tým) a 81, rozhodnout, jestli má být repo dál veřejné, a vyměnit staré klíče.
+**Čeká na Duye:** rozhodnout, jestli má být repo dál veřejné, a vyměnit staré klíče.
 
 ## 1. Kdo je Duy a jak s ním mluvit
 - **Duy Hoang La**, ekonom/trader, neprogramuje (kód píše a spouští AI). Mluví česky. Piš česky, jednoduše, celými větami, bez žargonu
