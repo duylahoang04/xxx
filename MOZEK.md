@@ -43,7 +43,7 @@ Výpočet bez AI (VIX, noční pohyb) 0,70, laťku těsně netrefil, jen stopa. 
 8. Zprávy a lidé: po označených příspěvcích Trumpa se NQ za 30 minut typicky hýbe jako jindy (619 příspěvků), výjimky jsou velké (9. 4. 2025 4,1 %). Obchody politiků se zveřejní za ~27 dní. Obojí jen přehled, ne signál.
 9. AI na své minulosti nejde poctivě testovat, protože ji zná. Starší AI na dnech po jejím vydání ano.
 
-**Hlídač osob (PR 74 sloučen, PR 81 čeká):** Trump, Bílý dům, Fed, Musk, Huang, Bessent. Zprávy čte Claude po–pá v 15:12 a 19:12 a Duyovi píše jen důležité. V prosinci hýbe Nvidií kauza kolem jejího šéfa, čekat prudké pohyby Nasdaqu.
+**Hlídač osob (PR 74 a 81 sloučené):** Trump, Bílý dům, Fed, Musk, Huang, Bessent. Zprávy čte Claude po–pá v 15:12 a 19:12 a Duyovi píše jen důležité. V prosinci hýbe Nvidií kauza kolem jejího šéfa, čekat prudké pohyby Nasdaqu.
 
 **Další kroky:** (1) klidné dny: hledat zdroj zisku, který nepotřebuje předpověď dne; (2) tým S14f + Twin + S43 se sleduje nanečisto jako jeden účet (Duy schválil 23. 12.), podíly neladit; (3) Free Trial FTMO 4.–31. 1. 2027 kvůli skluzu, indikátor MT5 do 3. 1. s `InpVelikost` 0,8564 (`docs/plan-challenge.md`); (4) koupě challenge nejdřív začátkem února a jen po Duyově schválení; (5) bot Metaculus čeká na otevření žádosti o kredit.
 **Čeká na Duye:** rozhodnout, jestli má být repo dál veřejné, a vyměnit staré klíče.
@@ -351,6 +351,6 @@ porušení ~0–0,5 % (ODHAD z OOS, `docs/ftmo-cas-projiti-s14f.md`). Bez pojist
 3. Všechno podstatné je v souborech, ne v hlavě AI. Proto vše nové hned zapisovat do repa a Notionu.
 
 ## 11. Otevřené PR v `duylahoang04/xxx` (stav 23. 12. 21:20)
-- **PR 79** tým modelů, tento MOZEK a obsah **PR 82** (test bota). **PR 81** hlídač bez e-mailů. Slučuje se jen na slovo Duye.
+- **PR 79** tým modelů, tento MOZEK a obsah **PR 82** (test bota). **PR 81** hlídač bez e-mailů. Všechny tři sloučené 23. 12. ve 21:22.
 - Všechny ostatní z 22. a 23. 12. (55–77) jsou sloučené.
 - Starší otevřené: PR 2 (zpravodajský bot), PR 1 a 13 (staré BTC, lze zavřít).
