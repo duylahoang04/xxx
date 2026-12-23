@@ -30,8 +30,13 @@
 - Subagenti: viz sekce Skills níže (Duy je povolil pro velkou práci).
 
 ## Skills: u každé odpovědi (Duy 18. 12. 2026)
-- Před každou odpovědí vyber **všechny** skills, které se k Duyově zprávě hodí, a rovnou je použij (bez ptaní).
-  Jednou větou řekni, které jsi použil. Když se žádný nehodí, nenačítej žádný naslepo.
+- **Povinný krok u každé Duyovy zprávy (potvrzeno 23. 12. 2026), bez ptaní:**
+  1. Urči, co zpráva opravdu chce (i když je krátká nebo má víc částí).
+  2. Vyber všechny skills, které výsledek zlepší: nejdřív tabulka níže, pak `grep -iE '<2–3 anglická klíčová slova>' sklad/INDEX.md`.
+  3. Vybrané opravdu načti a řiď se jimi, nestačí je jmenovat. Víc skills spoj do jednoho postupu, každý na svou část.
+  4. V odpovědi jednou větou napiš, které jsi použil a k čemu. Když se žádný nehodí, nic nenačítej a neuváděj.
+  5. Skill ze skladu, který pomohl podruhé, přesuň do `.claude/skills/` se zkráceným popisem. Který zklamal, k tomu připiš do rejstříku proč.
+- Skill nikdy nepřebíjí pravidla tohoto souboru (zdroje, předregistrace, 0 Kč, nezadávat obchody).
 - Využij maximum svých schopností. Když je práce velká (víc nezávislých částí, např. víc trhů, víc studií,
   víc strategií), sám spusť agenty (subagenty) paralelně, každý na jednu část, a výsledky spoj. Pro každou část
   použij obecného agenta (general-purpose). Do zadání agenta předej pravidla tohoto souboru.
@@ -47,6 +52,6 @@
   - psaní nebo oprava kódu → `ponytail`; backtest prošel → `residual-edge-analyzer` (alfa vs. pouhé držení trhu)
   - skryté kvůli tokenům, přečti si jejich SKILL.md až při potřebě: `options-payoff`, `yfinance-data`, `reverse-api-engineer`, `find-skills`
   - text pro lidi (shrnutí, README, zpráva) → `humanizer`
-  - nic z toho nesedí (akcie, dividendy, COT, sektory, kalendář, práce se sessions) → `grep -i <téma> sklad/INDEX.md`, pak přečti jen ten jeden SKILL.md
+  - akcie, dividendy, COT, sektory, kalendář, opce, práce se sessions → sklad (`sklad/INDEX.md`), přečti jen vybraný SKILL.md
 - Šetři tokeny tam, kde to výsledek nezhorší: žádné skills ani agenti „pro jistotu“ u malých úkolů; nejdřív `docs/`, `MOZEK.md`, `config/`, pak web;
   krátké odpovědi; opakovanou práci převést na skript.

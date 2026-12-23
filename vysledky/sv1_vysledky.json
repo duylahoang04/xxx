@@ -1,0 +1,379 @@
+{
+ "vybrano": "A2 rubber band + MA200",
+ "B": {
+  "2010–11/2026": {
+   "sharpe": 0.44,
+   "t": 1.79,
+   "rocne": 2.2,
+   "propad": -13.9,
+   "v_trhu": 23,
+   "hrube": 0.64
+  },
+  "2019–11/2026": {
+   "sharpe": 0.62,
+   "t": 1.75,
+   "rocne": 2.9,
+   "propad": -6.5,
+   "v_trhu": 23,
+   "hrube": 0.83
+  },
+  "po zveřejnění 6/2023+": {
+   "sharpe": 0.72,
+   "t": 1.36,
+   "rocne": 3.8,
+   "propad": -5.3,
+   "v_trhu": 33,
+   "hrube": 1.0
+  }
+ },
+ "zabití": {
+  "2× spread": 0.41,
+  "vstup na dalším otevření": 0.39,
+  "bez 10 nejlepších dnů": 0.18
+ },
+ "A1": {
+  "1990–2022": {
+   "let": 33,
+   "prumer_pct": 1.16,
+   "vyher": 76,
+   "t": 2.83
+  },
+  "2010–2026": {
+   "let": 17,
+   "prumer_pct": 1.23,
+   "vyher": 65,
+   "t": 1.82
+  },
+  "2023–2026": {
+   "let": 4,
+   "prumer_pct": 1.46,
+   "vyher": 75,
+   "t": 1.67
+  }
+ },
+ "s S14f": {
+  "korelace": -0.09,
+  "sharpe_s14f": 1.19,
+  "sharpe_spolu": 1.18,
+  "sharpe_s14f_2019": 1.23,
+  "sharpe_spolu_2019": 1.37,
+  "p_ze_nepomuze": 0.495,
+  "soucet_ve_dnech_ztraty_S14f": 46.6,
+  "soucet_v_mesicich_ztraty_S14f": 52.3,
+  "ztr_mesice_s14f": 40,
+  "ztr_mesice_spolu": 36,
+  "challenge_s14f": 71.7,
+  "challenge_spolu": 78.5,
+  "challenge_s14f_2019": 75.3,
+  "challenge_spolu_2019": 83.3
+ },
+ "alfa": {
+  "beta": 0.1,
+  "alfa_rocne_pct": 1.0,
+  "t": 0.83
+ },
+ "strazce": {
+  "typ": "vysledek",
+  "strategie": "SV1",
+  "dataset": "us_indexy_1d",
+  "zona": "OOS",
+  "prereg": "docs/strategie-sv1-videa-prereg.md",
+  "n": 227,
+  "dni": 4253,
+  "sharpe": 0.436,
+  "latka_nahody": 0.972,
+  "dsr": 0.019,
+  "verdikt": "NEPROŠLO",
+  "cas": "2026-12-22T13:39:12+00:00"
+ },
+ "A": {
+  "A2 rubber band | US500 | 1993–2009": {
+   "obchodu": 151,
+   "hrube_bp_obchod": 82,
+   "ciste_bp_obchod": 67,
+   "sharpe_hrube": 0.72,
+   "sharpe_ciste": 0.58,
+   "trh": 0.38
+  },
+  "A2 rubber band | US500 | 2010–5/2023": {
+   "obchodu": 116,
+   "hrube_bp_obchod": 66,
+   "ciste_bp_obchod": 52,
+   "sharpe_hrube": 0.6,
+   "sharpe_ciste": 0.47,
+   "trh": 0.65
+  },
+  "A2 rubber band | US500 | 6/2023–11/2026": {
+   "obchodu": 40,
+   "hrube_bp_obchod": 71,
+   "ciste_bp_obchod": 56,
+   "sharpe_hrube": 0.86,
+   "sharpe_ciste": 0.69,
+   "trh": 1.14
+  },
+  "A3 MFI2 | US500 | 1993–2009": {
+   "obchodu": 441,
+   "hrube_bp_obchod": 26,
+   "ciste_bp_obchod": 12,
+   "sharpe_hrube": 0.48,
+   "sharpe_ciste": 0.22,
+   "trh": 0.38
+  },
+  "A3 MFI2 | US500 | 2010–5/2023": {
+   "obchodu": 341,
+   "hrube_bp_obchod": 41,
+   "ciste_bp_obchod": 28,
+   "sharpe_hrube": 0.9,
+   "sharpe_ciste": 0.62,
+   "trh": 0.65
+  },
+  "A3 MFI2 | US500 | 6/2023–11/2026": {
+   "obchodu": 87,
+   "hrube_bp_obchod": 38,
+   "ciste_bp_obchod": 25,
+   "sharpe_hrube": 0.92,
+   "sharpe_ciste": 0.61,
+   "trh": 1.14
+  },
+  "A5 týdenní RSI2 | US500 | 1993–2009": {
+   "obchodu": 64,
+   "hrube_bp_obchod": 82,
+   "ciste_bp_obchod": 48,
+   "sharpe_hrube": 0.28,
+   "sharpe_ciste": 0.16,
+   "trh": 0.38
+  },
+  "A5 týdenní RSI2 | US500 | 2010–5/2023": {
+   "obchodu": 56,
+   "hrube_bp_obchod": 176,
+   "ciste_bp_obchod": 149,
+   "sharpe_hrube": 0.69,
+   "sharpe_ciste": 0.58,
+   "trh": 0.65
+  },
+  "A5 týdenní RSI2 | US500 | 6/2023–11/2026": {
+   "obchodu": 13,
+   "hrube_bp_obchod": 126,
+   "ciste_bp_obchod": 96,
+   "sharpe_hrube": 0.49,
+   "sharpe_ciste": 0.37,
+   "trh": 1.14
+  },
+  "A2 rubber band | US100 | 1993–2009": {
+   "obchodu": 166,
+   "hrube_bp_obchod": 144,
+   "ciste_bp_obchod": 130,
+   "sharpe_hrube": 0.84,
+   "sharpe_ciste": 0.76,
+   "trh": 0.46
+  },
+  "A2 rubber band | US100 | 2010–5/2023": {
+   "obchodu": 119,
+   "hrube_bp_obchod": 77,
+   "ciste_bp_obchod": 62,
+   "sharpe_hrube": 0.64,
+   "sharpe_ciste": 0.51,
+   "trh": 0.83
+  },
+  "A2 rubber band | US100 | 6/2023–11/2026": {
+   "obchodu": 40,
+   "hrube_bp_obchod": 93,
+   "ciste_bp_obchod": 78,
+   "sharpe_hrube": 0.84,
+   "sharpe_ciste": 0.71,
+   "trh": 0.98
+  },
+  "A3 MFI2 | US100 | 1993–2009": {
+   "obchodu": 451,
+   "hrube_bp_obchod": 62,
+   "ciste_bp_obchod": 48,
+   "sharpe_hrube": 0.72,
+   "sharpe_ciste": 0.56,
+   "trh": 0.46
+  },
+  "A3 MFI2 | US100 | 2010–5/2023": {
+   "obchodu": 335,
+   "hrube_bp_obchod": 45,
+   "ciste_bp_obchod": 32,
+   "sharpe_hrube": 0.8,
+   "sharpe_ciste": 0.56,
+   "trh": 0.83
+  },
+  "A3 MFI2 | US100 | 6/2023–11/2026": {
+   "obchodu": 84,
+   "hrube_bp_obchod": 53,
+   "ciste_bp_obchod": 39,
+   "sharpe_hrube": 0.88,
+   "sharpe_ciste": 0.66,
+   "trh": 0.98
+  },
+  "A5 týdenní RSI2 | US100 | 1993–2009": {
+   "obchodu": 65,
+   "hrube_bp_obchod": 94,
+   "ciste_bp_obchod": 57,
+   "sharpe_hrube": 0.2,
+   "sharpe_ciste": 0.12,
+   "trh": 0.46
+  },
+  "A5 týdenní RSI2 | US100 | 2010–5/2023": {
+   "obchodu": 45,
+   "hrube_bp_obchod": 195,
+   "ciste_bp_obchod": 161,
+   "sharpe_hrube": 0.54,
+   "sharpe_ciste": 0.45,
+   "trh": 0.83
+  },
+  "A5 týdenní RSI2 | US100 | 6/2023–11/2026": {
+   "obchodu": 14,
+   "hrube_bp_obchod": 159,
+   "ciste_bp_obchod": 121,
+   "sharpe_hrube": 0.48,
+   "sharpe_ciste": 0.36,
+   "trh": 0.98
+  },
+  "A2 rubber band | US30 | 1993–2009": {
+   "obchodu": 120,
+   "hrube_bp_obchod": 64,
+   "ciste_bp_obchod": 48,
+   "sharpe_hrube": 0.51,
+   "sharpe_ciste": 0.38,
+   "trh": 0.46
+  },
+  "A2 rubber band | US30 | 2010–5/2023": {
+   "obchodu": 109,
+   "hrube_bp_obchod": 49,
+   "ciste_bp_obchod": 34,
+   "sharpe_hrube": 0.43,
+   "sharpe_ciste": 0.29,
+   "trh": 0.59
+  },
+  "A2 rubber band | US30 | 6/2023–11/2026": {
+   "obchodu": 29,
+   "hrube_bp_obchod": 40,
+   "ciste_bp_obchod": 21,
+   "sharpe_hrube": 0.44,
+   "sharpe_ciste": 0.24,
+   "trh": 0.98
+  },
+  "A3 MFI2 | US30 | 1993–2009": {
+   "obchodu": 432,
+   "hrube_bp_obchod": 26,
+   "ciste_bp_obchod": 11,
+   "sharpe_hrube": 0.5,
+   "sharpe_ciste": 0.22,
+   "trh": 0.46
+  },
+  "A3 MFI2 | US30 | 2010–5/2023": {
+   "obchodu": 331,
+   "hrube_bp_obchod": 29,
+   "ciste_bp_obchod": 15,
+   "sharpe_hrube": 0.64,
+   "sharpe_ciste": 0.34,
+   "trh": 0.59
+  },
+  "A3 MFI2 | US30 | 6/2023–11/2026": {
+   "obchodu": 83,
+   "hrube_bp_obchod": 24,
+   "ciste_bp_obchod": 10,
+   "sharpe_hrube": 0.63,
+   "sharpe_ciste": 0.25,
+   "trh": 0.98
+  },
+  "A5 týdenní RSI2 | US30 | 1993–2009": {
+   "obchodu": 63,
+   "hrube_bp_obchod": 16,
+   "ciste_bp_obchod": -19,
+   "sharpe_hrube": 0.06,
+   "sharpe_ciste": -0.07,
+   "trh": 0.46
+  },
+  "A5 týdenní RSI2 | US30 | 2010–5/2023": {
+   "obchodu": 59,
+   "hrube_bp_obchod": 170,
+   "ciste_bp_obchod": 141,
+   "sharpe_hrube": 0.76,
+   "sharpe_ciste": 0.64,
+   "trh": 0.59
+  },
+  "A5 týdenní RSI2 | US30 | 6/2023–11/2026": {
+   "obchodu": 12,
+   "hrube_bp_obchod": 168,
+   "ciste_bp_obchod": 139,
+   "sharpe_hrube": 0.92,
+   "sharpe_ciste": 0.77,
+   "trh": 0.98
+  },
+  "A2 rubber band | US2000 | 1993–2009": {
+   "obchodu": 185,
+   "hrube_bp_obchod": -4,
+   "ciste_bp_obchod": -20,
+   "sharpe_hrube": -0.04,
+   "sharpe_ciste": -0.18,
+   "trh": 0.39
+  },
+  "A2 rubber band | US2000 | 2010–5/2023": {
+   "obchodu": 138,
+   "hrube_bp_obchod": 44,
+   "ciste_bp_obchod": 30,
+   "sharpe_hrube": 0.37,
+   "sharpe_ciste": 0.25,
+   "trh": 0.45
+  },
+  "A2 rubber band | US2000 | 6/2023–11/2026": {
+   "obchodu": 48,
+   "hrube_bp_obchod": 49,
+   "ciste_bp_obchod": 34,
+   "sharpe_hrube": 0.61,
+   "sharpe_ciste": 0.42,
+   "trh": 0.73
+  },
+  "A3 MFI2 | US2000 | 1993–2009": {
+   "obchodu": 431,
+   "hrube_bp_obchod": 2,
+   "ciste_bp_obchod": -12,
+   "sharpe_hrube": 0.03,
+   "sharpe_ciste": -0.2,
+   "trh": 0.39
+  },
+  "A3 MFI2 | US2000 | 2010–5/2023": {
+   "obchodu": 351,
+   "hrube_bp_obchod": 27,
+   "ciste_bp_obchod": 13,
+   "sharpe_hrube": 0.44,
+   "sharpe_ciste": 0.22,
+   "trh": 0.45
+  },
+  "A3 MFI2 | US2000 | 6/2023–11/2026": {
+   "obchodu": 89,
+   "hrube_bp_obchod": 37,
+   "ciste_bp_obchod": 21,
+   "sharpe_hrube": 0.7,
+   "sharpe_ciste": 0.41,
+   "trh": 0.73
+  },
+  "A5 týdenní RSI2 | US2000 | 1993–2009": {
+   "obchodu": 62,
+   "hrube_bp_obchod": 42,
+   "ciste_bp_obchod": 8,
+   "sharpe_hrube": 0.13,
+   "sharpe_ciste": 0.03,
+   "trh": 0.39
+  },
+  "A5 týdenní RSI2 | US2000 | 2010–5/2023": {
+   "obchodu": 51,
+   "hrube_bp_obchod": 119,
+   "ciste_bp_obchod": 91,
+   "sharpe_hrube": 0.35,
+   "sharpe_ciste": 0.27,
+   "trh": 0.45
+  },
+  "A5 týdenní RSI2 | US2000 | 6/2023–11/2026": {
+   "obchodu": 14,
+   "hrube_bp_obchod": 43,
+   "ciste_bp_obchod": 7,
+   "sharpe_hrube": 0.16,
+   "sharpe_ciste": 0.03,
+   "trh": 0.73
+  }
+ }
+}

@@ -1,0 +1,62 @@
+{
+ "den (18:00) | 2010–2018": {
+  "obchodu": 979,
+  "vyher_pes": 48.7,
+  "vyher_opt": 48.9,
+  "nula_futures": 53.8,
+  "nula_ftmo": 59.0,
+  "ciste_pes": -1.03,
+  "ciste_opt": -0.99,
+  "t_pes": -3.1
+ },
+ "den (18:00) | 2019–11/2025": {
+  "obchodu": 934,
+  "vyher_pes": 44.4,
+  "vyher_opt": 48.6,
+  "nula_futures": 53.8,
+  "nula_ftmo": 59.0,
+  "ciste_pes": -1.96,
+  "ciste_opt": -1.08,
+  "t_pes": -5.7
+ },
+ "Londýn (3:00) | 2010–2018": {
+  "obchodu": 930,
+  "vyher_pes": 48.6,
+  "vyher_opt": 48.9,
+  "nula_futures": 53.8,
+  "nula_ftmo": 59.0,
+  "ciste_pes": -1.08,
+  "ciste_opt": -1.01,
+  "t_pes": -3.2
+ },
+ "Londýn (3:00) | 2019–11/2025": {
+  "obchodu": 945,
+  "vyher_pes": 46.8,
+  "vyher_opt": 49.4,
+  "nula_futures": 53.8,
+  "nula_ftmo": 59.0,
+  "ciste_pes": -1.45,
+  "ciste_opt": -0.9,
+  "t_pes": -4.3
+ },
+ "USA (9:30) | 2010–2018": {
+  "obchodu": 760,
+  "vyher_pes": 47.6,
+  "vyher_opt": 48.4,
+  "nula_futures": 53.8,
+  "nula_ftmo": 59.0,
+  "ciste_pes": -1.19,
+  "ciste_opt": -1.02,
+  "t_pes": -3.2
+ },
+ "USA (9:30) | 2019–11/2025": {
+  "obchodu": 929,
+  "vyher_pes": 48.5,
+  "vyher_opt": 51.3,
+  "nula_futures": 53.8,
+  "nula_ftmo": 59.0,
+  "ciste_pes": -1.11,
+  "ciste_opt": -0.52,
+  "t_pes": -3.2
+ }
+}

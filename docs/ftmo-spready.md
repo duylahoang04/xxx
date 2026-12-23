@@ -23,6 +23,37 @@ Sedí s veřejnými čísly a s naším testem 2× nákladů. Spread je stabiln�
 
 Ověřit vlastním měřením v MT5 v 10:00–15:30 ET (spread i skluz tržních příkazů) před nákupem challenge.
 
+## Oficiální živé spready FTMO (22. 12. 2026) – veřejná stránka [ftmo.com/en/symbols](https://ftmo.com/en/symbols/), bez přihlášení
+100 odečtů po minutě 10:50–12:30 Prahy, medián, bez skluzu. Nahrazuje odhady výše. HK50, JP225 a AUS200 jsou mimo domácí seanci. Indexy bez komise.
+
+| Trh | Spread (body) | bp tam i zpět | | Trh | Spread (body) | bp tam i zpět |
+|---|---|---|---|---|---|---|
+| GER40 | 1,13 | 0,43 | | AUS200 | 1,00 | 1,12 |
+| US30 | 2,28 | 0,46 | | JP225 | 10,0 | 1,65 |
+| US100 | 1,65 (1,45–1,95) | 0,60 | | EU50 | 1,36 | 2,20 |
+| UK100 | 0,65 | 0,60 | | HK50 | 6,79 | 3,05 |
+| US500 | 0,60 | 0,82 | | US2000 | 1,04 | 3,86 |
+
+Závěr: HK50 nesplní laťku ≤ 4 body (S29), Nikkei je nad bodem nuly ~3,5 b na stranu (S20). Dřívější verdikty platí.
+
+### Při otevření New Yorku (22. 12. 2026, stejná stránka, odečet po 30 s)
+| Trh | 14:41–15:29 Prahy | 15:30–15:59 | **16:00–16:15 (první rozhodnutí S14f)** |
+|---|---|---|---|
+| **US100** | 1,85 (nejvýš 1,95) | 1,45 (do 15:35 nejvýš 1,95) | **1,45 (nejvýš 1,45), 0,53 bp** |
+| US30 | 2,48 | 2,10 | 2,10 |
+| US500 | 0,60 | 0,60 | 0,60 |
+| GER40 | 1,13 | 1,23–1,33 | 1,23–1,28 |
+| UK100 | 0,65 | 0,75–0,85 | 0,75–0,85 |
+| US2000 | 0,94 | 0,99–1,00 | 0,95–1,00 |
+
+Stejných 1,45 bodu naměřil Duy 21. 12. ve 20:15 a 21:32. Spread US100 v čase, kdy S14f obchoduje, tedy odpovídá našemu nákladu 0,975 b na stranu (0,725 b půl spreadu + 0,25 b rezerva na skluz).
+Skluz zůstává neměřený. Jeden den měření; při velkých zprávách čekej spread širší (ODHAD).
+
+### Večer 22. 12. 2026: měření se nepovedlo
+Plán byl odečet po 5 minutách od 16:16 do 22:00 Prahy. Skript se po dvou odečtech zastavil (cloudový stroj se nejspíš uspal), takže **večer 16:22–22:00 změřený není**.
+Oba odečty (16:16 a 16:21): US100 **1,45**, US30 2,10, US500 0,60, GER40 1,23, UK100 0,75, EU50 1,66, US2000 1,00 a 0,80, AUS200 1,00, JP225 10,0, HK50 9,84 bodu.
+Pro večer platí Duyova měření z 21. 12. (20:15 a 21:32) a krátká kontrola 22. 12. v 19:35 níže, všechna 1,45. Příště měřit přes naplánované krátké běhy, ne přes proces na pozadí.
+
 ## Živé spready přímo od FTMO (22. 12. 2026, 14:45–14:53 Praha, medián, bp na stranu bez skluzu)
 Zdroj: veřejná stránka [ftmo.com/en/symbols](https://ftmo.com/en/symbols/), bez přihlášení, `scripts/ftmo_spready_zapis.js`. Měřeno před otevřením americké burzy, v seanci se může lišit.
 
