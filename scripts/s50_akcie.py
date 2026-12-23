@@ -4,6 +4,7 @@ import sys, glob, json
 import numpy as np, pandas as pd
 SEKT = ["XLK", "XLF", "XLE", "XLV", "XLI", "XLY", "XLP", "XLU", "XLB"]; SIG = list("abcdef")
 VAR = {"V1": "abcd", "V2": "abcdef", "V3": "cef", **{s: s for s in SIG}}
+MRTVE_FONDY = set('TVIX VIIX XIV ZIV UVXY TYH TYP BGU BGZ FAS FAZ TNA TZA ERX ERY EDC EDZ LBJ DPK DXO DTO UYG SKF SRS URE DUG DIG SDS SSO QID QLD UWM TWM DXD DDM MZZ MVV SMN UYM FXP XPP EEV EET EFZ EFO QQQQ HHH OIH SMH BBH PPH RTH RKH UTH TTH IAH BHH MKH IWZ UWTI DWTI UGAZ DGAZ NUGT DUST JNUG JDST USLV DSLV GASL VXX VXZ RSX OIL GAZ MDY DIA EWJ IYR ITB GLD SLV USO UNG'.split())
 POMERY = np.array([2, 3, 4, 5, 6, 7, 8, 10, 15, 20, 25, 30, 40, 50, 1.5, 4 / 3, 2.5, 5 / 4]); POMERY = np.r_[POMERY, 1 / POMERY]
 
 
@@ -19,7 +20,7 @@ def ocisti(T):
     c, o, u = T["c"], T["o"], T["usd"]; cp = c.ffill(limit=5).shift(); r = o / cp; um = u.rolling(60, min_periods=10).median().shift()
     lr = np.log(r.values); blizko = np.full(r.shape, np.nan)
     for q in POMERY:
-        m = (np.abs(lr + np.log(q)) < (.03 if (q >= 1.9 or q <= .53) else .015)) & np.isnan(blizko); blizko[m] = q
+        m = (np.abs(lr + np.log(q)) < (.06 if (q >= 1.9 or q <= .53) else .015)) & np.isnan(blizko); blizko[m] = q
     klid = (u / um).values < 3.5; f = np.where(np.isfinite(blizko) & klid & (np.abs(lr) > np.log(1.22)), blizko, 1.0)
     F = pd.DataFrame(f, r.index, r.columns); kum = F.cumprod(); return {k: T[k] * kum for k in ("o", "c", "p1000")}, F
 
@@ -39,21 +40,22 @@ def priprav(T, etf):
     hist = R.notna().rolling(252, min_periods=1).sum() >= 240; u60 = U[akcie].rolling(60, min_periods=50).median()
     ziv = C[akcie].notna(); maska0 = hist & ziv & (T["c"][akcie] > 5); rk = u60.where(maska0).rank(axis=1, ascending=False); M = rk <= 500
     s21 = lr[akcie].rolling(21, min_periods=19).sum(); sek21 = lr[SEKT].rolling(21, min_periods=19).sum(); idx = np.arange(260, len(dni) - 1, 5)
-    X = {s: pd.DataFrame(np.nan, dni[idx], akcie) for s in SIG}; B = pd.DataFrame(np.nan, dni[idx], akcie); rv, sv, mv = R.values, r[SEKT].values, m.values
+    X = {s: np.full((len(idx), len(akcie)), np.nan) for s in SIG}; B = X["a"].copy(); rv, sv, mv = R.values, r[SEKT].values, m.values
     mx = R.rolling(21, min_periods=19).max(); mom = lr[akcie].rolling(231, min_periods=210).sum().shift(21)
     ru = (U[akcie] / U[akcie].rolling(63, min_periods=40).median().shift()).values; ab = R.sub(m, axis=0).values; cum = lr[akcie].fillna(0).cumsum(); kdy = R.notna().cumsum()
     for j, i in enumerate(idx):
         k = np.where(M.values[i])[0]
         if len(k) < 100: continue
-        W = np.nan_to_num(rv[i - 251:i + 1][:, k]); W0 = W - W.mean(0); mm = np.nan_to_num(mv[i - 251:i + 1]); B.values[j, k] = W0.T @ (mm - mm.mean()) / ((mm - mm.mean()) ** 2).sum()
+        W = np.nan_to_num(rv[i - 251:i + 1][:, k]); W0 = W - W.mean(0); mm = np.nan_to_num(mv[i - 251:i + 1]); B[j, k] = W0.T @ (mm - mm.mean()) / ((mm - mm.mean()) ** 2).sum()
         Z = np.nan_to_num(sv[i - 251:i + 1]); Z = (Z - Z.mean(0)) / (Z.std(0) + 1e-12); g = np.argmax(Z.T @ W0, axis=0) if False else np.argmax((Z.T @ W0) / (W0.std(0) + 1e-12), axis=0)
-        X["b"].values[j, k] = sek21.values[i, g]; X["a"].values[j, k] = -(s21.values[i, k] - sek21.values[i, g]); X["c"].values[j, k] = -mx.values[i, k]; X["e"].values[j, k] = mom.values[i, k]
-        w = ru[i - 62:i + 1][:, k]; q = np.argmax(np.nan_to_num(w, nan=-1), axis=0); X["f"].values[j, k] = ab[i - 62:i + 1][:, k][q, np.arange(len(k))]
+        X["b"][j, k] = sek21.values[i, g]; X["a"][j, k] = -(s21.values[i, k] - sek21.values[i, g]); X["c"][j, k] = -mx.values[i, k]; X["e"][j, k] = mom.values[i, k]
+        w = ru[i - 62:i + 1][:, k]; q = np.argmax(np.nan_to_num(w, nan=-1), axis=0); X["f"][j, k] = ab[i - 62:i + 1][:, k][q, np.arange(len(k))]
         z = []                                                                      # stejné okno příštích 21 dní v minulých letech
         for y in range(1, 6):
             a = i - 252 * y
             if a >= 0: v = cum.values[a + 21, k] - cum.values[a, k]; z.append(np.where(kdy.values[a + 21, k] - kdy.values[a, k] >= 19, v, np.nan))
-        if z: X["d"].values[j, k] = np.nanmean(np.vstack([np.full(len(k), np.nan)] + z), axis=0) if np.isfinite(z).any() else np.nan
+        if z: X["d"][j, k] = np.nanmean(np.vstack([np.full(len(k), np.nan)] + z), axis=0) if np.isfinite(z).any() else np.nan
+    X = {s: pd.DataFrame(v, dni[idx], akcie) for s, v in X.items()}; B = pd.DataFrame(B, dni[idx], akcie)
     Mi = M.loc[dni[idx]]; Q = {s: poradi(X[s], Mi) .where(Mi).fillna(.5).where(Mi) for s in SIG}
     return dict(C=C, P=P, r=r, akcie=akcie, idx=idx, dni=dni, Q=Q, B=B, M=Mi, F=F)
 
@@ -77,4 +79,4 @@ sh = lambda x: float(x.mean() / x.std() * np.sqrt(252)) if len(x) and x.std() > 
 
 
 def etf_seznam(adr):
-    a = pd.read_csv(f"{adr}/../nasdaqlisted.txt", sep="|"); b = pd.read_csv(f"{adr}/../otherlisted.txt", sep="|"); return set(a[a.ETF == "Y"].Symbol) | set(b[b.ETF == "Y"]["ACT Symbol"])
+    a = pd.read_csv(f"{adr}/../nasdaqlisted.txt", sep="|"); b = pd.read_csv(f"{adr}/../otherlisted.txt", sep="|"); return MRTVE_FONDY | set(a[a.ETF == "Y"].Symbol) | set(b[b.ETF == "Y"]["ACT Symbol"])

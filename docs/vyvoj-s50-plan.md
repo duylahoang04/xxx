@@ -38,3 +38,25 @@ Základ 5 bp na stranu (velké akcie: půl spreadu 1–2 bp, komise pod 1 bp, zb
 ## Kritéria výběru na 2005–2018
 Čistý Sharpe ≥ 0,7; obě poloviny (2005–2011, 2012–2018) kladné; kladný i při 2× nákladech; korelace s S14f pod 0,3. Nejlepší splňující varianta jde do zamčeného testu 2019–3/2026.
 **Když nesplní žádná, končíme a roky 2019+ zůstanou zavřené.** Předpověď (ODHAD): V1 a V2 hrubě 0,5–1,0, čistě kolem 0,3–0,6.
+
+## Výsledek S50 na 2005–2018 (23. 12., 4:05): neprošlo
+| Varianta | Hrubě | Čistě | Poloviny | 2× náklady | Korelace s S14f |
+|---|---|---|---|---|---|
+| V1 (jako studie) | 0,57 | 0,29 | 0,17 / 0,42 | 0,02 | 0,04 |
+| V2 (všech šest) | 0,65 | 0,44 | 0,40 / 0,47 | 0,22 | 0,04 |
+| V3 (pomalé) | 0,67 | **0,53** | 0,31 / 0,74 | 0,39 | 0,05 |
+
+Jednotlivě čistě: a −0,38, b −0,08, c 0,28, d −0,09, e 0,41, f −0,22. Laťka byla 0,7. Domněnka „víc slabých signálů na stovkách akcií stačí“ se na velkých likvidních akciích nepotvrdila: signály z ceny jsou samy skoro nulové.
+Roky 2019+ zůstávají u S50 zavřené.
+
+## Dodatek 1 (před výpočtem): obchody jen uvnitř dne, rodina G
+Duy 3:41: přes noc jen tam, kde je to levné, jinak uvnitř dne. Vše bez stopu a za ceny v pevných časech, aby výsledek nestál na dokonalém plnění (na tom padla rodina F v S33).
+Nabídka: 1 000 akcií s nejvyšším mediánem obratu za 60 dní, cena nad 5 USD. Výstup vždy na zavření, nic přes noc. Trh zajištěn stejně velkou opačnou pozicí v SPY.
+- **G1** zpráva pokračuje: 20 akcií s nejvyšším relativním objemem prvních 30 minut (proti průměru 14 dní), směr podle pohybu otevření→10:00, vstup 10:00.
+- **G2** totéž, ale jen když se směrem souhlasí i noční mezera.
+- **G3** totéž co G1 od 9:35 podle prvních 5 minut (studie Zarattini, Barbon, Aziz 2024 bez stopu).
+- **G4** pohyb bez objemu se vrací: 20 největších pohybů otevření→10:00 (v násobcích vol) s relativním objemem pod 1, proti směru.
+- **G5** vytrvalost denní složky (Lou, Polk, Skouras 2019): koupit 10 % s nejvyšším výnosem 10:00→zavření za posledních 21 dní, prodat 10 % s nejnižším, z 500 největších, každý den 10:00→zavření.
+- **G6** = G5 na 60 dnech.
+
+Náklad 3 bp na stranu (velké akcie v 10:00, ODHAD). **Laťka:** čistý Sharpe ≥ 1,0 na 2005–2018, obě poloviny kladné, hrubý zisk ≥ 4 bp na stranu, korelace s S14f pod 0,3. Do N +6.
