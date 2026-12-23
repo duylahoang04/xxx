@@ -536,3 +536,7 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - Data: minutové ceny všech US akcií 2004–3/2026 včetně zaniklých → denní tabulka (`scripts/data_akcie_denni.py`), uloženo v `/mnt/project-files/data/akcie/`, do repa ne (licence neuvedena).
 - 28 pravidel v 6 rodinách, každá zapsaná v gitu před výpočtem, jen 2005–2018. Neprošlo nic, `docs/test-s50.md`. N = 357 po sečtení vláken.
 - Chyba cestou: první verze simulace půl roku usekávala ztráty stopem na zavření, takže i bez výhody vycházelo 50 %. Opraveno na skutečný nejhorší bod dne, kontrola proti teoretickému stropu 31 % sedí.
+
+## 23. 12. 2026 – J1: jeden test šíře trhu na 2019–3/2026 (Duy 7:17, karta)
+- **Kroky:** skript s plněním o minutu později a pravidly FTMO → kontrola na 2005–2018 → zámek bfed6fc → jeden běh → pokus o zabití → kontrola dat proti NQ futures.
+- **Výsledek:** 0/6, čistý Sharpe −0,44. `docs/test-j1.md`. N = 358, zóna us_akcie_1d 2019+ je spotřebovaná pro trend a šíři uvnitř dne.

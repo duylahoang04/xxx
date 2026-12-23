@@ -136,3 +136,8 @@ Změna: `s14_papir.py` přechod najde podle prémie futures nad indexem (103 bp 
 - **Co:** simulace šance do půl roku ukázala 50 % na jeden pokus i pro strategii bez výhody (teoretický strop je 31 %).
 - **Proč:** denní stop −2 % se počítal z výsledku na konci dne, takže odřízl ztráty, ale nechal dny, které by stop zavřel a pak se vrátily.
 - **Změna:** stop se spouští podle skutečného nejhoršího bodu dne. Každou simulaci nejdřív pustit se Sharpe 0.
+
+## 23. 12. 2026: srovnání s jednodušším pravidlem přišlo pozdě (J1)
+- **Co:** Duyovi jsem J1 popsal jako „informaci ze stovek akcií“. Až při kontrole před zámkem vyšlo, že samotný pohyb indexu dává na 2005–2018 stejný výsledek.
+- **Proč:** ve vývoji chybělo srovnání s nejjednodušší verzí bez nového zdroje dat.
+- **Změna:** každý nový zdroj dat se už ve vývoji porovná se stejným pravidlem bez něj. Když nepřidá, neposílá se na zamčené roky.

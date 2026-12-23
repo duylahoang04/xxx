@@ -1,12 +1,12 @@
 # S50: nový model na akciích (23. 12. 2026)
 
-**Verdikt: žádné z 28 pravidel nesplnilo laťku předem zapsanou v `docs/vyvoj-s50-plan.md`. Model blízko Sharpe 2 po nákladech jsme nenašli.** Výběr jen na 2005–2018, roky 2019–3/2026 zůstaly zavřené.
+**Verdikt: žádné z 28 pravidel nesplnilo laťku předem zapsanou v `docs/vyvoj-s50-plan.md`. Model blízko Sharpe 2 po nákladech jsme nenašli.** Výběr jen na 2005–2018, roky 2019–3/2026 zůstaly při výběru zavřené. **Doplnění 23. 12.: J1 dostala jeden test na 2019–3/2026 a neprošla (čistě −0,44).**
 
 | Rodina | Nejlepší | Hrubě | Čistě | Proč ne |
 |---|---|---|---|---|
 | V: víc slabých signálů na 500 akciích, držení dny až týdny | V3 | 0,67 | 0,53 | pod laťkou 0,7, na FTMO drahé držení |
 | G, H: akcie uvnitř dne | G4 / H3 | 2,40 / **2,62** | 0,55 / 0,19 | zisk 3–4 bp na stranu = velikost nákladů |
-| **I, J: šíře trhu jako signál pro index** | **J1** | 1,48 | **1,13** | k S14f přidá jen 0,04–0,07, vydělává ve stejných dnech |
+| **I, J (J1 pak na 2019–3/2026 neprošla, `docs/test-j1.md`): šíře trhu jako signál pro index** | **J1** | 1,48 | **1,13** | k S14f přidá jen 0,04–0,07, vydělává ve stejných dnech |
 | K: klidné dny | K1 | 0,47 | 0,25 | správný tvar, slabá výhoda |
 
 **Nejlepší nález J1:** z 500 akcií spočítat, kolik jich roste a kolik klesá, a podle toho držet S&P 500 a Nasdaq do zavření. Nestojí na jednom trhu (na rozdíl od S14f funguje i na S&P 500) a drží jen přes den. Neověřeno: data od 2019, zpoždění plnění, dny zpráv.
