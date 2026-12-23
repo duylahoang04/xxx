@@ -4,6 +4,7 @@ Postup a známky A–E: `POSTUP-OVERENI.md`. Nejnovější nahoře.
 
 | # | Datum | Odkud | Tvrzení | Známka | Kde je rozbor |
 |---|---|---|---|---|---|
+| N20 | 23. 12. 2026 | Instagram a TikTok @astongilltrading (Aston Gill, [reel 17. 12. 2026](https://www.instagram.com/reel/DhDdOQbJO_Y/)) | „7 strategií, 608 313 USD v simulaci 2020–2026, ani jeden ztrátový rok“, postavila je AI „Vader“ | **C**: jen simulace, vybráno 7 z 22; Blackout a Havoc jdou přibližně zopakovat, Sovereign a Reaper ne; největší strategie po zmrazení pravidel vydělává o ~70 % míň; prodává licence | tento soubor, N20 |
 | N18 | 21. 12. 2026 | Instagram Nishant (@nishantaqc, reel 24. 10. 2026) | 3 projekty pro kvantové firmy: povrch volatility, režimy trhu, backtester po událostech | **B** (správné, kariérní obsah); režimy už testovány (S25, 0/4) | `../../docs/audit-nezavisly-2026-12-21.md` |
 | N17 | 20. 12. 2026, znovu 23. 12. | TikTok @vantor.quant (přezdívka vantxr, celý účet: 10 příspěvků 8.–15. 12. 2026) | „VNTR algo“ NQ+zlato (2 MNQ + 10 MGC), 431 dní, +143 690 USD, Sharpe 2,34, 90 %+ zelených měsíců, „live“ na Topstepu | **C** (backtest vnitřně sedí a bot existuje, ale „LIVE“ účet je Topstep Practice; 4 025 nastavení, jeho vlastní deflated Sharpe 0,27 „NOT PROVEN“; výhoda zlata jen 2025+; Nasdaq část má od 2019 čistý Sharpe 0,84) | tento soubor, N17 podruhé |
 | N16 | 20. 12. 2026 | TikTok @arc.light2 („Quantis“, foto, 12/2026) | NQ+zlato, 3 225 obchodů 2020–10/2026, 22/22 zelených měsíců, Sharpe 2,89, t 7,8 | **C** (vnitřně konzistentní, ale 2025–26 = 0,47 R/obchod vs průměr 0,136 R; roky 2020–23 jen ~7k/rok, 2021 +1k; dvě různá čísla pro 2025/2026; MC míchá obchody nezávisle) | tento soubor, N16–N17 |
@@ -19,6 +20,34 @@ Postup a známky A–E: `POSTUP-OVERENI.md`. Nejnovější nahoře.
 | N3 | 17. 12. 2026 | TikTok „Bryan“ (video z 2. 10., „learn these concepts for quant finance“) | 28 studijních zdrojů v 7 tématech | B (zdroje existují), pro náš cíl většinou nepodstatné | tento soubor, N3 |
 | N2 | 17. 12. 2026 | Gemini (text, který Duy poslal) | Claude nejde provozovat v mikrosekundách; mozek oddělit od reflexů | B (viz níže) | tento soubor, N2 |
 | N1 | 17. 12. 2026 | TikTok @zscored (série o mikrostruktuře a matematice prop firem) | 16 zásad | většinou B/D: studie existují, čísla jsem znovu neověřoval | `../v7-poznatky-zscored.md` |
+
+## N20: @astongilltrading, „7 strategií Vader bez ztrátového roku“ (23. 12. 2026)
+
+Zdroje: [reel](https://www.instagram.com/reel/DhDdOQbJO_Y/), 17 dalších videí z [jeho TikToku](https://www.tiktok.com/@astongilltrading) (přepis zvuku a tabulky z obrazu), [obchod QuantFlow System na Whopu](https://whop.com/quantflow-system/).
+Přehrání: `scripts/overeni_n20_vader.py`, `vysledky/n20_vader.json`.
+
+**Co tvrdí a co sám ukazuje**
+- 22 strategií na mikro Nasdaq (MNQ), 7 z nich má všechny roky 2020–2026 v zisku. Pod každou tabulkou je „Simulated backtest results“. Živý účet ani výplatu neukazuje.
+- Jeho vlastní testy: přes celou historii vydělává 18 z 22, při dvojnásobném skluzu 16, druhý výpočetní program potvrdil 14 z 22.
+- Legion (17 průlomů naráz, 275 298 USD, Sharpe 4,35): rok 2026 +77 400 USD, z toho po zmrazení pravidel za září až listopad jen +7 914 USD (433 obchodů). To je 2 600 USD měsíčně proti ~8 700 předtím, **o ~70 % míň** (ODHAD, pokud číslo za 2026 zahrnuje i test dopředu). Blackout po zmrazení drží (+7 592 USD za 4 měsíce).
+- Prodej: „jen 100 licencí, zbývá 37“ říká stejně 5., 8., 13., 19. i 22. 12.; v jiných videích je totéž „completely free“. Starší produkt QuantFlow System: 113 členů, 1 recenze (ceny 99 USD měsíčně, 299 navždy, 599 kopírka jen z výsledku vyhledávače, stránky produktů už nejdou otevřít).
+
+**Přehrání jeho pravidel na našich datech** (náklad jako u něj, 1,18 bodu na obchod; stopy a cíle neříká, proto 526 nastavení)
+| Strategie | Pravidlo z jeho videí | Všech 7 let v zisku | Střední Sharpe 2010–14 / 2015–19 / 2020–23 / 2024–26 (náklad 0,7 bp z ceny) | Jeho Sharpe |
+|---|---|---|---|---|
+| Blackout | závěr 30min svíčky za bariérou z včerejšího rozpětí, na správné straně VWAP | 75 ze 150 | 0,68 / 0,43 / 1,28 / 1,28 | 2,59 |
+| Havoc | průlom ráno jen ve směru konce noci | 60 ze 192 | 0,49 / 0,33 / 1,05 / 0,87 | neukázal |
+| Reaper | průlom první hodiny, konec po 3 hodinách | 3 ze 64 | 0,98 / −0,06 / 0,56 / 0,57 | 2,52 |
+| Sovereign | průlom otevření, jeden denně | 0 ze 120 | 0,14 / −0,41 / 0,32 / 0,34 | 2,79 |
+
+- **Proč to jde:** Nasdaq se od roku 2020 během dne často rozjede jedním směrem a drží ho. Z toho žije i S14f (od 2020 Sharpe 1,24) a S43. Není to jen štěstí: bez výhody by z 526 nastavení vyšly průměrně 3 celé zelené, nejlepší se Sharpe kolem 0,8.
+- **Proč to vypadá líp, než je:** začíná v roce 2020, vybírá vítěze a sčítá zisky bez uvedení kapitálu. Před rokem 2020 je efekt třetinový až poloviční.
+- Naše nejlepší nastavení ze 150 (Blackout) má Sharpe 1,94, jeho 2,59; ze 17 nejlepších dohromady 1,90, jeho Legion 4,35.
+
+**Hodí se nám to?** Ne jako nový model. Blackout má s S14f korelaci 0,47 a s náklady FTMO střední Sharpe 1,1–1,2, tedy totéž co S14f. Roky 2020–2026 navíc nejsou důkaz: pravidla známe právě proto, že v nich vyšla.
+Audit nic nevybírá, proto N zůstává 329. Kdyby se z něj něco bralo, přičíst všech 526 nastavení.
+
+**Pomůže to k projití challenge?** Nepřímo: potvrzuje S14f z jiné strany. Kupovat ani napojovat na účet nic.
 
 ## N17 podruhé: celý účet @vantor.quant (23. 12. 2026)
 

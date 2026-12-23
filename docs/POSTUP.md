@@ -538,3 +538,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Laťka:** DSR ≥ 0,95 při N přes 200 je pro druhý model skoro zákaz, model s pravým Sharpe 1,0 projde za 10 let dat v 6 % případů. Neprošla jí ani S14f (0,82).
 - **Páky na funded účtu (ODHAD, denní vol 0,75 %, Sharpe S14f 0,8, před dělením, bez pádů účtu):** 100k ≈ 9 500 USD ročně; lepší provedení +0,12 Sharpe ≈ +1 400; druhý model typu S43 ≈ +1 200 (výhoda S43 po srážce na polovinu) až +3 800 (jak naměřeno); kapitál 400k ≈ +28 500.
 - **Chybí:** informace mimo cenu na levném trhu FTMO (počasí → plyn byl jediný nový signál, který se na neviděných letech zopakoval, 0,76 → 0,75, ale plyn je na FTMO drahý), férový test druhého modelu, změřený skluz, kapitál.
+
+## 23. 12. 2026 – ověření N20: „7 strategií Vader bez ztrátového roku“ (Duy 11:00)
+- **Kroky:** přepis reelu a 17 videí autora → pravidla čtyř strategií → přehrání 526 nastavení na NQ 2010–11/2026 → srovnání s obdobím před rokem 2020, se S14f a s čistým štěstím. `knihovna/neoverene/REGISTR.md` (N20), `scripts/overeni_n20_vader.py`.
+- **Výsledek:** známka C. Zelené roky 2020–2026 jdou zopakovat (Blackout 75 ze 150 nastavení), protože Nasdaq od roku 2020 přes den trenduje. Je to stejný zdroj zisku jako u S14f, ne nový model. N se nemění, audit nic nevybíral.
+- **Oprava během práce:** první srovnání s lety 2010–2019 používalo pevný náklad v bodech, který je při nízké ceně nepoměrně drahý, a efekt před rokem 2020 vypadal nulový. S nákladem v podílu z ceny je třetinový až poloviční.

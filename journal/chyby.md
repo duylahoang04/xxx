@@ -131,3 +131,8 @@ Co: Yahoo přepnulo NQ=F na březnový kontrakt v pondělí 14. 12. v 17:30 pra�
 Skok zúžil pásmo šumu a paper 16. 12. zapsal nákup se ztrátou 45 bp, který by na správných datech nevznikl. Potvrzuje to i samotný index ^NDX. Pásmo by bylo zkreslené asi do 6. 1.
 Proč: backtest běží na očištěných datech, paper na surových, a nikdo to neporovnal.
 Změna: `s14_papir.py` přechod najde podle prémie futures nad indexem (103 bp proti nejvýš 19 bp v běžné minutě) a starší ceny přepočte. Hlídá to test. Den 16. 12. v deníku přepočítat po sloučení.
+
+## 23. 12. 2026: „žádný ztrátový rok“ není důkaz (N20, cizí chyba)
+Co: autor ukazuje 7 strategií se všemi roky 2020–2026 v zisku.
+Proč je to málo: tabulka začíná v roce 2020, kdy na Nasdaqu začalo fungovat skoro každé pravidlo „jdi s ranním pohybem“, a vybírá 7 z 22.
+Jak to poznat příště: chtít roky před 2020, počet zkoušených variant a výsledek po zmrazení pravidel. U jeho největší strategie klesl o ~70 %.
