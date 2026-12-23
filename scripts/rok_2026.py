@@ -11,7 +11,7 @@ A = S.matice(S.nacti())
 Y = P.matice_dnu(P.bez_rolovani(pd.read_parquet(P.ARCHIV)))
 kal = pd.read_csv(K / "config/kalendar_historie.csv")
 zpr = kal.groupby(pd.to_datetime(kal.datum).dt.date).typ.agg(lambda s: sorted(set(s))).to_dict()
-k0, kc = P._KONF["k_ftmo"], P.CH_K
+k0, kc = P._KONF["k_ftmo"], P.CH_K_DRIV  # tehdejší plán 1,25 % a −2 %
 CASY = [f"{t // 60 + 6}:{t % 60:02d}" for t in S.DEC]
 
 

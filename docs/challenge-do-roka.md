@@ -25,4 +25,6 @@ chrání, ale brzdí. Největší zabiják je **denní limit 3 %**, ne celková 
 - Rozpočet na 1–2 pokusy (~540–1 100 EUR). Při Sharpe 1,0 ~55 % do roka, při historickém ~70 %.
 Rizika: stop −2,5 % je těsně pod limitem (skluz/mezera = porušení) → zvoleno −2 %. Nejlepší výsledky jsou na kraji mřížky (vyšší vol
 = víc šance i víc poplatků); nejít výš než 1,5 %. Páka do 4× (FTMO US100 Swing páku ověřit). Spread US100 na FTMO zatím neměřený.
+> 23. 12. 2026: Duy vybral menší velikost „Střed“ (0,75 % vol, stop −1,5 %), viz `docs/risk-plan-challenge.md`. Paper ji používá.
+
 Paper od 21. 12. 2026 zapisuje stínový sloupec `ucet_CH_pct` (fáze 1, stop −2 %).

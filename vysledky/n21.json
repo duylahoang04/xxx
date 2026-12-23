@@ -1,0 +1,112 @@
+{
+ "obdobi": {
+  "2010-22": {
+   "zisk_usd": -70333,
+   "poradi": 96484,
+   "ziskovych_verzi_pct": 44.4,
+   "median_verze_usd": -3417,
+   "nejlepsi_usd": 210931,
+   "obchodu": 3021,
+   "uspesnost": 46.4,
+   "pf": 0.94,
+   "sharpe_ftmo": -0.427,
+   "sharpe_2x": -0.648,
+   "sharpe_hrube": -0.206
+  },
+  "2023-24 (vybíráno)": {
+   "zisk_usd": 143687,
+   "poradi": 15,
+   "ziskovych_verzi_pct": 70.5,
+   "median_verze_usd": 15222,
+   "nejlepsi_usd": 144632,
+   "obchodu": 485,
+   "uspesnost": 54.6,
+   "pf": 1.42,
+   "sharpe_ftmo": 1.989,
+   "sharpe_2x": 1.794,
+   "sharpe_hrube": 2.184
+  },
+  "2025-26": {
+   "zisk_usd": 22721,
+   "poradi": 24877,
+   "ziskovych_verzi_pct": 51.9,
+   "median_verze_usd": 1168,
+   "nejlepsi_usd": 121731,
+   "obchodu": 463,
+   "uspesnost": 51.6,
+   "pf": 1.04,
+   "sharpe_ftmo": 0.034,
+   "sharpe_2x": -0.159,
+   "sharpe_hrube": 0.228
+  }
+ },
+ "okoli": {
+  "2010-22": [
+   -0.46,
+   -0.65,
+   -0.1
+  ],
+  "2023-24 (vybíráno)": [
+   1.51,
+   0.91,
+   1.99
+  ],
+  "2025-26": [
+   0.11,
+   -0.13,
+   0.42
+  ]
+ },
+ "s14f": {
+  "korelace": 0.33,
+  "p": 1.0,
+  "sharpe_s14f": {
+   "2010-22": 0.942,
+   "2023-24 (vybíráno)": 2.066,
+   "2025-26": 0.607
+  },
+  "prinos": {
+   "2010-22": -0.63,
+   "2023-24 (vybíráno)": 0.38,
+   "2025-26": -0.2
+  }
+ },
+ "strazce": {
+  "n": 384,
+  "sharpe": 0.249,
+  "latka_nahody": 1.36,
+  "dsr": 0.007,
+  "verdikt": "NEPROŠLO"
+ },
+ "roky_R": {
+  "2010": -3.7,
+  "2011": 9.2,
+  "2012": -5.6,
+  "2013": -17.5,
+  "2014": -7.4,
+  "2015": -15.6,
+  "2016": -3.3,
+  "2017": -6.1,
+  "2018": -4.0,
+  "2019": 2.2,
+  "2020": -1.4,
+  "2021": 2.7,
+  "2022": 1.7,
+  "2023": 14.9,
+  "2024": 25.2,
+  "2025": 6.1,
+  "2026": -5.5
+ },
+ "B": [
+  false,
+  false,
+  false,
+  false,
+  false
+ ],
+ "nahoda_2023_24": {
+  "pbo_pct": 17.5,
+  "stesti_median_usd": 86071,
+  "vitez_lepsi_nez_pct": 94.1
+ }
+}

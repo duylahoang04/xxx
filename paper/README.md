@@ -34,7 +34,15 @@ Skripty `s30_papir.py` a `s32_papir.py` zůstávají jen kvůli dohledatelnosti 
 Upravený model vantxr (`docs/test-s43.md`), výjimka z pravidla výše, protože testem neprošel. `s43_papir.py` volá `s14_papir.py` na konci, výsledky jsou v `/mnt/project-files/paper/s43_dny.csv`.
 Podmínky konce jsou v `docs/test-s43.md`, skript je hlásí sám. Hlídá ho `tests/test_s43_papir.py`.
 
+## Stín Twin (od 24. 12. 2026, Duy schválil 23. 12. v 19:03)
+Strategie z TikToku @matfinaps ve dvou verzích (kopie a malý stop), taky výjimka, testem neprošla (`docs/test-n23.md`). `twin_papir.py` volá `s14_papir.py` na konci, výsledky jsou v `/mnt/project-files/paper/twin_dny.csv` a `twin_obchody.csv`.
+Pravidla sledování a kdy se rozhodne: `docs/twin-stin.md`. Zavírá až ve 22:45, takže výsledek dne někdy přibude další večer; den bez řádku S14f (zkrácená seance) se v grafu přičte k dalšímu. Hlídá ho `tests/test_twin_papir.py`.
+
 ## Denní report s grafy (od 23. 12. 2026, Duy 3:22)
 `python3 paper/report_papir.py` po `s14_papir.py`. Stránka: https://claude.ai/artifact/JjsuoE12jhoBkEnkKzwcak (stejný odkaz každý den, aktualizuje naplánovaná úloha ve 22:17).
 - Šablona `report_sablona.html`, hotová stránka `/mnt/project-files/paper/report.html`, uložené dny `/mnt/project-files/paper/report/DEN.json` (den se počítá jednou, pro přepočet soubor smaž).
-- Účet S14f je režim challenge (`ucet_CH_pct`), S43 riskuje 0,5 % na obchod. Časy a ceny obchodů se kontrolují proti deníku, hlídá to `tests/test_report_papir.py`.
+- Účet S14f je režim challenge (`P.ucet_ch`, dny do 22. 12. přepočtené na dnešní velikost), S43 riskuje 0,5 % na obchod. Časy a ceny obchodů se kontrolují proti deníku, hlídá to `tests/test_report_papir.py`.
+
+## Velikost „Střed“ (od 23. 12. 2026, Duy 16:16)
+Režim challenge má denní vol **0,75 %** (`k_challenge` 0,8564) a denní stop **−1,5 %** v obou fázích, `docs/risk-plan-challenge.md`. Dřív 1,25 % a −2 %.
+Nový sloupec `CH_k` říká, s jakou velikostí byl den zapsaný. Starší řádky v deníku se nemění, report a souhrn je přepočtou (`ucet_ch`). Základní účet S14f (0,40 %) zůstává.

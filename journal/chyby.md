@@ -106,6 +106,16 @@ Co: chybějící roky DAX jsme odhadli z Francie, Británie a Euro Stoxx a vyvod
 Proč: hledání dat skončilo u prvního zdroje; sousední trh není náhrada za strategii na konkrétním trhu, i když se indexy hýbou spolu.
 Změna: než se díra odhaduje, projít aspoň Hugging Face, brokery a oficiální archivy burz. Odhad ze sousedů uvádět jen jako rozsah, ne jako závěr.
 
+## 22. 12. 2026 – KR1 krypto: placebo mířilo mimo povolené mince
+Co: placebo u nákupu po likvidacích posouvalo obchody i do měsíců, kdy mince v top 10 nebyla. Část obchodů zmizela (medián 160 z 234) a p vyšlo 0,144 místo 0,0001.
+Proč: kód jsem spustil rovnou na OOS, nanečisto na vývojových datech jsem zkusil jen strategii, ne placebo.
+Změna: celý testovací skript včetně placeba spustit nejdřív na IS a vypsat, kolik obchodů placebo opravdu má. Oprava je zapsaná v docs/test-kr1.md.
+
+## 22. 12. 2026 – Dnešní top 10 kryptoměn zkresluje minulost
+Co: první pohled na trend byl na dnešních deseti mincích, Sharpe 1,43. Na mincích, které byly v top 10 tehdy, jen 0,64.
+Proč: dnešní desítka jsou vítězové, propadlé mince (LUNA, EOS) v ní chybí.
+Změna: `krypto_vesmir.py` skládá desítku podle tehdejšího obratu, jiný výběr se nepoužívá.
+
 ## 22. 12. 2026 – Futures náklady podle velkého kontraktu
 Co: Duyovi jsem napsal, že futures firmy zvednou Sharpe S14f z 1,23 na 1,35 (0,375 bodu/stranu). To platí pro velký kontrakt NQ, na účet prop firmy se ale vejdou jen mikro kontrakty s poplatkem 0,25–0,305 bodu/stranu; celkem asi 0,8 bodu a zisk jen +0,03.
 Proč: náklad se vzal z modelu a neověřilo se, jak velký kontrakt se na účet vejde. Druhá chyba: simulace dala FTMO 2-Step pravidlo nejlepšího dne, které tam není (šance o 3 body níž), našlo to porovnání se starším výpočtem.
@@ -141,3 +151,27 @@ Změna: `s14_papir.py` přechod najde podle prémie futures nad indexem (103 bp 
 - **Co:** Duyovi jsem J1 popsal jako „informaci ze stovek akcií“. Až při kontrole před zámkem vyšlo, že samotný pohyb indexu dává na 2005–2018 stejný výsledek.
 - **Proč:** ve vývoji chybělo srovnání s nejjednodušší verzí bez nového zdroje dat.
 - **Změna:** každý nový zdroj dat se už ve vývoji porovná se stejným pravidlem bez něj. Když nepřidá, neposílá se na zamčené roky.
+
+## 23. 12. 2026: „žádný ztrátový rok“ není důkaz (N20, cizí chyba)
+Co: autor ukazuje 7 strategií se všemi roky 2020–2026 v zisku.
+Proč je to málo: tabulka začíná v roce 2020, kdy na Nasdaqu začalo fungovat skoro každé pravidlo „jdi s ranním pohybem“, a vybírá 7 z 22.
+Jak to poznat příště: chtít roky před 2020, počet zkoušených variant a výsledek po zmrazení pravidel. U jeho největší strategie klesl o ~70 %.
+
+## 23. 12. 2026: otisk sedí, zisk ne (N20, cizí čísla)
+- **Co:** u Legionu, Sovereignu a Reaperu trefíme počet obchodů i úspěšnost autora, ale profit faktor vyjde 0,94–1,06 místo 1,52–1,63.
+- **Proč:** nevíme. Průlomy jsou velmi citlivé na vstupní cenu: vstup na hraně místo na další otevření zvedne Legion z 0,94 na 2,26.
+- **Změna:** u cizí strategie vždy zkusit i strop mřížky (nejlepší možné nastavení). Když ani ten na slíbené číslo nedosáhne, popsaná pravidla ho nevysvětlují. Vlastní průlomy účtovat jen na otevření další minuty.
+
+## 23. 12. 2026: návrh rizika bez porovnání s pravidla.yaml (risk plán)
+- **Co:** první návrh velikosti riskoval 2 % na obchod, Duyovo pravidlo je 1 %. Našel to až risk manažer.
+- **Proč:** studie i plán S30 vycházely jen z limitů FTMO, tvrdá pravidla v druhém repu nikdo nečetl.
+- **Změna:** každý návrh velikosti nejdřív projít řádek po řádku proti `ai-obchodni-tym/config/pravidla.yaml`.
+
+## 23. 12. 2026: měřítko „do 24 měsíců“ trestá malou sázku (risk plán)
+- **Co:** předem zapsané pravidlo vybíralo šanci do 24 měsíců se 2 pokusy, i když FTMO časový limit nemá. Vyšla větší sázka, než je pro šanci nejlepší.
+- **Změna:** u velikosti vždy ukázat i první pokus do 3 let a bez limitu, a stop vázat na velikost (2×).
+
+## 23. 12. 2026: S14f jako srovnání se špatným nákladem (S51)
+- **Co:** srovnávací řada S14f před rokem 2020 byla ze sloupce s nákladem v pevných bodech, vyšla −0,25 místo 1,07.
+- **Proč:** v `vysledky/s43_dny.csv` je `a` = pevné body a `abp` = bp z ceny; název to neříká.
+- **Změna:** pro roky před 2020 používat `abp`. Známé číslo S14f vždy zkontrolovat dřív, než se s ním něco srovná.
