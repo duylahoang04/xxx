@@ -102,6 +102,8 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | **S40 předpověď počasí → zemní plyn** (první test, který nestojí na ceně; NOAA zdarma, `docs/test-s40.md`) | **neprošla 4/6**: hrubý Sharpe 0,76 (2010–19) → 0,75 (12/2020–12/2026, nevidělo se), čistě 0,63, t jen 1,88, DSR 0,11. Na FTMO −0,12 kvůli swapu plynu, smysl jen na vlastním futures účtu. Žádné varianty. N = 221. |
 | **S33 ropa uvnitř dne, pravidla S14f** (`docs/test-s33.md`) | **neprošla 1/6**: hrubý Sharpe 1,37 do 2018, ale −0,38 v letech 2019–11/2026 (čistě −1,17). Uzavřeno. Předtím 53 variant doplňku S14f bez úspěchu. N = 278. |
 | **S41 počasí na topném oleji, kukuřici a sóji** (`docs/POSTUP.md`) | zamítnuto ve vývoji 2010–19: součet −0,18. |
+| **S42 ranní směr podle VWAP na NQ** (pravidlo z TikToku vantxr, `runs/S42-soud/verdikt.md`) | **zamítnuto soudem před testem** 23. 12.: první pohled 2019–11/2026 čistě 0,84, laťka chce ~1,73; není doložené, kdo ráno prodělává; výsledek by nic nezměnil. +1 do N za první pohled (304). |
+| **S43 upravený model vantxr** (jen dny, kdy je cena v 9:34 aspoň 0,3 rozpětí od VWAP; `docs/test-s43.md`) | **neprošla 3/5**: 2019–11/2026 čistě 1,05 (S14f 1,06), 2× náklady 0,87, DSR 0,44. Korelace s S14f 0,19, spolu 1,38, ale p 0,13. Vydělává ve stejných velkých dnech jako S14f. Neladit, N = 329. Od 23. 12. běží jen jako stín v paperu (Duyova výjimka). |
 | **S32 = S14f s velikostí podle síly dne a směru noci** (0,5× až 1,5×, `docs/test-s32.md`) | Vybráno na 7 cizích trzích (p 0,002), ne na Nasdaqu. NQ 2019–11/2026 Sharpe **1,36 vs 1,23**, celé 1,43 vs 1,19, lepší i při 2× nákladech a po zveřejnění studie. **Zamčený test ale 3/6 → neprošla** (p 0,14, propad 20,7 vs 19,7 %, challenge po srážce 62,4 vs 63,4 %; rok 2025 −0,59 vs 0,30). Základ zůstává S14f, S32 stín v paperu, nepřelaďovat. **N = 212.** Nižší náklady (0,375 b místo 0,975 b, futures) by S14f zvedly na 1,35. |
 | **SV1 = strategie z Duyových videí** (`docs/test-sv1-videa.md`) | **Neprošlo.** Nákup propadu nad 200denním průměrem na 4 US indexech 5/7: čistý Sharpe 0,44 (2010–2026), korelace s S14f −0,09, nejlepší tvar doplňku, ale slabý. Rotherův VWAP scalping na ES prodělává ve všech 9 variantách i s jeho filtrem VIX (44–54 % výher místo 75–80 %). GARCH video = velikost pozice, tu máme. |
 | **SV2 = lineární regrese slabých signálů** (nápad z Quant Model Tier Listu, `docs/test-sv2-regrese.md`) | **neprošla 2/7**: čistý Sharpe 0,09, 98 % dnů long, tedy držení indexu mínus swap. S S14f horší (1,06 vs 1,19). N = 237 na větvi HLAVNÍ CHAT, vlákna se musí sečíst. |
@@ -162,7 +164,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - **Jiné AI (Gemini, ChatGPT, 18. 12.):** projekt „nejistý, ale smysluplný“; challenge zatím nekupovat, audit kódu, alternativa Topstep.
 
 - **Instagram/TikTok 20. 12. večer** (`knihovna/neoverene/REGISTR.md` N10–N17): 5 chyb backtestu (@jantje.algo, oficiální zdroj TradingView support 43000614705 + Pine Repainting), knihovny PySR/arch/MAPIE (arch = test SPA „nejlepší z N je štěstí?“), informační koeficient (Grinold 1989: IC 0,05 vydělá jen na tisících akcií), 6 typů strategií, datové zdroje (FRED). Žádná nová testovatelná výhoda.
-- **TikTok účty „NQ + zlato“ (Quantis, VNTR), N16–N17, známka C:** jen backtest, vyladěno na trend 2024–26, VNTR propad −20,7k a denní stop „není v kódu bota“. 23. 12. prověřen celý účet VNTR: „LIVE“ = Topstep Practice, zlatá část před 2025 po nákladech ztrátová (REGISTR, N17 podruhé).
+- **TikTok účty „NQ + zlato“ (Quantis, VNTR), N16–N17, známka C:** jen backtest, vyladěno na trend 2024–26, VNTR propad −20,7k a denní stop „není v kódu bota“. 23. 12. prověřen celý účet VNTR: „LIVE“ = Topstep Practice, zlatá část před 2025 po nákladech ztrátová, Nasdaq část (VWAP v 9:35) od 2019 čistý Sharpe 0,84 na FTMO, korelace s S14f 0,25 = řádný test S42 zamítl soud ještě před spuštěním (REGISTR, N17 podruhé).
 - **FTMO limit:** max. 400 000 USD na obchodníka/strategii, podíl na zisku až 90 % (ftmo.com/en/faq/how-many-accounts-can-i-have/, 20. 12.).
 - **Data:** zlato GC 1m 2019-11..2026-11 v `/mnt/project-files/data/s17/gc_1m.parquet` (9,03 USD; kredit Databento ~69 USD; klíč jen ve vlákně „Spustit test S9“). Holdout 12/2025–11/2026 stále zamčený (Duy potvrdil 20. 12.).
 - **PR:** 18, 19 sloučeny; 20 (S17) otevřený; konflikty PR 1, 2, 3, 13 vyřešeny 20. 12.
@@ -203,7 +205,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - **Futures prop firmy** jsou pro S14f horší než FTMO 2-Step 100k: nejlepší +1,7 tis. vs. +8,7 tis. USD na účet za 24 měsíců (ODHAD).
 - **Spread US100 při otevření New Yorku** (16:00–16:15) 1,45 bodu, stejně jako Duyova měření. Nezměřený zůstává jen skluz.
 - **Nová cesta mimo trading:** turnaje předpovědí jen pro AI (Metaculus, zdarma). Bot je napsaný a vypnutý, rozhoduje Duy.
-- **Počet pokusů N se musí sčítat přes vlákna:** po sloučení S27, S40, SV1, SV2 a S33, S41 a ropy je N = 303, krypto KR1 se teprve přičte. Registry při slučování spojit, nepřepisovat.
+- **Počet pokusů N se musí sčítat přes vlákna:** po sloučení S27, S40, SV1, SV2 a S33, S41 a ropy je N = 303 (s prvním pohledem S42 a s S43 329), krypto KR1 se teprve přičte. Registry při slučování spojit, nepřepisovat.
 - Lekce: spread změřit před zamčením nákladů; podezřele dobrý výsledek = nejdřív hledat chybějící data; víc než 5 velkých agentů naráz vyčerpá limit účtu.
 
 ## 6. Data
@@ -251,7 +253,7 @@ a vypnutý, chybí účet a klíče od Duye (jen do GitHub Secrets). Přehled pl
 Štěstí bez výhody do roka s opakováním je 31–38 %, ne 15 % (`docs/politika-challenge-s30.md`).
 Strážce: laťka nikdy neklesá, varianty z návrhu se počítají do N přes `navrh()`.
 **Dokumenty pro Duye:** report S14f https://claude.ai/artifact/EtBEghceBfbx4b2JYrGjb2, kompletní popis strategie + verze pro kamaráda
-https://claude.ai/artifact/7icTHboT48ZikbMhwz99pt, graf obchodů na svíčkách https://claude.ai/artifact/QhNgewiLQDEup25FomhW9q
+https://claude.ai/artifact/7icTHboT48ZikbMhwz99pt, graf obchodů na svíčkách https://claude.ai/artifact/QhNgewiLQDEup25FomhW9q, denní report paper tradingu https://claude.ai/artifact/JjsuoE12jhoBkEnkKzwcak (aktualizuje se po–pá po 22:17)
 (zdroj `/mnt/project-files/vizualizace/`). Víc prop účtů a časové limity: `docs/prop-firmy-vice-uctu.md`.
 **Živé signály (21. 12. 23:50):** `mt5/S14f_signaly.mq5` = indikátor pro MT5 na Duyově Macu, jen push zprávy na mobil, nic neobchoduje. Návod
 `docs/mt5-signaly-navod.md`. ODLOŽENO (22. 12.): Duy teď nechce nic instalovat ani zadávat; vrátit se k tomu i k měření skluzu před koupí challenge.
