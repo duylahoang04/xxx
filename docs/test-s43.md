@@ -39,3 +39,11 @@ Slabiny: vstup za nejhorší cenu minuty −0,06, stop o 10 b horší 0,34, bez 
 - Filtr silných dnů pomohl. Širší stop ani pozdější posun stopu nepomohly (výběr 2010–2018), první odhad v chatu byl v tomhle špatně.
 - Přínos ke S14f není prokázaný. Kdyby S43 byla ve skutečnosti poloviční (0,53), spojení vyjde na ~1,03, tedy nic navíc.
 - Další varianty na těchto datech se nedělají. Čistý důkaz může dát jen sledování nanečisto od 12/2026.
+
+## Sledování nanečisto (Duy schválil 23. 12. 2026 3:21)
+Výjimka z pravidla z 22. 12. (do paperu jen model, který projde testem). `paper/s43_papir.py`, výsledky `/mnt/project-files/paper/s43_dny.csv`, od seance 23. 12. 2026, tedy první po zamčení pravidel.
+Riziko 0,5 % účtu na obchod, náklad 1,95 b. Data Yahoo: na 24., 25. a 30. 11. sedí s burzou na 1,3 b v ceně a na 5 b ve VWAP.
+
+Podmínky dané předem, neměnit:
+- **Konec bez dalších variant:** propad 24,2 R od maxima (nejhorší v backtestu), nebo po 50 obchodech celkový výsledek pod nulou.
+- **První hodnocení po 100 obchodech** (asi 2 roky). Ani pak to nebude důkaz: i když backtest platí, čeká se t jen asi 1,5.

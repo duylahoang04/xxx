@@ -29,3 +29,7 @@ R2 = poloviční velikost, když je účet s pojistkami ≥ 3 % pod maximem. Ov�
 ## S30 a S32 vypnuté (22. 12. 2026)
 Duy 10:37: do paperu jde jen model, který projde testem a přežije pokus o zabití. S30 (nastejno se S14f) ani S32 (3 ze 6 podmínek) to nesplnily, proto se nepočítají.
 Skripty `s30_papir.py` a `s32_papir.py` zůstávají jen kvůli dohledatelnosti výsledků.
+
+## Stín S43 (od 23. 12. 2026, Duy schválil 3:21)
+Upravený model vantxr (`docs/test-s43.md`), výjimka z pravidla výše, protože testem neprošel. `s43_papir.py` volá `s14_papir.py` na konci, výsledky jsou v `/mnt/project-files/paper/s43_dny.csv`.
+Podmínky konce jsou v `docs/test-s43.md`, skript je hlásí sám. Hlídá ho `tests/test_s43_papir.py`.

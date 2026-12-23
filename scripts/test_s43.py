@@ -31,8 +31,12 @@ def den(o, h, l, c, m, A, d, j, st, posun):
 
 
 def dny(od, do, zpozdeni=0):
-    """Připraví dny: minuty 9:30–16:00, A, vzdálenost od VWAP v 9:34. Stejná pravidla vyřazení jako S42."""
-    x = Z.nacti("nq_1m", od, do); loc = x.index.tz_localize(None); S = np.asarray((loc + pd.Timedelta(hours=6)).normalize()); m = np.asarray(loc.hour * 60 + loc.minute)
+    return priprav(Z.nacti("nq_1m", od, do), od, zpozdeni)
+
+
+def priprav(x, od, zpozdeni=0):
+    """Připraví dny z minut (index v čase NY, sloupce o h l c v kon): 9:30–16:00, A, vzdálenost od VWAP v 9:34. Stejná pravidla vyřazení jako S42."""
+    loc = x.index.tz_localize(None); S = np.asarray((loc + pd.Timedelta(hours=6)).normalize()); m = np.asarray(loc.hour * 60 + loc.minute)
     vw = ((x.c * x.v).groupby(S).cumsum() / x.v.groupby(S).cumsum()).values; sk = (x.groupby(S).kon.transform("first") == x.kon).values
     r = (m >= 570) & (m < 960); g = x[r].groupby(S[r]); A = (g.h.max() - g.l.min()).rolling(14).mean().shift(1); o, h, l, c = (x[s].values.astype(float) for s in "ohlc"); V = []
     for D, i in pd.Series(np.flatnonzero(r)).groupby(S[r]):
