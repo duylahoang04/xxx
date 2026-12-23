@@ -532,6 +532,15 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 ## 23. 12. 2026 – Revize rozboru 6 YouTube kanálů novějším modelem
 - Závěry porovnány s výtahy videí a s testem S26. Hlavní závěr drží, 7 oprav odůvodnění (payday, „3×“, domyšlená příčina ztráty účtů…), doporučení zbytek videí nesledovat. `docs/videa-6-kanalu.md`.
 
+## 23. 12. 2026 – S50: model na akciích (Duy 3:19 a 3:41)
+- Data: minutové ceny všech US akcií 2004–3/2026 včetně zaniklých → denní tabulka (`scripts/data_akcie_denni.py`), uloženo v `/mnt/project-files/data/akcie/`, do repa ne (licence neuvedena).
+- 28 pravidel v 6 rodinách, každá zapsaná v gitu před výpočtem, jen 2005–2018. Neprošlo nic, `docs/test-s50.md`. N = 357 po sečtení vláken.
+- Chyba cestou: první verze simulace půl roku usekávala ztráty stopem na zavření, takže i bez výhody vycházelo 50 %. Opraveno na skutečný nejhorší bod dne, kontrola proti teoretickému stropu 31 % sedí.
+
+## 23. 12. 2026 – J1: jeden test šíře trhu na 2019–3/2026 (Duy 7:17, karta)
+- **Kroky:** skript s plněním o minutu později a pravidly FTMO → kontrola na 2005–2018 → zámek bfed6fc → jeden běh → pokus o zabití → kontrola dat proti NQ futures.
+- **Výsledek:** 0/6, čistý Sharpe −0,44. `docs/test-j1.md`. N = 358, zóna us_akcie_1d 2019+ je spotřebovaná pro trend a šíři uvnitř dne.
+
 ## 23. 12. 2026 – proč máme zatím jen S14f a co zvedne zisk (Duy 7:23)
 - **Podklady:** tabulka testů v MOZEK §5.2, `knihovna/vyzkum/2026-12-22-doplnek-matematika.md`, spojení denních výsledků S14f, S43, S27 a DAX za 2019–11/2026 (přehled už viděných dat, N se nemění).
 - **Proč ostatní padly:** náklady sní hrubý signál (Nikkei 0,95 → −1,03, zlato 0,88 → 0,22), efekt po zveřejnění zmizel (S28 1,61 → −0,38), nebo výhoda nikdy nebyla (9 208 kombinací na BTC).

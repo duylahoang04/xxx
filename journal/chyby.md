@@ -132,6 +132,16 @@ Skok zúžil pásmo šumu a paper 16. 12. zapsal nákup se ztrátou 45 bp, kter�
 Proč: backtest běží na očištěných datech, paper na surových, a nikdo to neporovnal.
 Změna: `s14_papir.py` přechod najde podle prémie futures nad indexem (103 bp proti nejvýš 19 bp v běžné minutě) a starší ceny přepočte. Hlídá to test. Den 16. 12. v deníku přepočítat po sloučení.
 
+## 23. 12. 2026: stop v simulaci přidával výhodu zadarmo (S50)
+- **Co:** simulace šance do půl roku ukázala 50 % na jeden pokus i pro strategii bez výhody (teoretický strop je 31 %).
+- **Proč:** denní stop −2 % se počítal z výsledku na konci dne, takže odřízl ztráty, ale nechal dny, které by stop zavřel a pak se vrátily.
+- **Změna:** stop se spouští podle skutečného nejhoršího bodu dne. Každou simulaci nejdřív pustit se Sharpe 0.
+
+## 23. 12. 2026: srovnání s jednodušším pravidlem přišlo pozdě (J1)
+- **Co:** Duyovi jsem J1 popsal jako „informaci ze stovek akcií“. Až při kontrole před zámkem vyšlo, že samotný pohyb indexu dává na 2005–2018 stejný výsledek.
+- **Proč:** ve vývoji chybělo srovnání s nejjednodušší verzí bez nového zdroje dat.
+- **Změna:** každý nový zdroj dat se už ve vývoji porovná se stejným pravidlem bez něj. Když nepřidá, neposílá se na zamčené roky.
+
 ## 23. 12. 2026: „žádný ztrátový rok“ není důkaz (N20, cizí chyba)
 Co: autor ukazuje 7 strategií se všemi roky 2020–2026 v zisku.
 Proč je to málo: tabulka začíná v roce 2020, kdy na Nasdaqu začalo fungovat skoro každé pravidlo „jdi s ranním pohybem“, a vybírá 7 z 22.

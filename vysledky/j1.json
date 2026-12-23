@@ -1,0 +1,59 @@
+{
+ "hrube": -0.132,
+ "ciste": -0.435,
+ "pol1": 0.126,
+ "pol2": -1.166,
+ "2x": -0.739,
+ "t": -1.169,
+ "jako ve vyvoji (bez zpozdeni a FTMO)": -0.365,
+ "zpozdeni 1 min": -0.391,
+ "jen SPY": -0.55,
+ "jen QQQ": -0.301,
+ "I1": -0.392,
+ "I2": -0.351,
+ "I4": -0.112,
+ "spolu": {
+  "dni": 1743.0,
+  "kor_s14f": 0.204,
+  "kor_s43": 0.086,
+  "S14f": 0.996,
+  "J1": -0.477,
+  "S14f+J1/2": 0.628,
+  "S14f+J1": 0.334,
+  "S14f+S43": 1.375,
+  "S14f+S43+J1/2": 1.097
+ },
+ "roky": {
+  "2019": -0.79,
+  "2020": 2.05,
+  "2021": -1.75,
+  "2022": -0.5,
+  "2023": 0.34,
+  "2024": -2.22,
+  "2025": -1.6,
+  "2026": -0.66
+ },
+ "dni": 1820,
+ "kriteria": {
+  "1 čistě >= 0,7": false,
+  "2 obě poloviny > 0": false,
+  "3 2x náklady >= 0,4": false,
+  "4 S14f + J1/2 aspoň +0,1": false,
+  "5 trojice není horší než S14f + S43": false,
+  "6 strážce DSR >= 0,95": false
+ },
+ "strazce": {
+  "typ": "vysledek",
+  "strategie": "J1",
+  "dataset": "us_akcie_1d",
+  "zona": "OOS",
+  "prereg": "docs/strategie-j1-prereg.md",
+  "n": 358,
+  "dni": 1820,
+  "sharpe": -0.435,
+  "latka_nahody": 1.098,
+  "dsr": 0.0,
+  "verdikt": "NEPROŠLO",
+  "cas": "2026-12-23T06:38:42+00:00"
+ }
+}

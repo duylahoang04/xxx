@@ -45,7 +45,7 @@ Přehrání: `scripts/overeni_n20_vader.py`, `vysledky/n20_vader.json`.
 - Naše nejlepší nastavení ze 150 (Blackout) má Sharpe 1,94, jeho 2,59; ze 17 nejlepších dohromady 1,90, jeho Legion 4,35.
 
 **Hodí se nám to?** Ne jako nový model. Blackout má s S14f korelaci 0,47 a s náklady FTMO střední Sharpe 1,1–1,2, tedy totéž co S14f. Roky 2020–2026 navíc nejsou důkaz: pravidla známe právě proto, že v nich vyšla.
-Audit nic nevybírá, proto N zůstává 329. Kdyby se z něj něco bralo, přičíst všech 526 nastavení.
+Audit nic nevybírá, proto se N nemění. Kdyby se z něj něco bralo, přičíst všech 526 nastavení.
 
 **Pomůže to k projití challenge?** Nepřímo: potvrzuje S14f z jiné strany. Kupovat ani napojovat na účet nic.
 
