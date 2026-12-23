@@ -8,3 +8,4 @@ data/*.parquet
 vysledky/*.parquet
 *.pkl
 vysledky/report_twin_svicky.json
+vysledky/report_vd2_svicky.json

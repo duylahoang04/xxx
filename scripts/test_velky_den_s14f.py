@@ -32,7 +32,7 @@ def propad(r): e = (1 + r).cumprod(); return round(float((e / e.cummax().clip(lo
 
 def s14f():
     import test_s14f as F
-    S = F.S; S.OOS_END = pd.Timestamp(DO); return S.beh(S.matice(S.nacti()), naklad_x=2.6)[0].ciste
+    S = F.S; S.OOS_END = pd.Timestamp(DO); d = S.beh(S.matice(S.nacti()), naklad_x=2.6)[0]; return d.ciste * d.lev  # lev = vlastní velikost S14f podle kolísání (oprava 23. 12., docs/test-velky-den.md)
 
 
 if __name__ == "__main__":
