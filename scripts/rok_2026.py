@@ -8,10 +8,10 @@ sys.path[:0] = [str(K / "paper"), str(K / "scripts")]
 import s14_papir as P
 S, fs = P.s14, P.fs
 A = S.matice(S.nacti())
-Y = P.matice_dnu(pd.read_parquet(P.ARCHIV))
+Y = P.matice_dnu(P.bez_rolovani(pd.read_parquet(P.ARCHIV)))
 kal = pd.read_csv(K / "config/kalendar_historie.csv")
 zpr = kal.groupby(pd.to_datetime(kal.datum).dt.date).typ.agg(lambda s: sorted(set(s))).to_dict()
-k0, kc = P._KONF["k_ftmo"], P.CH_K
+k0, kc = P._KONF["k_ftmo"], P.CH_K_DRIV  # tehdejší plán 1,25 % a −2 %
 CASY = [f"{t // 60 + 6}:{t % 60:02d}" for t in S.DEC]
 
 
@@ -28,6 +28,7 @@ def den(i, dny, O, H, L, C, V, CR, dret, KON=None):
     e = kc * lev; r["r1"] = bool(e * w <= -.02)
     r["c"] = 100 * (-.02 - e * (P.NAKLAD_TICKY + 1) * .25 / C[i, -1]) if r["r1"] else 100 * e * n
     r["w"] = 100 * max(e * w, -.0202)
+    r["nl"], r["wl"] = 100 * lev * n, 100 * lev * w  # bez násobku velikosti a bez stopu, pro scripts/challenge_2026.py
     return r
 
 
@@ -64,4 +65,5 @@ mesice = {}
 allc = pd.Series(np.r_[C[dny >= "2025-12-01", -1]], index=dny[dny >= "2025-12-01"])
 for m, x in D.groupby("m"):
     mesice[m] = round(((1 + x.trh / 100).prod() - 1) * 100, 1)
-json.dump(dict(dny=out, trh=mesice, vynechano=vynech), open(K / "vysledky/rok_2026.json", "w"), ensure_ascii=False)
+stare = json.loads((K / "vysledky/rok_2026.json").read_text())
+json.dump(dict(dny=out, trh=mesice, vynechano=vynech, ndx=stare.get("ndx")), open(K / "vysledky/rok_2026.json", "w"), ensure_ascii=False)

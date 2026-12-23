@@ -313,5 +313,21 @@
   "videno": {
    "OOS": "S33 23. 12. 2026 (98e9743)"
   }
+ },
+ "us_akcie_1d": {
+  "soubor": "/mnt/project-files/data/akcie (všechny US akcie, ceny v pevných časech) + SPY/QQQ minutu po signálu, scripts/data_etf_zpozdeni.py",
+  "zony": {
+   "IS": [
+    "2005-01-01",
+    "2018-12-31"
+   ],
+   "OOS": [
+    "2019-01-01",
+    "2026-03-31"
+   ]
+  },
+  "videno": {
+   "OOS": "J1 23. 12. 2026 (bfed6fc)"
+  }
  }
 }

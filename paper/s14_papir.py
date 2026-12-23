@@ -40,7 +40,8 @@ ROL_PRAH = 0.004  # skok prémie futures nad indexem za minutu; 14. 12. 2026 byl
 KONFIG = K / "paper" / "konfigurace.json"
 _KONF = json.loads(KONFIG.read_text())
 NAKLAD_TICKY = _KONF["naklad_bodu_na_stranu"] / s14.TICK  # tick = 0,25 bodu; od 22. 12. 2026 spread FTMO + skluz (audit)
-CH_K = _KONF["k_challenge"]  # fáze 1: denní vol 1,25 %
+CH_K = _KONF["k_challenge"]  # „Střed“ (Duy 23. 12. 2026): denní vol 0,75 % v obou fázích
+CH_K_DRIV = 1.4273  # velikost dnů zapsaných před sloupcem CH_k (denní vol 1,25 %)
 s14.TICKY = NAKLAD_TICKY  # stejný modul používají i s14f a fs
 NY = "America/New_York"
 
@@ -164,7 +165,7 @@ def prehraj_den(D, i: int, k_ftmo: float, nasobek_r2: float = 1.0):
     r1 = e12 * w <= -R1_LIMIT
     u12 = (-R1_LIMIT - e12 * (NAKLAD_TICKY + 1) * 0.25 / C[i][-1]) if r1 else e12 * gn
     w12 = -R1_LIMIT - e12 * (NAKLAD_TICKY + 1) * 0.25 / C[i][-1] if r1 else e12 * w
-    # režim challenge (docs/challenge-do-roka.md, ODHAD): fáze 1 velikost na 1,25 % denní vol (opraveno 22. 12. 2026, dřív strop 4× srážel na 0,88 %), denní stop R1 −2 %, bez R2
+    # režim challenge = plán „Střed“ (docs/risk-plan-challenge.md, Duy 23. 12. 2026): denní vol 0,75 %, denní stop −1,5 %, bez R2; do 22. 12. 1,25 % a −2 %
     ech = lev * CH_K
     rch = ech * w <= -CH_R1
     uch = (-CH_R1 - ech * (NAKLAD_TICKY + 1) * 0.25 / C[i][-1]) if rch else ech * gn
@@ -173,7 +174,7 @@ def prehraj_den(D, i: int, k_ftmo: float, nasobek_r2: float = 1.0):
     e23 = min(4.0, lev * (1.5 if s23 else 1.0)) * CH_K
     r23 = e23 * w <= -CH_R1
     u23 = (-CH_R1 - e23 * (NAKLAD_TICKY + 1) * 0.25 / C[i][-1]) if r23 else e23 * gn
-    return dict(S23_den_vysledku=bool(s23), ucet_S23_pct=round(u23 * 100, 4), ucet_CH_pct=round(uch * 100, 4), CH_R1_zasah=bool(rch), ucet_R12_pct=round(u12 * 100, 4), nejhorsi_R12_pct=round(min(w12, u12) * 100, 4), R1_zasah=bool(r1),
+    return dict(CH_k=CH_K, S23_den_vysledku=bool(s23), ucet_S23_pct=round(u23 * 100, 4), ucet_CH_pct=round(uch * 100, 4), CH_R1_zasah=bool(rch), ucet_R12_pct=round(u12 * 100, 4), nejhorsi_R12_pct=round(min(w12, u12) * 100, 4), R1_zasah=bool(r1),
                 R2_polovina=bool(nasobek_r2 < 1.0), ucet_A_pct=round(uA * 100, 4), nejhorsi_A_pct=round(min(wA, uA) * 100, 4),den=dny[i].date().isoformat(), obchodu=n, hrube_bp=round(gh * 1e4, 2), ciste_bp=round(gn * 1e4, 2),
                 nejhorsi_bp=round(w * 1e4, 2), sd=round(sd, 5), expozice=round(expo, 3),
                 ucet_pct=round(expo * gn * 100, 4), nejhorsi_ucet_pct=round(expo * w * 100, 4),
@@ -190,7 +191,13 @@ def den_reakce(den, predchozi) -> bool:
         if (t.hour < 12 and t.date() == den) or (t.hour >= 12 and predchozi <= t.date() < den):
             return True
     return False
-CH_R1 = 0.02  # režim challenge, fáze 1
+CH_R1 = 0.015  # režim challenge, „Střed“
+
+
+def ucet_ch(d: pd.DataFrame) -> pd.Series:
+    """Režim challenge v dnešní velikosti i u dnů zapsaných dřív s větší. shortcut: den se starým stopem −2 % se jen přepočte poměrem, do 22. 12. 2026 žádný nebyl."""
+    k = d.CH_k.fillna(CH_K_DRIV) if "CH_k" in d else CH_K_DRIV
+    return d.ucet_CH_pct * CH_K / k
 
 
 def nasobek_r2() -> float:
@@ -252,7 +259,7 @@ def srovnani(konf: dict) -> str:
             f"Úspěšnost {win:.0f} % (backtest {ocek['win_pct']} %). Virtuální FTMO účet {ucet * 100:+.2f} %, "
             f"nejhorší den {d.nejhorsi_ucet_pct.min():+.2f} % (limit −3 %). Varianta A (stín): účet {uA * 100:+.2f} %. "
             f"S pojistkami R1+R2: účet {u12 * 100:+.2f} %, zásahů R1 {n1}."
-            f" Režim challenge (1,25 % denní vol): {((1 + d.ucet_CH_pct.fillna(0) / 100).prod() - 1) * 100:+.2f} %, nejhorší den {d.ucet_CH_pct.min():+.2f} %.")
+            f" Režim challenge (0,75 % denní vol): {((1 + ucet_ch(d).fillna(0) / 100).prod() - 1) * 100:+.2f} %, nejhorší den {ucet_ch(d).min():+.2f} %.")
 
 
 def main() -> int:

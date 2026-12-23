@@ -502,6 +502,20 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Doplněk 1:39 (Duy: „udělali jsme test?“):** Nasdaq část rozluštěna přesně a puštěna na 2010–11/2026: od 2019 čistý Sharpe 0,84 na FTMO, korelace s S14f 0,25. Jen první pohled, řádný test čeká na OK.
 - **Zamítnuto:** kopírovat strategii; otevřít kvůli tomu holdout zlata 12/2025–11/2026.
 
+## Kronos: předpověď volatility NQ (23. 12. 2026)
+- Zadání Duye: stáhnout Kronos a zkusit ho. Modely mini a small z Hugging Face, počítáno na procesoru v cloudu asi hodinu.
+- Test jen na datech po konci tréninku modelu (od 7/2024), pravidla zapsána předem. Neprošel: k HAR přidá 0,6 až 1,8 %, laťka byla 5 %.
+  Detail `docs/test-kronos-volatilita.md`.
+
+## 23. 12. 2026 – Soud: doučit Kronos? (zadal Duy 3:35)
+- **Kroky:** změřen strop, tedy S14f s dokonalou předpovědí výkyvů (`scripts/strop_predpovedi_vol.py`) → obhájce a žalobce ve 2 kolech → soudce.
+- **Výsledek:** teď nedoučovat, jistota 85 %. Rozbor v `docs/test-kronos-volatilita.md`.
+- **Poučení:** před zlepšováním předpovědi nejdřív změřit, co by přinesla dokonalá.
+
+## 23. 12. 2026 – Číselný model pro Metaculus Market Pulse (Duy 3:51 „ano“)
+- **Kroky:** rešerše (`knihovna/vyzkum/2026-12-23-presny-predpovidac.md`) → data Yahoo, Treasury, SEC → ladění na 2008–2018 (4 varianty) → zámek 2e9a1f9 → jeden test 2019–2026.
+- **Výsledek:** prošel 4/4, náskok malý, ale stálý (t 4,4 a 3,9). `docs/market-pulse-model.md`. Směr nepředpovídá.
+
 ## 23. 12. 2026 – S42: soud nad řádným testem Nasdaq části vantxr (zadání koordinátora 1:44)
 - **Kroky:** návrh předregistrace a kód → zkrácený soud (obhájce, žalobce, soudce; jedno kolo jako u S26) → verdikt **nespouštět**, jistota 80 %. Test neběžel.
 - **Proč:** známe už 0,84 a strážce dat chce při N = 303 asi 1,73; zdroj peněz je doložený jen pro posledních 30 minut dne; ani úspěch na ES, Dow a Russellu by strategii nedostal do paperu.
@@ -515,3 +529,62 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Zamítnuto:** širší stop (0,5 a 0,75) a zrušení posunu stopu, na 2010–2018 horší. Další varianty se nedělají, filtr je na kraji mřížky a hledání dál by bylo ladění.
 - **Stín v paperu (Duy 3:21, karta):** `paper/s43_papir.py`, podmínky konce zapsané předem v `docs/test-s43.md`. Rozběhne se po sloučení PR 65.
 - **Denní report (Duy 3:22):** `paper/report_papir.py` a šablona, křivka účtu, výsledky dnů, obchody na svíčkách, limity FTMO, srovnání s backtestem. Aktualizuje ho úloha ve 22:17.
+
+## 23. 12. 2026 – kdyby challenge začala v lednu 2026 (Duy 3:33)
+- **Kroky:** `scripts/rok_2026.py` (nově čistí přechod kontraktu na Yahoo a ukládá výsledky bez stopu) → `scripts/challenge_2026.py` přehrál S14f a S43 podle pravidel FTMO → kontrola proti deníku paperu, jiné velikosti, starty v lednu 2019–2025. `docs/challenge-2026.md`.
+- **Výsledek:** S14f by první pokus ztratila 30. 1. a druhý prošla 3. 8. S43 při 0,5 % riziku fázi 1 do 22. 12. nedokončila. Jeden rok o výhodě skoro nic nedokáže, zisk nese 5 dní.
+- **Kontrola, která vypadala jako chyba:** účet bez brzdy byl 8. 5. na +7,5 %, s brzdou na +10 %. Rozdíl vznikl 31. 3., kdy poloviční velikost nezasáhla denní stop.
+
+## 23. 12. 2026 – Revize rozboru 6 YouTube kanálů novějším modelem
+- Závěry porovnány s výtahy videí a s testem S26. Hlavní závěr drží, 7 oprav odůvodnění (payday, „3×“, domyšlená příčina ztráty účtů…), doporučení zbytek videí nesledovat. `docs/videa-6-kanalu.md`.
+
+## 23. 12. 2026 – S50: model na akciích (Duy 3:19 a 3:41)
+- Data: minutové ceny všech US akcií 2004–3/2026 včetně zaniklých → denní tabulka (`scripts/data_akcie_denni.py`), uloženo v `/mnt/project-files/data/akcie/`, do repa ne (licence neuvedena).
+- 28 pravidel v 6 rodinách, každá zapsaná v gitu před výpočtem, jen 2005–2018. Neprošlo nic, `docs/test-s50.md`. N = 357 po sečtení vláken.
+- Chyba cestou: první verze simulace půl roku usekávala ztráty stopem na zavření, takže i bez výhody vycházelo 50 %. Opraveno na skutečný nejhorší bod dne, kontrola proti teoretickému stropu 31 % sedí.
+
+## 23. 12. 2026 – J1: jeden test šíře trhu na 2019–3/2026 (Duy 7:17, karta)
+- **Kroky:** skript s plněním o minutu později a pravidly FTMO → kontrola na 2005–2018 → zámek bfed6fc → jeden běh → pokus o zabití → kontrola dat proti NQ futures.
+- **Výsledek:** 0/6, čistý Sharpe −0,44. `docs/test-j1.md`. N = 358, zóna us_akcie_1d 2019+ je spotřebovaná pro trend a šíři uvnitř dne.
+
+## 23. 12. 2026 – proč máme zatím jen S14f a co zvedne zisk (Duy 7:23)
+- **Podklady:** tabulka testů v MOZEK §5.2, `knihovna/vyzkum/2026-12-22-doplnek-matematika.md`, spojení denních výsledků S14f, S43, S27 a DAX za 2019–11/2026 (přehled už viděných dat, N se nemění).
+- **Proč ostatní padly:** náklady sní hrubý signál (Nikkei 0,95 → −1,03, zlato 0,88 → 0,22), efekt po zveřejnění zmizel (S28 1,61 → −0,38), nebo výhoda nikdy nebyla (9 208 kombinací na BTC).
+- **Laťka:** DSR ≥ 0,95 při N přes 200 je pro druhý model skoro zákaz, model s pravým Sharpe 1,0 projde za 10 let dat v 6 % případů. Neprošla jí ani S14f (0,82).
+- **Páky na funded účtu (ODHAD, denní vol 0,75 %, Sharpe S14f 0,8, před dělením, bez pádů účtu):** 100k ≈ 9 500 USD ročně; lepší provedení +0,12 Sharpe ≈ +1 400; druhý model typu S43 ≈ +1 200 (výhoda S43 po srážce na polovinu) až +3 800 (jak naměřeno); kapitál 400k ≈ +28 500.
+- **Chybí:** informace mimo cenu na levném trhu FTMO (počasí → plyn byl jediný nový signál, který se na neviděných letech zopakoval, 0,76 → 0,75, ale plyn je na FTMO drahý), férový test druhého modelu, změřený skluz, kapitál.
+
+## 23. 12. 2026 – ověření N20: „7 strategií Vader bez ztrátového roku“ (Duy 11:00)
+- **Kroky:** přepis reelu a 17 videí autora → pravidla čtyř strategií → přehrání 526 nastavení na NQ 2010–11/2026 → srovnání s obdobím před rokem 2020, se S14f a s čistým štěstím. `knihovna/neoverene/REGISTR.md` (N20), `scripts/overeni_n20_vader.py`.
+- **Výsledek:** známka C. Zelené roky 2020–2026 jdou zopakovat (Blackout 75 ze 150 nastavení), protože Nasdaq od roku 2020 přes den trenduje. Je to stejný zdroj zisku jako u S14f, ne nový model. N se nemění, audit nic nevybíral.
+- **Oprava během práce:** první srovnání s lety 2010–2019 používalo pevný náklad v bodech, který je při nízké ceně nepoměrně drahý, a efekt před rokem 2020 vypadal nulový. S nákladem v podílu z ceny je třetinový až poloviční.
+
+## 23. 12. 2026 – N20: test všech strategií Vader (Duy 11:12)
+- **Kroky:** přepis všech 73 videí → pravidla 15 strategií (7 nemá pravidlo nebo data) → 17 240 nastavení, vybraná jen podle otisku (počet obchodů, úspěšnost, longy), zisk skrytý → zkouška nanečisto se zamíchanými zisky → zámek 3d35a2f → jeden běh → dodatek (strop mřížky, citlivost na vstupní cenu, šance bez výhody).
+- **Výsledek:** 0 z 15, `docs/test-n20.md`. Nejblíž Eclipse 3/5. N 358 → 373.
+- **Zamítnuto:** ladit dál Eclipse nebo Blackout. Zdroj zisku mají stejný jako S14f a prokazatelně nic nepřidají.
+
+## 23. 12. 2026 – Tým S14f + modely Vader, které po roce 2020 vydělávají (Duy 11:39)
+- **Kroky:** pravidlo výběru (v plusu i s 2× náklady) → účet po minutách, kontrola proti dřívějším dnům → zámek e56a174 → jeden běh → dodatek (challenge začatá každý měsíc).
+- **Výsledek:** 2 ze 6, `docs/test-tym.md`. Od 2020 +13 až +23 % zisku, 2010–2019 −14 až −3 %. Výběr bez znalosti budoucnosti je horší než S14f. N 373 → 383.
+- **Zamítnuto:** každý model v plné velikosti (94 % účtů zrušených do roka), tým do paperu.
+
+## 23. 12. 2026 – jak zmenšit propad a zvednout šanci challenge (Duy 12:04)
+- **Kroky:** pravidlo výběru do gitu (9ce6d50) → 192 nastavení na 2010–19 → ověření na 2020–26 → doplněk bez časového limitu a funded → nezávislý přepočet a veto risk manažera → upravený návrh. `docs/risk-plan-challenge.md`, `scripts/risk_challenge.py`.
+- **Výsledek:** návrh 0,75 % vol v obou fázích, stop −1,5 %, funded 0,50 %. První pokus do 3 let 67–74 % proti 56–63 % u dosavadních 1,25 / 1,00 % (Sharpe 0,86, ODHAD). Duy vybral v 16:16 („Střed“). N se nemění (jen velikost).
+- **Zamítnuto:** vítěz předem zapsaného pravidla (1,00 % a stop −1,5 %; na 2020–26 60,7 proti 72,6 %), 1,00 % se stopem −2 % (veto: 2 % na obchod), brzdy po propadu (nic nepřidaly).
+
+## 23. 12. 2026 – N21: průlom prvních 30 minut z reelu (Duy 16:02)
+- **Kroky:** přepis zvuku a obrazu → mřížka 100 000 verzí na 2023–24, kontrola proti 6 číslům z videa → zkouška nanečisto na zamíchaných dnech → zámek d958e8a → jeden běh na 2010–22 a 2025–26.
+- **Výsledek:** 0 z 5, `docs/test-n21.md`. Čísla autora sedí, strategie ne. N 383 → 384.
+- **Zamítnuto:** hledat v mřížce jinou verzi. Byl by to výběr ze 100 000 pokusů na viděných datech.
+
+## 23. 12. 2026 – rok 2026 po dnech: S14f a Vader s rizikem „Střed“ (Duy 16:17)
+- **Kroky:** modely a váhy z `docs/test-tym.md` → prosinec doplněný z Yahoo (na 24., 25. a 30. 11. dalo Yahoo u 37 ze 45 kontrol tytéž obchody jako Databento) → účet po minutách se stopem −1,5 % → S14f sedí den po dni s `rok_2026.json`, ostatní korelace > 0,999 s dřívějšími testy → stránka s kalendáři.
+- **Výsledek:** čísla v `vysledky/report_2026.json`, souhrn v MOZEK 5.12. Je to přehrání viděných dat, N se nemění a nic se podle něj nevybírá.
+- **Pozor:** pětice Vader byla vybraná podle let 2020–2026, letošek jí lichotí. Rozdíl 3 % proti S14f je menší než jeho běžné roční kolísání (~8 %).
+
+## 23. 12. 2026 – N22: „kontext, místo, potvrzení“ z TikToku (Duy 16:08)
+- **Kroky:** přepis videa a dalších 18 videí autora → pravidla do kódu → 14 losování na zamíchaných minutách (výsledek nula, jak má být) → zámek 469207b → jeden běh na ES a NQ → popisná kontrola na BTC se skutečným objemem kupujících.
+- **Výsledek:** 0 z 5 na obou trzích, `docs/test-n22.md`. N 384 → 391 (2 trhy, 2× nákup naslepo, 3× BTC).
+- **Zamítnuto:** kupovat data order flow. Na BTC skutečné nákupy a prodeje proti odhadu ze svíček nepomohly. Zamítnuto i hledání lepší varianty, celé okolí 27 nastavení je v průměru záporné.

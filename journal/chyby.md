@@ -141,3 +141,32 @@ Co: Yahoo přepnulo NQ=F na březnový kontrakt v pondělí 14. 12. v 17:30 pra�
 Skok zúžil pásmo šumu a paper 16. 12. zapsal nákup se ztrátou 45 bp, který by na správných datech nevznikl. Potvrzuje to i samotný index ^NDX. Pásmo by bylo zkreslené asi do 6. 1.
 Proč: backtest běží na očištěných datech, paper na surových, a nikdo to neporovnal.
 Změna: `s14_papir.py` přechod najde podle prémie futures nad indexem (103 bp proti nejvýš 19 bp v běžné minutě) a starší ceny přepočte. Hlídá to test. Den 16. 12. v deníku přepočítat po sloučení.
+
+## 23. 12. 2026: stop v simulaci přidával výhodu zadarmo (S50)
+- **Co:** simulace šance do půl roku ukázala 50 % na jeden pokus i pro strategii bez výhody (teoretický strop je 31 %).
+- **Proč:** denní stop −2 % se počítal z výsledku na konci dne, takže odřízl ztráty, ale nechal dny, které by stop zavřel a pak se vrátily.
+- **Změna:** stop se spouští podle skutečného nejhoršího bodu dne. Každou simulaci nejdřív pustit se Sharpe 0.
+
+## 23. 12. 2026: srovnání s jednodušším pravidlem přišlo pozdě (J1)
+- **Co:** Duyovi jsem J1 popsal jako „informaci ze stovek akcií“. Až při kontrole před zámkem vyšlo, že samotný pohyb indexu dává na 2005–2018 stejný výsledek.
+- **Proč:** ve vývoji chybělo srovnání s nejjednodušší verzí bez nového zdroje dat.
+- **Změna:** každý nový zdroj dat se už ve vývoji porovná se stejným pravidlem bez něj. Když nepřidá, neposílá se na zamčené roky.
+
+## 23. 12. 2026: „žádný ztrátový rok“ není důkaz (N20, cizí chyba)
+Co: autor ukazuje 7 strategií se všemi roky 2020–2026 v zisku.
+Proč je to málo: tabulka začíná v roce 2020, kdy na Nasdaqu začalo fungovat skoro každé pravidlo „jdi s ranním pohybem“, a vybírá 7 z 22.
+Jak to poznat příště: chtít roky před 2020, počet zkoušených variant a výsledek po zmrazení pravidel. U jeho největší strategie klesl o ~70 %.
+
+## 23. 12. 2026: otisk sedí, zisk ne (N20, cizí čísla)
+- **Co:** u Legionu, Sovereignu a Reaperu trefíme počet obchodů i úspěšnost autora, ale profit faktor vyjde 0,94–1,06 místo 1,52–1,63.
+- **Proč:** nevíme. Průlomy jsou velmi citlivé na vstupní cenu: vstup na hraně místo na další otevření zvedne Legion z 0,94 na 2,26.
+- **Změna:** u cizí strategie vždy zkusit i strop mřížky (nejlepší možné nastavení). Když ani ten na slíbené číslo nedosáhne, popsaná pravidla ho nevysvětlují. Vlastní průlomy účtovat jen na otevření další minuty.
+
+## 23. 12. 2026: návrh rizika bez porovnání s pravidla.yaml (risk plán)
+- **Co:** první návrh velikosti riskoval 2 % na obchod, Duyovo pravidlo je 1 %. Našel to až risk manažer.
+- **Proč:** studie i plán S30 vycházely jen z limitů FTMO, tvrdá pravidla v druhém repu nikdo nečetl.
+- **Změna:** každý návrh velikosti nejdřív projít řádek po řádku proti `ai-obchodni-tym/config/pravidla.yaml`.
+
+## 23. 12. 2026: měřítko „do 24 měsíců“ trestá malou sázku (risk plán)
+- **Co:** předem zapsané pravidlo vybíralo šanci do 24 měsíců se 2 pokusy, i když FTMO časový limit nemá. Vyšla větší sázka, než je pro šanci nejlepší.
+- **Změna:** u velikosti vždy ukázat i první pokus do 3 let a bez limitu, a stop vázat na velikost (2×).

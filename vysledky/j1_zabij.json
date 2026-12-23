@@ -1,0 +1,10 @@
+{
+ "základ": -0.4351,
+ "vstup o 5 minut později": -0.5097,
+ "náklady 3×": -1.0424,
+ "náklady 4×": -1.3464,
+ "bez 10 nejlepších dnů": -1.1519,
+ "bez 20 nejlepších dnů": -1.6058,
+ "stejné pravidlo jen z ceny indexu, bez akcií": -0.095,
+ "náhodný směr: podíl lepších": 0.6232
+}

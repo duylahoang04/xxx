@@ -9,6 +9,6 @@
  },
  "naklad": "0,975 bodu NQ na stranu = polovina změřeného spreadu FTMO 1,45 (docs/ftmo-spready.md) + skluz 0,25 (ODHAD)",
  "naklad_bodu_na_stranu": 0.975,
- "k_challenge": 1.4273,
- "k_challenge_poznamka": "páka S14f × k dá denní vol 1,25 % na 2019–11/2026 při nákladu 0,975 (docs/challenge-do-roka.md, fáze 1), strop 4× jen před násobením"
+ "k_challenge": 0.8564,
+ "k_challenge_poznamka": "páka S14f × k dá denní vol 0,75 % na 2019–11/2026 při nákladu 0,975 (docs/risk-plan-challenge.md, „Střed“, obě fáze), strop 4× jen před násobením"
 }

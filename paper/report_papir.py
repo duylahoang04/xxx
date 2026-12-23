@@ -72,12 +72,16 @@ def main():
     for r in d.itertuples():
         f = SL / f"{r.den}.json"
         if not f.exists() and r.den in dny: f.write_text(json.dumps(den_json(D, dny.index(r.den), X.get(r.den), r), ensure_ascii=False))
-    G = [json.loads(f.read_text()) for f in sorted(SL.glob("20*.json"))]; s43 = pd.read_csv(S43.DENIK) if S43.DENIK.exists() else pd.DataFrame(columns=["den", "smer", "ciste_R", "ucet_pct"])
+    d["ucet_CH_pct"] = P.ucet_ch(d); paka = dict(zip(d.den, np.minimum(4.0, .02 / d.sd) * P.CH_K)); G = [json.loads(f.read_text()) for f in sorted(SL.glob("20*.json"))]
+    for g in G:  # uložené dny mohou mít velikost, která platila dřív
+        g["paka"] = round(float(paka.get(g["den"], g["paka"])), 2)
+        for t in g["s14f"]: t["pct"] = float(paka.get(g["den"], g["paka"])) * t["ciste"] / 100
+    s43 = pd.read_csv(S43.DENIK) if S43.DENIK.exists() else pd.DataFrame(columns=["den", "smer", "ciste_R", "ucet_pct"])
     lev = np.minimum(4.0, .02 / d.sd) * P.CH_K; konf = json.loads(P.KONFIG.read_text())["backtest"]
-    data = dict(vytvoreno=pd.Timestamp.now(tz="Europe/Prague").strftime("%d. %m. %Y %H:%M"), ucet=UCET, dny=[dict(den=r.den, s14f=r.ucet_CH_pct, nejhorsi=min(0.0, float(max(-P.CH_R1 * 100, L * r.nejhorsi_bp / 100))), stop=bool(r.CH_R1_zasah)) for r, L in zip(d.itertuples(), lev)],
+    data = dict(vytvoreno=pd.Timestamp.now(tz="Europe/Prague").strftime("%d. %m. %Y %H:%M"), ucet=UCET, dny=[dict(den=r.den, s14f=r.ucet_CH_pct, nejhorsi=min(0.0, float(max(-P.CH_R1 * 100, L * r.nejhorsi_bp / 100))), stop=bool(L * r.nejhorsi_bp / 100 <= -P.CH_R1 * 100)) for r, L in zip(d.itertuples(), lev)],
                 s43={r.den: dict(pct=r.ucet_pct, R=r.ciste_R, smer=int(r.smer)) for r in s43.itertuples()}, s43_od=S43.OD, grafy=G[-DNU_GRAFU:],
                 obchody=[dict({k: t[k] for k in ("smer", "cas1", "cas2", "vstup", "vystup", "proc")}, den=g["den"], model=n, pct=t["pct"] if n == "S14f" else t["R"] * S43.RIZIKO, mira=t["ciste"] if n == "S14f" else t["R"], max_zisk=t.get("max_zisk"), max_ztrata=t.get("max_ztrata")) for g in G for n, L in (("S14f", g["s14f"]), ("S43", [g["s43"]] if g["s43"] else [])) for t in L],
-                stat={"S14f": statistika([t["pct"] for g in G for t in g["s14f"]]), "S43": statistika(s43.ucet_pct[s43.smer != 0])}, backtest=dict(s14f_vyher=konf["win_pct"], s14f_sharpe=konf["sharpe"], s14f_vol=1.25, s43_vyher=25.6, s43_R=.25))
+                stat={"S14f": statistika([t["pct"] for g in G for t in g["s14f"]]), "S43": statistika(s43.ucet_pct[s43.smer != 0])}, backtest=dict(s14f_vyher=konf["win_pct"], s14f_sharpe=konf["sharpe"], s14f_vol=.75, s43_vyher=25.6, s43_R=.25))
     VEN.write_text(SABLONA.read_text().replace("/*DATA*/null", json.dumps(data, ensure_ascii=False).replace("</", "<\\/")))
     e = (1 + d.ucet_CH_pct / 100).prod() - 1; spatne = [g["den"] for g in G if g["nesedi"]]
     print(f"Report {VEN}: {len(d)} dní, S14f {e * 100:+.2f} % ({e * UCET:+,.0f} USD), poslední den {d.den.iloc[-1]} {d.ucet_CH_pct.iloc[-1]:+.2f} %." + (f" POZOR, obchody nesedí s deníkem: {spatne}" if spatne else " Obchody sedí s deníkem."))

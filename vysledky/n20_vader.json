@@ -1,0 +1,131 @@
+{
+ "variant": 526,
+ "vsech_7_let_zelenych": {
+  "Sovereign": "0 z 120",
+  "Havoc": "60 z 192",
+  "Reaper": "3 z 64",
+  "Blackout": "75 z 150"
+ },
+ "Sharpe_2020_26_stred": {
+  "Sovereign": 0.21,
+  "Havoc": 0.85,
+  "Reaper": 0.54,
+  "Blackout": 1.28
+ },
+ "Sharpe_2010_19_stred": {
+  "Sovereign": -0.88,
+  "Havoc": -0.06,
+  "Reaper": -0.48,
+  "Blackout": -0.24
+ },
+ "zelene_varianty": {
+  "pocet": 138,
+  "sharpe_2020_26": 1.34,
+  "nejlepsi": 1.94,
+  "sharpe_2010_19": -0.09,
+  "zisk_2010_19_podil": 0.36
+ },
+ "nejlepsi_z_rodiny [Sharpe 20–26, Sharpe 10–19, USD na 1 MNQ 20–26, 10–19]": {
+  "('Sovereign', 30.0, False, 4.0, True, False, nan)": [
+   0.95,
+   -0.55,
+   26468,
+   -4261
+  ],
+  "('Havoc', 30.0, False, 3.0, 0.2, False, 360)": [
+   1.54,
+   0.01,
+   20468,
+   18
+  ],
+  "('Reaper', 60.0, False, 0.5, 120, False, True)": [
+   0.91,
+   -0.27,
+   9873,
+   -829
+  ],
+  "('Blackout', 0.4, 0.5, 0.5, 3, nan, nan)": [
+   1.94,
+   -0.19,
+   43893,
+   -1291
+  ]
+ },
+ "smes_17_nejlepsich": {
+  "sharpe_20_26": 1.9,
+  "zelene_mesice": 71,
+  "sharpe_10_19": -0.2,
+  "zelene_mesice_10_19": 43
+ },
+ "poctive: 17 vybranych jen na 2020–23": {
+  "sharpe_2020_23": 2.2,
+  "sharpe_2024_26": 1.62,
+  "sharpe_10_19": -0.13,
+  "zelene_mesice_10_19": 43
+ },
+ "stredni Sharpe rodiny, naklad 0,7 bp z ceny": {
+  "Sovereign": {
+   "2010-14": 0.14,
+   "2015-19": -0.41,
+   "2020-23": 0.32,
+   "2024-26": 0.34
+  },
+  "Havoc": {
+   "2010-14": 0.49,
+   "2015-19": 0.33,
+   "2020-23": 1.05,
+   "2024-26": 0.87
+  },
+  "Reaper": {
+   "2010-14": 0.98,
+   "2015-19": -0.06,
+   "2020-23": 0.56,
+   "2024-26": 0.57
+  },
+  "Blackout": {
+   "2010-14": 0.68,
+   "2015-19": 0.43,
+   "2020-23": 1.28,
+   "2024-26": 1.28
+  }
+ },
+ "stredni Sharpe rodiny, naklad FTMO 1,95 bodu": {
+  "Sovereign": {
+   "2010-14": -2.49,
+   "2015-19": -1.43,
+   "2020-23": 0.09,
+   "2024-26": 0.28
+  },
+  "Havoc": {
+   "2010-14": -0.8,
+   "2015-19": -0.23,
+   "2020-23": 0.94,
+   "2024-26": 0.84
+  },
+  "Reaper": {
+   "2010-14": -1.61,
+   "2015-19": -1.12,
+   "2020-23": 0.32,
+   "2024-26": 0.52
+  },
+  "Blackout": {
+   "2010-14": -1.9,
+   "2015-19": -0.72,
+   "2020-23": 1.08,
+   "2024-26": 1.21
+  }
+ },
+ "korelace se S14f 2020+ (stred rodiny)": {
+  "Sovereign": 0.3,
+  "Havoc": 0.28,
+  "Reaper": 0.24,
+  "Blackout": 0.47
+ },
+ "S14f Sharpe 2020+": 1.24,
+ "stesti_bez_vyhody": {
+  "prumer_zelenych": 3.4,
+  "aspon_jedna": 0.49,
+  "nejlepsi_sharpe_median": 0.81,
+  "nejlepsi_sharpe_95": 1.2
+ }
+}
