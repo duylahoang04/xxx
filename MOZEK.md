@@ -111,6 +111,7 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | **SV2 = lineární regrese slabých signálů** (nápad z Quant Model Tier Listu, `docs/test-sv2-regrese.md`) | **neprošla 2/7**: čistý Sharpe 0,09, 98 % dnů long, tedy držení indexu mínus swap. S S14f horší (1,06 vs 1,19). N = 237 na větvi HLAVNÍ CHAT, vlákna se musí sečíst. |
 | **S33 = hledání doplňku S14f** (8 rodin, 53 variant, `docs/test-s33.md`) | **Neprošlo nic** (výběr na datech do 2018). Sázka na klid nevydělává přes cenu ani přes prodej opcí. Jediná stopa ropa WTI uvnitř dne: hrubě 1,4, na burze 0,6–0,8, na FTMO −0,95 (spread 8 centů). Soud ji odložil, data od 2019 otevřena 23. 12., viz řádek o ropě výš. N 274. |
 | **S51 = model na klidné dny na NQ vedle S14f** (Duyův nápad, 3 pravidla, `docs/test-s51.md`) | **Neprošlo nic** (jen 2013–2018). Nejlepší: v 10:30 proti pohybu, čistě 0,36, po 2016 nula. S dokonalou znalostí klidného dne by to bylo 1,7–2,1, s dnešním odhadem (AUC 0,71) to nestačí. Znovu jen když AI dosáhne AUC kolem 0,8. S14f v předpovězeném klidu neprodělává. N 533. |
+| **Tým 2 = S14f + Twin průlom + S43 + S27 + DAX** (modely kryjí mezery, `docs/test-tym2.md`) | **Neprošel.** Sharpe od 2019 1,72 proti 1,10, 2011–18 0,93 proti 1,12, p 0,165. Vypínání modelů podle 12 měsíců nepomohlo. Klidné dny (42 %) nekryje nikdo. |
 | **S50 model na akciích** (28 pravidel, 2005–2018, `docs/test-s50.md`) | **Neprošlo nic.** Víc slabých signálů na 500 akciích čistě 0,53. Akcie uvnitř dne hrubě 2,6, ale zisk 3–4 bp na stranu sní náklady. Nejlepší: šíře trhu jako signál pro index (J1) čistě 1,13, k S14f ale přidá jen 0,04–0,07. Na 2019–3/2026 pak J1 NEPROŠLA, viz řádek níže. |
 | **J1 šíře trhu na 2019–3/2026** (jeden test, `docs/test-j1.md`) | **NEPROŠLA 0/6.** Čistý Sharpe −0,44, hrubě −0,13 (2005–2018 1,01). S14f by zhoršila z 1,00 na 0,63. Stovky akcií nepřidaly nic proti samotnému indexu. Konec, bez variant. N = 358. |
 | **N20 strategie Vader z TikToku** (15 z 22, `docs/test-n20.md`) | **Neprošlo nic (0 z 15).** Eclipse 3/5 = S14f jen na long, přidá +0,18 / +0,09, p 0,14. Legion, Sovereign, Reaper nejdou zopakovat. Nekupovat, dál neladit. N 373. |
@@ -217,7 +218,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - **Futures prop firmy** jsou pro S14f horší než FTMO 2-Step 100k: nejlepší +1,7 tis. vs. +8,7 tis. USD na účet za 24 měsíců (ODHAD).
 - **Spread US100 při otevření New Yorku** (16:00–16:15) 1,45 bodu, stejně jako Duyova měření. Nezměřený zůstává jen skluz.
 - **Nová cesta mimo trading:** turnaje předpovědí jen pro AI (Metaculus, zdarma). Bot je napsaný a vypnutý, rozhoduje Duy.
-- **Počet pokusů N se musí sčítat přes vlákna:** po sloučení S27, S40, SV1, SV2 a S33, S41 a ropy je N = 303 (s prvním pohledem S42 a s S43 329), s kryptem KR1, J1, Vader (N20), N21, N22, S51 a N23 je N = 575 (23. 12.). Registry při slučování spojit, nepřepisovat.
+- **Počet pokusů N se musí sčítat přes vlákna:** po sloučení S27, S40, SV1, SV2 a S33, S41 a ropy je N = 303 (s prvním pohledem S42 a s S43 329), s kryptem KR1, J1, Vader (N20), N21, N22, S51, N23 a Tým 2 je N = 578 (23. 12.). Registry při slučování spojit, nepřepisovat.
 - Lekce: spread změřit před zamčením nákladů; podezřele dobrý výsledek = nejdřív hledat chybějící data; víc než 5 velkých agentů naráz vyčerpá limit účtu.
 
 ### 5.11 Půl roku na FTMO (23. 12.)
