@@ -170,3 +170,8 @@ Jak to poznat příště: chtít roky před 2020, počet zkoušených variant a 
 ## 23. 12. 2026: měřítko „do 24 měsíců“ trestá malou sázku (risk plán)
 - **Co:** předem zapsané pravidlo vybíralo šanci do 24 měsíců se 2 pokusy, i když FTMO časový limit nemá. Vyšla větší sázka, než je pro šanci nejlepší.
 - **Změna:** u velikosti vždy ukázat i první pokus do 3 let a bez limitu, a stop vázat na velikost (2×).
+
+## 23. 12. 2026: S14f jako srovnání se špatným nákladem (S51)
+- **Co:** srovnávací řada S14f před rokem 2020 byla ze sloupce s nákladem v pevných bodech, vyšla −0,25 místo 1,07.
+- **Proč:** v `vysledky/s43_dny.csv` je `a` = pevné body a `abp` = bp z ceny; název to neříká.
+- **Změna:** pro roky před 2020 používat `abp`. Známé číslo S14f vždy zkontrolovat dřív, než se s ním něco srovná.

@@ -598,3 +598,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 ## 23. 12. 2026 – plán challenge krok za krokem
 - **Kroky:** přečteno rozhodnutí „Střed“ → dopočet šance do 6/12/24/36 měsíců (`scripts/plan_challenge_sance.py`, stejný simulátor jako `risk_challenge.py`, 20 000 cest) → ověření Free Trialu, ceny a podmínek na ftmo.com → `docs/plan-challenge.md`.
 - **Nově zjištěno:** zrušení účtu při nečinnosti (30 dní bez obchodu, nebo ztráta 8–10 % déle než 30 dní), akční cena jen pro Standard, indikátor má výchozí velikost poloviční.
+
+## 23. 12. 2026 – S51: model na klidné dny na Nasdaqu vedle S14f
+- **Kroky:** Duyův nápad → S33 ho na NQ netestovala → zámek plánu (c3dc29c) → 3 pravidla návratu × klidné/všechny dny na 2013–2018 → strop s dokonalým a uměle zlepšeným odhadem dne.
+- **Výsledek:** neprošlo nic, nejlepší čistě 0,36 a po 2016 nula. Rozhoduje kvalita odhadu dne (`docs/test-s51.md`).
+- **Zamítnuto:** ladit cíl a stop R1 na stejných datech; otevírat 2019+.
