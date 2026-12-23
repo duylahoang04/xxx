@@ -519,3 +519,6 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Kroky:** změřen strop, tedy S14f s dokonalou předpovědí výkyvů (`scripts/strop_predpovedi_vol.py`) → obhájce a žalobce ve 2 kolech → soudce.
 - **Výsledek:** teď nedoučovat, jistota 85 %. Rozbor v `docs/test-kronos-volatilita.md`.
 - **Poučení:** před zlepšováním předpovědi nejdřív změřit, co by přinesla dokonalá.
+
+## 23. 12. 2026 – Revize rozboru 6 YouTube kanálů novějším modelem
+- Závěry porovnány s výtahy videí a s testem S26. Hlavní závěr drží, 7 oprav odůvodnění (payday, „3×“, domyšlená příčina ztráty účtů…), doporučení zbytek videí nesledovat. `docs/videa-6-kanalu.md`.
