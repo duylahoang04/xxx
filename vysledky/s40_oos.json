@@ -1,0 +1,64 @@
+{
+ "zona": "OOS",
+ "od": "2020-12-01",
+ "do": "2026-12-17",
+ "dni": 1569,
+ "sharpe": 0.6260930959236702,
+ "hruby": 0.7544616654089463,
+ "t_hrube": 1.8825580607974433,
+ "dva_x": 0.49768225428870033,
+ "poloviny": [
+  0.49640504325372625,
+  0.728961241056309
+ ],
+ "p_posun": 0.0296,
+ "posun_median": -0.15002799013781745,
+ "bez10": 0.1477776544080145,
+ "propad": -0.16910915060388976,
+ "rocni_vynos": 0.1021290433363332,
+ "roky": {
+  "2020": 2.4,
+  "2021": 14.4,
+  "2022": 4.7,
+  "2023": -0.9,
+  "2024": 26.1,
+  "2025": -6.9,
+  "2026": 23.8
+ },
+ "info": {
+  "zima": 0.7533143555558032,
+  "leto": 0.4643608557926925,
+  "tri_dny": 0.5780443294125307,
+  "o_den_pozdeji": 0.37335455412416807,
+  "ftmo_se_swapem": -0.1213561602346194,
+  "korelace_cena_revize": 0.13968602932948804,
+  "jen_long": 0.3982701518274374,
+  "jen_short": 0.498319456274802,
+  "hybnost_5d_hruby": -0.1538108803114541,
+  "korelace_s_hybnosti": 0.3561978998252248,
+  "t_hrube_po_odecteni_hybnosti": 2.161003774060374
+ },
+ "strazce": {
+  "typ": "vysledek",
+  "strategie": "S40",
+  "dataset": "ng_1d",
+  "zona": "OOS",
+  "prereg": "docs/strategie-s40-prereg.md",
+  "n": 221,
+  "dni": 1569,
+  "sharpe": 0.626,
+  "latka_nahody": 1.121,
+  "dsr": 0.105,
+  "verdikt": "NEPROŠLO",
+  "cas": "2026-12-22T14:22:19+00:00"
+ },
+ "dsr_N300": 0.08828408803646198,
+ "kriteria": {
+  "1 čistý Sharpe ≥ 0,5 a poloviny > 0": true,
+  "2 hrubé t ≥ 2": false,
+  "3 2× náklady > 0": true,
+  "4 mechanismus p < 0,05": true,
+  "5 bez 10 nejlepších dnů i bez nejlepšího roku > 0": true,
+  "6 DSR ≥ 0,95": false
+ }
+}

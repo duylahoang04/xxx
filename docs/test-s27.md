@@ -30,3 +30,20 @@ kontrola „obrat po −2σ“ bez gammy po roce 2020 zmizela. Je to hypotéza, 
 
 ## Konec podle předregistrace
 Žádné varianty (práh, držení, filtr). Do paperu ani provozu nesmí. Potvrdit by ji mohla jen nová data, a těch přibývá asi 20 nocí ročně.
+
+## Dodatek: rok 12/2025–11/2026, jeden běh beze změny pravidel (22. 12. 2026)
+Duy vybral „Ano, jednou a beze změny pravidel“. Čtení výsledku zamčeno předem v `docs/strategie-s27-rok2026-prereg.md` (ca7e262), kód `scripts/test_s27_rok2026.py`,
+výsledky `vysledky/s27_rok2026.json`. Motor nejdřív zopakoval celou původní řadu 2019–11/2025 beze změny, druhý samostatný výpočet dal stejných 5 nocí i hrubý součet −0,78 %.
+
+| V %, S14f při 1 % denní volatility | 12/25 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | Celkem | Sharpe |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| S14f | −0,6 | −7,7 | 1,4 | 4,6 | −0,6 | 0,1 | 4,4 | −0,1 | 2,0 | −0,2 | 5,9 | 3,9 | **13,1** | 1,06 |
+| S27 | 0 | 0 | 0 | 0,3 | −0,6 | 0 | −1,5 | 0 | 0 | 0 | 0 | 0,9 | **−0,8** | −0,44 |
+| Spolu | −0,6 | −7,7 | 1,4 | 4,9 | −1,2 | 0,1 | 2,9 | −0,1 | 2,0 | −0,2 | 5,9 | 4,8 | **12,3** | 0,98 |
+
+- **Jen 5 nocí za rok** (3 ziskové). Podle předem daného bodu 4 (méně než 10 nocí) je to bez závěru. Zároveň platí i bod 2 (čistý výnos ≤ 0); body se překrývaly
+  a prereg neřekl, který má přednost. Kód dal přednost bodu 4. Verdikt S27 zůstává NEPROŠLA.
+- **Pro náš účel S27 nestačí bez ohledu na zisk:** záporná gamma byla jen 11 dní z 251 a v lednu, který S14f pokazil rok, ani jednou. Je to strategie pro krizové roky
+  (76 nocí v roce 2022, 0 v roce 2024, 6 v roce 2025). Ztrátové měsíce S14f v klidném trhu opravit nemůže.
+- Od 2019 do 11/2026: S14f 1,05, součet 1,16, ztrátových měsíců 34 místo 36 z 95. Celé to stojí na letech 2020 a 2022.
+- Odhad „asi 20 nocí ročně“ byl průměr zkreslený rokem 2022.

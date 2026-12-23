@@ -61,3 +61,15 @@ def test_naklad_a_velikost_challenge():
         if v["obchodu"] and not v["CH_R1_zasah"]:
             lev = min(4.0, 0.02 / np.std(np.diff(D[4][:, -1])[i - 15:i - 1] / D[4][i - 15:i - 1, -1], ddof=1))
             assert v["ucet_CH_pct"] == pytest.approx(lev * P.CH_K * v["ciste_bp"] / 100, abs=0.001)
+
+
+def test_prechod_kontraktu():
+    """Skok prémie o 1 % se najde a očistí, stejně velký skutečný pohyb trhu (i v indexu) zůstane."""
+    t = pd.date_range("2027-03-15 14:00", periods=300, freq="min", tz="UTC"); g = np.random.default_rng(3)
+    x = 27000 * np.exp(np.cumsum(g.normal(0, 0.0002, 300))); x[60:] *= 1.012  # skutečný skok trhu v minutě 60
+    kon = np.where(np.arange(300) < 150, 1.001, 1.0113)                       # přechod v minutě 150
+    f = lambda c: pd.DataFrame({k: c for k in "ohlc"} | {"v": 1.0}, index=t)
+    m, ndx = f(x * kon), f(x); r = P.najdi_rolovani(m, ndx)
+    assert list(r.index) == [t[150]] and abs(r.iloc[0] - 1.0113 / 1.001) < 1e-6
+    o = P.bez_rolovani(m, r)
+    assert np.allclose(o.c, x * 1.0113) and m.c.iloc[0] == x[0] * 1.001  # vstup se nemění

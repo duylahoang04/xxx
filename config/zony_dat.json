@@ -220,5 +220,21 @@
   "videno": {
    "OOS": "S29 22. 12. 2026"
   }
+ },
+ "ng_1d": {
+  "soubor": "/mnt/project-files/data/s9/s9_upravene.parquet (NG) + /mnt/project-files/data/s40/denostupne_*.parquet",
+  "zony": {
+   "IS": [
+    "2010-06-01",
+    "2019-12-31"
+   ],
+   "OOS": [
+    "2020-12-01",
+    "2026-12-17"
+   ]
+  },
+  "videno": {
+   "OOS": "S40 22. 12. 2026 (6d7005b); cena už v S9"
+  }
  }
 }
