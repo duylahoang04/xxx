@@ -47,5 +47,6 @@
   - psaní nebo oprava kódu → `ponytail`; backtest prošel → `residual-edge-analyzer` (alfa vs. pouhé držení trhu)
   - skryté kvůli tokenům, přečti si jejich SKILL.md až při potřebě: `options-payoff`, `yfinance-data`, `reverse-api-engineer`, `find-skills`
   - text pro lidi (shrnutí, README, zpráva) → `humanizer`
+  - nic z toho nesedí (akcie, dividendy, COT, sektory, kalendář, práce se sessions) → `grep -i <téma> sklad/INDEX.md`, pak přečti jen ten jeden SKILL.md
 - Šetři tokeny tam, kde to výsledek nezhorší: žádné skills ani agenti „pro jistotu“ u malých úkolů; nejdřív `docs/`, `MOZEK.md`, `config/`, pak web;
   krátké odpovědi; opakovanou práci převést na skript.
