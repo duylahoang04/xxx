@@ -91,3 +91,19 @@ Kdo platí: velké fondy, které příkaz v celém koši rozkládají do dne (nu
 - **I3** rozchod: B minus pohyb indexu (obojí normované), 10:00→zavření.
 - **I4** směr indexu od 12:00, jen když |B| patří do horní třetiny za 250 dní.
 Vyhodnocení na SPY i QQQ, náklad 0,5 bp na stranu. **Laťka:** průměr SPY a QQQ čistě ≥ 0,7, obě poloviny kladné, a se S14f zvedne společný Sharpe aspoň o 0,1. Do N +4.
+
+### Výsledek rodiny I na 2005–2018: první slibná stopa
+| | SPY čistě | QQQ čistě | Průměr | Poloviny | Korelace s S14f | S14f → spolu |
+|---|---|---|---|---|---|---|
+| I1 šíře 10:00→zavření | 0,86 | 0,60 | 0,75 | 1,01 / 0,48 | 0,37 | 1,16 → 1,17 |
+| I2 šíře 15:30→zavření | 1,25 | 0,63 | 0,96 | 1,28 / 0,68 | 0,28 | 1,16 → 1,20 |
+| I3 rozchod | −0,72 | −0,82 | −0,87 | −1,19 / −0,57 | −0,11 | horší |
+| I4 trend od 12:00 jen při silné šíři | 1,23 | 0,78 | **1,03** | 1,38 / 0,69 | 0,39 | 1,16 → 1,23 |
+
+I1, I2 a I4 splnily první dvě podmínky (Sharpe a poloviny), třetí ne (společný účet má přidat aspoň 0,1, přidal nejvýš 0,07). Žádná sama nepostupuje.
+
+## Dodatek 4 (před výpočtem): rodina J, spojení tří šířkových signálů
+Tři signály jdou stejným směrem z různých hodin dne, takže se jejich chyby můžou průměrovat. Prostý průměr, žádné ladění vah.
+- **J1** = průměr I1, I2, I4 na SPY a QQQ. **J2** = totéž na SPY, QQQ, DIA (levné indexy FTMO: US500, US100, US30).
+- Společný účet se S14f při stejném riziku obou (50:50), a kontrolně 2:1.
+Laťka: čistě ≥ 1,0; poloviny kladné; 2× náklady ≥ 0,7; společný Sharpe 50:50 aspoň o 0,1 nad S14f ve stejných dnech. Do N +2. Když projde, zamkne se test na 2019–3/2026.
