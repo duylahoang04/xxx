@@ -106,6 +106,16 @@ Co: chybějící roky DAX jsme odhadli z Francie, Británie a Euro Stoxx a vyvod
 Proč: hledání dat skončilo u prvního zdroje; sousední trh není náhrada za strategii na konkrétním trhu, i když se indexy hýbou spolu.
 Změna: než se díra odhaduje, projít aspoň Hugging Face, brokery a oficiální archivy burz. Odhad ze sousedů uvádět jen jako rozsah, ne jako závěr.
 
+## 22. 12. 2026 – KR1 krypto: placebo mířilo mimo povolené mince
+Co: placebo u nákupu po likvidacích posouvalo obchody i do měsíců, kdy mince v top 10 nebyla. Část obchodů zmizela (medián 160 z 234) a p vyšlo 0,144 místo 0,0001.
+Proč: kód jsem spustil rovnou na OOS, nanečisto na vývojových datech jsem zkusil jen strategii, ne placebo.
+Změna: celý testovací skript včetně placeba spustit nejdřív na IS a vypsat, kolik obchodů placebo opravdu má. Oprava je zapsaná v docs/test-kr1.md.
+
+## 22. 12. 2026 – Dnešní top 10 kryptoměn zkresluje minulost
+Co: první pohled na trend byl na dnešních deseti mincích, Sharpe 1,43. Na mincích, které byly v top 10 tehdy, jen 0,64.
+Proč: dnešní desítka jsou vítězové, propadlé mince (LUNA, EOS) v ní chybí.
+Změna: `krypto_vesmir.py` skládá desítku podle tehdejšího obratu, jiný výběr se nepoužívá.
+
 ## 22. 12. 2026 – Futures náklady podle velkého kontraktu
 Co: Duyovi jsem napsal, že futures firmy zvednou Sharpe S14f z 1,23 na 1,35 (0,375 bodu/stranu). To platí pro velký kontrakt NQ, na účet prop firmy se ale vejdou jen mikro kontrakty s poplatkem 0,25–0,305 bodu/stranu; celkem asi 0,8 bodu a zisk jen +0,03.
 Proč: náklad se vzal z modelu a neověřilo se, jak velký kontrakt se na účet vejde. Druhá chyba: simulace dala FTMO 2-Step pravidlo nejlepšího dne, které tam není (šance o 3 body níž), našlo to porovnání se starším výpočtem.
