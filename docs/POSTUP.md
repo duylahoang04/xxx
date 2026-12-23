@@ -582,3 +582,7 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Kroky:** přepis videa a dalších 18 videí autora → pravidla do kódu → 14 losování na zamíchaných minutách (výsledek nula, jak má být) → zámek 469207b → jeden běh na ES a NQ → popisná kontrola na BTC se skutečným objemem kupujících.
 - **Výsledek:** 0 z 5 na obou trzích, `docs/test-n22.md`. N 384 → 391 (2 trhy, 2× nákup naslepo, 3× BTC).
 - **Zamítnuto:** kupovat data order flow. Na BTC skutečné nákupy a prodeje proti odhadu ze svíček nepomohly. Zamítnuto i hledání lepší varianty, celé okolí 27 nastavení je v průměru záporné.
+
+## 23. 12. 2026 – plán challenge krok za krokem
+- **Kroky:** přečteno rozhodnutí „Střed“ → dopočet šance do 6/12/24/36 měsíců (`scripts/plan_challenge_sance.py`, stejný simulátor jako `risk_challenge.py`, 20 000 cest) → ověření Free Trialu, ceny a podmínek na ftmo.com → `docs/plan-challenge.md`.
+- **Nově zjištěno:** zrušení účtu při nečinnosti (30 dní bez obchodu, nebo ztráta 8–10 % déle než 30 dní), akční cena jen pro Standard, indikátor má výchozí velikost poloviční.
