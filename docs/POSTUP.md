@@ -520,7 +520,7 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 
 ## 23. 12. 2026 – Obchody politiků a vedení firem (Duy 18:42, Instagram)
 - **Kroky:** popis příspěvku → hledání balíku a náhrad → studie → měření zpoždění na 175 hlášeních → malý skript `scripts/kdo_nakupuje.py`.
-- **Výsledek:** jen přehled, ne signál. Podrobně poslední zápis v `knihovna/neoverene/REGISTR.md`.
+- **Výsledek:** jen přehled, ne signál. Podrobně zápis N23 v `knihovna/neoverene/REGISTR.md`.
 
 ## 23. 12. 2026 – Číselný model pro Metaculus Market Pulse (Duy 3:51 „ano“)
 - **Kroky:** rešerše (`knihovna/vyzkum/2026-12-23-presny-predpovidac.md`) → data Yahoo, Treasury, SEC → ladění na 2008–2018 (4 varianty) → zámek 2e9a1f9 → jeden test 2019–2026.
