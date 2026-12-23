@@ -77,3 +77,17 @@ Stejné pravidlo, pohyb se ale měří očištěný o trh (beta z 60 dní) a obc
 - **H1** 200 nejlikvidnějších akcií, 10 pozic; **H2** 60 nejlikvidnějších, 6 pozic (velikost nabídky FTMO); **H3** 1 000 akcií, 20 pozic, očištěno o trh.
 - **H4** = H3, výstup už ve 12:00; **H5** = H3 a jen pohyby nad 2násobek běžné denní volatility.
 Náklady: H1, H2 2 bp na stranu, ostatní 3 bp (ODHAD). Laťka stejná. Do N +5.
+
+### Výsledek rodiny H na 2005–2018: neprošlo nic
+H1 čistě −0,29 (hrubě 1,8 bp na stranu), H2 −0,69 (1,0 bp), H3 0,19 (hrubý Sharpe 2,62, ale jen 3,4 bp na stranu, od 2012 2,8 bp), H4 −1,11, H5 −0,11. Čím levnější akcie, tím menší efekt. Zisk patří tomu, kdo spread vydělává, ne tomu, kdo ho platí.
+
+**Průzkum fór a replikací (23. 12.):** nikde ověřený živý výsledek. ORB na „stocks in play“ (publikovaný Sharpe 2,81): nezávislá replikace s komisí 1,86, se skutečným spreadem −0,20 % na obchod, ztráta každý rok (Elangovan 2026, [abstrakt](https://globalresearchspace.com/space?star=W7253164523)). QQQ ORB: skluz 2 centy srazí Sharpe 1,06 → 0,23 ([replikace](https://github.com/giovannibrusco/zarattini-2023-orb-qqq)). Návrat 30minutových pohybů S&P 500: 4,4 bp hrubě proti 15 bp nákladů ([rozbor](https://financepapermill.substack.com/p/the-162-intraday-reversal-paper-44)). „2,11 Sharpe mean reversion“ z Redditu na QuantConnect nikdo nezopakoval; stejný typ pravidla jsme měli v SV1 a neprošel. Reddit z cloudu nejde číst.
+
+## Dodatek 3 (před výpočtem): rodina I, akcie jako informace, obchoduje se levný index
+Index je na FTMO nejlevnější (US100 0,3 bp na stranu). Zkouška, jestli stovky akcií řeknou o zbytku dne víc než cena indexu sama. Šíře trhu B = podíl rostoucích minus klesajících mezi 500 nejlikvidnějšími (proti včerejšímu zavření).
+Kdo platí: velké fondy, které příkaz v celém koši rozkládají do dne (nucený tok, trvá hodiny). Pozice drží jen do zavření.
+- **I1** 10:00→zavření, pozice = B vydělené svou směrodatnou odchylkou za 250 dní, nejvýš ±2.
+- **I2** totéž v 15:30→zavření.
+- **I3** rozchod: B minus pohyb indexu (obojí normované), 10:00→zavření.
+- **I4** směr indexu od 12:00, jen když |B| patří do horní třetiny za 250 dní.
+Vyhodnocení na SPY i QQQ, náklad 0,5 bp na stranu. **Laťka:** průměr SPY a QQQ čistě ≥ 0,7, obě poloviny kladné, a se S14f zvedne společný Sharpe aspoň o 0,1. Do N +4.
