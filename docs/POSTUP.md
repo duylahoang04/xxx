@@ -506,6 +506,10 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Výsledek:** teď nedoučovat, jistota 85 %. Rozbor v `docs/test-kronos-volatilita.md`.
 - **Poučení:** před zlepšováním předpovědi nejdřív změřit, co by přinesla dokonalá.
 
+## 23. 12. 2026 – Číselný model pro Metaculus Market Pulse (Duy 3:51 „ano“)
+- **Kroky:** rešerše (`knihovna/vyzkum/2026-12-23-presny-predpovidac.md`) → data Yahoo, Treasury, SEC → ladění na 2008–2018 (4 varianty) → zámek 2e9a1f9 → jeden test 2019–2026.
+- **Výsledek:** prošel 4/4, náskok malý, ale stálý (t 4,4 a 3,9). `docs/market-pulse-model.md`. Směr nepředpovídá.
+
 ## 23. 12. 2026 – S42: soud nad řádným testem Nasdaq části vantxr (zadání koordinátora 1:44)
 - **Kroky:** návrh předregistrace a kód → zkrácený soud (obhájce, žalobce, soudce; jedno kolo jako u S26) → verdikt **nespouštět**, jistota 80 %. Test neběžel.
 - **Proč:** známe už 0,84 a strážce dat chce při N = 303 asi 1,73; zdroj peněz je doložený jen pro posledních 30 minut dne; ani úspěch na ES, Dow a Russellu by strategii nedostal do paperu.

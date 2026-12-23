@@ -104,6 +104,13 @@ def mrizka(jm, posl):
     m = {"NQ-ES": 5, "GC-ES": 10, "CL-ES": 25}.get(jm, 15); g = np.linspace(-m, m, 201); return g, g
 
 
+def pro_otazku(jm, dolni, horni, d=None, v=None):
+    """Pro bota: 201 hodnot distribuční funkce na mřížce otázky [dolni, horni] v jejích jednotkách (obě hranice otevřené)."""
+    if d is None: d, v = nacti()
+    g = np.linspace(dolni, horni, 201); y = np.log(g / d.VIX.iloc[-1]) if jm == "VIX" else (g - d.UST10.iloc[-1]) * 100 if jm == "UST10" else g
+    return cdf_modelu(d, v, jm, len(d) - 1, y)
+
+
 def predpoved():
     d, v = nacti(); t = len(d) - 1; print("poslední den dat:", d.index[-1].date(), "| výsledky firem v příštích 2 týdnech je nutné doplnit ručně do vysledky_firem.csv")
     for jm in RADY:
