@@ -1,0 +1,85 @@
+{
+ "tabulka": {
+  "A2 rubber band": {
+   "sharpe": 0.47,
+   "t": 1.93,
+   "rocne": 3.0,
+   "propad": -15.2,
+   "v_trhu": 31,
+   "hrube": 0.68
+  },
+  "A2 rubber band + MA200": {
+   "sharpe": 0.59,
+   "t": 2.42,
+   "rocne": 2.1,
+   "propad": -7.6,
+   "v_trhu": 19,
+   "hrube": 0.81
+  },
+  "A3 MFI2": {
+   "sharpe": 0.18,
+   "t": 0.74,
+   "rocne": 1.8,
+   "propad": -20.1,
+   "v_trhu": 65,
+   "hrube": 0.55
+  },
+  "A3 MFI2 + MA200": {
+   "sharpe": 0.05,
+   "t": 0.22,
+   "rocne": 0.4,
+   "propad": -13.3,
+   "v_trhu": 48,
+   "hrube": 0.44
+  },
+  "A5 týdenní RSI2": {
+   "sharpe": 0.03,
+   "t": 0.12,
+   "rocne": 0.2,
+   "propad": -20.5,
+   "v_trhu": 27,
+   "hrube": 0.2
+  },
+  "A5 týdenní RSI2 + MA200": {
+   "sharpe": 0.02,
+   "t": 0.07,
+   "rocne": 0.1,
+   "propad": -11.1,
+   "v_trhu": 13,
+   "hrube": 0.19
+  },
+  "IBS": {
+   "sharpe": 0.23,
+   "t": 0.95,
+   "rocne": 2.5,
+   "propad": -34.0,
+   "v_trhu": 80,
+   "hrube": 0.65
+  },
+  "IBS + MA200": {
+   "sharpe": 0.07,
+   "t": 0.27,
+   "rocne": 0.5,
+   "propad": -20.2,
+   "v_trhu": 61,
+   "hrube": 0.49
+  },
+  "vše dohromady": {
+   "sharpe": 0.26,
+   "t": 1.05,
+   "rocne": 2.0,
+   "propad": -16.4,
+   "v_trhu": 86,
+   "hrube": 0.6
+  },
+  "vše dohromady + MA200": {
+   "sharpe": 0.17,
+   "t": 0.71,
+   "rocne": 0.8,
+   "propad": -8.8,
+   "v_trhu": 67,
+   "hrube": 0.57
+  }
+ },
+ "vybrano": "A2 rubber band + MA200"
+}

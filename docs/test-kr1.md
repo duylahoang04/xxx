@@ -2,7 +2,7 @@
 
 Předregistrace `docs/strategie-kr1-prereg.md` (zámek 684d2d9), kód `scripts/krypto_strategie.py`, `scripts/test_kr1_krypto.py`, `scripts/zabij_kr1.py`, testy `tests/test_kr1_krypto.py`.
 Jméno: při zámku a v registru pokusů se test jmenuje S33 (S33T, S33L, S33N, S33K). Souběžné vlákno použilo S33 pro ropu, proto přejmenováno na KR1, obsah předregistrace se nezměnil.
-N = 348 platí pro tuto větev, po sloučení s main 23. 12. je N = 414 (včetně hledání S33, bez videí SV1). Dalším slučováním ještě vzroste, laťka se tím jen zvedne.
+N = 348 platí pro tuto větev, po sloučení s main 23. 12. je N = 439 (včetně S33, SV1 a SV2). Dalším slučováním ještě vzroste, laťka se tím jen zvedne.
 Data v `/mnt/project-files/data/krypto/`, zdarma z data.binance.vision.
 
 **Verdikt:** jednotlivé nohy neprošly. Součet K splnil předem zamčené podmínky pro **KANDIDÁTA**, ne pro PROŠLO (DSR 0,08 a 0,03 místo 0,95). Pokus o zabití nepřežil: bez 10 nejlepších dnů skoro nic nezbude a důvod jedné nohy neplatí. Podle Duyova pravidla z 22. 12. proto **nepatří do paperu**.
