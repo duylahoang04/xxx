@@ -399,6 +399,10 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
   Pravidla vstupu a výstupu beze změny, N beze změny. Podrobně `paper/README.md`. Dny 16.–21. 12. přepočítány.
 - Duy nechce nic instalovat ani zadávat: signály v MT5 a měření skluzu odloženy do doby před koupí challenge, paper běží jen v cloudu.
 
+## 22. 12. 2026 00:45 – Rok 2026 po měsících (Duy chtěl vidět, co se kdy dařilo)
+- `scripts/rok_2026.py` přehrál S14f + pravidla FTMO, náklad 0,975 b, 1. 1.–21. 12. 2026 (237 dní, 201 obchodů; prosinec z Yahoo, sedí s paperem). Není to nový test.
+- Velikost paperu: +6,7 %, propad −2,8 %, 8 z 12 měsíců v plusu. Prodeje +6,3 %, nákupy +0,3 %; 5 nejlepších dnů +7,4 % = víc než celý rok.
+- Velikost challenge: +19,6 %, ale 30. 1. by účet prorazil −10 % → challenge zahájená 1. 1. 2026 by skončila.
 ## 22. 12. 2026 – návrh S27 (opční tok)
 - Duy chtěl nový kvantový model z order flow / option flow jako doplněk S14f. Nalezena veřejná řada GEX/DIX, ověřena jen předpověď velikosti pohybu, ne zisk.
 - Směr podle DIX, denní obrat při vysoké gammě, filtr S14f a noční drift zamítnuty bez testu, důvody v `docs/navrh-s27-tlak-zajisteni.md`.
@@ -440,6 +444,27 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Výsledek:** neprošlo nic, 53 variant, `docs/test-s33.md`. Ropa odložena, data od 2019 neotevřena. N = 274.
 - **Nová data zdarma:** minutové ceny všech amerických akcií a fondů 1992–3/2026 (Hugging Face mito0o852/OHLCV-1m, licence neuvedena, jen výzkum), denní indexy opčních strategií Cboe, ropa HistData od 11/2010, živé spready FTMO na ftmo.com/en/symbols.
 - **Zamítnuto:** otevřít data ropy 2019+ bez účtu, kde by se dala obchodovat.
+
+## 22. 12. 2026 10:40 – Spojení S30 + S32 (Duy: „jak vypadají výsledky obou modelů, kdybychom je sloučili“)
+- `scripts/spojeni_s30_s32.py`, 50:50 při stejné vol, bez hledání vah, jen z už spočítaných řad (přehled, ne test). 2019–11/2026: Sharpe 1,28 (S32 1,24, S30 1,15, S14f 1,13), 19,7 %/rok, propad −16,0 %.
+- Lepší než S14f s p 0,12, než S32 s p 0,34 → neprokázáno. Základ zůstává S14f.
+- Čísla jsou o ~5 % nižší než v docs/test-s32.md: řady NQ mají ~240 dní za rok (chybí rolování), přepočet přes 252 dní výnos i Sharpe nadsazuje. Roky 2025 a 2026 jsou u S32 citlivé na pár dnů se stopem (2025: −3 až −8 % podle měřítka 4 %).
+
+## 22. 12. 2026 – Videa od Duye (SV1) a široký průzkum doplňku (Duy 10:42, 12:22–12:25)
+- **Průzkum:** 11 agentů, po dvanácti minutách narazili na limit účtu, zbytek běžel po skupinách po 14:30. Hotové soubory `knihovna/vyzkum/2026-12-22-doplnek-*.md`: volatilita, události, noc a seance, vlastní knihovna, oponent = nula kandidátů.
+  Hlavní poznatek oponenta: ztráta v klidných dnech je tvar výplaty pásma šumu (náhodná cena bez výhody dá −446 p. b.), takže doplněk se musí soudit podle společného účtu.
+- **Zdroje videí:** YouTube z cloudu chce ověření proti botům, neobcházeno. Pravidla z textových verzí (Elite Trader, youmind, Bookmap) a z výtahu XWJlBBikUc0 v repu.
+- **SV1** zámek 025c430: výběr na 1993–2009, test 2010–11/2026, 5/7 neprošlo; VWAP scalping 0 z 6 variant. `docs/test-sv1-videa.md`. N = 233. První spuštění testu spadlo na chybě ve výpisu A1 před zápisem výsledku, registr vrácen, pravidla beze změny.
+- **Spready FTMO** jsou veřejně živě na ftmo.com/en/symbols (našli agenti). Medián zapsán v `docs/ftmo-spready.md`.
+- **Videa přes Gemini (Duy 14:45):** Duy dal klíč jen na tahle videa, v repu není. Tier List je žebříček nástrojů, ne strategií. Z Rothera vyšel navíc filtr VIX < 20 → doplněk 3 varianty, dál ztrátové (44–49 % výher, potřeba 53,8 %).
+- **SV2** zámek 0e6c832: lineární regrese tří slabých signálů, učení jen z minulosti, 2/7 neprošlo (čistý Sharpe 0,09, 98 % dnů long). `docs/test-sv2-regrese.md`. N = 237.
+- **Matematika doplňku** (`knihovna/vyzkum/2026-12-22-doplnek-matematika.md`): při nulové korelaci pomáhá doplněk od Sharpe ~0,22 a +5 p. b. šance přidá od ~0,54; „vydělává, když S14f ztrácí“ samo skoro nic nepřidá, pomáhá až záporná korelace.
+- **Komodity a praktici:** nula kandidátů, `…-doplnek-komodity.md`, `…-doplnek-praktici.md`. Ropa stojí na FTMO 7–10 bp tam i zpět, vzory dávají 1–5 bp hrubě.
+- **„8 strategií“ přes Gemini (16:15):** pravidla sedí s textovou verzí, výsledek SV1 platí. Klíč smazán. **Spread US100 v 16:00–16:15 Prahy 1,45 b** (stejně jako Duyovo měření 21. 12. ve 20:15 a 21:32), `docs/ftmo-spready.md`.
+
+## 22. 12. 2026 17:00–17:30: jedna stránka v Notionu a MOZEK
+- Deník, jeho podstránky a MOZEK spojeny do jedné stránky v Notionu, původních 11 podstránek přesunuto do soukromého archivu (nic nesmazáno). Nové zápisy patří na konec hlavní stránky.
+- MOZEK.md: nová sekce 5.10 se závěry dne ze všech vláken (podklad: `docs/test-*.md` ve větvích PR 55, 57, 58 a větvi `vd2ih0`), opraveny sekce 3, 8, 9 a 11.
 
 ## 22. 12. 2026 10:25 – S27 na roce 2026 (Duy: „Ano, jednou a beze změny pravidel“)
 - Čtení výsledku zamčeno předem (ca7e262), jeden běh, kontrola minulosti i druhý výpočet sedí. 5 nocí, −0,8 %, součet se S14f 0,98 vs 1,06. Uzavřeno jako doplněk. `docs/test-s27.md`.

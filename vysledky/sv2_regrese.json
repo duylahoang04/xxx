@@ -1,0 +1,115 @@
+{
+ "okna": {
+  "2000–2009": {
+   "sharpe": -0.48,
+   "t": -1.52,
+   "rocne": -6.8,
+   "propad": -61.1,
+   "v_trhu": 100,
+   "hrube": 0.03
+  },
+  "2010–11/2026": {
+   "sharpe": 0.09,
+   "t": 0.39,
+   "rocne": 1.9,
+   "propad": -48.8,
+   "v_trhu": 100,
+   "hrube": 0.58
+  },
+  "2019–11/2026": {
+   "sharpe": 0.07,
+   "t": 0.2,
+   "rocne": 1.4,
+   "propad": -35.2,
+   "v_trhu": 100,
+   "hrube": 0.5
+  },
+  "6/2023–11/2026": {
+   "sharpe": 0.27,
+   "t": 0.51,
+   "rocne": 5.1,
+   "propad": -21.9,
+   "v_trhu": 100,
+   "hrube": 0.77
+  }
+ },
+ "zabití": {
+  "2× spread": 0.07,
+  "vstup na dalším otevření": 0.09,
+  "bez 10 nejlepších dnů": -0.14
+ },
+ "korelace_predpovedi_s_vynosem": 0.0172,
+ "podil_long": 98,
+ "koeficienty": {
+  "2000": {
+   "konstanta": 0.0985,
+   "x1 obrat × VIX": -0.0185,
+   "x2 VIX − skutečná vol": 0.0259,
+   "x3 trend 12 měsíců": -0.0162
+  },
+  "2010": {
+   "konstanta": 0.0344,
+   "x1 obrat × VIX": 0.0106,
+   "x2 VIX − skutečná vol": 0.0402,
+   "x3 trend 12 měsíců": 0.0049
+  },
+  "2019": {
+   "konstanta": 0.0343,
+   "x1 obrat × VIX": 0.0153,
+   "x2 VIX − skutečná vol": 0.0447,
+   "x3 trend 12 měsíců": 0.0039
+  },
+  "2026": {
+   "konstanta": 0.0365,
+   "x1 obrat × VIX": 0.0147,
+   "x2 VIX − skutečná vol": 0.0392,
+   "x3 trend 12 měsíců": 0.0026
+  }
+ },
+ "bez_konstanty": {
+  "2000–2009": -0.46,
+  "2010–11/2026": 0.03,
+  "2019–11/2026": -0.04,
+  "6/2023–11/2026": 0.15
+ },
+ "s S14f": {
+  "korelace": -0.12,
+  "sharpe_s14f": 1.19,
+  "sharpe_spolu": 1.06,
+  "sharpe_s14f_2019": 1.23,
+  "sharpe_spolu_2019": 1.13,
+  "p_ze_nepomuze": 0.772,
+  "soucet_ve_dnech_ztraty_S14f": -0.6,
+  "challenge_s14f": 71.7,
+  "challenge_spolu": 73.9
+ },
+ "alfa": {
+  "beta": 0.94,
+  "alfa_rocne_pct": -10.0,
+  "t": -3.65,
+  "drzeni_sp500": 0.73
+ },
+ "kriteria": {
+  "1": false,
+  "2": true,
+  "3": true,
+  "4": false,
+  "5": false,
+  "6": false,
+  "7": false
+ },
+ "strazce": {
+  "typ": "vysledek",
+  "strategie": "SV2",
+  "dataset": "us_indexy_1d",
+  "zona": "OOS",
+  "prereg": "docs/strategie-sv2-regrese-prereg.md",
+  "n": 234,
+  "dni": 4253,
+  "sharpe": 0.094,
+  "latka_nahody": 0.976,
+  "dsr": 0.0,
+  "verdikt": "NEPROŠLO",
+  "cas": "2026-12-22T14:03:25+00:00"
+ }
+}
