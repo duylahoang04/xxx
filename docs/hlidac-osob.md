@@ -4,11 +4,10 @@ Upozorní Duye, když Trump, Fed nebo další lidé řeknou něco, co může poh
 - **Koho čte:** Trump (Truth Social přes archiv trumpstruth.org), Bílý dům (nařízení), Fed (rozhodnutí a projevy, šéf je Kevin Warsh),
   Musk, Jensen Huang a Bessent (jen titulky Reuters, Bloomberg, CNBC, WSJ, AP a FT přes Google News; X zdarma číst nejde).
 - **Filtr:** pevná slova (cla, Fed, válka, burza, čipy, daně). Bez AI, takže nestojí nic a nepálí tokeny.
-- **Kdy běží:** `.github/workflows/hlidac.yml`, všední dny asi 13:00–22:05, kontrola každé 2 minuty. První kontrola dne dožene noc a víkend.
-- **Kam píše:** komentář s @zmínkou v GitHub issue „Hlídač důležitých osob“ → e-mail z GitHubu.
-- **Zapnutí:** sloučením PR. **Vypnutí:** proměnná `HLIDAC_VYPNUTO = 1`. Ručně: `python3 scripts/hlidac_osob.py 24`.
-- **Slabiny:** GitHub nezaručuje čas startu a u veřejných repozitářů plán po 60 dnech bez aktivity vypne; zpoždění archivu Trumpa nevíme;
-  podmínky GitHub Actions počítají s prací na projektu, ne s obecným serverem, proto běží jen v obchodní době; filtr nerozumí smyslu (mine zprávu bez klíčových slov).
+- **Kdy běží:** Claude ho pouští sám ve všední dny v 15:12 (před otevřením burzy) a v 19:12, vyhodnotí zprávy a Duyovi napíše jen to důležité.
+  Duy nechtěl e-maily (23. 12. 19:52), proto se odesílání přes GitHub zrušilo; okamžité doručení komentáře z GitHubu ke Claudovi při zkoušce nedošlo.
+- **Ručně:** `python3 scripts/hlidac_osob.py 24` (hodin zpět).
+- **Slabiny:** mezi kontrolami může velká zpráva počkat i hodiny; zpoždění archivu Trumpa nevíme; filtr mine zprávu bez klíčových slov.
 
 ## Hýbe se po upozornění Nasdaq? (`scripts/hlidac_osob_mereni.py`)
 Trumpovy příspěvky 20. 1. – 20. 6. 2025 (dál archiv odmítl stahovat), 30 minut po příspěvku proti obvyklému pohybu ve stejnou minutu.

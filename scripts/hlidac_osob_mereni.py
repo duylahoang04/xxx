@@ -15,7 +15,7 @@ norma = {k: t.rolling(21, center=True, min_periods=10).median() for k, t in tab.
 vse = {}
 for f in glob.glob(sys.argv[1] + "/*.xml"):
     x = open(f, "rb").read()
-    for z in H.cti("Trump", x, "vse"): vse[z["id"]] = z | {"d": bool(H.tema(z["text"]))}
+    for z in H.cti("Trump", x, "vse"): vse[z["odkaz"]] = z | {"d": bool(H.tema(z["text"]))}
 z = pd.DataFrame(vse.values()); t = pd.to_datetime(z.cas, utc=True).dt.tz_convert("America/New_York"); z["den"], z["min"] = t.dt.date, t.dt.hour * 60 + t.dt.minute + 1
 z = z[z["min"].between(570, 930) & (t.dt.dayofweek < 5)].copy()
 for k in tab: z[k] = [tab[k].at[d, n] / norma[k].at[d, n] if d in tab[k].index and norma[k].at[d, n] > 0 else np.nan for d, n in zip(z.den, z["min"])]

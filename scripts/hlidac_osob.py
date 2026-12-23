@@ -1,8 +1,8 @@
 """Hlídač lidí, kteří hýbou trhem: Trump, Bílý dům, Fed, Musk, Huang, Bessent. Jen upozorní, není to signál. Bez klíče.
 Použití: python3 scripts/hlidac_osob.py [hodin]   vypíše důležité zprávy za posledních N hodin (výchozí 24)
-         python3 scripts/hlidac_osob.py --github  pošle nové zprávy jako komentář na GitHub (jen v .github/workflows/hlidac.yml)
+Spouští ho Claude naplánovanou úlohou ve všední dny a Duyovi napíše jen to důležité.
 Popis, zdroje a měření: docs/hlidac-osob.md"""
-import datetime as dt, email.utils, hashlib, html, json, os, re, sys, time, urllib.parse, urllib.request, xml.etree.ElementTree as ET
+import datetime as dt, email.utils, html, re, sys, urllib.parse, urllib.request, xml.etree.ElementTree as ET
 from zoneinfo import ZoneInfo
 
 TED = lambda: dt.datetime.now(dt.timezone.utc)
@@ -47,8 +47,7 @@ def cti(kdo, xml, filtr):
         if filtr not in ("tema", "vse") and not (t and re.search(AGENTURY, titulek) and re.search(filtr, titulek, re.I)): continue
         cas = email.utils.parsedate_to_datetime(g("pubDate"))
         if cas.tzinfo is None: cas = cas.replace(tzinfo=dt.timezone.utc)
-        ven.append({"kdo": kdo, "cas": cas, "text": text, "tema": t or ["Fed a sazby"], "odkaz": g("link"),
-                    "id": hashlib.sha1((g("guid") or g("link")).encode()).hexdigest()[:12]})
+        ven.append({"kdo": kdo, "cas": cas, "text": text, "tema": t or ["Fed a sazby"], "odkaz": g("link")})
     return ven
 
 
@@ -68,42 +67,7 @@ def radek(z):
     return f"**{z['kdo']}** ({', '.join(z['tema'])}), {z['cas'].astimezone(PRAHA):%d. %m. %H:%M}: {text} [odkaz]({z['odkaz']})"
 
 
-def github(cesta, data=None, metoda=None):
-    q = urllib.request.Request(f"https://api.github.com/repos/{os.environ['GITHUB_REPOSITORY']}/{cesta}", json.dumps(data).encode() if data else None,
-                               {"Authorization": f"Bearer {os.environ['GITHUB_TOKEN']}", "Accept": "application/vnd.github+json"}, method=metoda)
-    return json.loads(urllib.request.urlopen(q, timeout=30).read() or "null")
-
-
-def hlidej(do, pauza=120):
-    """Každé 2 minuty zkontroluje zdroje. Co už poslal, pozná podle značek v komentářích, takže nic nepošle dvakrát."""
-    komu = os.environ["GITHUB_REPOSITORY_OWNER"]; NAZEV = "Hlídač důležitých osob"
-    vlakno = next((i for i in github("issues?state=open&creator=github-actions%5Bbot%5D&per_page=100") if i["title"] == NAZEV), None) \
-        or github("issues", {"title": NAZEV, "body": "Sem chodí upozornění na Trumpa, Fed a další. Není to pokyn k obchodu.", "assignees": [komu]})
-    n = vlakno["number"]; od = (TED() - dt.timedelta(hours=75)).strftime("%Y-%m-%dT%H:%M:%SZ"); videno = set(); s = 1
-    while (k := github(f"issues/{n}/comments?since={od}&per_page=100&page={s}")):
-        for c in k: videno |= set(re.findall(r"<!--id:(\w+)-->", c["body"] or ""))
-        s += 1
-    selhalo = {}; okno = 66 if TED().weekday() == 0 else 18  # první kontrola dne dožene noc, v pondělí i víkend
-    while True:
-        zpravy, chyby = stahni(okno); okno = 3
-        nove = [z for z in zpravy if z["id"] not in videno]
-        if nove:
-            github(f"issues/{n}/comments", {"body": f"@{komu}\n\n" + "\n\n".join(radek(z) + f"<!--id:{z['id']}-->" for z in nove)})
-            videno |= {z["id"] for z in nove}
-        for c in chyby: print(c, flush=True)
-        kdo_ne = {c.split(": ")[0] if not c.startswith("Fed") else ":".join(c.split(":")[:2]) for c in chyby}
-        selhalo = {k: selhalo.get(k, 0) + 1 for k in kdo_ne}
-        mrtve = [k for k, v in selhalo.items() if v == 15]  # půl hodiny v kuse nejde číst: ticho by vypadalo jako klid
-        if mrtve: github(f"issues/{n}/comments", {"body": f"@{komu}\n\nPozor, půl hodiny nejde číst: {', '.join(mrtve)}. O zprávách odtud teď nevím."})
-        if TED() >= do: return
-        time.sleep(pauza)
-
-
 if __name__ == "__main__":
-    if "--github" in sys.argv:
-        konec = dt.datetime.now(PRAHA).replace(hour=22, minute=5, second=0)
-        hlidej(min(konec.astimezone(dt.timezone.utc), TED() + dt.timedelta(hours=5, minutes=40)))
-    else:
-        z, ch = stahni(float(sys.argv[1]) if len(sys.argv) > 1 else 24)
-        print("\n\n".join(map(radek, z)) or "Nic důležitého.")
-        for c in ch: print("NEJDE ČÍST", c)
+    z, ch = stahni(float(sys.argv[1]) if len(sys.argv) > 1 else 24)
+    print("\n\n".join(map(radek, z)) or "Nic důležitého.")
+    for c in ch: print("NEJDE ČÍST", c)
