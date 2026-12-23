@@ -259,5 +259,21 @@
   "videno": {
    "OOS": "S40 22. 12. 2026 (6d7005b); cena už v S9"
   }
+ },
+ "wti_histdata_1m": {
+  "soubor": "HistData WTIUSD do 11/2023 + BCOUSD od 12/2023, scripts/data_histdata_ropa.py",
+  "zony": {
+   "IS": [
+    "2010-11-01",
+    "2018-12-31"
+   ],
+   "OOS": [
+    "2019-01-01",
+    "2026-11-30"
+   ]
+  },
+  "videno": {
+   "OOS": "S33 23. 12. 2026 (98e9743)"
+  }
  }
 }

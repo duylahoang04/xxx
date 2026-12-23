@@ -22,4 +22,19 @@
 Pravidla S14f beze změny na třech řadách (USO 2007–2018, WTI a Brent 12/2010–2018): hrubý Sharpe 1,37 až 1,54, korelace s S14f 0,03 až 0,05. Slabiny: WTI bez 10 nejlepších dnů 0,07, při 2 centech na stranu 0,20.
 Soud rozhodl data od 2019 **neotvírat** (`runs/S33/verdikt.md`), protože na FTMO se to obchodovat nedá. Návrh podmínek je v `docs/strategie-s33-prereg.md`, kód testu v `scripts/test_s33.py`.
 
-Postup a zámky jednotlivých rodin: `docs/vyvoj-s33-plan.md`. Počet pokusů N = 274.
+Postup a zámky jednotlivých rodin: `docs/vyvoj-s33-plan.md`. Počet pokusů N = 265.
+
+## Dodatek 23. 12. 2026: rozhodující test ropy na 2019–11/2026 (Duy: „Ano, jeden test“)
+**Verdikt: NEPROŠLA, 1 ze 6 podmínek.** Zámek 98e9743, jeden běh, `vysledky/s33_test.json`. N = 278 (jen registr téhle větve).
+
+| | do 2018 | 2019–11/2026 |
+|---|---|---|
+| Hrubý Sharpe | 1,37 | **−0,38** |
+| Po nákladech, 1,3 centu (velký kontrakt) | 0,61 | **−1,17** |
+| Po nákladech, 2,0 centu (mikro kontrakt) | 0,20 | −1,59 |
+| Propad | −18 % | −69 % |
+
+Výhoda zmizela i bez nákladů, takže levnější účet nepomůže. Brent sám vychází stejně (−1,19). Korelace s S14f 0,00, společný účet je horší než S14f sama (−0,37 proti 1,26). Hodiny dat sedí na zprávu EIA, přepis od nuly (`runs/S33/prepis_od_nuly.py`) potvrzuje, že hrubý zisk od 2019 není.
+WTI ze zdroje končí 11/2023, potom je použitý Brent. Ropa je tím uzavřená: žádné přelaďování ani obrácení směru.
+
+**Poučení:** soud měl pravdu, že výhoda vybraná z 53 variant je slabá. Tři řady (USO, WTI, Brent) vypadaly jako tři důkazy, ale je to jeden trh ve stejných letech, tedy jeden důkaz.
