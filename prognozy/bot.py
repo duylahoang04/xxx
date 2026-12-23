@@ -90,7 +90,7 @@ def postav_bota(odesli=False, llms=None):
 async def hlavni(odesli):
     from forecasting_tools import MonetaryCostManager
 
-    turnaje = [t.strip() for t in (os.getenv("PROGNOZY_TURNAJE") or "minibench").split(",") if t.strip()]
+    turnaje = [t.strip() for t in (os.getenv("PROGNOZY_TURNAJE") or "bot-testing-area").split(",") if t.strip()]
     strop = float(os.getenv("PROGNOZY_STROP_USD") or 3)
     bot, chyb, hotovo = postav_bota(odesli), 0, 0
     with MonetaryCostManager(strop) as naklady:
