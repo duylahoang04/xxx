@@ -644,3 +644,11 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Kroky:** Duy schválil kartou → pevné podíly podle rizika 2019–11/2026 (`paper/tym_papir.py`), kontrola proti řadám z `test_tym2` (shoda 1,00 / 1,00 / 0,96) → pravidla zamčená v `docs/tym-stin.md` před první seancí 24. 12. → čtvrtá čára v denním reportu, testy.
 - **Rozdíl 0,96 u Twin:** test pustil průlom samostatně (1 507 dnů s obchodem), paper ho bere z celého bota, který má jen jednu pozici, takže když běží ranní obchod, průlom se vynechá (1 442 dnů). Liší se 70 dnů z let 2011–2026.
 - **Zamítnuto:** společný denní stop −1,5 %. Se stopem vycházel backtest líp (Sharpe 2,05 proti 1,74), ale počítal by se ideálně, bez skluzu a bez stavu účtu během dne.
+
+---
+
+## 23. 12. 2026, 23:55 – roj na slepá místa a oprava indikátoru
+- **Kroky:** 10 agentů po vlnách (indikátor, pravidla FTMO, peníze, metodika, data, provoz a další) → kontrola jejich tvrzení v souborech → 20 zjištění v `docs/slepa-mista.md` (řádky 8 až 27).
+- **Opraveno:** indikátor po denním stopu mlčí a pošle „DENNÍ STOP“; deník paperu přeskočil den, když bylo jeho datum v poznámce; přechod kontraktu se hledá 29 dní zpět místo 6; pražské časy při změně času.
+- **Ověření:** přehrání 1 937 dnů proti nezávislému výpočtu v Pythonu, shoda 23 199 z 23 244 rozhodnutí. Neshody jsou dny s dírou v datech. V MT5 zatím nezkompilováno.
+- **Zamítnuto:** tvrzení agentů, která kontrolou neprošla, jsou dole v registru.
