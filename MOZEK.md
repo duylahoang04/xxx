@@ -2,7 +2,7 @@
 
 > **Pro jakoukoli AI, která tento projekt přebírá (Claude, GPT, Gemini…):** přečti tento soubor celý jako první.
 > Pak `CLAUDE.md` (pravidla), `mozek/prepis-chatu.md` (celý rozhovor s Duyem) a soubory, na které tu odkazuji.
-> Stav k 22. 12. 2026, 17:30 (Praha). Aktualizuj ho na konci každé session.
+> Stav k 23. 12. 2026, 1:40 (Praha). Aktualizuj ho na konci každé session.
 > Repo se na GitHubu jmenuje `duylahoang04/xxx` (dříve `mf-millionaire-trading`). Otevřené PR viz sekce 11.
 > Starší podrobnosti z období BTC (16.–17. 12.) jsou zkrácené; plné znění v historii gitu a v `docs/POSTUP.md`.
 
@@ -100,10 +100,12 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | **S30 „Frankfurt + New York“** = S14f na NQ (⅔) + DAX (⅓) + pravidla rizika (`docs/test-s30.md`) | **KANDIDÁT 5/5**: Sharpe 1,11 vs 1,05, od 2019 0,91 vs 0,88, ztrátové měsíce od 2019 34 vs 44 %, rok 12/2025–11/2026 1,23 vs 1,12. Challenge do roka s opakováním po srážce 65,0 % (S14f starý plán 56,4, S14f nová pravidla 64,6). **Audit: lepší než S14f prokazatelně není**, bez dat DAX chybí 6/2020–12/2023, kdy S14f měla 1,58; s doplněnou dírou od 2019 S30 0,93–1,08 vs S14f 1,20. Jen stín v paperu. **N = 199.** |
 | **S31 = DAX a S30 na úplných datech** (díra 2020–23 z brokera FXOpen, `docs/test-s31.md`) | DAX sám 5/5: 0,45 (doplněná léta 0,38). **S30 vs S14f 1/4: nastejno** (1,20 vs 1,15, od 2019 1,21 vs 1,20, propad od 2019 21,2 vs 20,1 %, challenge po srážce 64,6 vs 63,1 %). Základ zůstává S14f, S30 jen stín. Platí místo odhadu díry v řádku S30. **N = 201.** |
 | **S40 předpověď počasí → zemní plyn** (první test, který nestojí na ceně; NOAA zdarma, `docs/test-s40.md`) | **neprošla 4/6**: hrubý Sharpe 0,76 (2010–19) → 0,75 (12/2020–12/2026, nevidělo se), čistě 0,63, t jen 1,88, DSR 0,11. Na FTMO −0,12 kvůli swapu plynu, smysl jen na vlastním futures účtu. Žádné varianty. N = 221. |
+| **S33 ropa uvnitř dne, pravidla S14f** (`docs/test-s33.md`) | **neprošla 1/6**: hrubý Sharpe 1,37 do 2018, ale −0,38 v letech 2019–11/2026 (čistě −1,17). Uzavřeno. Předtím 53 variant doplňku S14f bez úspěchu. N = 278. |
+| **S41 počasí na topném oleji, kukuřici a sóji** (`docs/POSTUP.md`) | zamítnuto ve vývoji 2010–19: součet −0,18. |
 | **S32 = S14f s velikostí podle síly dne a směru noci** (0,5× až 1,5×, `docs/test-s32.md`) | Vybráno na 7 cizích trzích (p 0,002), ne na Nasdaqu. NQ 2019–11/2026 Sharpe **1,36 vs 1,23**, celé 1,43 vs 1,19, lepší i při 2× nákladech a po zveřejnění studie. **Zamčený test ale 3/6 → neprošla** (p 0,14, propad 20,7 vs 19,7 %, challenge po srážce 62,4 vs 63,4 %; rok 2025 −0,59 vs 0,30). Základ zůstává S14f, S32 stín v paperu, nepřelaďovat. **N = 212.** Nižší náklady (0,375 b místo 0,975 b, futures) by S14f zvedly na 1,35. |
 | **SV1 = strategie z Duyových videí** (`docs/test-sv1-videa.md`) | **Neprošlo.** Nákup propadu nad 200denním průměrem na 4 US indexech 5/7: čistý Sharpe 0,44 (2010–2026), korelace s S14f −0,09, nejlepší tvar doplňku, ale slabý. Rotherův VWAP scalping na ES prodělává ve všech 9 variantách i s jeho filtrem VIX (44–54 % výher místo 75–80 %). GARCH video = velikost pozice, tu máme. |
 | **SV2 = lineární regrese slabých signálů** (nápad z Quant Model Tier Listu, `docs/test-sv2-regrese.md`) | **neprošla 2/7**: čistý Sharpe 0,09, 98 % dnů long, tedy držení indexu mínus swap. S S14f horší (1,06 vs 1,19). N = 237 na větvi HLAVNÍ CHAT, vlákna se musí sečíst. |
-| **S33 = hledání doplňku S14f** (8 rodin, 53 variant, `docs/test-s33.md`) | **Neprošlo nic** (výběr na datech do 2018). Sázka na klid nevydělává přes cenu ani přes prodej opcí. Jediná stopa ropa WTI uvnitř dne: hrubě 1,4, na burze 0,6–0,8, na FTMO −0,95 (spread 8 centů). Odloženo soudem, data od 2019 neotevřena. N 274. |
+| **S33 = hledání doplňku S14f** (8 rodin, 53 variant, `docs/test-s33.md`) | **Neprošlo nic** (výběr na datech do 2018). Sázka na klid nevydělává přes cenu ani přes prodej opcí. Jediná stopa ropa WTI uvnitř dne: hrubě 1,4, na burze 0,6–0,8, na FTMO −0,95 (spread 8 centů). Soud ji odložil, data od 2019 otevřena 23. 12., viz řádek o ropě výš. N 274. |
 | S23 větší pozice ×1,5 v den reakce na výsledky 7 megafirem (`docs/test-s23.md`) | **KANDIDÁT**: 5/5 srovnání (2019+ 1,11→1,18 při 2× nákladech, challenge 61→63,5 %), DSR 0,68. Jen stín v paperu (`ucet_S23_pct`), rozhodne paper. N = 129. |
 | S22 S14f (opravený vstup) na zlatě (`docs/test-s22.md`) | **neprošla**: čistě 0,22 (poloviny −0,01/0,45), hrubě 0,88, 2× náklady −0,44. Zlato i Nikkei mají hrubý signál, ale náklady ho sní → rozhodne spread na FTMO. |
 | **S14f na zamčeném roce 12/2025–11/2026** (`docs/test-s14f-holdout.md`) | **POTVRZENO**: Sharpe 1,19 (2× náklady 1,11; NQ držení 0,28), interval −0,17–2,29. FTMO 0,5–0,75 % s R1+R2: +7,5/+11,4 %, DD −4,1/−6,2 %, fáze 1 nedokončena. Holdout spotřebován. |
@@ -194,14 +196,14 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - **Základ zůstává S14f. Do paperu nejde nic nového.** Duy 10:37: do paperu jen model, který projde backtestem, přežije pokus o zabití a doplňuje slabiny S14f. S30 a S32 dál neřešit.
 - **Druhý model není podmínka projití.** S14f s opatrným Sharpe 0,8: jeden pokus do roka 47 %, bez limitu 55 %, s opakováním 61 % do roka a 91 % do dvou let. Samotné štěstí s opakováním 33 % do roka. (Vše ODHAD ze simulace.)
 - **Klidné dny nejsou chyba S14f, ale cena za velké dny.** Stejný tvar dá pásmo i na náhodné ceně. Doplněk hodnotit podle společného účtu a korelace.
-- **S33** (QUANT RESEARCHER, 8 rodin, 53 variant): nic. Jediná stopa je ropa WTI uvnitř dne: hrubě ~1,4, na burze 0,6–0,8, na FTMO −0,95 (spread 8 centů). Minutová data ropy od 2019 neotvírat.
+- **S33** (QUANT RESEARCHER, 8 rodin, 53 variant): nic. Jediná stopa je ropa WTI uvnitř dne: hrubě ~1,4, na burze 0,6–0,8, na FTMO −0,95 (spread 8 centů). **23. 12. rozhodující test ropy na 2019–11/2026 neprošel (1/6, hrubě −0,38) → uzavřeno.**
 - **KR1 krypto top 10** (PR 57): nohy samy neprošly; součet 1,16 a 1,05, ale bez 10 nejlepších dnů 0,20 a swap FTMO 30 % ročně. Do paperu ne. TikTok s 10 signály: po poplatcích nevydělá žádný.
-- **S40 předpověď počasí → zemní plyn** (PR 55): 4/6 neprošla, čistě 0,63, na FTMO −0,12. Hrubý efekt se na nových letech zopakoval (0,76 → 0,75). Uzavřeno, stejné pravidlo lze jednou spočítat na roce 2027.
+- **S40 předpověď počasí → zemní plyn** (PR 55): 4/6 neprošla, čistě 0,63, na FTMO −0,12. Hrubý efekt se na nových letech zopakoval (0,76 → 0,75). Uzavřeno, stejné pravidlo lze jednou spočítat na roce 2027. Na topném oleji, kukuřici a sóji efekt není (S41, 23. 12.).
 - **S27 na roce 2026:** jen 5 nocí, −0,8 % → jako doplněk uzavřeno.
 - **Futures prop firmy** jsou pro S14f horší než FTMO 2-Step 100k: nejlepší +1,7 tis. vs. +8,7 tis. USD na účet za 24 měsíců (ODHAD).
 - **Spread US100 při otevření New Yorku** (16:00–16:15) 1,45 bodu, stejně jako Duyova měření. Nezměřený zůstává jen skluz.
 - **Nová cesta mimo trading:** turnaje předpovědí jen pro AI (Metaculus, zdarma). Bot je napsaný a vypnutý, rozhoduje Duy.
-- **Počet pokusů N se musí sčítat přes vlákna:** po sloučení S27, S40, SV1, SV2 a S33 je N = 299, krypto KR1 se teprve přičte. Registry při slučování spojit, nepřepisovat.
+- **Počet pokusů N se musí sčítat přes vlákna:** po sloučení S27, S40, SV1, SV2 a S33, S41 a ropy je N = 303, krypto KR1 se teprve přičte. Registry při slučování spojit, nepřepisovat.
 - Lekce: spread změřit před zamčením nákladů; podezřele dobrý výsledek = nejdřív hledat chybějící data; víc než 5 velkých agentů naráz vyčerpá limit účtu.
 
 ## 6. Data
@@ -278,7 +280,7 @@ porušení ~0–0,5 % (ODHAD z OOS, `docs/ftmo-cas-projiti-s14f.md`). Bez pojist
    Pokračuj sekcí 9.“*
 3. Všechno podstatné je v souborech, ne v hlavě AI. Proto vše nové hned zapisovat do repa a Notionu.
 
-## 11. Otevřené PR v `duylahoang04/xxx` (stav 23. 12. 1:30)
+## 11. Otevřené PR v `duylahoang04/xxx` (stav 23. 12. 1:40)
 - **PR 58** videa od Duye (SV1, SV2), průzkum doplňku, tento MOZEK. **PR 57** krypto KR1. Slučuje se jen na slovo Duye.
-- Sloučené: PR 55 (S40, S27 na roce 2026, vypnutý bot na Metaculus), 56 (S33, futures firmy, S30 a S32 vypnuté z paperu), 59 a 60 (skills).
+- Sloučené: PR 55 (S40, S27 na roce 2026, vypnutý bot na Metaculus), 56 (S33, futures firmy, S30 a S32 vypnuté z paperu), 59 a 60 (skills), 62 (ropa a S41).
 - Starší otevřené: PR 2 (zpravodajský bot), PR 1 a 13 (staré BTC, lze zavřít).
