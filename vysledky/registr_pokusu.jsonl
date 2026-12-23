@@ -107,3 +107,5 @@
 {"typ": "vysledek", "strategie": "S33", "dataset": "wti_histdata_1m", "zona": "OOS", "prereg": "docs/strategie-s33-prereg.md", "n": 278, "dni": 1825, "sharpe": -1.169, "latka_nahody": 1.067, "dsr": 0.0, "verdikt": "NEPROŠLO", "cas": "2026-12-23T00:30:43+00:00"}
 {"typ": "navrh", "strategie": "S42", "pocet": 1, "duvod": "první pohled 23. 12. bez předregistrace (N17 podruhé), NQ 2010–11/2026", "cas": "2026-12-23T00:48:11+00:00"}
 {"typ": "otevreni", "dataset": "es_1m", "zona": "IS", "strategie": "S42", "prereg": "docs/strategie-s42-prereg.md", "commit": null, "uz_videno": true, "cas": "2026-12-23T00:48:31+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "IS", "strategie": "S43", "prereg": "None", "commit": null, "uz_videno": true, "cas": "2026-12-23T02:15:30+00:00"}
+{"typ": "navrh", "strategie": "S43", "pocet": 24, "duvod": "úpravy modelu vantxr na NQ 2010–2018 (filtr síly, stop, posun stopu)", "cas": "2026-12-23T02:15:33+00:00"}
