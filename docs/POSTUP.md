@@ -612,3 +612,10 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Kroky:** Duyův nápad → S33 ho na NQ netestovala → zámek plánu (c3dc29c) → 3 pravidla návratu × klidné/všechny dny na 2013–2018 → strop s dokonalým a uměle zlepšeným odhadem dne.
 - **Výsledek:** neprošlo nic, nejlepší čistě 0,36 a po 2016 nula. Rozhoduje kvalita odhadu dne (`docs/test-s51.md`).
 - **Zamítnuto:** ladit cíl a stop R1 na stejných datech; otevírat 2019+.
+
+## 23. 12. 2026 – N23: „Twin Continuation“ z TikToku (Duy 18:28)
+- **Kroky:** snímky videa → pravidla z kódu a 13 obchodů v obraze → digitalizace jeho křivky zisku a asi 550 nastavení podle podobnosti s ní → 12 losování na zamíchaných minutách (nula, jak má být) → zámek 6bda271 → jeden běh na NQ 2010–2026 → zámek 0c5a12a → stejný průlom na S&P, Dow a Russellu.
+- **Výsledek:** kopie sedí 13 z 13, test 1 z 5, `docs/test-n23.md`. N 533 → 562.
+- **Zamítnuto:** hledat chybějící filtr tak, aby vyšly i roky 2010–2017 (přeučení), a obchodovat 1 kontrakt na účtu 100 000 USD.
+- **Úpravy (Duy 18:52):** pět úprav s důvodem zamčeno předem, spuštěno na NQ a S&P jako kontrole. Žádná neprošla, nejblíž je menší stop (2 × ATR). N 562 → 574.
+- **Poučení:** poměrově navázaná data NQ nemají skutečné ceny, USD na kontrakt se musí počítat přes c_raw.

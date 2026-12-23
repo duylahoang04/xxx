@@ -117,6 +117,7 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | **Tým S14f + 5 strategií Vader (+ S43)** (`docs/test-tym.md`) | **NEPROŠLO 2/6.** Při stejném riziku od 2020 +13 / +23 % zisku, 2010–2019 −14 / −3 %, p 0,47 / 0,19. Výběr bez znalosti budoucnosti 1,01 proti S14f 1,14. Neladit. N 383. |
 | **N21 průlom prvních 30 minut NQ** (reel @thatonequant, vítěz ze 100 000 verzí, `docs/test-n21.md`) | **NEPROŠLO 0/5.** 2023–24 Sharpe 1,99 (tam vybráno), 2010–22 −0,43, 2025–26 0,03. Čísla z videa sedí, autor sám ukazuje přeučení. Ranní průlomy NQ uzavřené (S10, N20, N21). N 384. |
 | **N22 „kontext, místo, potvrzení“** (TikTok @tradingelder, návrat k včerejší value area, `docs/test-n22.md`) | **NEPROŠLO 0/5** na ES i NQ. Sharpe ES −1,68 / −1,25, NQ −0,61 / −0,54, prodělává i bez nákladů. Potvrzení podle skutečných nákupů a prodejů (BTC) oproti odhadu ze svíček nic nepřidá. Návraty k value area uzavřené (S26, N22). N 391. |
+| **N23 „Twin Continuation“** (TikTok @matfinaps, průlom swingu + ranní momentum na NQ, `docs/test-n23.md`) | **NEPROŠLO 1/5**, kopie ale sedí na 13 z 13 jeho obchodů. Po nákladech FTMO Sharpe 2010–17 −0,26, od 2018 1,58 (autor starší roky neukazuje). Se S14f korelace 0,34, přínos −0,38 / +0,42. Průlom na S&P od 2018 t 3,1, Dow a Russell slabé. Pět úprav průlomu neprošlo, nejlepší menší stop 2 × ATR (0,12 / 1,11, na S&P lepší v obou obdobích). Dál neladit, rozhodnou jen dny od 12/2026. N 574. |
 | S23 větší pozice ×1,5 v den reakce na výsledky 7 megafirem (`docs/test-s23.md`) | **KANDIDÁT**: 5/5 srovnání (2019+ 1,11→1,18 při 2× nákladech, challenge 61→63,5 %), DSR 0,68. Jen stín v paperu (`ucet_S23_pct`), rozhodne paper. N = 129. |
 | S22 S14f (opravený vstup) na zlatě (`docs/test-s22.md`) | **neprošla**: čistě 0,22 (poloviny −0,01/0,45), hrubě 0,88, 2× náklady −0,44. Zlato i Nikkei mají hrubý signál, ale náklady ho sní → rozhodne spread na FTMO. |
 | **S14f na zamčeném roce 12/2025–11/2026** (`docs/test-s14f-holdout.md`) | **POTVRZENO**: Sharpe 1,19 (2× náklady 1,11; NQ držení 0,28), interval −0,17–2,29. FTMO 0,5–0,75 % s R1+R2: +7,5/+11,4 %, DD −4,1/−6,2 %, fáze 1 nedokončena. Holdout spotřebován. |
@@ -216,7 +217,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - **Futures prop firmy** jsou pro S14f horší než FTMO 2-Step 100k: nejlepší +1,7 tis. vs. +8,7 tis. USD na účet za 24 měsíců (ODHAD).
 - **Spread US100 při otevření New Yorku** (16:00–16:15) 1,45 bodu, stejně jako Duyova měření. Nezměřený zůstává jen skluz.
 - **Nová cesta mimo trading:** turnaje předpovědí jen pro AI (Metaculus, zdarma). Bot je napsaný a vypnutý, rozhoduje Duy.
-- **Počet pokusů N se musí sčítat přes vlákna:** po sloučení S27, S40, SV1, SV2 a S33, S41 a ropy je N = 303 (s prvním pohledem S42 a s S43 329), s kryptem KR1, J1, Vader (N20), N21 a N22 je N = 527 (23. 12.). Registry při slučování spojit, nepřepisovat.
+- **Počet pokusů N se musí sčítat přes vlákna:** po sloučení S27, S40, SV1, SV2 a S33, S41 a ropy je N = 303 (s prvním pohledem S42 a s S43 329), s kryptem KR1, J1, Vader (N20), N21, N22, S51 a N23 je N = 575 (23. 12.). Registry při slučování spojit, nepřepisovat.
 - Lekce: spread změřit před zamčením nákladů; podezřele dobrý výsledek = nejdřív hledat chybějící data; víc než 5 velkých agentů naráz vyčerpá limit účtu.
 
 ### 5.11 Půl roku na FTMO (23. 12.)

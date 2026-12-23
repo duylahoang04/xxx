@@ -1,0 +1,46 @@
+{
+ "kopie": {
+  "2010-17": {
+   "obchodu_rocne": 124.5,
+   "uspesnost_pct": 59.9,
+   "ciste_bp": -1.25,
+   "sd_bp": 46.0,
+   "sharpe": -0.28,
+   "denni_vol_pct": 0.384
+  },
+  "2018+": {
+   "obchodu_rocne": 141.2,
+   "uspesnost_pct": 61.0,
+   "ciste_bp": 7.86,
+   "sd_bp": 60.4,
+   "sharpe": 1.58,
+   "denni_vol_pct": 0.356
+  },
+  "ciste_bp": 7.86,
+  "uspesnost_pct": 61.0,
+  "dnu_na_100": 178,
+  "propad_konec_pct": 8.1
+ },
+ "maly_stop": {
+  "2010-17": {
+   "obchodu_rocne": 126.8,
+   "uspesnost_pct": 48.5,
+   "ciste_bp": 0.8,
+   "sd_bp": 33.0,
+   "sharpe": 0.34,
+   "denni_vol_pct": 0.283
+  },
+  "2018+": {
+   "obchodu_rocne": 143.1,
+   "uspesnost_pct": 48.8,
+   "ciste_bp": 6.12,
+   "sd_bp": 49.6,
+   "sharpe": 1.53,
+   "denni_vol_pct": 0.293
+  },
+  "ciste_bp": 6.12,
+  "uspesnost_pct": 48.8,
+  "dnu_na_100": 176,
+  "propad_konec_pct": 6.1
+ }
+}

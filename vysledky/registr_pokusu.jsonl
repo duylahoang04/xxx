@@ -198,3 +198,16 @@
 {"typ": "otevreni", "dataset": "nq_1m", "zona": "IS", "strategie": "S51", "prereg": "None", "commit": null, "uz_videno": true, "cas": "2026-12-23T17:27:33+00:00"}
 {"typ": "navrh", "strategie": "S51", "pocet": 6, "duvod": "3 pravidla návratu na NQ × klidné/všechny dny, IS do 2018", "cas": "2026-12-23T17:27:36+00:00"}
 {"typ": "otevreni", "dataset": "nq_1m", "zona": "IS", "strategie": "S51", "prereg": "None", "commit": null, "uz_videno": true, "cas": "2026-12-23T17:27:50+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "OOS", "strategie": "N23", "prereg": "docs/test-n23-prereg.md", "commit": "6bda271d6a0b72678711ce19d13aba326be27348", "uz_videno": true, "cas": "2026-12-23T17:45:21+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "HOLDOUT", "strategie": "N23", "prereg": "docs/test-n23-prereg.md", "commit": "6bda271d6a0b72678711ce19d13aba326be27348", "uz_videno": true, "cas": "2026-12-23T17:45:21+00:00"}
+{"typ": "navrh", "strategie": "N23", "pocet": 25, "duvod": "24 nastavení okolí a obě části zvlášť (základ je v okolí)", "cas": "2026-12-23T17:45:21+00:00"}
+{"typ": "vysledek", "strategie": "N23", "dataset": "nq_1m", "zona": "OOS", "prereg": "docs/test-n23-prereg.md", "n": 559, "dni": 1757, "sharpe": 1.382, "latka_nahody": 1.36, "dsr": 0.523, "verdikt": "NEPROŠLO", "cas": "2026-12-23T17:45:29+00:00"}
+{"typ": "otevreni", "dataset": "es_1m", "zona": "OOS", "strategie": "N23T", "prereg": "docs/test-n23-trhy-prereg.md", "commit": "0c5a12a357c86fac35edf3e1e220455f855bc3f2", "uz_videno": true, "cas": "2026-12-23T17:46:24+00:00"}
+{"typ": "otevreni", "dataset": "ym_1m", "zona": "OOS", "strategie": "N23T", "prereg": "docs/test-n23-trhy-prereg.md", "commit": "0c5a12a357c86fac35edf3e1e220455f855bc3f2", "uz_videno": true, "cas": "2026-12-23T17:46:24+00:00"}
+{"typ": "otevreni", "dataset": "rty_1m", "zona": "OOS", "strategie": "N23T", "prereg": "docs/test-n23-trhy-prereg.md", "commit": "0c5a12a357c86fac35edf3e1e220455f855bc3f2", "uz_videno": true, "cas": "2026-12-23T17:46:24+00:00"}
+{"typ": "navrh", "strategie": "N23T", "pocet": 3, "duvod": "stejný průlom swingu na ES, YM a RTY, popis", "cas": "2026-12-23T17:46:24+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "OOS", "strategie": "N23U", "prereg": "docs/test-n23-upravy-prereg.md", "commit": "2f401a284bda3af35763ec66f045caa86897774b", "uz_videno": true, "cas": "2026-12-23T17:53:36+00:00"}
+{"typ": "otevreni", "dataset": "es_1m", "zona": "OOS", "strategie": "N23U", "prereg": "docs/test-n23-upravy-prereg.md", "commit": "2f401a284bda3af35763ec66f045caa86897774b", "uz_videno": true, "cas": "2026-12-23T17:53:36+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "HOLDOUT", "strategie": "N23U", "prereg": "docs/test-n23-upravy-prereg.md", "commit": "2f401a284bda3af35763ec66f045caa86897774b", "uz_videno": true, "cas": "2026-12-23T17:53:36+00:00"}
+{"typ": "navrh", "strategie": "N23U", "pocet": 12, "duvod": "5 úprav průlomu swingu + spojení dvou nejlepších, NQ a ES", "cas": "2026-12-23T17:53:36+00:00"}
+{"typ": "navrh", "strategie": "Twin stín", "pocet": 1, "duvod": "celá N23 se stopem 2 × ATR, očekávání pro paper", "cas": "2026-12-23T18:05:44+00:00"}
