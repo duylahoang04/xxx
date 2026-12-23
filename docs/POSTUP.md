@@ -496,6 +496,16 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Doplněk 1:39 (Duy: „udělali jsme test?“):** Nasdaq část rozluštěna přesně a puštěna na 2010–11/2026: od 2019 čistý Sharpe 0,84 na FTMO, korelace s S14f 0,25. Jen první pohled, řádný test čeká na OK.
 - **Zamítnuto:** kopírovat strategii; otevřít kvůli tomu holdout zlata 12/2025–11/2026.
 
+## Kronos: předpověď volatility NQ (23. 12. 2026)
+- Zadání Duye: stáhnout Kronos a zkusit ho. Modely mini a small z Hugging Face, počítáno na procesoru v cloudu asi hodinu.
+- Test jen na datech po konci tréninku modelu (od 7/2024), pravidla zapsána předem. Neprošel: k HAR přidá 0,6 až 1,8 %, laťka byla 5 %.
+  Detail `docs/test-kronos-volatilita.md`.
+
+## 23. 12. 2026 – Soud: doučit Kronos? (zadal Duy 3:35)
+- **Kroky:** změřen strop, tedy S14f s dokonalou předpovědí výkyvů (`scripts/strop_predpovedi_vol.py`) → obhájce a žalobce ve 2 kolech → soudce.
+- **Výsledek:** teď nedoučovat, jistota 85 %. Rozbor v `docs/test-kronos-volatilita.md`.
+- **Poučení:** před zlepšováním předpovědi nejdřív změřit, co by přinesla dokonalá.
+
 ## 23. 12. 2026 – S42: soud nad řádným testem Nasdaq části vantxr (zadání koordinátora 1:44)
 - **Kroky:** návrh předregistrace a kód → zkrácený soud (obhájce, žalobce, soudce; jedno kolo jako u S26) → verdikt **nespouštět**, jistota 80 %. Test neběžel.
 - **Proč:** známe už 0,84 a strážce dat chce při N = 303 asi 1,73; zdroj peněz je doložený jen pro posledních 30 minut dne; ani úspěch na ES, Dow a Russellu by strategii nedostal do paperu.

@@ -225,6 +225,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - Notion deník: odkaz výše. Paměť projektu (Claude): `/channel_private/` (project-goal, preferences, vysledky-testu).
 - Skills (18. 12.): 15 aktivních v `.claude/skills/` (vzorce quantdesk, riziko, Sharpe, Kelly, Monte Carlo, video). Přehled a katalog dalších: `docs/skills-prehled.md`.
 - Skills (23. 12.): přibyly `ponytail` (nejmenší změna kódu) a `residual-edge-analyzer` (alfa vs. držení trhu), 4 málo používané skryty kvůli tokenům. Headroom, omniroute a Kronos nepřidány, důvody v `docs/skills-prehled.md`.
+- Kronos (23. 12.): předpověď volatility NQ NEPROŠLA proti HAR (`docs/test-kronos-volatilita.md`), směr netestován. Soud: teď nedoučovat (85 %). Ostatní stažené skills: `sklad/INDEX.md`.
 
 ## 8. Otevřené otázky na Duye (stav 22. 12. 17:30)
 - Sloučit PR 57 a 58 (sekce 11)? Má být repo veřejné, nebo soukromé? Spustit bota na Metaculus?
