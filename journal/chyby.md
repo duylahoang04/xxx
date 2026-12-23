@@ -180,3 +180,5 @@ Jak to poznat příště: chtít roky před 2020, počet zkoušených variant a 
 - **Co:** skript bral sloupec `ciste` z `beh()`, který je bez páky. Skutečná S14f je `ciste * lev`. Test tak měřil jinou strategii než paper.
 - **Proč:** kontroloval jsem jen Sharpe (1,14 vypadal věrohodně), ne shodu po dnech.
 - **Změna:** každou řadu S14f před testem porovnat po dnech s `test_tym.s14f` (korelace 1,00), teprve pak spustit.
+
+- 23. 12. 2026 – **Deník paperu vynechal den 23. 12.** Kód hledal datum kdekoli v souboru a našel ho v poznámce o záloze. Opraveno: hledá se jen řádek tabulky, den doplněn. Výsledky ani report to neovlivnilo.

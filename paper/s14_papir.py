@@ -232,7 +232,7 @@ def zapis_md(v: dict) -> None:
         DENIK_MD.write_text("# Deník paper tradingu S14 (stínový, NQ, data Yahoo)\n\n"
                             "Pravidla: docs/strategie-s14-prereg.md. Vstup, když cena v půlhodině 10:00–15:30 NY vyjde z pásma šumu; "
                             "výstup pod VWAP/hranicí pásma nebo v 16:00.\n\n| Den | Obchody (směr: čistě bp) | Den čistě bp | Účet S14 | Nejhorší bod dne | Účet varianta A | Účet s R1+R2 |\n|---|---|---|---|---|---|---|\n")
-    if v["den"] in DENIK_MD.read_text():
+    if f"| {v['den']} |" in DENIK_MD.read_text():  # jen řádek tabulky, datum může být i v poznámce
         return
     ob = ", ".join(f"{'long' if o['smer'] > 0 else 'short'}: {o['ciste_bp']:+.1f}" for o in v["obchody"]) or "žádný signál"
     with DENIK_MD.open("a") as f:

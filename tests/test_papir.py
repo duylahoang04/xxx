@@ -79,3 +79,10 @@ def test_stred_prepocte_i_starsi_dny():
     d = pd.DataFrame(dict(ucet_CH_pct=[1.4273, 1.0], CH_k=[np.nan, P.CH_K])); x = P.ucet_ch(d)
     assert list(x.round(4)) == [round(P.CH_K, 4), 1.0] and P.CH_R1 == 0.015
     assert P.ucet_ch(d[["ucet_CH_pct"]]).iloc[0] == pytest.approx(P.CH_K)
+
+
+def test_denik_zapise_den_i_kdyz_je_datum_v_poznamce(tmp_path, monkeypatch):
+    import s14_papir as P
+    f = tmp_path / "denik.md"; f.write_text("Poznámka: záloha-2026-12-23\n| Den |\n"); monkeypatch.setattr(P, "DENIK_MD", f)
+    v = dict(den="2026-12-23", obchody=[], ciste_bp=0., ucet_pct=0., nejhorsi_ucet_pct=0., ucet_A_pct=0., ucet_R12_pct=0., R1_zasah=False, R2_polovina=False)
+    P.zapis_md(v); P.zapis_md(v); assert f.read_text().count("| 2026-12-23 |") == 1
