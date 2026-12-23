@@ -531,3 +531,10 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 
 ## 23. 12. 2026 – Revize rozboru 6 YouTube kanálů novějším modelem
 - Závěry porovnány s výtahy videí a s testem S26. Hlavní závěr drží, 7 oprav odůvodnění (payday, „3×“, domyšlená příčina ztráty účtů…), doporučení zbytek videí nesledovat. `docs/videa-6-kanalu.md`.
+
+## 23. 12. 2026 – proč máme zatím jen S14f a co zvedne zisk (Duy 7:23)
+- **Podklady:** tabulka testů v MOZEK §5.2, `knihovna/vyzkum/2026-12-22-doplnek-matematika.md`, spojení denních výsledků S14f, S43, S27 a DAX za 2019–11/2026 (přehled už viděných dat, N se nemění).
+- **Proč ostatní padly:** náklady sní hrubý signál (Nikkei 0,95 → −1,03, zlato 0,88 → 0,22), efekt po zveřejnění zmizel (S28 1,61 → −0,38), nebo výhoda nikdy nebyla (9 208 kombinací na BTC).
+- **Laťka:** DSR ≥ 0,95 při N přes 200 je pro druhý model skoro zákaz, model s pravým Sharpe 1,0 projde za 10 let dat v 6 % případů. Neprošla jí ani S14f (0,82).
+- **Páky na funded účtu (ODHAD, denní vol 0,75 %, Sharpe S14f 0,8, před dělením, bez pádů účtu):** 100k ≈ 9 500 USD ročně; lepší provedení +0,12 Sharpe ≈ +1 400; druhý model typu S43 ≈ +1 200 (výhoda S43 po srážce na polovinu) až +3 800 (jak naměřeno); kapitál 400k ≈ +28 500.
+- **Chybí:** informace mimo cenu na levném trhu FTMO (počasí → plyn byl jediný nový signál, který se na neviděných letech zopakoval, 0,76 → 0,75, ale plyn je na FTMO drahý), férový test druhého modelu, změřený skluz, kapitál.
