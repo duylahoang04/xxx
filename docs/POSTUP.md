@@ -436,6 +436,17 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Vesmír:** top 10 podle tehdejšího obratu (`scripts/krypto_vesmir.py`). Akcie a kovy, které Binance přidává od konce 2025, jsou ručně vyřazené.
 - **KR1** (při zámku S33) zámek 684d2d9: nohy neprošly, součet K KANDIDÁT. Zamítnuto při vývoji: funding (3 % ročně v 2026), carry mezi mincemi, denní obrat, hodiny dne. `docs/test-kr1.md`. N = 348 před sloučením vláken.
 
+### Futures prop firmy (Duy 10:04 přes HLAVNÍ CHAT)
+- Pravidla a poplatky staženy z webů Topstep, Lucid a FTMO Futures (`docs/futures-prop-pravidla.md`), plán napsán před výpočtem. Simulace na celé mikro kontrakty, s výplatami a poplatky, 24 měsíců.
+- **Výsledek:** FTMO 2-Step 100k vychází lépe než všech 12 futures účtů, i při drahých nákladech a nejlepší velikosti (`docs/sim-futures-prop.md`). Ověřeno nezávislým přepisem. Signály se neměnily, N zůstává 212.
+- Duy 10:37: stíny S30 a S32 z paperu pryč, hledá se model na klidné dny.
+
+### S33: model, který doplní S14f (Duy 10:37 a 10:42, „maximum effort“)
+- **Kroky:** podmínky zamčené předem, 8 rodin po 4–10 variantách, každá rodina zapsaná v gitu před výpočtem, jen data do 2018. Tři rodiny počítali agenti, zbytek hlavní relace. Soud (obhájce, žalobce, soudce) nad jedinou stopou, ropou.
+- **Výsledek:** neprošlo nic, 53 variant, `docs/test-s33.md`. Ropa odložena, data od 2019 neotevřena. N = 274.
+- **Nová data zdarma:** minutové ceny všech amerických akcií a fondů 1992–3/2026 (Hugging Face mito0o852/OHLCV-1m, licence neuvedena, jen výzkum), denní indexy opčních strategií Cboe, ropa HistData od 11/2010, živé spready FTMO na ftmo.com/en/symbols.
+- **Zamítnuto:** otevřít data ropy 2019+ bez účtu, kde by se dala obchodovat.
+
 ## 22. 12. 2026 10:25 – S27 na roce 2026 (Duy: „Ano, jednou a beze změny pravidel“)
 - Čtení výsledku zamčeno předem (ca7e262), jeden běh, kontrola minulosti i druhý výpočet sedí. 5 nocí, −0,8 %, součet se S14f 0,98 vs 1,06. Uzavřeno jako doplněk. `docs/test-s27.md`.
 - Opravena drobná chyba v `strazce_dat.py stav` (padal na záznamech bez zóny).

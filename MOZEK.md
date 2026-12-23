@@ -102,6 +102,7 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | **S32 = S14f s velikostí podle síly dne a směru noci** (0,5× až 1,5×, `docs/test-s32.md`) | Vybráno na 7 cizích trzích (p 0,002), ne na Nasdaqu. NQ 2019–11/2026 Sharpe **1,36 vs 1,23**, celé 1,43 vs 1,19, lepší i při 2× nákladech a po zveřejnění studie. **Zamčený test ale 3/6 → neprošla** (p 0,14, propad 20,7 vs 19,7 %, challenge po srážce 62,4 vs 63,4 %; rok 2025 −0,59 vs 0,30). Základ zůstává S14f, S32 stín v paperu, nepřelaďovat. **N = 212.** Nižší náklady (0,375 b místo 0,975 b, futures) by S14f zvedly na 1,35. |
 | **KR1 krypto top 10** (trend, nákup po likvidacích, short nových mincí proti BTC, `docs/test-kr1.md`) | Nohy samy **neprošly** (OOS 0,11 / 1,50 a pak 0,12 v zamčeném roce / 0,56). Součet K **KANDIDÁT**: 2024–11/2025 1,16, 12/2025–11/2026 1,05, korelace s S14f 0,07, ale DSR 0,03–0,08, bez 10 nejlepších dnů 0,20 a na FTMO nejde (swap 30 % ročně). Do paperu ne. **N = 348** (před sloučením vláken). Test vždy na tehdejší top 10, ne dnešní (trend 1,43 vs 0,64). |
 | **TikTok 10 signálů** (N19) | Pravda: na BTC 42–56 % správně, po poplatku 0 ziskových; na indexech a zlatu ~50 %. AI „Theta“ 74 % = nejspíš únik dat. |
+| **S33 = hledání doplňku S14f** (8 rodin, 53 variant, `docs/test-s33.md`) | **Neprošlo nic** (výběr na datech do 2018). Sázka na klid nevydělává přes cenu ani přes prodej opcí. Jediná stopa ropa WTI uvnitř dne: hrubě 1,4, na burze 0,6–0,8, na FTMO −0,95 (spread 8 centů). Odloženo soudem, data od 2019 neotevřena. N 274. |
 | S23 větší pozice ×1,5 v den reakce na výsledky 7 megafirem (`docs/test-s23.md`) | **KANDIDÁT**: 5/5 srovnání (2019+ 1,11→1,18 při 2× nákladech, challenge 61→63,5 %), DSR 0,68. Jen stín v paperu (`ucet_S23_pct`), rozhodne paper. N = 129. |
 | S22 S14f (opravený vstup) na zlatě (`docs/test-s22.md`) | **neprošla**: čistě 0,22 (poloviny −0,01/0,45), hrubě 0,88, 2× náklady −0,44. Zlato i Nikkei mají hrubý signál, ale náklady ho sní → rozhodne spread na FTMO. |
 | **S14f na zamčeném roce 12/2025–11/2026** (`docs/test-s14f-holdout.md`) | **POTVRZENO**: Sharpe 1,19 (2× náklady 1,11; NQ držení 0,28), interval −0,17–2,29. FTMO 0,5–0,75 % s R1+R2: +7,5/+11,4 %, DD −4,1/−6,2 %, fáze 1 nedokončena. Holdout spotřebován. |
@@ -217,10 +218,13 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - Zveřejnění repa pro kamaráda (veřejná kopie `mf-millionaire-trading-verejne`, odloženo).
 
 ## 9. Další krok k cíli (stav 22. 12. 2026, 2:30)
-**Nejnovější (22. 12. noc):** přehled roku a model S30 pro Duye https://claude.ai/artifact/PTncr8juYvd5j8Vg6svckV. S30 běží jako stín vedle S14f (`paper/s30_papir.py`).
+**Nejnovější (22. 12. noc):** přehled roku a model S30 pro Duye https://claude.ai/artifact/PTncr8juYvd5j8Vg6svckV. 
 Report S30 po letech a měsících (22. 12., stejná podoba jako report S14f): https://claude.ai/artifact/NWavobpxGZ8HzBMhrbhY6S (`scripts/report_s30.py`).
-**Základ zůstává S14f s novými pravidly rizika** (56 → 63 % do roka s opakováním po srážce, úplná data S31), S30 je jen stín: 1,25 % / 1,00 %, polovina na posledních 2 % před cílem, stop −2 % (`docs/pravidla-rizika-s30.md`). Váhy ani okna nepřelaďovat.
-**S32 (22. 12. dopoledne):** zvětšení silných dnů vypadá líp, zamčený test neprošlo, rozhodne paper (`paper/s32_papir.py`). Nové úpravy S14f vybírat jen na cizích trzích (`docs/vyvoj-s32-plan.md`).
+**Základ zůstává S14f s novými pravidly rizika** (56 → 63 % do roka s opakováním po srážce, úplná data S31), S30 vypnutá: 1,25 % / 1,00 %, polovina na posledních 2 % před cílem, stop −2 % (`docs/pravidla-rizika-s30.md`). Váhy ani okna nepřelaďovat.
+**S32 (22. 12. dopoledne):** zvětšení silných dnů vypadá líp, zamčený test neprošlo.
+**S30 a S32 vypnuté z paperu (Duy 22. 12. 10:37):** do paperu jde jen model, který projde testem, přežije pokus o zabití a doplňuje slabiny S14f (klidné dny).
+**S33 (22. 12. odpoledne):** doplněk S14f se nenašel. Ztráta v klidných dnech je cena za velké dny, ne chyba. Další doplněk hledat podle společného účtu a skutečných spreadů FTMO, ne podle klidných dnů.
+**Futures firmy (`docs/sim-futures-prop.md`):** pro S14f horší než FTMO 2-Step 100k (nejlepší +1,7 tis. vs. +8,7 tis. USD za 24 měsíců na účet). Nové úpravy S14f vybírat jen na cizích trzích (`docs/vyvoj-s32-plan.md`).
 **Nová cesta mimo prop firmu (22. 12. odpoledne):** turnaje, kde předpovídá jen AI (Metaculus, zdarma, další sezona nejspíš v lednu 2027). Důkaz dovednosti AI za jednu sezonu, peníze malé. Bot `prognozy/bot.py` je připravený
 a vypnutý, chybí účet a klíče od Duye (jen do GitHub Secrets). Přehled platforem `knihovna/vyzkum/2026-12-22-jina-hra.md`. Držení plynu a měn přes noc na FTMO zabíjí swap.
 Štěstí bez výhody do roka s opakováním je 31–38 %, ne 15 % (`docs/politika-challenge-s30.md`).
@@ -233,7 +237,7 @@ https://claude.ai/artifact/7icTHboT48ZikbMhwz99pt, graf obchodů na svíčkách 
 **Paper opraven 22. 12.** (náklad 0,975 b/stranu, challenge 1,25 % vol, očekávání 4,1 bp a Sharpe 1,02): `paper/README.md`.
 **Pořadí teď:** (1) spread ověřen 1,45 (20:15 i 21:32) → HOTOVO; (2) paper S14f ≥ 100 obchodů; (3) ~~dotaz na konzistenci~~ vyřešeno;
 (4) druhá nezávislá strategie jen ze studií (drift před FOMC, noc vs den, obrat po extrémních dnech), žádné další filtry na S14f;
-(5) challenge až po paperu, rozhoduje Duy. Volitelně: simulace S14f podle pravidel futures prop firem (Topstep, Tradeify, Lucid).
+(5) challenge až po paperu, rozhoduje Duy.
 **Pravidla FTMO v provozu S14f:** pátek/před svátkem bez vstupu od 15:00 ET, FOMC flat od 13:30 ET; stop jako příkaz v MT5; velikost ručně nepřifukovat. Slabina: dekáda 2010–19 slabá, propad trval ~4,7 roku → na FTMO malá velikost + R2.
 **Zabijácké testy S14f** (`docs/zabij-s14f.md`): přežije náklady do 3× (2019+), zpoždění, sousední parametry, krize; padá při plnění za nejhorší cenu minuty → měřit skluz na FTMO, laťka ≤ ~1,1 bodu/stranu.
 **Strážce dat** (`docs/strazce-dat.md`): každý test přes `scripts/strazce_dat.py`; NQ IS/OOS/HOLDOUT už viděné → nanejvýš KANDIDÁT, potvrdit v paperu.
