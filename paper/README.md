@@ -33,3 +33,8 @@ Skripty `s30_papir.py` a `s32_papir.py` zůstávají jen kvůli dohledatelnosti 
 ## Stín S43 (od 23. 12. 2026, Duy schválil 3:21)
 Upravený model vantxr (`docs/test-s43.md`), výjimka z pravidla výše, protože testem neprošel. `s43_papir.py` volá `s14_papir.py` na konci, výsledky jsou v `/mnt/project-files/paper/s43_dny.csv`.
 Podmínky konce jsou v `docs/test-s43.md`, skript je hlásí sám. Hlídá ho `tests/test_s43_papir.py`.
+
+## Denní report s grafy (od 23. 12. 2026, Duy 3:22)
+`python3 paper/report_papir.py` po `s14_papir.py`. Stránka: https://claude.ai/artifact/JjsuoE12jhoBkEnkKzwcak (stejný odkaz každý den, aktualizuje naplánovaná úloha ve 22:17).
+- Šablona `report_sablona.html`, hotová stránka `/mnt/project-files/paper/report.html`, uložené dny `/mnt/project-files/paper/report/DEN.json` (den se počítá jednou, pro přepočet soubor smaž).
+- Účet S14f je režim challenge (`ucet_CH_pct`), S43 riskuje 0,5 % na obchod. Časy a ceny obchodů se kontrolují proti deníku, hlídá to `tests/test_report_papir.py`.

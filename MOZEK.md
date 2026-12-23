@@ -252,7 +252,7 @@ a vypnutý, chybí účet a klíče od Duye (jen do GitHub Secrets). Přehled pl
 Štěstí bez výhody do roka s opakováním je 31–38 %, ne 15 % (`docs/politika-challenge-s30.md`).
 Strážce: laťka nikdy neklesá, varianty z návrhu se počítají do N přes `navrh()`.
 **Dokumenty pro Duye:** report S14f https://claude.ai/artifact/EtBEghceBfbx4b2JYrGjb2, kompletní popis strategie + verze pro kamaráda
-https://claude.ai/artifact/7icTHboT48ZikbMhwz99pt, graf obchodů na svíčkách https://claude.ai/artifact/QhNgewiLQDEup25FomhW9q
+https://claude.ai/artifact/7icTHboT48ZikbMhwz99pt, graf obchodů na svíčkách https://claude.ai/artifact/QhNgewiLQDEup25FomhW9q, denní report paper tradingu https://claude.ai/artifact/JjsuoE12jhoBkEnkKzwcak (aktualizuje se po–pá po 22:17)
 (zdroj `/mnt/project-files/vizualizace/`). Víc prop účtů a časové limity: `docs/prop-firmy-vice-uctu.md`.
 **Živé signály (21. 12. 23:50):** `mt5/S14f_signaly.mq5` = indikátor pro MT5 na Duyově Macu, jen push zprávy na mobil, nic neobchoduje. Návod
 `docs/mt5-signaly-navod.md`. ODLOŽENO (22. 12.): Duy teď nechce nic instalovat ani zadávat; vrátit se k tomu i k měření skluzu před koupí challenge.
