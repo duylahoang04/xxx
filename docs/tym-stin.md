@@ -14,7 +14,7 @@ Nic se neobchoduje. Kód `paper/tym_papir.py`, podíly a čísla backtestu `pape
 | Tým ročně / Sharpe / propad | 8,6 % / 0,71 / −15,2 % | 20,7 % / 1,74 / −11,8 % |
 | S14f ročně / Sharpe / propad | 15,4 % / 1,16 / −19,8 % | 13,6 % / 1,14 / −15,6 % |
 
-Čísla se od `docs/test-tym2.md` trochu liší, protože podíly jsou tady pevné a Twin nevynechává průlom, když zároveň běží ranní část.
+Čísla se od `docs/test-tym2.md` trochu liší, protože podíly jsou tady pevné a Twin průlom vynechá, když mu zrovna běží ranní obchod (stín má jen jednu pozici, test pouštěl průlom samostatně).
 
 ## Kdy se rozhodne
 1. **Konec hned:** propad účtu od maxima 14,8 %. Tak hluboko by se podle backtestu dostal do 250 dnů jen v 1 % případů.

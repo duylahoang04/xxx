@@ -639,3 +639,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Kroky:** Duyův nápad použít AI starší než testovaná data. Titulky z GDELT před otevřením, Qwen3-30B (duben 2025) odhadla 570 dnů na procesoru, pravidla zamčená předem, pak jedno vyhodnocení a nezávislý přepočet.
 - **Výsledek:** AI velké dny nepoznala (AUC 0,46) a S14f zhoršila (Sharpe 0,35 → 0,26). Číselný model bez AI 0,70, laťku těsně netrefil. Podrobnosti `docs/test-velky-den.md`, report https://claude.ai/artifact/FEX4MGVpdWXP92GNEP1Az1
 - **Zamítnuto:** měnit zadání AI a zkoušet znovu na stejných měsících; dnešní AI na minulosti (zná ji z tréninku).
+
+## 23. 12. 2026, 21:30 – stín „Tým“: S14f + Twin + S43 na jednom účtu
+- **Kroky:** Duy schválil kartou → pevné podíly podle rizika 2019–11/2026 (`paper/tym_papir.py`), kontrola proti řadám z `test_tym2` (shoda 1,00 / 1,00 / 0,96) → pravidla zamčená v `docs/tym-stin.md` před první seancí 24. 12. → čtvrtá čára v denním reportu, testy.
+- **Rozdíl 0,96 u Twin:** test pustil průlom samostatně (1 507 dnů s obchodem), paper ho bere z celého bota, který má jen jednu pozici, takže když běží ranní obchod, průlom se vynechá (1 442 dnů). Liší se 70 dnů z let 2011–2026.
+- **Zamítnuto:** společný denní stop −1,5 %. Se stopem vycházel backtest líp (Sharpe 2,05 proti 1,74), ale počítal by se ideálně, bez skluzu a bez stavu účtu během dne.
