@@ -60,7 +60,7 @@ Výhoda zlata existuje jen v prudkém růstu zlata 2025. Přesný vstup do zlata
 | 2019–11/2026 | 1,28 | 1,00 | **0,84** (t 2,4) |
 
 Kontroly s náklady FTMO od 2019: vstup o minutu později 0,68; dvojnásobné náklady 0,40; bez 10 nejlepších dnů 0,64. Korelace s S14f 0,25. Spojení 50:50 se S14f: Sharpe 1,34 vs 1,28 (S14f tu má starý nižší náklad), propad −12,8 vs −20,1 denních σ, p 0,38 = zlepšení není prokázané.
-**Není to důkaz:** bez předregistrace, na viděných datech NQ, při N ≈ 280 pokusech t 2,4 nestačí. Soud 23. 12. řádný test (S42) nedoporučil spouštět: laťka chce ~1,73 a není doložené, kdo ráno prodělává (`runs/S42-soud/verdikt.md`). Do N přičten 1.
+**Není to důkaz:** bez předregistrace, na viděných datech NQ, při N ≈ 280 pokusech t 2,4 nestačí. Soud 23. 12. řádný test (S42) nedoporučil spouštět: laťka chce ~1,73 a není doložené, kdo ráno prodělává (`runs/S42-soud/verdikt.md`). Do N přičten 1. Upravená verze S43 (jen silné dny) na přání Duye: 2019–11/2026 čistě 1,05, neprošla 3/5, `docs/test-s43.md`.
 
 **Pomůže to k projití challenge?** Zlato ne, Nasdaq část možná jako doplněk S14f. Oprava staršího zápisu níže: směrodatná chyba Sharpe 2,34 za 431 dní je 0,77 (ne 1,5); 95% interval 0,8–3,8.
 

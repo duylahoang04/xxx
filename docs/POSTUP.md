@@ -502,3 +502,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Poučení:** před psaním testu nejdřív spočítat, jestli už známá čísla vůbec můžou splnit laťku. Kritérium vymyšlené po výsledku (náklady přepočtené na dnešní poměr) není slepé.
 - **Záznam v registru** „otevreni es_1m IS“ s `commit: null` (23. 12. 0:48 UTC) vznikl při zkoušce, že zámek drží. Skript skončil chybou na zamčené zóně dřív, než načetl data. Nemazat.
 - Zóny ES 1m doplněny do `config/zony_dat.json` (do 11/2025 viděné S14b a SV1, rok 12/2025–11/2026 zamčený). N = 304.
+
+## 23. 12. 2026 – S43: upravený model vantxr (Duy 3:14 „zkus to“)
+- **Kroky:** 24 variant jen na 2010–2018 s pravidlem výběru daným předem → vybrán filtr 0,3 rozpětí, ostatní beze změny → zámek 78961ed → jeden běh 2019–11/2026 → srovnání se S14f → pokus o zabití. Soud se před testem znovu nedělal, Duy rozhodl po verdiktu S42.
+- **Výsledek:** 3/5, neprošla. Čistý Sharpe 1,05, spolu se S14f 1,38 (p 0,13), DSR 0,44. `docs/test-s43.md`.
+- **Zamítnuto:** širší stop (0,5 a 0,75) a zrušení posunu stopu, na 2010–2018 horší. Další varianty se nedělají, filtr je na kraji mřížky a hledání dál by bylo ladění.

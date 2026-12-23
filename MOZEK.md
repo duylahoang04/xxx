@@ -103,6 +103,7 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | **S33 ropa uvnitř dne, pravidla S14f** (`docs/test-s33.md`) | **neprošla 1/6**: hrubý Sharpe 1,37 do 2018, ale −0,38 v letech 2019–11/2026 (čistě −1,17). Uzavřeno. Předtím 53 variant doplňku S14f bez úspěchu. N = 278. |
 | **S41 počasí na topném oleji, kukuřici a sóji** (`docs/POSTUP.md`) | zamítnuto ve vývoji 2010–19: součet −0,18. |
 | **S42 ranní směr podle VWAP na NQ** (pravidlo z TikToku vantxr, `runs/S42-soud/verdikt.md`) | **zamítnuto soudem před testem** 23. 12.: první pohled 2019–11/2026 čistě 0,84, laťka chce ~1,73; není doložené, kdo ráno prodělává; výsledek by nic nezměnil. +1 do N za první pohled (304). |
+| **S43 upravený model vantxr** (jen dny, kdy je cena v 9:34 aspoň 0,3 rozpětí od VWAP; `docs/test-s43.md`) | **neprošla 3/5**: 2019–11/2026 čistě 1,05 (S14f 1,06), 2× náklady 0,87, DSR 0,44. Korelace s S14f 0,19, spolu 1,38, ale p 0,13. Vydělává ve stejných velkých dnech jako S14f. Neladit, N = 329. |
 | **S32 = S14f s velikostí podle síly dne a směru noci** (0,5× až 1,5×, `docs/test-s32.md`) | Vybráno na 7 cizích trzích (p 0,002), ne na Nasdaqu. NQ 2019–11/2026 Sharpe **1,36 vs 1,23**, celé 1,43 vs 1,19, lepší i při 2× nákladech a po zveřejnění studie. **Zamčený test ale 3/6 → neprošla** (p 0,14, propad 20,7 vs 19,7 %, challenge po srážce 62,4 vs 63,4 %; rok 2025 −0,59 vs 0,30). Základ zůstává S14f, S32 stín v paperu, nepřelaďovat. **N = 212.** Nižší náklady (0,375 b místo 0,975 b, futures) by S14f zvedly na 1,35. |
 | **SV1 = strategie z Duyových videí** (`docs/test-sv1-videa.md`) | **Neprošlo.** Nákup propadu nad 200denním průměrem na 4 US indexech 5/7: čistý Sharpe 0,44 (2010–2026), korelace s S14f −0,09, nejlepší tvar doplňku, ale slabý. Rotherův VWAP scalping na ES prodělává ve všech 9 variantách i s jeho filtrem VIX (44–54 % výher místo 75–80 %). GARCH video = velikost pozice, tu máme. |
 | **SV2 = lineární regrese slabých signálů** (nápad z Quant Model Tier Listu, `docs/test-sv2-regrese.md`) | **neprošla 2/7**: čistý Sharpe 0,09, 98 % dnů long, tedy držení indexu mínus swap. S S14f horší (1,06 vs 1,19). N = 237 na větvi HLAVNÍ CHAT, vlákna se musí sečíst. |
@@ -204,7 +205,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - **Futures prop firmy** jsou pro S14f horší než FTMO 2-Step 100k: nejlepší +1,7 tis. vs. +8,7 tis. USD na účet za 24 měsíců (ODHAD).
 - **Spread US100 při otevření New Yorku** (16:00–16:15) 1,45 bodu, stejně jako Duyova měření. Nezměřený zůstává jen skluz.
 - **Nová cesta mimo trading:** turnaje předpovědí jen pro AI (Metaculus, zdarma). Bot je napsaný a vypnutý, rozhoduje Duy.
-- **Počet pokusů N se musí sčítat přes vlákna:** po sloučení S27, S40, SV1, SV2 a S33, S41 a ropy je N = 303 (s prvním pohledem S42 304), krypto KR1 se teprve přičte. Registry při slučování spojit, nepřepisovat.
+- **Počet pokusů N se musí sčítat přes vlákna:** po sloučení S27, S40, SV1, SV2 a S33, S41 a ropy je N = 303 (s prvním pohledem S42 a s S43 329), krypto KR1 se teprve přičte. Registry při slučování spojit, nepřepisovat.
 - Lekce: spread změřit před zamčením nákladů; podezřele dobrý výsledek = nejdřív hledat chybějící data; víc než 5 velkých agentů naráz vyčerpá limit účtu.
 
 ## 6. Data
