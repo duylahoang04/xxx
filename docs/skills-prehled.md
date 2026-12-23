@@ -66,3 +66,36 @@ Verze (commit při stažení):
 - himself65/finance-skills: a085078
 - kalil0321/reverse-api-engineer: 3e14ceb
 - vercel-labs/skills: 97dc068
+
+# Druhá várka: 7 repozitářů (23. 12. 2026)
+Hlavní otázka Duye: co ušetří tokeny a limit, zrychlí práci a pomůže projektu. Rozsah čtení: u všech README a seznam skills, celé texty jen
+u kandidátů. Hledání nebezpečných příkazů ve složkách se skills nenašlo nic podezřelého. Licence MIT nebo Apache 2.0.
+
+| Repozitář | Verdikt | Proč |
+|---|---|---|
+| DietrichGebert/ponytail (`c018488`) | **Přidáno** (hlavní skill) | Nejmenší změna kódu, která úkol vyřeší. Autorův benchmark (39 úloh, stejný typ modelu): −45 % výstupních tokenů, −26 % ceny, −41 % času. U nás neměřeno. Ostatních 6 skills a lišta vynechány. |
+| tradermonty/claude-trading-skills (`5517195`) | **Přidán 1 z 87** (`residual-edge-analyzer`) | Měří, zda strategie vydělává víc než držení trhu. Většina ostatních hledá americké akcie, část chce placené API (FMP). `backtest-expert`, `trading-strategy-auditor` a `strategy-research-journal` kryje náš soud, nezávislý audit a strážce dat. |
+| iamneilroberts/claude-skills (`f8896df`) | **Převzata pravidla**, skills ne | `llm-tools`: velké čtení dát levnému modelu → pravidlo v CLAUDE.md (u nás Haiku, bez cizí služby). Předávání mezi sessions už řeší MOZEK.md. |
+| headroomlabs-ai/headroom (`28b0393`) | **Nepřidáno** | Změřeno na našich souborech (viz níže). V cloudu navíc nejde vložit mezi Claude a server. |
+| NVIDIA/SkillEvaluator (`54511aa`) | **Jednorázově použito** | Bodová kontrola skills bez klíče: ponytail 88,5, residual-edge-analyzer 84,5, soud 82,2, quant 78,2 (hranice 70). Hodnotí formu, ne užitek. Spouštět jen při psaní nového skillu. |
+| shiyu-coder/Kronos (`67b630e`) | **Odloženo jako nápad** | Model předpovídající svíčky, není to skill. Váhy jdou z cloudu stáhnout. Test jen s předregistrací a na datech po natrénování modelu. Smysl by měl hlavně pro předpověď volatility. |
+| ChrisCompton/omniroute (`515674b`) | **Zamítnuto** | Přesměruje Claude na jiné modely přes cizí účty, maskuje klienta kvůli „account flagging“. Riziko zablokování účtu a úniku dat, slabší modely. |
+
+**Headroom 0.46.0, tokeny před → po** (`compress()`, tokenizér gpt-4o): MOZEK.md 12 243 → 12 243, skript 3 358 → 3 358, výpis hledání
+9 386 → 8 270, registr pokusů jako JSON pole 9 320 → 5 822, CSV kalendář 5 431 → 61 (to už jsou zahozené řádky, pro čísla nebezpečné).
+S názvem modelu Claude nezkrátil z našich souborů nic.
+
+**Úspora hned v tomto repu:** čtyři málo používané skills (`options-payoff`, `yfinance-data`, `reverse-api-engineer`, `find-skills`) mají
+`disable-model-invocation: true`, takže se jejich popis nenačítá. Popisy dvou nových skills jsou zkrácené a česky.
+
+**Největší úspora (udělá jen Duy v nastavení projektu):** odpojit `ai-obchodni-tym` a `ecc`. Jejich pravidla a popisy agentů (~14 tisíc znaků,
+ODHAD 4 tisíce tokenů) se načítají do každého vlákna, i když je nepoužíváme.
+
+**První použití `residual-edge-analyzer` na S14f** (2019–11/2026, 1 907 dní, čisté výnosy `vysledky/s14f_dny_2010_2026.csv` s nízkým modelem
+nákladů, už viděná data, žádná nová varianta, N se nemění): beta −0,01, alfa 11,4 % ročně, HAC t 4,5, R² 0,002. Stejný závěr jako nezávislý
+audit (beta −0,04, t 3,1): zisk není jen růst Nasdaqu. Není to důkaz do budoucna.
+
+## Doplnění 23. 12. 2026: Duy chce uložit i zbytek
+Verdikty výše zůstávají jako doporučení, ale Duy rozhodl stáhnout vše. Skills jsou ve `sklad/` (rejstřík `sklad/INDEX.md`, nenačítají se do vláken),
+úplné kopie všech 7 repozitářů a modely Kronos v souborech projektu `/mnt/project-files/sklad/`. Omniroute je jen uložený, nespouští se a žádné účty
+se k němu nepřipojují. Kronos: běží v cloudu na procesoru, první test předpovědi volatility viz `docs/kronos-volatilita-prereg.md`.

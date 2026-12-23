@@ -35,6 +35,8 @@ ARCHIV = SLOZKA / "nq_yahoo_1m.parquet"
 DENIK_OBCHODY = SLOZKA / "s14_obchody.csv"
 DENIK_DNY = SLOZKA / "s14_dny.csv"
 DENIK_MD = SLOZKA / "denik.md"
+ROLOVANI = SLOZKA / "rolovani.csv"  # nalezené přechody NQ=F na další kontrakt (čas UTC, poměr nové/staré ceny)
+ROL_PRAH = 0.004  # skok prémie futures nad indexem za minutu; 14. 12. 2026 byl 103 bp, běžné minuty nejvýš 19 bp
 KONFIG = K / "paper" / "konfigurace.json"
 _KONF = json.loads(KONFIG.read_text())
 NAKLAD_TICKY = _KONF["naklad_bodu_na_stranu"] / s14.TICK  # tick = 0,25 bodu; od 22. 12. 2026 spread FTMO + skluz (audit)
@@ -76,6 +78,40 @@ def aktualizuj_archiv() -> pd.DataFrame:
     novy = novy[~novy.index.duplicated(keep="last")].sort_index()
     novy.to_parquet(ARCHIV)
     return novy
+
+
+def najdi_rolovani(m: pd.DataFrame, ndx: pd.DataFrame) -> pd.Series:
+    """Yahoo při přechodu na další kontrakt nic neočistí a cena NQ skočí asi o 1 %. Pozná se to jen proti indexu ^NDX,
+    protože samotná cena se o 1 % za minutu občas pohne i doopravdy. Vrací čas → poměr nové/staré prémie."""
+    x = pd.concat([m.c.rename("nq"), ndx.c.rename("ndx")], axis=1, sort=True).dropna()
+    b = x.nq / x.ndx
+    skok = b.pct_change().abs() > ROL_PRAH
+    return pd.Series({t: b[t:].iloc[:5].median() / b[:t].iloc[-6:-1].median() for t in b.index[skok]}, dtype=float)
+
+
+def bez_rolovani(m: pd.DataFrame, rol: pd.Series | None = None) -> pd.DataFrame:
+    """Ceny před přechodem přepočte na úroveň nového kontraktu. Archiv na disku zůstává surový."""
+    if rol is None:
+        rol = pd.read_csv(ROLOVANI, index_col=0, parse_dates=True).pomer if ROLOVANI.exists() else pd.Series(dtype=float)
+    m = m.copy(); sl = ["o", "h", "l", "c"]
+    for t, k in rol.items():
+        m.loc[m.index < t, sl] = m.loc[m.index < t, sl] * k
+        if t in m.index:
+            m.loc[t, ["o", "h", "l"]] = m.loc[t, "c"]  # minuta přechodu míchá oba kontrakty
+    return m
+
+
+def aktualizuj_rolovani(m: pd.DataFrame) -> None:
+    ted = int(time.time())
+    kusy = [stahni_yahoo(od, min(od + 7 * 86400, ted), "%5ENDX") for od in range(ted - 6 * 86400, ted, 7 * 86400)] if ROLOVANI.exists() else \
+           [stahni_yahoo(od, min(od + 7 * 86400, ted), "%5ENDX") for od in range(ted - 29 * 86400, ted, 7 * 86400)]
+    n = pd.concat(kusy); n = n[~n.index.duplicated(keep="last")].sort_index()
+    nove = najdi_rolovani(m, n)
+    stare = pd.read_csv(ROLOVANI, index_col=0, parse_dates=True).pomer if ROLOVANI.exists() else pd.Series(dtype=float)
+    for t, k in nove.items():
+        if not any(abs(t - s) < pd.Timedelta("1D") for s in stare.index):
+            stare[t] = k; print(f"Přechod na další kontrakt {t}: starší ceny × {k:.5f}")
+    stare.rename("pomer").rename_axis("cas_utc").to_csv(ROLOVANI)
 
 
 def matice_dnu(m: pd.DataFrame):
@@ -226,7 +262,11 @@ def main() -> int:
     a = ap.parse_args()
     konf = json.loads(KONFIG.read_text())
     m = aktualizuj_archiv()
-    D = matice_dnu(m)
+    try:  # výpadek indexu ^NDX nesmí shodit paper; přechod se dohledá příští běh (okno 6 dní)
+        aktualizuj_rolovani(m)
+    except Exception as e:  # noqa: BLE001
+        print("Přechod kontraktu nezkontrolován:", repr(e)[:200])
+    D = matice_dnu(bez_rolovani(m))
     dny = [d.date().isoformat() for d in D[0]]
     hotove = set(pd.read_csv(DENIK_DNY).den) if DENIK_DNY.exists() else set()
     cil = dny if a.dopln else [a.den or dny[-1]]

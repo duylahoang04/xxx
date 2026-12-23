@@ -22,4 +22,4 @@
 Pravidla S14f beze změny na třech řadách (USO 2007–2018, WTI a Brent 12/2010–2018): hrubý Sharpe 1,37 až 1,54, korelace s S14f 0,03 až 0,05. Slabiny: WTI bez 10 nejlepších dnů 0,07, při 2 centech na stranu 0,20.
 Soud rozhodl data od 2019 **neotvírat** (`runs/S33/verdikt.md`), protože na FTMO se to obchodovat nedá. Návrh podmínek je v `docs/strategie-s33-prereg.md`, kód testu v `scripts/test_s33.py`.
 
-Postup a zámky jednotlivých rodin: `docs/vyvoj-s33-plan.md`. Počet pokusů N = 265.
+Postup a zámky jednotlivých rodin: `docs/vyvoj-s33-plan.md`. Počet pokusů N = 274.

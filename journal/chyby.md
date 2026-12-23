@@ -120,3 +120,14 @@ Změna: strategii se signálem z otevření testovat jen na minutových datech, 
 Co: ropa neprošla se zamčeným odhadem 3 bp, pak jsem ji přepočítal na 1,3 centu na barel a Duyovi na checklistu napsal, že splnila všechny podmínky. Jistota u WTI ale chyběla (t 1,8 místo 2,5). Opraveno do pár minut.
 Proč: skutečný spread jsem začal hledat až po výpočtu. Veřejná stránka FTMO ho přitom ukazuje živě.
 Změna: před každou rodinou nejdřív změřit spread (`scripts/ftmo_spready_zapis.js`), teprve potom zamykat náklad.
+
+## 22. 12. 2026 – Neúplná data počasí nafoukla výsledek
+Co: vývoj S40 ukazoval Sharpe až 1,5 (t 3,3). Chybělo 500 z 3 508 běhů předpovědi, vždy středa, a chybějící změna se počítala jako nula. Po doplnění 0,76 celý rok a nejvýš 0,97 v zimě.
+Proč: archiv NOAA ukládá středeční běhy (delší, 11 členů) do složky Days:10-35, ostatní do Days:10-16. Skript hledal jen druhou a chybu nehlásil.
+Změna: `scripts/s40_data.py` u neúplného běhu spadne, místo aby pokračoval. Test před během kontroluje otisky dat a díry. Když výsledek vypadá moc dobře, nejdřív spočítat chybějící řádky podle dne v týdnu.
+
+## 22. 12. 2026 – Paper započítal přechod mezi kontrakty jako pohyb trhu
+Co: Yahoo přepnulo NQ=F na březnový kontrakt v pondělí 14. 12. v 17:30 pražského času uprostřed seance a cena skočila o 1,03 %. Pojistka hlídala až skok nad 3 % a jen přes noc, takže nic nezachytila.
+Skok zúžil pásmo šumu a paper 16. 12. zapsal nákup se ztrátou 45 bp, který by na správných datech nevznikl. Potvrzuje to i samotný index ^NDX. Pásmo by bylo zkreslené asi do 6. 1.
+Proč: backtest běží na očištěných datech, paper na surových, a nikdo to neporovnal.
+Změna: `s14_papir.py` přechod najde podle prémie futures nad indexem (103 bp proti nejvýš 19 bp v běžné minutě) a starší ceny přepočte. Hlídá to test. Den 16. 12. v deníku přepočítat po sloučení.
