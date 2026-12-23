@@ -494,3 +494,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Kroky:** pravidla přečtena z obrazovek bota → jeho obchody a EMA ověřeny na datech → přibližná rekonstrukce zlaté části → běh 2010–11/2025 → přepočet jeho statistik.
 - **Výsledek:** bot je skutečný, ale „LIVE“ běží na zkušebním účtu Topstepu. Zlatá část před rokem 2025 po nákladech prodělává. `knihovna/neoverene/REGISTR.md`, `scripts/overeni_n17_vantor.py`.
 - **Zamítnuto:** kopírovat strategii; otevřít kvůli tomu holdout zlata 12/2025–11/2026.
+
+## Kronos: předpověď volatility NQ (23. 12. 2026)
+- Zadání Duye: stáhnout Kronos a zkusit ho. Modely mini a small z Hugging Face, počítáno na procesoru v cloudu asi hodinu.
+- Test jen na datech po konci tréninku modelu (od 7/2024), pravidla zapsána předem. Neprošel: k HAR přidá 0,6 až 1,8 %, laťka byla 5 %.
+  Detail `docs/test-kronos-volatilita.md`.
