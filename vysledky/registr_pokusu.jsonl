@@ -210,3 +210,4 @@
 {"typ": "otevreni", "dataset": "es_1m", "zona": "OOS", "strategie": "N23U", "prereg": "docs/test-n23-upravy-prereg.md", "commit": "2f401a284bda3af35763ec66f045caa86897774b", "uz_videno": true, "cas": "2026-12-23T17:53:36+00:00"}
 {"typ": "otevreni", "dataset": "nq_1m", "zona": "HOLDOUT", "strategie": "N23U", "prereg": "docs/test-n23-upravy-prereg.md", "commit": "2f401a284bda3af35763ec66f045caa86897774b", "uz_videno": true, "cas": "2026-12-23T17:53:36+00:00"}
 {"typ": "navrh", "strategie": "N23U", "pocet": 12, "duvod": "5 úprav průlomu swingu + spojení dvou nejlepších, NQ a ES", "cas": "2026-12-23T17:53:36+00:00"}
+{"typ": "navrh", "strategie": "Twin stín", "pocet": 1, "duvod": "celá N23 se stopem 2 × ATR, očekávání pro paper", "cas": "2026-12-23T18:05:44+00:00"}

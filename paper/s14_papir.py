@@ -291,6 +291,11 @@ def main() -> int:
         s43_papir.main()
     except Exception as e:  # noqa: BLE001
         print("Stín S43 selhal:", repr(e)[:200])
+    try:  # ani stín Twin
+        import twin_papir
+        twin_papir.main()
+    except Exception as e:  # noqa: BLE001
+        print("Stín Twin selhal:", repr(e)[:200])
     return 0
 
 
