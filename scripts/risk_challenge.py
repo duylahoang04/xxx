@@ -131,6 +131,16 @@ def dodatek():
     KA = {"dnešní 1,25/1,00": S30, "1,00/1,00": (.01, .01, 1, 0, .02), "0,75/0,75": (.0075, .0075, 1, 0, .02)}  # stejný stop −2 % a brzda před cílem, liší se jen velikost
     for nm, (x, y) in M.items():
         for k, pr in KA.items(): o.setdefault("kandidáti", {})[f"{nm} | {k}"] = dict(smes_2010_19=round(sance(x[:"2019"].values, y[:"2019"].values, pr, cest=20000)[1] * 100, 1), smes_2020_26=round(sance(x["2020":].values, y["2020":].values, pr, cest=20000)[1] * 100, 1), skutecne_2020=zacatky(x, y, x, pr, 2020, 2026), skutecne_2010=zacatky(x, y, x, pr, 2010, 2019), **{q: v for q, v in popis(x["2020":].values, y["2020":].values, pr).items() if q in ("historie", "0.86", "0.5") or "skluz" in q})
+    (x, y), (x2, y2) = M["S14f"], M["S14f + S43"]; J = lambda z: (.86 + z) / (2 + 2 * ro) ** .5  # stop = 2× velikost, tři velikosti pro rozhodnutí po kontrole risk manažerem
+    for v in (.005, .00625, .0075, .00875, .01, .0125):
+        pr = (v, v, 1, 0, min(2 * v, .02)); e = o.setdefault("po kontrole", {})[str(v * 100)] = dict(stop=pr[4])
+        for k, j in (("2010-19", slice(None, "2019")), ("2020-26", S)):
+            for nm, dn, pk in (("36 m, 1 pokus", 756, 1), ("36 m, 2 pokusy", 756, 2), ("bez limitu, 1 pokus", 2520, 1)):
+                t = [mc(*posun(x[j].values, y[j].values, q), *pr, .0002, dn, pk, 8000, 31)[:, 0] for q, _ in SMES]; h = [float((z > 0).mean()) * 100 for z in t]
+                e[f"{k} | {nm}"] = dict(smes=round(float(np.dot(h, V)), 1), bez_vyhody=round(h[0], 1), sharpe_05=round(h[1], 1), sharpe_086=round(h[2], 1), median_mesicu_086=round(float(np.median(t[2][t[2] > 0])) / 21, 1))
+            e[f"{k} | dvojice, 36 m, 1 pokus"] = {f"S43 Sharpe {z}": round(float((mc(*posun(x2[j].values, y2[j].values, J(z)), *pr, .0002, 756, 1, 8000, 32)[:, 0] > 0).mean()) * 100, 1) for z in (0., .5, 1.)}
+            u = dno(*posun(x[j].values, y[j].values, .86), *pr, .0002, 756, 8000, 33); e[f"{k} | pod −6 % (0,86)"] = round(float((u[:, 1] < .94).mean()) * 100, 1)
+        e["skutecne_2020"] = zacatky(x, y, x, pr, 2020, 2026); e["skutecne_2010"] = zacatky(x, y, x, pr, 2010, 2019)
     c = lambda d: float(((1 + d * .01).cumprod() / (1 + d * .01).cumprod().cummax() - 1).min()) * 100
     o["propad při 1 % vol"] = {nm: {k: round(c(z[0][j] / z[0]["2020":].std()), 1) for k, j in (("2010-19", slice(None, "2019")), ("2020-26", S))} for nm, z in M.items()}
     (K / "vysledky/risk_dodatek.json").write_text(json.dumps(o, ensure_ascii=False, indent=1)); print(json.dumps(o, ensure_ascii=False, indent=1))

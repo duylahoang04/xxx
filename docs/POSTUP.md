@@ -562,3 +562,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Kroky:** pravidlo výběru (v plusu i s 2× náklady) → účet po minutách, kontrola proti dřívějším dnům → zámek e56a174 → jeden běh → dodatek (challenge začatá každý měsíc).
 - **Výsledek:** 2 ze 6, `docs/test-tym.md`. Od 2020 +13 až +23 % zisku, 2010–2019 −14 až −3 %. Výběr bez znalosti budoucnosti je horší než S14f. N 373 → 383.
 - **Zamítnuto:** každý model v plné velikosti (94 % účtů zrušených do roka), tým do paperu.
+
+## 23. 12. 2026 – jak zmenšit propad a zvednout šanci challenge (Duy 12:04)
+- **Kroky:** pravidlo výběru do gitu (9ce6d50) → 192 nastavení na 2010–19 → ověření na 2020–26 → doplněk bez časového limitu a funded → nezávislý přepočet a veto risk manažera → upravený návrh. `docs/risk-plan-challenge.md`, `scripts/risk_challenge.py`.
+- **Výsledek:** návrh 0,75 % vol v obou fázích, stop −1,5 %, funded 0,50 %. První pokus do 3 let 67–74 % proti 56–63 % u dosavadních 1,25 / 1,00 % (Sharpe 0,86, ODHAD). Čeká na Duye. N se nemění (jen velikost).
+- **Zamítnuto:** vítěz předem zapsaného pravidla (1,00 % a stop −1,5 %; na 2020–26 60,7 proti 72,6 %), 1,00 % se stopem −2 % (veto: 2 % na obchod), brzdy po propadu (nic nepřidaly).

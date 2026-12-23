@@ -217,6 +217,12 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - S14f + S43 (korelace 0,19, spolu 1,38 na 2019–11/2026, přínos neprokázán, p 0,13): po stejné srážce asi Sharpe 1,0, při 2 % asi 57 % do půl roku (ODHAD).
 - Prop firmy s akciemi nejsou pro široký model vhodné (`docs/test-s50.md`).
 
+### 5.12 Velikost sázky a propad (23. 12., čeká na Duye)
+- Návrh: 0,75 % vol v obou fázích, stop obchodu i dne −1,5 %, funded 0,50 %. První pokus do 3 let 67–74 % proti 56–63 % u dosavadních 1,25 / 1,00 % (Sharpe 0,86, ODHAD), medián 11–15 místo 6–8 měsíců. `docs/risk-plan-challenge.md`.
+- Opatrná varianta 0,50 % a stop −1 % splní pravidlo 1 % na obchod: bez limitu 81–91 %, medián ~2 roky. Do půl roku (5.11) naopak rozhoduje velká sázka, oba cíle najednou nejdou.
+- Risk manažer vetoval 1,00 % se stopem −2 %. `ai-obchodni-tym/config/pravidla.yaml` počítá s denním limitem 5 %, Duyův účet má 3 %; opravit může jen on. Před každým návrhem velikosti ten soubor přečíst.
+- Druhý model pomůže až od Sharpe ~0,5 při korelaci 0,19; při 0 škodí.
+
 ## 6. Data
 - **NQ 1m 2010–11/2026** (Databento, zpětně upravené rolování): `/mnt/project-files/data/nq_1m_2010-2026_adj.parquet`, `docs/data-nasdaq-1m.md`.
 - **30 futures trhů denně** (S9): `/mnt/project-files/data/s9/`. **ES + ZN 1h**: `data/s12f/`. **Zlato GC + 6J 1h**: `data/s16/`.

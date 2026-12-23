@@ -1,4 +1,5 @@
 # Pravidla rizika pro FTMO 2-Step Swing 100k (návrh, 22. 12. 2026)
+> 23. 12. 2026: novější návrh menší velikosti (0,75 % vol, stop −1,5 %, funded 0,50 %) je v `docs/risk-plan-challenge.md`, čeká na Duye.
 Vše v % počátečních 100 000 USD. „sd“ = jedna plánovaná denní volatilita. Výpočty: skripty 01–12 v této složce, tvar dnů S14f, Sharpe zadaný (0 až 1,3), ne změřený.
 Směs Sharpů: 0,0 / 0,5 / 0,86 / 1,1 / 1,3 s vahami 15 / 25 / 30 / 20 / 10 % (ODHAD, průměr 0,73).
 

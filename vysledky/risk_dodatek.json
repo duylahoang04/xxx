@@ -514,6 +514,422 @@
    "skluz stopu 0,5 % (Sharpe 0,86, do 24 m)": 73.7
   }
  },
+ "po kontrole": {
+  "0.5": {
+   "stop": 0.01,
+   "2010-19 | 36 m, 1 pokus": {
+    "smes": 57.8,
+    "bez_vyhody": 19.7,
+    "sharpe_05": 44.9,
+    "sharpe_086": 65.2,
+    "median_mesicu_086": 18.8
+   },
+   "2010-19 | 36 m, 2 pokusy": {
+    "smes": 63.2,
+    "bez_vyhody": 25.7,
+    "sharpe_05": 51.7,
+    "sharpe_086": 70.8,
+    "median_mesicu_086": 19.6
+   },
+   "2010-19 | bez limitu, 1 pokus": {
+    "smes": 70.9,
+    "bez_vyhody": 28.3,
+    "sharpe_05": 61.5,
+    "sharpe_086": 80.7,
+    "median_mesicu_086": 22.0
+   },
+   "2010-19 | dvojice, 36 m, 1 pokus": {
+    "S43 Sharpe 0.0": 46.7,
+    "S43 Sharpe 0.5": 66.5,
+    "S43 Sharpe 1.0": 82.5
+   },
+   "2010-19 | pod −6 % (0,86)": 37.0,
+   "2020-26 | 36 m, 1 pokus": {
+    "smes": 53.6,
+    "bez_vyhody": 7.0,
+    "sharpe_05": 33.8,
+    "sharpe_086": 63.1,
+    "median_mesicu_086": 22.8
+   },
+   "2020-26 | 36 m, 2 pokusy": {
+    "smes": 54.7,
+    "bez_vyhody": 8.0,
+    "sharpe_05": 35.2,
+    "sharpe_086": 64.3,
+    "median_mesicu_086": 23.0
+   },
+   "2020-26 | bez limitu, 1 pokus": {
+    "smes": 76.4,
+    "bez_vyhody": 16.5,
+    "sharpe_05": 69.2,
+    "sharpe_086": 91.4,
+    "median_mesicu_086": 27.8
+   },
+   "2020-26 | dvojice, 36 m, 1 pokus": {
+    "S43 Sharpe 0.0": 46.8,
+    "S43 Sharpe 0.5": 71.6,
+    "S43 Sharpe 1.0": 90.0
+   },
+   "2020-26 | pod −6 % (0,86)": 24.3,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 39,
+    "padlo": 0,
+    "median_mesicu": 17.2
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 59,
+    "padlo": 4,
+    "median_mesicu": 14.2
+   }
+  },
+  "0.625": {
+   "stop": 0.0125,
+   "2010-19 | 36 m, 1 pokus": {
+    "smes": 61.8,
+    "bez_vyhody": 25.9,
+    "sharpe_05": 50.6,
+    "sharpe_086": 68.8,
+    "median_mesicu_086": 14.7
+   },
+   "2010-19 | 36 m, 2 pokusy": {
+    "smes": 73.5,
+    "bez_vyhody": 37.6,
+    "sharpe_05": 64.4,
+    "sharpe_086": 81.5,
+    "median_mesicu_086": 16.2
+   },
+   "2010-19 | bez limitu, 1 pokus": {
+    "smes": 65.5,
+    "bez_vyhody": 28.5,
+    "sharpe_05": 55.2,
+    "sharpe_086": 73.1,
+    "median_mesicu_086": 15.3
+   },
+   "2010-19 | dvojice, 36 m, 1 pokus": {
+    "S43 Sharpe 0.0": 52.6,
+    "S43 Sharpe 0.5": 70.2,
+    "S43 Sharpe 1.0": 83.9
+   },
+   "2010-19 | pod −6 % (0,86)": 46.3,
+   "2020-26 | 36 m, 1 pokus": {
+    "smes": 61.7,
+    "bez_vyhody": 13.0,
+    "sharpe_05": 45.2,
+    "sharpe_086": 72.6,
+    "median_mesicu_086": 18.6
+   },
+   "2020-26 | 36 m, 2 pokusy": {
+    "smes": 66.5,
+    "bez_vyhody": 17.0,
+    "sharpe_05": 51.1,
+    "sharpe_086": 78.4,
+    "median_mesicu_086": 19.4
+   },
+   "2020-26 | bez limitu, 1 pokus": {
+    "smes": 71.8,
+    "bez_vyhody": 17.9,
+    "sharpe_05": 61.0,
+    "sharpe_086": 85.4,
+    "median_mesicu_086": 20.9
+   },
+   "2020-26 | dvojice, 36 m, 1 pokus": {
+    "S43 Sharpe 0.0": 57.8,
+    "S43 Sharpe 0.5": 79.0,
+    "S43 Sharpe 1.0": 93.3
+   },
+   "2020-26 | pod −6 % (0,86)": 36.0,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 57,
+    "padlo": 0,
+    "median_mesicu": 14.2
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 81,
+    "padlo": 16,
+    "median_mesicu": 13.0
+   }
+  },
+  "0.75": {
+   "stop": 0.015,
+   "2010-19 | 36 m, 1 pokus": {
+    "smes": 60.4,
+    "bez_vyhody": 28.2,
+    "sharpe_05": 50.2,
+    "sharpe_086": 66.9,
+    "median_mesicu_086": 11.3
+   },
+   "2010-19 | 36 m, 2 pokusy": {
+    "smes": 77.9,
+    "bez_vyhody": 44.6,
+    "sharpe_05": 70.4,
+    "sharpe_086": 85.4,
+    "median_mesicu_086": 13.2
+   },
+   "2010-19 | bez limitu, 1 pokus": {
+    "smes": 61.3,
+    "bez_vyhody": 28.8,
+    "sharpe_05": 51.4,
+    "sharpe_086": 68.0,
+    "median_mesicu_086": 11.5
+   },
+   "2010-19 | dvojice, 36 m, 1 pokus": {
+    "S43 Sharpe 0.0": 50.9,
+    "S43 Sharpe 0.5": 66.4,
+    "S43 Sharpe 1.0": 80.4
+   },
+   "2010-19 | pod −6 % (0,86)": 51.5,
+   "2020-26 | 36 m, 1 pokus": {
+    "smes": 63.3,
+    "bez_vyhody": 16.4,
+    "sharpe_05": 49.3,
+    "sharpe_086": 74.0,
+    "median_mesicu_086": 15.0
+   },
+   "2020-26 | 36 m, 2 pokusy": {
+    "smes": 73.6,
+    "bez_vyhody": 25.0,
+    "sharpe_05": 62.4,
+    "sharpe_086": 85.6,
+    "median_mesicu_086": 16.3
+   },
+   "2020-26 | bez limitu, 1 pokus": {
+    "smes": 66.6,
+    "bez_vyhody": 18.4,
+    "sharpe_05": 54.6,
+    "sharpe_086": 77.8,
+    "median_mesicu_086": 15.5
+   },
+   "2020-26 | dvojice, 36 m, 1 pokus": {
+    "S43 Sharpe 0.0": 59.4,
+    "S43 Sharpe 0.5": 78.3,
+    "S43 Sharpe 1.0": 91.8
+   },
+   "2020-26 | pod −6 % (0,86)": 43.9,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 59,
+    "padlo": 0,
+    "median_mesicu": 12.0
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 81,
+    "padlo": 25,
+    "median_mesicu": 11.0
+   }
+  },
+  "0.8750000000000001": {
+   "stop": 0.0175,
+   "2010-19 | 36 m, 1 pokus": {
+    "smes": 57.4,
+    "bez_vyhody": 28.6,
+    "sharpe_05": 48.0,
+    "sharpe_086": 62.5,
+    "median_mesicu_086": 8.8
+   },
+   "2010-19 | 36 m, 2 pokusy": {
+    "smes": 78.2,
+    "bez_vyhody": 47.3,
+    "sharpe_05": 71.2,
+    "sharpe_086": 84.9,
+    "median_mesicu_086": 10.7
+   },
+   "2010-19 | bez limitu, 1 pokus": {
+    "smes": 57.6,
+    "bez_vyhody": 28.9,
+    "sharpe_05": 48.2,
+    "sharpe_086": 62.7,
+    "median_mesicu_086": 8.9
+   },
+   "2010-19 | dvojice, 36 m, 1 pokus": {
+    "S43 Sharpe 0.0": 47.4,
+    "S43 Sharpe 0.5": 62.3,
+    "S43 Sharpe 1.0": 76.1
+   },
+   "2010-19 | pod −6 % (0,86)": 55.0,
+   "2020-26 | 36 m, 1 pokus": {
+    "smes": 61.5,
+    "bez_vyhody": 17.5,
+    "sharpe_05": 48.5,
+    "sharpe_086": 71.2,
+    "median_mesicu_086": 12.0
+   },
+   "2020-26 | 36 m, 2 pokusy": {
+    "smes": 76.6,
+    "bez_vyhody": 30.1,
+    "sharpe_05": 67.4,
+    "sharpe_086": 88.2,
+    "median_mesicu_086": 13.8
+   },
+   "2020-26 | bez limitu, 1 pokus": {
+    "smes": 62.5,
+    "bez_vyhody": 18.0,
+    "sharpe_05": 50.1,
+    "sharpe_086": 72.5,
+    "median_mesicu_086": 12.2
+   },
+   "2020-26 | dvojice, 36 m, 1 pokus": {
+    "S43 Sharpe 0.0": 56.7,
+    "S43 Sharpe 0.5": 75.2,
+    "S43 Sharpe 1.0": 88.6
+   },
+   "2020-26 | pod −6 % (0,86)": 49.8,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 59,
+    "padlo": 0,
+    "median_mesicu": 10.3
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 75,
+    "padlo": 37,
+    "median_mesicu": 8.7
+   }
+  },
+  "1.0": {
+   "stop": 0.02,
+   "2010-19 | 36 m, 1 pokus": {
+    "smes": 54.2,
+    "bez_vyhody": 27.7,
+    "sharpe_05": 45.5,
+    "sharpe_086": 59.1,
+    "median_mesicu_086": 7.1
+   },
+   "2010-19 | 36 m, 2 pokusy": {
+    "smes": 76.5,
+    "bez_vyhody": 47.7,
+    "sharpe_05": 70.0,
+    "sharpe_086": 82.4,
+    "median_mesicu_086": 8.7
+   },
+   "2010-19 | bez limitu, 1 pokus": {
+    "smes": 54.2,
+    "bez_vyhody": 27.7,
+    "sharpe_05": 45.5,
+    "sharpe_086": 59.1,
+    "median_mesicu_086": 7.1
+   },
+   "2010-19 | dvojice, 36 m, 1 pokus": {
+    "S43 Sharpe 0.0": 44.1,
+    "S43 Sharpe 0.5": 57.3,
+    "S43 Sharpe 1.0": 71.1
+   },
+   "2010-19 | pod −6 % (0,86)": 57.9,
+   "2020-26 | 36 m, 1 pokus": {
+    "smes": 58.6,
+    "bez_vyhody": 18.1,
+    "sharpe_05": 46.2,
+    "sharpe_086": 67.3,
+    "median_mesicu_086": 10.0
+   },
+   "2020-26 | 36 m, 2 pokusy": {
+    "smes": 77.0,
+    "bez_vyhody": 32.3,
+    "sharpe_05": 68.9,
+    "sharpe_086": 87.5,
+    "median_mesicu_086": 11.6
+   },
+   "2020-26 | bez limitu, 1 pokus": {
+    "smes": 58.9,
+    "bez_vyhody": 18.3,
+    "sharpe_05": 46.5,
+    "sharpe_086": 67.7,
+    "median_mesicu_086": 10.0
+   },
+   "2020-26 | dvojice, 36 m, 1 pokus": {
+    "S43 Sharpe 0.0": 52.9,
+    "S43 Sharpe 0.5": 69.9,
+    "S43 Sharpe 1.0": 84.0
+   },
+   "2020-26 | pod −6 % (0,86)": 53.8,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 55,
+    "padlo": 4,
+    "median_mesicu": 8.0
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 70,
+    "padlo": 44,
+    "median_mesicu": 6.9
+   }
+  },
+  "1.25": {
+   "stop": 0.02,
+   "2010-19 | 36 m, 1 pokus": {
+    "smes": 50.5,
+    "bez_vyhody": 26.4,
+    "sharpe_05": 42.7,
+    "sharpe_086": 54.8,
+    "median_mesicu_086": 4.9
+   },
+   "2010-19 | 36 m, 2 pokusy": {
+    "smes": 73.7,
+    "bez_vyhody": 46.1,
+    "sharpe_05": 67.0,
+    "sharpe_086": 79.1,
+    "median_mesicu_086": 6.2
+   },
+   "2010-19 | bez limitu, 1 pokus": {
+    "smes": 50.5,
+    "bez_vyhody": 26.4,
+    "sharpe_05": 42.7,
+    "sharpe_086": 54.8,
+    "median_mesicu_086": 4.9
+   },
+   "2010-19 | dvojice, 36 m, 1 pokus": {
+    "S43 Sharpe 0.0": 39.9,
+    "S43 Sharpe 0.5": 51.5,
+    "S43 Sharpe 1.0": 62.5
+   },
+   "2010-19 | pod −6 % (0,86)": 61.6,
+   "2020-26 | 36 m, 1 pokus": {
+    "smes": 52.5,
+    "bez_vyhody": 18.4,
+    "sharpe_05": 39.8,
+    "sharpe_086": 59.4,
+    "median_mesicu_086": 7.1
+   },
+   "2020-26 | 36 m, 2 pokusy": {
+    "smes": 73.3,
+    "bez_vyhody": 33.0,
+    "sharpe_05": 63.2,
+    "sharpe_086": 82.7,
+    "median_mesicu_086": 8.7
+   },
+   "2020-26 | bez limitu, 1 pokus": {
+    "smes": 52.5,
+    "bez_vyhody": 18.4,
+    "sharpe_05": 39.8,
+    "sharpe_086": 59.4,
+    "median_mesicu_086": 7.1
+   },
+   "2020-26 | dvojice, 36 m, 1 pokus": {
+    "S43 Sharpe 0.0": 46.4,
+    "S43 Sharpe 0.5": 62.0,
+    "S43 Sharpe 1.0": 75.5
+   },
+   "2020-26 | pod −6 % (0,86)": 60.3,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 48,
+    "padlo": 11,
+    "median_mesicu": 6.2
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 55,
+    "padlo": 60,
+    "median_mesicu": 4.4
+   }
+  }
+ },
  "propad při 1 % vol": {
   "S14f": {
    "2010-19": -25.8,
