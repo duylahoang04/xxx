@@ -1,0 +1,6 @@
+import sys, numpy as np, pandas as pd, yfinance as yf; sys.path.insert(0,'/home/user/xxx/scripts'); from s33_vyvoj import sh, alfa, spolu
+r=pd.read_pickle('ropa_r.pkl'); f=pd.read_csv('do2018/s14f_dny.csv',index_col=0,parse_dates=True)['s14f']
+cl=yf.download('CL=F',start='2006-12-01',end='2019-01-01',progress=False)['Close']['CL=F']; cl.index=pd.DatetimeIndex(cl.index).tz_localize(None); p=cl.shift().reindex(r.index).ffill()
+import glob,motor_s30 as M; d=pd.concat([pd.read_parquet(q,filters=[('ticker','==','USO')]) for q in sorted(glob.glob('etf/*.parquet'))]).set_index('timestamp').sort_index(); lo=d.index.tz_convert('America/New_York'); m=lo.hour*60+lo.minute; k=(m>=570)&(m<960); g=d[k].groupby(lo[k].tz_localize(None).normalize()); oc=g.close.last()/g.open.first()-1
+for c in (.010,.013,.016): n=(r.hrube-r.obrat*c/p)*r.lev; print(c,'Sharpe',round(sh(n),2),'do2012',round(sh(n[:'2012']),2),'od2013',round(sh(n['2013':]),2),'alfa t',round(alfa(n,oc)[2],2),'2011+',round(sh(n['2011':]),2),spolu(n,f))
+n=(r.hrube-r.obrat*.013/p)*r.lev; print((n.groupby(n.index.year).sum()*100).round(1).to_dict(), 'bez 10 nej',round(sh(n.drop(n.nlargest(10).index)),2),'cena',p.groupby(p.index.year).mean().round(0).to_dict())
