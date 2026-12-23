@@ -1,0 +1,154 @@
+{
+ "dni": 1422,
+ "auc": 0.713,
+ "podil_klid": 0.55,
+ "velkych_v_klidu": 0.087,
+ "velkych_jinde": 0.279,
+ "S14f": 1.07,
+ "S14f_klid_bp": 4.1,
+ "S14f_jinde_bp": 9.8,
+ "R1": {
+  "klidne": {
+   "obchodu_rok": 62,
+   "hrube": 0.55,
+   "ciste": 0.36,
+   "pul": [
+    0.68,
+    -0.01
+   ],
+   "kor": -0.21,
+   "spolu": 1.22
+  },
+  "vsechny": {
+   "obchodu_rok": 117,
+   "hrube": 0.34,
+   "ciste": 0.11,
+   "pul": [
+    0.4,
+    -0.19
+   ],
+   "kor": -0.27,
+   "spolu": 1.13
+  },
+  "strop_dokonaly": {
+   "obchodu_rok": 89,
+   "hrube": 1.85,
+   "ciste": 1.65,
+   "pul": [
+    1.79,
+    1.5
+   ],
+   "kor": -0.14,
+   "spolu": 1.8
+  },
+  "umely_0.7": {
+   "ciste": 0.65,
+   "spolu": 1.33
+  },
+  "umely_0.8": {
+   "ciste": 0.92,
+   "spolu": 1.45
+  },
+  "umely_0.9": {
+   "ciste": 1.18,
+   "spolu": 1.56
+  },
+  "postupuje": false
+ },
+ "R2": {
+  "klidne": {
+   "obchodu_rok": 184,
+   "hrube": -0.55,
+   "ciste": -0.92,
+   "pul": [
+    -0.86,
+    -0.98
+   ],
+   "kor": -0.45,
+   "spolu": 0.68
+  },
+  "vsechny": {
+   "obchodu_rok": 384,
+   "hrube": -1.26,
+   "ciste": -1.72,
+   "pul": [
+    -1.28,
+    -2.1
+   ],
+   "kor": -0.57,
+   "spolu": 0.25
+  },
+  "strop_dokonaly": {
+   "obchodu_rok": 256,
+   "hrube": 2.46,
+   "ciste": 1.97,
+   "pul": [
+    2.24,
+    1.73
+   ],
+   "kor": -0.2,
+   "spolu": 2.0
+  },
+  "umely_0.7": {
+   "ciste": -0.15,
+   "spolu": 1.01
+  },
+  "umely_0.8": {
+   "ciste": 0.46,
+   "spolu": 1.29
+  },
+  "umely_0.9": {
+   "ciste": 1.09,
+   "spolu": 1.56
+  },
+  "postupuje": false
+ },
+ "R3": {
+  "klidne": {
+   "obchodu_rok": 127,
+   "hrube": 0.4,
+   "ciste": 0.08,
+   "pul": [
+    -0.48,
+    0.7
+   ],
+   "kor": -0.23,
+   "spolu": 1.1
+  },
+  "vsechny": {
+   "obchodu_rok": 233,
+   "hrube": 0.26,
+   "ciste": -0.1,
+   "pul": [
+    -0.79,
+    0.56
+   ],
+   "kor": -0.33,
+   "spolu": 1.06
+  },
+  "strop_dokonaly": {
+   "obchodu_rok": 190,
+   "hrube": 2.43,
+   "ciste": 2.07,
+   "pul": [
+    1.01,
+    3.11
+   ],
+   "kor": -0.1,
+   "spolu": 1.96
+  },
+  "umely_0.7": {
+   "ciste": 0.65,
+   "spolu": 1.34
+  },
+  "umely_0.8": {
+   "ciste": 1.01,
+   "spolu": 1.48
+  },
+  "umely_0.9": {
+   "ciste": 1.39,
+   "spolu": 1.64
+  },
+  "postupuje": false
+ }
+}

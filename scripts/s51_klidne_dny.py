@@ -68,9 +68,9 @@ def main():
     kontrola(); od, do = SD.otevri("nq_1m", "IS", strategie="S51"); assert str(do) <= "2018-12-31"
     V = T.dny(od, do)
     t = pd.read_csv("/mnt/project-files/data/velky_den/dny.csv", index_col=0, parse_dates=True, keep_default_na=False)[:"2018-12-31"]
-    p = pd.concat([pd.Series(lr(cisla(u := t[:f"{r-1}-12-31"]), u.velky.values)(cisla(t[str(r)])), t[str(r)].index) for r in range(2012, 2019)])
+    p = pd.concat([pd.Series(lr(cisla(u := t[:f"{r-1}-12-31"]), u.velky.values)(cisla(t.loc[str(r)])), t.loc[str(r)].index) for r in range(2012, 2019)])
     klid = (p < p.rolling(250, min_periods=200).median().shift(1))["2013":]; velky = t.velky.reindex(klid.index)
-    a = pd.read_csv(K / "vysledky/s43_dny.csv", index_col=0, parse_dates=True)["a"]
+    a = pd.read_csv(K / "vysledky/s43_dny.csv", index_col=0, parse_dates=True)["abp"]  # náklad v bp stejně jako S51; sloupec a má pevné body a před 2020 S14f přehnaně trestá
     dny = klid.index.intersection(pd.DatetimeIndex([v[0] for v in V])).intersection(a.index); klid, velky, a = klid[dny], velky[dny], a[dny]
     out = dict(dni=len(dny), auc=round(auc(p[dny].values, velky.values), 3), podil_klid=round(float(klid.mean()), 2), velkych_v_klidu=round(float(velky[klid].mean()), 3), velkych_jinde=round(float(velky[~klid].mean()), 3), S14f=sh(a), S14f_klid_bp=round(float(a[klid].mean() * 1e4), 1), S14f_jinde_bp=round(float(a[~klid].mean() * 1e4), 1))
     rng = np.random.default_rng(0); sum_ = rng.standard_normal((40, len(dny)))
@@ -78,7 +78,7 @@ def main():
         z = {}
         for D, o, h, l, c, mm, A, *_ in V:
             if pd.Timestamp(D) in klid.index:
-                r = den(R, o, h, l, c, mm, A); z[pd.Timestamp(D)] = (sum(b for b, _ in r) / A, sum(2 * T.BP * e for _, e in r) / A, len(r))
+                r = den(R, o, h, l, c, mm, A); z[pd.Timestamp(D)] = (sum(b for b, _ in r) / A, sum(T.BP * e for _, e in r) / A, len(r))
         z = pd.DataFrame(z, index=["hrube", "nakl", "n"]).T.reindex(dny); cist = z.hrube - z.nakl
         def popis(m):
             x = cist * m; sp = a / a.std() + .5 * x / x.std()
@@ -88,7 +88,7 @@ def main():
             S = sum_ + 2 ** .5 * norm.ppf(au) * velky.values; q = [popis(pd.Series(s < np.median(s), dny)) for s in S]
             out[R][f"umely_{au}"] = {k: round(float(np.mean([w[k] for w in q])), 2) for k in ("ciste", "spolu")}
         w = out[R]["klidne"]; out[R]["postupuje"] = bool(min(w["pul"]) > .5 and w["ciste"] > out[R]["vsechny"]["ciste"] and w["spolu"] >= out["S14f"] + .1 and w["kor"] <= .2)
-    SD.navrh("S51", 6, "3 pravidla návratu na NQ × klidné/všechny dny, IS do 2018")
+    if not any(z["typ"] == "navrh" and z["strategie"] == "S51" for z in SD._zaznamy()): SD.navrh("S51", 6, "3 pravidla návratu na NQ × klidné/všechny dny, IS do 2018")
     (K / "vysledky/s51.json").write_text(json.dumps(out, indent=1, ensure_ascii=False) + "\n"); print(json.dumps(out, ensure_ascii=False).replace('"R', '\n"R'))
 
 

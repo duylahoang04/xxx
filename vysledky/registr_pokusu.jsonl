@@ -194,3 +194,7 @@
 {"typ": "vysledek", "strategie": "N22", "dataset": "es_1m", "zona": "OOS", "prereg": "docs/test-n22-prereg.md", "n": 387, "dni": 1616, "sharpe": -1.249, "latka_nahody": 1.175, "dsr": 0.0, "verdikt": "NEPROŠLO", "cas": "2026-12-23T15:32:20+00:00"}
 {"typ": "vysledek", "strategie": "N22", "dataset": "nq_1m", "zona": "OOS", "prereg": "docs/test-n22-prereg.md", "n": 388, "dni": 1614, "sharpe": -0.687, "latka_nahody": 1.36, "dsr": 0.0, "verdikt": "NEPROŠLO", "cas": "2026-12-23T15:32:25+00:00"}
 {"typ": "navrh", "strategie": "N22 BTC", "pocet": 3, "duvod": "popis: naslepo, odhad ze svíček a skutečné nákupy na BTC 5 min", "cas": "2026-12-23T15:32:34+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "IS", "strategie": "S51", "prereg": "None", "commit": null, "uz_videno": true, "cas": "2026-12-23T17:27:26+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "IS", "strategie": "S51", "prereg": "None", "commit": null, "uz_videno": true, "cas": "2026-12-23T17:27:33+00:00"}
+{"typ": "navrh", "strategie": "S51", "pocet": 6, "duvod": "3 pravidla návratu na NQ × klidné/všechny dny, IS do 2018", "cas": "2026-12-23T17:27:36+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "IS", "strategie": "S51", "prereg": "None", "commit": null, "uz_videno": true, "cas": "2026-12-23T17:27:50+00:00"}
