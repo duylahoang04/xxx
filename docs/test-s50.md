@@ -28,3 +28,6 @@ Tvar dnů a nejhorší bod dne ze S14f od 2019, výnos snížený na opatrný Sh
 
 - Se Sharpe 2 by to bylo i při dnešní velikosti jen kolem 54 %. Do půl roku rozhoduje víc velikost než model.
 - Větší velikost znamená víc propadlých pokusů a poplatků. Přidání J1 (společný Sharpe asi +0,05) změní šanci jen o jednotky procent.
+
+**S14f + S43 (jiné vlákno, `docs/test-s43.md`):** korelace 0,19, společně 1,38 proti 1,06, ale rozdíl není prokázaný (p 0,13) a S43 svým testem neprošla. Po stejné opatrné srážce (0,8 / 1,06) vychází společný Sharpe asi 1,04.
+Šance do půl roku s opakováním je pak asi 33 % při 1,25 % a **57 % při 2 %** (řádek Sharpe 1,07 ve skriptu, tvar dnů ze S14f, ODHAD). To je lepší partner než J1.

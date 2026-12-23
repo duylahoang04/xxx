@@ -279,6 +279,11 @@ def main() -> int:
             zapis(v)
             zapis_md(v)
     print(srovnani(konf))
+    try:  # stín S43 nesmí shodit hlavní deník
+        import s43_papir
+        s43_papir.main()
+    except Exception as e:  # noqa: BLE001
+        print("Stín S43 selhal:", repr(e)[:200])
     return 0
 
 
