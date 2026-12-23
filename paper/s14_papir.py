@@ -279,16 +279,6 @@ def main() -> int:
             zapis(v)
             zapis_md(v)
     print(srovnani(konf))
-    try:  # stín S30 (NQ + DAX); jeho chyba nesmí shodit paper S14f
-        import s30_papir
-        s30_papir.main()
-    except Exception as e:  # noqa: BLE001
-        print("Stín S30 se nespočítal:", repr(e)[:300])
-    try:  # stín S32 (velikost podle síly dne a směru noci); jeho chyba nesmí shodit paper S14f
-        import s32_papir
-        s32_papir.main()
-    except Exception as e:  # noqa: BLE001
-        print("Stín S32 se nespočítal:", repr(e)[:300])
     return 0
 
 
