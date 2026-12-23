@@ -493,4 +493,5 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Cíl:** zjistit strategii, nástroje a jestli je to jen předvádění. **Zdroje:** všech 10 příspěvků účtu, nápověda Topstepu, Yahoo 5min, naše 1min zlato do 11/2025.
 - **Kroky:** pravidla přečtena z obrazovek bota → jeho obchody a EMA ověřeny na datech → přibližná rekonstrukce zlaté části → běh 2010–11/2025 → přepočet jeho statistik.
 - **Výsledek:** bot je skutečný, ale „LIVE“ běží na zkušebním účtu Topstepu. Zlatá část před rokem 2025 po nákladech prodělává. `knihovna/neoverene/REGISTR.md`, `scripts/overeni_n17_vantor.py`.
+- **Doplněk 1:39 (Duy: „udělali jsme test?“):** Nasdaq část rozluštěna přesně a puštěna na 2010–11/2026: od 2019 čistý Sharpe 0,84 na FTMO, korelace s S14f 0,25. Jen první pohled, řádný test čeká na OK.
 - **Zamítnuto:** kopírovat strategii; otevřít kvůli tomu holdout zlata 12/2025–11/2026.
