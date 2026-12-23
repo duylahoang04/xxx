@@ -206,3 +206,7 @@
 {"typ": "otevreni", "dataset": "ym_1m", "zona": "OOS", "strategie": "N23T", "prereg": "docs/test-n23-trhy-prereg.md", "commit": "0c5a12a357c86fac35edf3e1e220455f855bc3f2", "uz_videno": true, "cas": "2026-12-23T17:46:24+00:00"}
 {"typ": "otevreni", "dataset": "rty_1m", "zona": "OOS", "strategie": "N23T", "prereg": "docs/test-n23-trhy-prereg.md", "commit": "0c5a12a357c86fac35edf3e1e220455f855bc3f2", "uz_videno": true, "cas": "2026-12-23T17:46:24+00:00"}
 {"typ": "navrh", "strategie": "N23T", "pocet": 3, "duvod": "stejný průlom swingu na ES, YM a RTY, popis", "cas": "2026-12-23T17:46:24+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "OOS", "strategie": "N23U", "prereg": "docs/test-n23-upravy-prereg.md", "commit": "2f401a284bda3af35763ec66f045caa86897774b", "uz_videno": true, "cas": "2026-12-23T17:53:36+00:00"}
+{"typ": "otevreni", "dataset": "es_1m", "zona": "OOS", "strategie": "N23U", "prereg": "docs/test-n23-upravy-prereg.md", "commit": "2f401a284bda3af35763ec66f045caa86897774b", "uz_videno": true, "cas": "2026-12-23T17:53:36+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "HOLDOUT", "strategie": "N23U", "prereg": "docs/test-n23-upravy-prereg.md", "commit": "2f401a284bda3af35763ec66f045caa86897774b", "uz_videno": true, "cas": "2026-12-23T17:53:36+00:00"}
+{"typ": "navrh", "strategie": "N23U", "pocet": 12, "duvod": "5 úprav průlomu swingu + spojení dvou nejlepších, NQ a ES", "cas": "2026-12-23T17:53:36+00:00"}

@@ -1,0 +1,366 @@
+{
+ "nq_1m": {
+  "původní": {
+   "2010-17": {
+    "obchodu": 796,
+    "uspesnost_pct": 66.8,
+    "ciste_bp": -1.84,
+    "t": -1.1,
+    "sharpe": -0.54,
+    "sharpe_2x": -0.72
+   },
+   "2018+": {
+    "obchodu": 925,
+    "uspesnost_pct": 74.9,
+    "ciste_bp": 7.05,
+    "t": 3.63,
+    "sharpe": 1.2,
+    "sharpe_2x": 1.05
+   }
+  },
+  "A jen ve volatilních obdobích": {
+   "2010-17": {
+    "obchodu": 314,
+    "uspesnost_pct": 67.5,
+    "ciste_bp": -2.26,
+    "t": -0.73,
+    "sharpe": -0.53,
+    "sharpe_2x": -0.63
+   },
+   "2018+": {
+    "obchodu": 430,
+    "uspesnost_pct": 74.7,
+    "ciste_bp": 7.93,
+    "t": 2.22,
+    "sharpe": 0.79,
+    "sharpe_2x": 0.71
+   }
+  },
+  "B jen ve směru trendu 200 dnů": {
+   "2010-17": {
+    "obchodu": 405,
+    "uspesnost_pct": 66.4,
+    "ciste_bp": -4.56,
+    "t": -2.09,
+    "sharpe": -0.73,
+    "sharpe_2x": -0.87
+   },
+   "2018+": {
+    "obchodu": 515,
+    "uspesnost_pct": 76.1,
+    "ciste_bp": 6.59,
+    "t": 2.63,
+    "sharpe": 1.01,
+    "sharpe_2x": 0.88
+   }
+  },
+  "C jen americká seance": {
+   "2010-17": {
+    "obchodu": 721,
+    "uspesnost_pct": 62.4,
+    "ciste_bp": -3.79,
+    "t": -2.13,
+    "sharpe": -0.84,
+    "sharpe_2x": -1.02
+   },
+   "2018+": {
+    "obchodu": 801,
+    "uspesnost_pct": 69.9,
+    "ciste_bp": 4.74,
+    "t": 2.12,
+    "sharpe": 0.68,
+    "sharpe_2x": 0.54
+   }
+  },
+  "D nechat zisk běžet": {
+   "2010-17": {
+    "obchodu": 810,
+    "uspesnost_pct": 42.0,
+    "ciste_bp": 0.04,
+    "t": 0.02,
+    "sharpe": -0.07,
+    "sharpe_2x": -0.2
+   },
+   "2018+": {
+    "obchodu": 933,
+    "uspesnost_pct": 48.3,
+    "ciste_bp": 8.26,
+    "t": 2.86,
+    "sharpe": 0.97,
+    "sharpe_2x": 0.86
+   }
+  },
+  "E stop stejně velký jako cíl": {
+   "2010-17": {
+    "obchodu": 811,
+    "uspesnost_pct": 52.9,
+    "ciste_bp": 0.82,
+    "t": 0.8,
+    "sharpe": 0.12,
+    "sharpe_2x": -0.18
+   },
+   "2018+": {
+    "obchodu": 933,
+    "uspesnost_pct": 57.6,
+    "ciste_bp": 4.56,
+    "t": 3.32,
+    "sharpe": 1.11,
+    "sharpe_2x": 0.89
+   }
+  },
+  "F spojení: E + D": {
+   "2010-17": {
+    "obchodu": 810,
+    "uspesnost_pct": 34.0,
+    "ciste_bp": 2.1,
+    "t": 1.2,
+    "sharpe": 0.38,
+    "sharpe_2x": 0.21
+   },
+   "2018+": {
+    "obchodu": 933,
+    "uspesnost_pct": 35.8,
+    "ciste_bp": 5.98,
+    "t": 2.45,
+    "sharpe": 0.81,
+    "sharpe_2x": 0.69
+   }
+  }
+ },
+ "es_1m": {
+  "původní": {
+   "2010-17": {
+    "obchodu": 808,
+    "uspesnost_pct": 67.7,
+    "ciste_bp": 1.04,
+    "t": 0.76,
+    "sharpe": 0.04,
+    "sharpe_2x": -0.48
+   },
+   "2018+": {
+    "obchodu": 823,
+    "uspesnost_pct": 69.3,
+    "ciste_bp": 3.21,
+    "t": 2.07,
+    "sharpe": 0.66,
+    "sharpe_2x": 0.2
+   }
+  },
+  "A jen ve volatilních obdobích": {
+   "2010-17": {
+    "obchodu": 287,
+    "uspesnost_pct": 68.6,
+    "ciste_bp": 2.01,
+    "t": 0.73,
+    "sharpe": 0.15,
+    "sharpe_2x": -0.09
+   },
+   "2018+": {
+    "obchodu": 385,
+    "uspesnost_pct": 69.4,
+    "ciste_bp": 5.72,
+    "t": 2.08,
+    "sharpe": 0.64,
+    "sharpe_2x": 0.39
+   }
+  },
+  "B jen ve směru trendu 200 dnů": {
+   "2010-17": {
+    "obchodu": 409,
+    "uspesnost_pct": 68.2,
+    "ciste_bp": 0.66,
+    "t": 0.39,
+    "sharpe": -0.11,
+    "sharpe_2x": -0.52
+   },
+   "2018+": {
+    "obchodu": 456,
+    "uspesnost_pct": 68.9,
+    "ciste_bp": 3.9,
+    "t": 2.23,
+    "sharpe": 0.55,
+    "sharpe_2x": 0.16
+   }
+  },
+  "C jen americká seance": {
+   "2010-17": {
+    "obchodu": 676,
+    "uspesnost_pct": 61.7,
+    "ciste_bp": -0.74,
+    "t": -0.49,
+    "sharpe": -0.34,
+    "sharpe_2x": -0.8
+   },
+   "2018+": {
+    "obchodu": 725,
+    "uspesnost_pct": 64.0,
+    "ciste_bp": 2.65,
+    "t": 1.55,
+    "sharpe": 0.12,
+    "sharpe_2x": -0.28
+   }
+  },
+  "D nechat zisk běžet": {
+   "2010-17": {
+    "obchodu": 812,
+    "uspesnost_pct": 42.2,
+    "ciste_bp": 2.72,
+    "t": 1.33,
+    "sharpe": 0.22,
+    "sharpe_2x": -0.09
+   },
+   "2018+": {
+    "obchodu": 828,
+    "uspesnost_pct": 45.4,
+    "ciste_bp": 3.26,
+    "t": 1.33,
+    "sharpe": 0.61,
+    "sharpe_2x": 0.34
+   }
+  },
+  "E stop stejně velký jako cíl": {
+   "2010-17": {
+    "obchodu": 813,
+    "uspesnost_pct": 53.8,
+    "ciste_bp": 1.36,
+    "t": 1.47,
+    "sharpe": 0.3,
+    "sharpe_2x": -0.45
+   },
+   "2018+": {
+    "obchodu": 829,
+    "uspesnost_pct": 55.7,
+    "ciste_bp": 2.05,
+    "t": 1.77,
+    "sharpe": 0.73,
+    "sharpe_2x": 0.09
+   }
+  },
+  "F spojení: E + D": {
+   "2010-17": {
+    "obchodu": 813,
+    "uspesnost_pct": 33.2,
+    "ciste_bp": 3.03,
+    "t": 1.76,
+    "sharpe": 0.33,
+    "sharpe_2x": -0.06
+   },
+   "2018+": {
+    "obchodu": 829,
+    "uspesnost_pct": 35.6,
+    "ciste_bp": 3.3,
+    "t": 1.55,
+    "sharpe": 0.71,
+    "sharpe_2x": 0.41
+   }
+  }
+ },
+ "prosla": {
+  "A jen ve volatilních obdobích": false,
+  "B jen ve směru trendu 200 dnů": false,
+  "C jen americká seance": false,
+  "D nechat zisk běžet": false,
+  "E stop stejně velký jako cíl": false,
+  "F spojení: E + D": false
+ },
+ "s14f_doplnek": {
+  "původní": {
+   "0 %": [
+    0.67,
+    1.35
+   ],
+   "25 %": [
+    0.45,
+    1.56
+   ],
+   "50 %": [
+    0.1,
+    1.65
+   ]
+  },
+  "A jen ve volatilních obdobích": {
+   "0 %": [
+    0.67,
+    1.35
+   ],
+   "25 %": [
+    0.46,
+    1.51
+   ],
+   "50 %": [
+    0.1,
+    1.48
+   ]
+  },
+  "B jen ve směru trendu 200 dnů": {
+   "0 %": [
+    0.67,
+    1.35
+   ],
+   "25 %": [
+    0.37,
+    1.56
+   ],
+   "50 %": [
+    -0.08,
+    1.61
+   ]
+  },
+  "C jen americká seance": {
+   "0 %": [
+    0.67,
+    1.35
+   ],
+   "25 %": [
+    0.36,
+    1.43
+   ],
+   "50 %": [
+    -0.07,
+    1.35
+   ]
+  },
+  "D nechat zisk běžet": {
+   "0 %": [
+    0.67,
+    1.35
+   ],
+   "25 %": [
+    0.55,
+    1.39
+   ],
+   "50 %": [
+    0.37,
+    1.34
+   ]
+  },
+  "E stop stejně velký jako cíl": {
+   "0 %": [
+    0.67,
+    1.35
+   ],
+   "25 %": [
+    0.64,
+    1.53
+   ],
+   "50 %": [
+    0.53,
+    1.57
+   ]
+  },
+  "F spojení: E + D": {
+   "0 %": [
+    0.67,
+    1.35
+   ],
+   "25 %": [
+    0.68,
+    1.34
+   ],
+   "50 %": [
+    0.64,
+    1.22
+   ]
+  }
+ }
+}

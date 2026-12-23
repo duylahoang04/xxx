@@ -608,4 +608,5 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Kroky:** snímky videa → pravidla z kódu a 13 obchodů v obraze → digitalizace jeho křivky zisku a asi 550 nastavení podle podobnosti s ní → 12 losování na zamíchaných minutách (nula, jak má být) → zámek 6bda271 → jeden běh na NQ 2010–2026 → zámek 0c5a12a → stejný průlom na S&P, Dow a Russellu.
 - **Výsledek:** kopie sedí 13 z 13, test 1 z 5, `docs/test-n23.md`. N 533 → 562.
 - **Zamítnuto:** hledat chybějící filtr tak, aby vyšly i roky 2010–2017 (přeučení), a obchodovat 1 kontrakt na účtu 100 000 USD.
+- **Úpravy (Duy 18:52):** pět úprav s důvodem zamčeno předem, spuštěno na NQ a S&P jako kontrole. Žádná neprošla, nejblíž je menší stop (2 × ATR). N 562 → 574.
 - **Poučení:** poměrově navázaná data NQ nemají skutečné ceny, USD na kontrakt se musí počítat přes c_raw.

@@ -57,3 +57,20 @@ Zamčená podmínka (aspoň 2 ze 3 s t ≥ 2) splněná není. Všude je to ale 
 ## Co si z toho vzít
 - Neobchodovat. Ladit filtr, aby seděly starší roky, by bylo přeučení.
 - Průlom swingu přes noc je první nápad z TikToku, který po nákladech od 2018 vydrží a není kopií S14f. Rozhodnout můžou jen nové dny, tedy sledování nanečisto vedle S14f. O tom rozhoduje Duy.
+
+## Úpravy (Duy 18:52, „jak bys ji upravil, aby byla profitabilní?“)
+Plán zamčený předem `docs/test-n23-upravy-prereg.md`, kód `scripts/test_n23_upravy.py`, čísla `vysledky/n23_upravy.json`. Upravoval se jen průlom swingu, po nákladech FTMO, Sharpe:
+
+| Úprava | Nasdaq 2010–17 | Nasdaq 2018+ | S&P 2010–17 | S&P 2018+ |
+|---|---|---|---|---|
+| původní (cíl 2 × ATR, stop 8 × ATR) | −0,54 | 1,20 | 0,04 | 0,66 |
+| A jen volatilní období | −0,53 | 0,79 | 0,15 | 0,64 |
+| B jen ve směru trendu | −0,73 | 1,01 | −0,11 | 0,55 |
+| C jen americká seance | −0,84 | 0,68 | −0,34 | 0,12 |
+| D bez cíle, stop 4 × ATR | −0,07 | 0,97 | 0,22 | 0,61 |
+| **E stop 2 × ATR jako cíl** | **0,12** | **1,11** | **0,30** | **0,73** |
+| F bez cíle, stop 2 × ATR | 0,38 | 0,81 | 0,33 | 0,71 |
+
+**Neprošla žádná** (podmínka: Nasdaq ≥ 0,5 a ≥ 1,0, na S&P lepší v obou obdobích). Nejlepší je E: jen zmenší stop, na S&P pomůže v obou obdobích a na Nasdaqu z minusu udělá zhruba nulu. Při dvojnásobných nákladech je ale ve starších letech pořád v minusu.
+Filtry (A, B, C) nepomohly. Původní stop 8 × ATR dělá vysokou úspěšnost, ale velké ztráty, a to byla hlavní slabina ve starších letech.
+Jako doplněk S14f se čtvrtinou rizika: s E Sharpe 0,64 (2010–17) a 1,53 (2018+), samotná S14f 0,67 a 1,35. Tedy dříve nic, od 2018 malý přínos.
