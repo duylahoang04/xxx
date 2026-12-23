@@ -30,3 +30,16 @@ def test_vyhodnoceni_chybejici_den_je_jedna():
     v = ai.vyhodnot(r, d, 500)
     assert (v["dnu"], v["zapsanych"], v["zasahu"]) == (3, 2, 2)
     assert v["s14f_pct"] == 2 and v["ai_pct"] == 2.5 and v["rozdil_pct"] == 0.5
+
+
+def test_sance_az_po_rozhodnuti_a_jen_jednou(tmp_path):
+    ted = datetime(2026, 12, 28, 8, 45, tzinfo=ai.NY)
+    r, s = tmp_path / "r.csv", tmp_path / "s.csv"
+    ai.zapis(1, "jiný den", datetime(2026, 12, 24, 8, 45, tzinfo=ai.NY), r)
+    with pytest.raises(ValueError):
+        ai.sance(.2, "x", ted, s, r)
+    ai.zapis(1, "x", ted, r)
+    ai.sance(.2, "x", ted, s, r)
+    with pytest.raises(ValueError):
+        ai.sance(.3, "x", ted, s, r)
+    assert ai.nacti(s)[0]["p"] == "0.2"

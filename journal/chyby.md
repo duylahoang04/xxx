@@ -175,3 +175,8 @@ Jak to poznat příště: chtít roky před 2020, počet zkoušených variant a 
 - **Co:** srovnávací řada S14f před rokem 2020 byla ze sloupce s nákladem v pevných bodech, vyšla −0,25 místo 1,07.
 - **Proč:** v `vysledky/s43_dny.csv` je `a` = pevné body a `abp` = bp z ceny; název to neříká.
 - **Změna:** pro roky před 2020 používat `abp`. Známé číslo S14f vždy zkontrolovat dřív, než se s ním něco srovná.
+
+## 23. 12. 2026: S14f bez vlastní velikosti v testu s botem (VD2)
+- **Co:** skript bral sloupec `ciste` z `beh()`, který je bez páky. Skutečná S14f je `ciste * lev`. Test tak měřil jinou strategii než paper.
+- **Proč:** kontroloval jsem jen Sharpe (1,14 vypadal věrohodně), ne shodu po dnech.
+- **Změna:** každou řadu S14f před testem porovnat po dnech s `test_tym.s14f` (korelace 1,00), teprve pak spustit.

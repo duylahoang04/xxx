@@ -1,4 +1,4 @@
-"""Denní report paper tradingu: obchody na svíčkách, křivka účtu a statistiky S14f a stínů S43 a Twin. Neobchoduje, jen čte deník.
+"""Denní report paper tradingu: obchody na svíčkách, křivka účtu a statistiky S14f, stínů S43 a Twin a jejich společného účtu (Tým). Neobchoduje, jen čte deník.
 Spouští se po paper/s14_papir.py: python3 paper/report_papir.py -> /mnt/project-files/paper/report.html (jeden soubor, publikuje se na stejný odkaz).
 Každý den se uloží jednou do /mnt/project-files/paper/report/DEN.json, aby se staré ceny po přechodu kontraktu neměnily. Časy obchodů se počítají znovu
 a kontrolují proti deníku: když nesedí, den dostane příznak „nesedi“ a stránka to napíše."""
@@ -7,7 +7,7 @@ from pathlib import Path
 import numpy as np, pandas as pd
 
 K = Path(__file__).resolve().parent.parent; sys.path[:0] = [str(K / "scripts"), str(K / "paper")]
-import s14_papir as P, s43_papir as S43, test_s43 as T43, twin_papir as TW  # noqa: E402
+import s14_papir as P, s43_papir as S43, test_s43 as T43, twin_papir as TW, tym_papir as TYM  # noqa: E402
 
 SL = P.SLOZKA / "report"; VEN = P.SLOZKA / "report.html"; SABLONA = K / "paper" / "report_sablona.html"
 UCET, DNU_GRAFU = 100_000, 40
@@ -77,6 +77,16 @@ def twin(dny):
     return r, [dict(den=q.den, verze=q.verze, model=TW.NAZEV[q.verze], smer=int(q.smer), mo=int(q.mo), cas1=c(q.cas1, q.den), cas2=c(q.cas2, q.den), i=mn(q.cas1) if q.cas1[:10] == q.den else -1, i2=min(389, mn(q.cas2)), vstup=q.vstup, vystup=q.vystup, proc=q.proc, pct=q.pct, mira=q.ciste_bp) for q in O.itertuples()]
 
 
+def tym(d, s43, mam):
+    """Společný účet S14f + Twin průlom + S43 (docs/tym-stin.md). Obchod Twin ze dne bez řádku S14f se přičte k dalšímu dni."""
+    dny = sorted(d.den); t = {}
+    if TW.OBCHODY.exists():
+        for q in pd.read_csv(TW.OBCHODY).query("verze == 'kopie' and mo == 0").itertuples():
+            i = int(np.searchsorted(dny, q.den))
+            if i < len(dny): t[dny[i]] = t.get(dny[i], 0.) + q.pct
+    return TYM.ucet(dict(zip(d.den, d.ucet_CH_pct)), dict(zip(s43.den, s43.ucet_pct)), t, mam)
+
+
 def main():
     SL.mkdir(parents=True, exist_ok=True); d = pd.read_csv(P.DENIK_DNY).sort_values("den").drop_duplicates("den"); m = P.bez_rolovani(pd.read_parquet(P.ARCHIV)); D = P.matice_dnu(m); dny = [str(x.date()) for x in D[0]]
     X = {str(v[0])[:10]: v for v in T43.priprav(m.tz_convert(P.NY).assign(kon=0), "2026-12-01")}
@@ -88,16 +98,16 @@ def main():
         g["paka"] = round(float(paka.get(g["den"], g["paka"])), 2)
         for t in g["s14f"]: t["pct"] = float(paka.get(g["den"], g["paka"])) * t["ciste"] / 100
     s43 = pd.read_csv(S43.DENIK) if S43.DENIK.exists() else pd.DataFrame(columns=["den", "smer", "ciste_R", "ucet_pct"])
-    tw, ot = twin(list(d.den)); mam = set(pd.read_csv(TW.DENIK).den) if TW.DENIK.exists() else set(); oc = json.loads(TW.OCEK.read_text())
+    tw, ot = twin(list(d.den)); mam = set(pd.read_csv(TW.DENIK).den) if TW.DENIK.exists() else set(); oc = json.loads(TW.OCEK.read_text()); ty = tym(d, s43, mam)
     for g in G: g["twin"] = [t for t in ot if t["den"] == g["den"]]; g["twin_stav"] = "" if g["den"] < TW.OD else "ano" if g["den"] in mam else "ceka"
     lev = np.minimum(4.0, .02 / d.sd) * P.CH_K; konf = json.loads(P.KONFIG.read_text())["backtest"]
     data = dict(vytvoreno=pd.Timestamp.now(tz="Europe/Prague").strftime("%d. %m. %Y %H:%M"), ucet=UCET, dny=[dict(den=r.den, s14f=r.ucet_CH_pct, nejhorsi=min(0.0, float(max(-P.CH_R1 * 100, L * r.nejhorsi_bp / 100))), stop=bool(L * r.nejhorsi_bp / 100 <= -P.CH_R1 * 100)) for r, L in zip(d.itertuples(), lev)],
-                s43={r.den: dict(pct=r.ucet_pct, R=r.ciste_R, smer=int(r.smer)) for r in s43.itertuples()}, s43_od=S43.OD, twin=tw, twin_od=TW.OD, twin_nazev=TW.NAZEV, grafy=G[-DNU_GRAFU:],
+                s43={r.den: dict(pct=r.ucet_pct, R=r.ciste_R, smer=int(r.smer)) for r in s43.itertuples()}, s43_od=S43.OD, twin=tw, twin_od=TW.OD, twin_nazev=TW.NAZEV, tym={k: dict(pct=v["pct"], n=1, cast=v["cast"]) for k, v in ty.items()}, grafy=G[-DNU_GRAFU:],
                 obchody=[dict({k: t[k] for k in ("smer", "cas1", "cas2", "vstup", "vystup", "proc")}, den=g["den"], model=n, pct=t["pct"] if n == "S14f" else t["R"] * S43.RIZIKO, mira=t["ciste"] if n == "S14f" else t["R"], max_zisk=t.get("max_zisk"), max_ztrata=t.get("max_ztrata")) for g in G for n, L in (("S14f", g["s14f"]), ("S43", [g["s43"]] if g["s43"] else [])) for t in L] + ot,
                 stat={"S14f": statistika([t["pct"] for g in G for t in g["s14f"]]), "S43": statistika(s43.ucet_pct[s43.smer != 0]), **{v: statistika([t["pct"] for t in ot if t["verze"] == v]) for v in TW.VERZE}}, backtest=dict(s14f_vyher=konf["win_pct"], s14f_sharpe=konf["sharpe"], s14f_vol=.75, s43_vyher=25.6, s43_R=.25, twin={v: dict(vyher=oc[v]["uspesnost_pct"], bp=oc[v]["ciste_bp"]) for v in TW.VERZE}))
     VEN.write_text(SABLONA.read_text().replace("/*DATA*/null", json.dumps(data, ensure_ascii=False).replace("</", "<\\/")))
     e = (1 + d.ucet_CH_pct / 100).prod() - 1; spatne = [g["den"] for g in G if g["nesedi"]]
-    print(f"Report {VEN}: {len(d)} dní, S14f {e * 100:+.2f} % ({e * UCET:+,.0f} USD), poslední den {d.den.iloc[-1]} {d.ucet_CH_pct.iloc[-1]:+.2f} %." + (f" POZOR, obchody nesedí s deníkem: {spatne}" if spatne else " Obchody sedí s deníkem."))
+    print(f"Report {VEN}: {len(d)} dní, S14f {e * 100:+.2f} % ({e * UCET:+,.0f} USD), poslední den {d.den.iloc[-1]} {d.ucet_CH_pct.iloc[-1]:+.2f} %." + (f" POZOR, obchody nesedí s deníkem: {spatne}" if spatne else " Obchody sedí s deníkem.")); print(TYM.zprava(ty))
     return data
 
 

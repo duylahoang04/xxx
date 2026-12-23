@@ -625,3 +625,17 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Kroky:** `scripts/report_twin.py` přehraje obě verze Twin, S14f a účet ¾ S14f + ¼ Twin s malým stopem s rizikem „Střed“ po minutách → `reporty/twin_stranka.py` sestaví stránku. Přehrání viděných dat, N se nemění.
 - **Výsledek:** Twin 2018–2026 +18,5 % ročně (propad −11,7 %), 2010–2017 −1,6 % (propad −34,1 %), rok 2026 +20,6 %. Bez 5 nejlepších dnů v roce mu od 2018 zbude +4,5 %, S14f −0,9 %.
 - **Kontrola:** bez denního stopu stejný Sharpe jako `docs/test-n23.md` (−0,26 a 1,57), všech 950 cen obchodů leží uvnitř svíček. Svíčky se do repa nedávají (cizí data).
+
+## 23. 12. 2026 – Tým 2: modely, které si kryjí mezery (Duy 19:47)
+- **Kroky:** 5 modelů s různým zdrojem zisku → zámek 38194d5 (dvě pravidla skládání) → jeden běh → mapa mezer podle typu dne → vizuální report `scripts/report_tym2.py`.
+- **Výsledek:** neprošlo (`docs/test-tym2.md`). Od 2019 Sharpe 1,72 proti 1,10, v letech 2011–18 0,93 proti 1,12, p 0,165. N +3.
+- **Zamítnuto:** vypínání modelů podle posledních 12 měsíců; tvrdit, že tým je lepší než S14f. Nekrytá mezera jsou klidné dny.
+
+## 23. 12. 2026, 20:10 – aktualizace MOZKU ze všech vláken
+- **Kroky:** projity všechny dnešní vlákna, PR 55–81, paměť a Notion → nová sekce 0 „Stav teď“ v `MOZEK.md`, zastaralé seznamy úkolů a PR opraveny.
+- **Chybí:** výsledek VD1/VD2, v tu chvíli ještě běžel.
+
+## 23. 12. 2026 – S14f s předpovídacím botem na starších datech (VD1, VD2)
+- **Kroky:** Duyův nápad použít AI starší než testovaná data. Titulky z GDELT před otevřením, Qwen3-30B (duben 2025) odhadla 570 dnů na procesoru, pravidla zamčená předem, pak jedno vyhodnocení a nezávislý přepočet.
+- **Výsledek:** AI velké dny nepoznala (AUC 0,46) a S14f zhoršila (Sharpe 0,35 → 0,26). Číselný model bez AI 0,70, laťku těsně netrefil. Podrobnosti `docs/test-velky-den.md`, report https://claude.ai/artifact/FEX4MGVpdWXP92GNEP1Az1
+- **Zamítnuto:** měnit zadání AI a zkoušet znovu na stejných měsících; dnešní AI na minulosti (zná ji z tréninku).
