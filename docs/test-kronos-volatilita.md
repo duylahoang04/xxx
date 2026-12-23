@@ -33,3 +33,8 @@ Dodatečná diagnostika `scripts/kronos_diagnostika.py` na 40 dnech 1–6/2024 (
 - Studie: modely bez doladění Log-HAR většinou neporazí, výjimka těsně TTM (Brini, arXiv 2607.05291); doladěný TimesFM tradiční modely podle autorů
   porazil (Goel a kol., arXiv 2505.11163). Obě přečteny jen z výtahu vyhledávače.
 - Období 7/2024–11/2026 je už použité, další verze by potřebovala čistá data (jiný index) a novou předregistraci.
+
+## Soud: doučit ho? (23. 12. 2026, `runs/KRONOS-soud/verdikt.md`)
+**Teď ne**, jistota 85 % (týká se priority, ne toho, že by doučení nikdy nepomohlo). Ani dokonalá předpověď výkyvů nezvedla S14f průkazně Sharpe (1,21 proti 1,06),
+šanci na FTMO do roka zvedla z 56,5 na 68,5 % (těsně nad šumem). Skutečný model by přidal jen zlomek. Doučení do dneška by vzalo data ke kontrole, čekání ODHAD 350 obchodních dní.
+Vrátit se k tomu, až bude předem zapsané použití, kde už HAR proti σ14 zvedne šanci na FTMO aspoň o 2 body. Simulace FTMO nemá strop páky 4, je jen orientační.

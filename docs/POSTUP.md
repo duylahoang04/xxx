@@ -514,3 +514,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Zamítnuto:** širší stop (0,5 a 0,75) a zrušení posunu stopu, na 2010–2018 horší. Další varianty se nedělají, filtr je na kraji mřížky a hledání dál by bylo ladění.
 - **Stín v paperu (Duy 3:21, karta):** `paper/s43_papir.py`, podmínky konce zapsané předem v `docs/test-s43.md`. Rozběhne se po sloučení PR 65.
 - **Denní report (Duy 3:22):** `paper/report_papir.py` a šablona, křivka účtu, výsledky dnů, obchody na svíčkách, limity FTMO, srovnání s backtestem. Aktualizuje ho úloha ve 22:17.
+
+## 23. 12. 2026 – Soud: doučit Kronos? (zadal Duy 3:35)
+- **Kroky:** změřen strop, tedy S14f s dokonalou předpovědí výkyvů (`scripts/strop_predpovedi_vol.py`) → obhájce a žalobce ve 2 kolech → soudce.
+- **Výsledek:** teď nedoučovat, jistota 85 %. Rozbor v `docs/test-kronos-volatilita.md`.
+- **Poučení:** před zlepšováním předpovědi nejdřív změřit, co by přinesla dokonalá.
