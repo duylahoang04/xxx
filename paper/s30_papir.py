@@ -34,7 +34,7 @@ def main():
     while od < ted:
         kusy.append(P.stahni_yahoo(od, min(od + 7 * 86400, ted), "%5EGDAXI")); od += 7 * 86400
     d = pd.concat([x for x in [stary] + kusy if len(x)]); d = d[~d.index.duplicated(keep="last")].sort_index(); d.to_parquet(DAX)
-    v = vysledky(pd.read_parquet(P.ARCHIV), d); hotove = pd.read_csv(DENIK, index_col="den") if DENIK.exists() else pd.DataFrame()
+    v = vysledky(P.bez_rolovani(pd.read_parquet(P.ARCHIV)), d); hotove = pd.read_csv(DENIK, index_col="den") if DENIK.exists() else pd.DataFrame()
     v = v[v.ma_dax & v.ma_nq | (v.index < v.index.max())] if len(v) else v     # dnešek jen s oběma nohama; starší den s jednou nohou = svátek
     n = v[~v.index.isin(hotove.index)] if len(hotove) else v; x = pd.concat([hotove, n]) if len(hotove) else n
     x.to_csv(DENIK); e = (1 + x.ucet_pct / 100).prod() - 1

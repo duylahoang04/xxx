@@ -455,6 +455,17 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - Deník, jeho podstránky a MOZEK spojeny do jedné stránky v Notionu, původních 11 podstránek přesunuto do soukromého archivu (nic nesmazáno). Nové zápisy patří na konec hlavní stránky.
 - MOZEK.md: nová sekce 5.10 se závěry dne ze všech vláken (podklad: `docs/test-*.md` ve větvích PR 55, 57, 58 a větvi `vd2ih0`), opraveny sekce 3, 8, 9 a 11.
 
+## 22. 12. 2026 10:25 – S27 na roce 2026 (Duy: „Ano, jednou a beze změny pravidel“)
+- Čtení výsledku zamčeno předem (ca7e262), jeden běh, kontrola minulosti i druhý výpočet sedí. 5 nocí, −0,8 %, součet se S14f 0,98 vs 1,06. Uzavřeno jako doplněk. `docs/test-s27.md`.
+- Opravena drobná chyba v `strazce_dat.py stav` (padal na záznamech bez zóny).
+
+## 22. 12. 2026 odpoledne – zbrusu nová cesta mimo S14f (Duy 12:25)
+- **Zadání:** nic, co staví na tom, co už vyšlo. Videa řešil HLAVNÍ CHAT, krypto vlastní vlákno, klidné dny QUANT RESEARCHER.
+- **Kroky:** co už padlo (vše stálo na ceně) → platformy bez kapitálu, 2 agenti na oficiálních stránkách → výsledky a výplaty Metaculus z veřejného API → bot připravený a vypnutý → nová informace místo ceny (počasí, plyn).
+- **Metaculus** (`knihovna/vyzkum/2026-12-22-jina-hra.md`): nejlepší nová cesta k důkazu, že AI něco umí. Zdarma, peníze malé (medián vyplacených 267 USD za sezonu). Čeká na Duye.
+- **S40 počasí → plyn** zámek 6d7005b, jeden běh: 4/6, NEPROŠLA. Hrubý Sharpe 0,76 → 0,75, na FTMO −0,12 kvůli swapu. `docs/test-s40.md`. N = 221 (jen registr téhle větve).
+- **Zamítnuto bez testu:** trojúhelníky swapů FTMO (nejlepší −2,6 % ročně), pozice spekulantů COT (čekaný čistý Sharpe 0,2–0,3), příplatek za extrémní počasí (zisk je z přechodu mezi kontrakty).
+
 ## Druhá várka skills (23. 12. 2026)
 - Zadání Duye: projít 7 repozitářů a začít používat to, co šetří tokeny, zrychlí práci a pomůže projektu.
 - Postup: klon → licence a bezpečnost → čtení kandidátů → měření (headroom na našich souborech, SkillEvaluator, velikost načítaných pravidel)
