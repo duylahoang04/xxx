@@ -2,14 +2,14 @@
 
 > **Pro jakoukoli AI, která tento projekt přebírá (Claude, GPT, Gemini…):** přečti tento soubor celý jako první.
 > Pak `CLAUDE.md` (pravidla), `mozek/prepis-chatu.md` (celý rozhovor s Duyem) a soubory, na které tu odkazuji.
-> Stav k 23. 12. 2026, 20:10 (Praha). Když máš málo času, stačí sekce 0. Aktualizuj ho na konci každé session.
+> Stav k 23. 12. 2026, 21:20 (Praha). Když máš málo času, stačí sekce 0. Aktualizuj ho na konci každé session.
 > Repo se na GitHubu jmenuje `duylahoang04/xxx` (dříve `mf-millionaire-trading`). Otevřené PR viz sekce 11.
 > Starší podrobnosti z období BTC (16.–17. 12.) jsou zkrácené; plné znění v historii gitu a v `docs/POSTUP.md`.
 
 ---
 
-## 0. Stav teď (23. 12. 2026, 20:10): kde se liší od textu níž, platí tohle
-**Kde jsme:** jediná strategie, která po nákladech vydělala i na datech, na kterých se neladila, je **S14f** na Nasdaqu. Nic jiného testem neprošlo, celkem N = 578 pokusů.
+## 0. Stav teď (23. 12. 2026, 21:20): kde se liší od textu níž, platí tohle
+**Kde jsme:** jediná strategie, která po nákladech vydělala i na datech, na kterých se neladila, je **S14f** na Nasdaqu. Nic jiného testem neprošlo, celkem N = 582 pokusů.
 **Co chce Duy (23. 12. 19:47):** nevěří žádnému jednomu modelu, ani S14f. Chce **sadu modelů, které si navzájem kryjí mezery**. Změny trhu bere jako normální věc.
 
 **Nanečisto běží (po–pá 22:17, report https://claude.ai/artifact/JjsuoE12jhoBkEnkKzwcak):**
@@ -28,7 +28,8 @@ S43 a Twin jsou výjimky z Duyova pravidla (do paperu jen model, který projde t
 Tým 5 modelů od 2019 +20,5 % ročně proti 13,2 % u S14f, ale v letech 2011–18 horší, p 0,165 → neprošel. Report https://claude.ai/artifact/WSDyaKLSWAufs9mEm75ZpH.
 Model na klidné dny (S51) neprošel: chybí lepší předpověď klidného dne (AUC 0,71, potřeba asi 0,8).
 
-**Právě běží (výsledek 23. 12. kolem 21:00):** pozná starší AI ráno velký den (VD1) a pomůže S14f poloviční velikost v čekaném klidu (VD2)? `docs/velky-den-prereg.md`, `docs/velky-den-s14f-prereg.md`. S51 se znovu otevře jen tehdy, když AI jasně porazí čísla.
+**Předpovídací bot pro S14f neprošel (VD1/VD2, 23. 12. 20:16, `docs/test-velky-den.md`):** AI z dubna 2025 velké dny nepoznala (AUC 0,46) a S14f zhoršila (Sharpe 0,26 proti 0,35, 6/2025–11/2026).
+Výpočet bez AI (VIX, noční pohyb) 0,70, laťku těsně netrefil, jen stopa. Model na klidné dny R1 (S51) proto zůstává zavřený. Dnešní AI se měří dopředu, první pohled po 60 dnech. Report https://claude.ai/artifact/FEX4MGVpdWXP92GNEP1Az1.
 
 **Hlavní poznatky 23. 12.:**
 1. S14f vydělává v pár velkých dnech. Bez 5 nejlepších dnů v roce je v mínusu (−2,9 % ročně od 2019). Je to cena za tvar strategie, ne chyba.
@@ -43,8 +44,8 @@ Model na klidné dny (S51) neprošel: chybí lepší předpověď klidného dne 
 
 **Hlídač osob (PR 74 sloučen, PR 81 čeká):** Trump, Bílý dům, Fed, Musk, Huang, Bessent. Zprávy čte Claude po–pá v 15:12 a 19:12 a Duyovi píše jen důležité. V prosinci hýbe Nvidií kauza kolem jejího šéfa, čekat prudké pohyby Nasdaqu.
 
-**Další kroky:** (1) výsledek VD1/VD2; (2) Duy rozhodne, jestli tým S14f + Twin + S43 sledovat nanečisto jako jeden účet (karta 23. 12.); (3) Free Trial FTMO 4.–31. 1. 2027 kvůli skluzu, indikátor MT5 do 3. 1. s `InpVelikost` 0,8564 (`docs/plan-challenge.md`); (4) koupě challenge nejdřív začátkem února a jen po Duyově schválení; (5) bot Metaculus čeká na otevření žádosti o kredit.
-**Čeká na Duye:** sloučit PR 79 a 81, karta o týmu, rozhodnout, jestli má být repo dál veřejné, a vyměnit staré klíče.
+**Další kroky:** (1) klidné dny: hledat zdroj zisku, který nepotřebuje předpověď dne; (2) Duy rozhodne, jestli tým S14f + Twin + S43 sledovat nanečisto jako jeden účet (karta 23. 12.); (3) Free Trial FTMO 4.–31. 1. 2027 kvůli skluzu, indikátor MT5 do 3. 1. s `InpVelikost` 0,8564 (`docs/plan-challenge.md`); (4) koupě challenge nejdřív začátkem února a jen po Duyově schválení; (5) bot Metaculus čeká na otevření žádosti o kredit.
+**Čeká na Duye:** sloučit PR 79 (obsahuje i PR 82) a 81, karta o týmu, rozhodnout, jestli má být repo dál veřejné, a vyměnit staré klíče.
 
 ## 1. Kdo je Duy a jak s ním mluvit
 - **Duy Hoang La**, ekonom/trader, neprogramuje (kód píše a spouští AI). Mluví česky. Piš česky, jednoduše, celými větami, bez žargonu
@@ -150,6 +151,7 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | **S33 = hledání doplňku S14f** (8 rodin, 53 variant, `docs/test-s33.md`) | **Neprošlo nic** (výběr na datech do 2018). Sázka na klid nevydělává přes cenu ani přes prodej opcí. Jediná stopa ropa WTI uvnitř dne: hrubě 1,4, na burze 0,6–0,8, na FTMO −0,95 (spread 8 centů). Soud ji odložil, data od 2019 otevřena 23. 12., viz řádek o ropě výš. N 274. |
 | **S51 = model na klidné dny na NQ vedle S14f** (Duyův nápad, 3 pravidla, `docs/test-s51.md`) | **Neprošlo nic** (jen 2013–2018). Nejlepší: v 10:30 proti pohybu, čistě 0,36, po 2016 nula. S dokonalou znalostí klidného dne by to bylo 1,7–2,1, s dnešním odhadem (AUC 0,71) to nestačí. Znovu jen když AI dosáhne AUC kolem 0,8. S14f v předpovězeném klidu neprodělává. N 533. |
 | **Tým 2 = S14f + Twin průlom + S43 + S27 + DAX** (modely kryjí mezery, `docs/test-tym2.md`) | **Neprošel.** Sharpe od 2019 1,72 proti 1,10, 2011–18 0,93 proti 1,12, p 0,165. Vypínání modelů podle 12 měsíců nepomohlo. Klidné dny (42 %) nekryje nikdo. |
+| **VD1/VD2 = předpovídací bot pro S14f** (Duyův nápad: AI starší než data, `docs/test-velky-den.md`) | **Neprošlo.** AI z dubna 2025 velké dny nepoznala (AUC 0,46), S14f s ní 0,26 vs 0,35 (6/2025–11/2026). Číselný model bez AI 0,70, lepší než náhoda v 94,2 % (laťka 95): jen stopa. Dnešní AI se měří dopředu. N +4 |
 | **S50 model na akciích** (28 pravidel, 2005–2018, `docs/test-s50.md`) | **Neprošlo nic.** Víc slabých signálů na 500 akciích čistě 0,53. Akcie uvnitř dne hrubě 2,6, ale zisk 3–4 bp na stranu sní náklady. Nejlepší: šíře trhu jako signál pro index (J1) čistě 1,13, k S14f ale přidá jen 0,04–0,07. Na 2019–3/2026 pak J1 NEPROŠLA, viz řádek níže. |
 | **J1 šíře trhu na 2019–3/2026** (jeden test, `docs/test-j1.md`) | **NEPROŠLA 0/6.** Čistý Sharpe −0,44, hrubě −0,13 (2005–2018 1,01). S14f by zhoršila z 1,00 na 0,63. Stovky akcií nepřidaly nic proti samotnému indexu. Konec, bez variant. N = 358. |
 | **N20 strategie Vader z TikToku** (15 z 22, `docs/test-n20.md`) | **Neprošlo nic (0 z 15).** Eclipse 3/5 = S14f jen na long, přidá +0,18 / +0,09, p 0,14. Legion, Sovereign, Reaper nejdou zopakovat. Nekupovat, dál neladit. N 373. |
@@ -255,7 +257,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - **Futures prop firmy** jsou pro S14f horší než FTMO 2-Step 100k: nejlepší +1,7 tis. vs. +8,7 tis. USD na účet za 24 měsíců (ODHAD).
 - **Spread US100 při otevření New Yorku** (16:00–16:15) 1,45 bodu, stejně jako Duyova měření. Nezměřený zůstává jen skluz.
 - **Nová cesta mimo trading:** turnaje předpovědí jen pro AI (Metaculus, zdarma). Bot je napsaný a vypnutý, rozhoduje Duy.
-- **Počet pokusů N se musí sčítat přes vlákna:** po sloučení S27, S40, SV1, SV2 a S33, S41 a ropy je N = 303 (s prvním pohledem S42 a s S43 329), s kryptem KR1, J1, Vader (N20), N21, N22, S51, N23 a Tým 2 je N = 578 (23. 12.). Registry při slučování spojit, nepřepisovat.
+- **Počet pokusů N se musí sčítat přes vlákna:** po sloučení S27, S40, SV1, SV2 a S33, S41 a ropy je N = 303 (s prvním pohledem S42 a s S43 329), s kryptem KR1, J1, Vader (N20), N21, N22, S51, N23 Tým 2 a VD1/VD2 je N = 582 (23. 12.). Registry při slučování spojit, nepřepisovat.
 - Lekce: spread změřit před zamčením nákladů; podezřele dobrý výsledek = nejdřív hledat chybějící data; víc než 5 velkých agentů naráz vyčerpá limit účtu.
 
 ### 5.11 Půl roku na FTMO (23. 12.)
@@ -347,7 +349,7 @@ porušení ~0–0,5 % (ODHAD z OOS, `docs/ftmo-cas-projiti-s14f.md`). Bez pojist
    Pokračuj sekcí 9.“*
 3. Všechno podstatné je v souborech, ne v hlavě AI. Proto vše nové hned zapisovat do repa a Notionu.
 
-## 11. Otevřené PR v `duylahoang04/xxx` (stav 23. 12. 20:10)
-- **PR 79** tým modelů a tento MOZEK. **PR 81** hlídač bez e-mailů. Slučuje se jen na slovo Duye.
+## 11. Otevřené PR v `duylahoang04/xxx` (stav 23. 12. 21:20)
+- **PR 79** tým modelů, tento MOZEK a obsah **PR 82** (test bota). **PR 81** hlídač bez e-mailů. Slučuje se jen na slovo Duye.
 - Všechny ostatní z 22. a 23. 12. (55–77) jsou sloučené.
 - Starší otevřené: PR 2 (zpravodajský bot), PR 1 a 13 (staré BTC, lze zavřít).

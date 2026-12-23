@@ -132,6 +132,11 @@
 {"typ": "navrh", "strategie": "S50", "pocet": 28, "duvod": "akcie: V1-V3 + 6 signálů, G1-G6, H1-H5, I1-I4, J1-J2, K1-K2 na 2005–2018 (docs/vyvoj-s50-plan.md); 2019+ neotevřeno", "cas": "2026-12-23T02:56:05+00:00"}
 {"typ": "otevreni", "dataset": "us_akcie_1d", "zona": "OOS", "strategie": "J1", "prereg": "docs/strategie-j1-prereg.md", "commit": "bfed6fcce5aedff50048c3aae4f4bf9155257598", "uz_videno": false, "cas": "2026-12-23T06:37:11+00:00"}
 {"typ": "vysledek", "strategie": "J1", "dataset": "us_akcie_1d", "zona": "OOS", "prereg": "docs/strategie-j1-prereg.md", "n": 358, "dni": 1820, "sharpe": -0.435, "latka_nahody": 1.098, "dsr": 0.0, "verdikt": "NEPROŠLO", "cas": "2026-12-23T06:38:42+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "OOS", "strategie": "VD1", "prereg": "docs/velky-den-prereg.md", "commit": "d7c78be009d09f63493e0366ff83bd15d1c68c79", "uz_videno": true, "cas": "2026-12-23T19:06:56+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "HOLDOUT", "strategie": "VD1", "prereg": "docs/velky-den-prereg.md", "commit": "d7c78be009d09f63493e0366ff83bd15d1c68c79", "uz_videno": true, "cas": "2026-12-23T19:06:56+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "OOS", "strategie": "VD2", "prereg": "docs/velky-den-s14f-prereg.md", "commit": "5a5be0c56c1caf584a124a9c296c1e412883be4e", "uz_videno": true, "cas": "2026-12-23T19:06:57+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "HOLDOUT", "strategie": "VD2", "prereg": "docs/velky-den-s14f-prereg.md", "commit": "5a5be0c56c1caf584a124a9c296c1e412883be4e", "uz_videno": true, "cas": "2026-12-23T19:06:57+00:00"}
+{"typ": "navrh", "strategie": "VD2", "pocet": 2, "duvod": "S14f s poloviční velikostí podle odhadu bota: starší AI a číselný model", "cas": "2026-12-23T19:06:57+00:00"}
 {"typ": "otevreni", "dataset": "nq_1m", "zona": "OOS", "strategie": "N20 Sovereign", "prereg": "docs/test-n20-prereg.md", "commit": "3d35a2faf0957b2546af778e5e08b02a4beceb6e", "uz_videno": true, "cas": "2026-12-23T10:26:27+00:00"}
 {"typ": "otevreni", "dataset": "nq_1m", "zona": "HOLDOUT", "strategie": "N20 Sovereign", "prereg": "docs/test-n20-prereg.md", "commit": "3d35a2faf0957b2546af778e5e08b02a4beceb6e", "uz_videno": true, "cas": "2026-12-23T10:26:27+00:00"}
 {"typ": "otevreni", "dataset": "nq_1m", "zona": "OOS", "strategie": "N20 Reaper", "prereg": "docs/test-n20-prereg.md", "commit": "3d35a2faf0957b2546af778e5e08b02a4beceb6e", "uz_videno": true, "cas": "2026-12-23T10:26:27+00:00"}
@@ -215,3 +220,6 @@
 {"typ": "otevreni", "dataset": "nq_1m", "zona": "HOLDOUT", "strategie": "Tým 2", "prereg": "docs/test-tym2-prereg.md", "commit": "38194d595a619e982477fe2e129db6930944e4b7", "uz_videno": true, "cas": "2026-12-23T18:48:39+00:00"}
 {"typ": "navrh", "strategie": "Tým 2", "pocet": 2, "duvod": "dvě pravidla skládání pěti modelů", "cas": "2026-12-23T18:48:51+00:00"}
 {"typ": "navrh", "strategie": "Tým 3", "pocet": 1, "duvod": "S14f + Twin průlom + S43, popis po testu Tým 2", "cas": "2026-12-23T18:49:31+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "OOS", "strategie": "VD2", "prereg": "docs/velky-den-s14f-prereg.md", "commit": "5a5be0c56c1caf584a124a9c296c1e412883be4e", "uz_videno": true, "cas": "2026-12-23T19:09:47+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "HOLDOUT", "strategie": "VD2", "prereg": "docs/velky-den-s14f-prereg.md", "commit": "5a5be0c56c1caf584a124a9c296c1e412883be4e", "uz_videno": true, "cas": "2026-12-23T19:09:47+00:00"}
+{"typ": "navrh", "strategie": "VD2", "pocet": 2, "duvod": "S14f s poloviční velikostí podle odhadu bota: starší AI a číselný model", "cas": "2026-12-23T19:09:47+00:00"}

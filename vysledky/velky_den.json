@@ -1,0 +1,28 @@
+{
+ "dni_vaha": 203,
+ "dni_test": 357,
+ "podil_velkych": 0.204,
+ "c": -0.164,
+ "auc": {
+  "jenvix": 0.669,
+  "num": 0.692,
+  "ai": 0.456,
+  "num_ai": 0.696
+ },
+ "A_cisla_vs_vix": {
+  "zlepseni": 0.003,
+  "t": 0.41,
+  "pul1": 0.0032,
+  "pul2": 0.0028
+ },
+ "B_ai_navic": {
+  "zlepseni": 0.001,
+  "t": 0.87,
+  "pul1": 0.0039,
+  "pul2": -0.0019
+ },
+ "A_prosla": false,
+ "B_prosla": false,
+ "bez_zprav": 10,
+ "bez_cisla": []
+}

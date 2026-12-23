@@ -634,3 +634,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 ## 23. 12. 2026, 20:10 – aktualizace MOZKU ze všech vláken
 - **Kroky:** projity všechny dnešní vlákna, PR 55–81, paměť a Notion → nová sekce 0 „Stav teď“ v `MOZEK.md`, zastaralé seznamy úkolů a PR opraveny.
 - **Chybí:** výsledek VD1/VD2, v tu chvíli ještě běžel.
+
+## 23. 12. 2026 – S14f s předpovídacím botem na starších datech (VD1, VD2)
+- **Kroky:** Duyův nápad použít AI starší než testovaná data. Titulky z GDELT před otevřením, Qwen3-30B (duben 2025) odhadla 570 dnů na procesoru, pravidla zamčená předem, pak jedno vyhodnocení a nezávislý přepočet.
+- **Výsledek:** AI velké dny nepoznala (AUC 0,46) a S14f zhoršila (Sharpe 0,35 → 0,26). Číselný model bez AI 0,70, laťku těsně netrefil. Podrobnosti `docs/test-velky-den.md`, report https://claude.ai/artifact/FEX4MGVpdWXP92GNEP1Az1
+- **Zamítnuto:** měnit zadání AI a zkoušet znovu na stejných měsících; dnešní AI na minulosti (zná ji z tréninku).
