@@ -618,4 +618,5 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Výsledek:** kopie sedí 13 z 13, test 1 z 5, `docs/test-n23.md`. N 533 → 562.
 - **Zamítnuto:** hledat chybějící filtr tak, aby vyšly i roky 2010–2017 (přeučení), a obchodovat 1 kontrakt na účtu 100 000 USD.
 - **Úpravy (Duy 18:52):** pět úprav s důvodem zamčeno předem, spuštěno na NQ a S&P jako kontrole. Žádná neprošla, nejblíž je menší stop (2 × ATR). N 562 → 574.
+- **Stín v paperu (Duy 19:03, karta „Sledovat nanečisto“):** dvě verze (kopie a malý stop), pravidla zamčena f137cec v `docs/twin-stin.md`, začátek 24. 12. 2026. Noční ceny bere z archivu Yahoo; 25. 11. seděl obchod s Databento na minutu, obchod z 30. 11. Yahoo nemá, protože archiv začíná až 22. 11. a chybí starší hladiny.
 - **Poučení:** poměrově navázaná data NQ nemají skutečné ceny, USD na kontrakt se musí počítat přes c_raw.

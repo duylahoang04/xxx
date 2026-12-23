@@ -27,3 +27,11 @@ def test_s43_sedi_s_vypoctem():
         x = R.T43.den(o, h, l, c, mm, A, t["smer"], 5, .25, True)[0]; konce.add(t["proc"])
         assert t["R"] == pytest.approx((x - R.T43.BODY) / A * 4) and l[t["i2"]] - 1e-6 <= t["vystup"] <= h[t["i2"]] + 1e-6 or t["proc"] == "stop na vstupu"
     assert len(konce) >= 3
+
+
+def test_twin_zkraceny_den_se_pricte_k_dalsimu(tmp_path, monkeypatch):
+    import pandas as pd
+    a, b = tmp_path / "d.csv", tmp_path / "o.csv"; monkeypatch.setattr(R.TW, "DENIK", a); monkeypatch.setattr(R.TW, "OBCHODY", b); assert R.twin(["2026-12-28"]) == ({"kopie": {}, "maly_stop": {}}, [])
+    pd.DataFrame(dict(den=["2026-12-24", "2026-12-28", "2026-12-29"], verze="kopie", obchodu=[1, 1, 0], ciste_bp=[10., 20., 0.], pct=[.1, .2, 0.])).to_csv(a, index=False)
+    pd.DataFrame([dict(den="2026-12-28", verze="kopie", mo=0, smer=1, cas1="2026-12-28 15:40", vstup=100., cas2="2026-12-28 22:44", vystup=101., proc="konec dne", ciste_bp=99.2, paka=1., pct=.99), dict(den="2026-12-28", verze="maly_stop", mo=0, smer=-1, cas1="2026-12-27 23:10", vstup=100., cas2="2026-12-28 01:00", vystup=99., proc="cíl", ciste_bp=99.2, paka=1., pct=.99)]).to_csv(b, index=False)
+    r, o = R.twin(["2026-12-23", "2026-12-28"]); assert r["kopie"] == {"2026-12-28": dict(pct=pytest.approx(.3), n=2)} and (o[0]["i"], o[0]["i2"], o[0]["cas1"]) == (10, 389, "15:40") and (o[1]["i"], o[1]["cas1"]) == (-1, "27. 12. 23:10")
