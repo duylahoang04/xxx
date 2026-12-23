@@ -1,6 +1,7 @@
 """Tým: S14f a modely, které po roce 2020 vydělávají, na jednom účtu minutu po minutě. Předregistrace docs/test-tym-prereg.md.
   python3 scripts/test_tym.py kontrola -> jen ověří, že minutový účet dává stejné denní výsledky jako dřívější testy (nic o týmu)
-  python3 scripts/test_tym.py test     -> jeden společný běh -> vysledky/tym.json, vysledky/tym_dny.csv"""
+  python3 scripts/test_tym.py test     -> jeden společný běh -> vysledky/tym.json, vysledky/tym_dny.csv
+  python3 scripts/test_tym.py dodatek  -> po testu, jen popis: challenge začatá každý měsíc a počet obchodů"""
 import json, sys
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -146,7 +147,34 @@ def test():
     o["poradi"] = por; (K / "vysledky/tym.json").write_text(json.dumps(o, ensure_ascii=False, indent=1)); print(json.dumps({k: {a: b for a, b in v.items() if a not in ("mesice_pct", "roky_pct")} if isinstance(v, dict) else v for k, v in o.items()}, ensure_ascii=False))
 
 
+
+def start(r, w, i, rok=252):
+    """První pokus o FTMO 2-Step od dne i ve skutečném pořadí dnů: 1,25 / 0,75 % denní vol, stop −2 %, denní −3 %, celkem −10 %, aspoň 4 dny. Vrací (stav, počet dnů)."""
+    E = 1.; f = 0; n = 0
+    for j in range(i, min(i + rok, len(r))):
+        v = (.0125, .0075)[f]; a, m = r[j] * v, w[j] * v; n += r[j] != 0
+        if m <= -.02: a = m = -.0202
+        if E * m <= -.03 or E + E * m <= .9: return "padla", j - i + 1
+        E *= 1 + a
+        if E >= (1.10, 1.06)[f] and n >= 4:
+            if f: return "prošla", j - i + 1
+            f = 1; E = 1.; n = 0
+    return ("nestihla rok" if i + rok <= len(r) else "běží"), 0
+
+
+def dodatek():
+    """Jen začátky, které mají před sebou celý rok dat (jinak by se počítaly jen rychlé konce)."""
+    t = pd.read_csv(K / "vysledky/tym_dny.csv", index_col=0, parse_dates=True); p = np.flatnonzero(t.index.to_period("M") != np.r_[t.index.to_period("M")[:1], t.index.to_period("M")[:-1]]); o = json.loads((K / "vysledky/tym.json").read_text()); d = {}
+    for k in ("S14f", "Tým A", "Tým B"):
+        v = [(t.index[i].year, *start(t[k].values, t[k + " nejhorší"].values, i)) for i in p if i + 252 <= len(t)]; q = {}
+        for nm, a, b in (("2020-26", 2020, 2026), ("2010-19", 2010, 2019)):
+            z = [x for x in v if a <= x[0] <= b]; q[nm] = dict(startu=len(z), **{s_: sum(x[1] == s_ for x in z) for s_ in ("prošla", "padla", "nestihla rok")}, median_dnu=float(np.median([x[2] for x in z if x[1] == "prošla"])))
+        d[k] = q
+    X = N.data(); V = json.loads((K / "vysledky/n20_otisk.json").read_text())["nejblizsi"]; od = np.searchsorted(X["D"], pd.Timestamp("2020")); let = (len(X["D"]) - od) / 252; s = pd.read_csv(K / "vysledky/s43_dny.csv", index_col=0, parse_dates=True)["2020":]
+    ob = {"S14f": round(s.n.sum() / let), "S43": round(int((s.smer != 0).sum()) / let), **{k: round(int((N.spust(X, k, V[k][0][4])[:, 0] >= od).sum()) / let) for k in VADER}}
+    o["dodatek"] = dict(zacatky_kazdy_mesic=d, obchodu_rocne=ob); (K / "vysledky/tym.json").write_text(json.dumps(o, ensure_ascii=False, indent=1)); print(json.dumps(o["dodatek"], ensure_ascii=False, indent=1))
+
 if __name__ == "__main__":
-    if sys.argv[1:] == ["test"]: test()
+    if sys.argv[1:] in (["test"], ["dodatek"]): globals()[sys.argv[1]]()
     elif sys.argv[1:] == ["kontrola"]: X = N.data(); print(kontrola(X, modely(X, ["S14f"] + PLUS + ["S43"])))
     else: print(__doc__)

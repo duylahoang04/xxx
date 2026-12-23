@@ -20,3 +20,9 @@ def test_naklad_a_vysledek_po_konci():
 
 def test_funded_bez_rizika_se_nerusi():
     r = np.full(500, .001); assert T.funded(r, r, 1., 50, 1)[0] == 0
+
+
+def test_start_challenge():
+    r = np.full(400, 1.); assert T.start(r, r * 0, 0)[0] == "prošla"
+    r = np.full(400, -1.); assert T.start(r, r, 0)[0] == "padla"
+    r = np.zeros(400); assert T.start(r, r, 0)[0] == "nestihla rok" and T.start(r, r, 300)[0] == "běží"

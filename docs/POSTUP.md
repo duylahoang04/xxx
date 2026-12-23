@@ -557,3 +557,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Kroky:** přepis všech 73 videí → pravidla 15 strategií (7 nemá pravidlo nebo data) → 17 240 nastavení, vybraná jen podle otisku (počet obchodů, úspěšnost, longy), zisk skrytý → zkouška nanečisto se zamíchanými zisky → zámek 3d35a2f → jeden běh → dodatek (strop mřížky, citlivost na vstupní cenu, šance bez výhody).
 - **Výsledek:** 0 z 15, `docs/test-n20.md`. Nejblíž Eclipse 3/5. N 358 → 373.
 - **Zamítnuto:** ladit dál Eclipse nebo Blackout. Zdroj zisku mají stejný jako S14f a prokazatelně nic nepřidají.
+
+## 23. 12. 2026 – Tým S14f + modely Vader, které po roce 2020 vydělávají (Duy 11:39)
+- **Kroky:** pravidlo výběru (v plusu i s 2× náklady) → účet po minutách, kontrola proti dřívějším dnům → zámek e56a174 → jeden běh → dodatek (challenge začatá každý měsíc).
+- **Výsledek:** 2 ze 6, `docs/test-tym.md`. Od 2020 +13 až +23 % zisku, 2010–2019 −14 až −3 %. Výběr bez znalosti budoucnosti je horší než S14f. N 373 → 383.
+- **Zamítnuto:** každý model v plné velikosti (94 % účtů zrušených do roka), tým do paperu.
