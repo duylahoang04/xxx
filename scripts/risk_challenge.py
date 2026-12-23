@@ -3,7 +3,7 @@ Zapsáno před výpočtem:
   Cíl výběru: co nejvyšší šance projít do 24 měsíců s nejvýš 2 pokusy (rozpočet ~1 080 EUR), vážený průměr přes Sharpe 0 / 0,5 / 0,86 / 1,1 / 1,3
   (15 / 25 / 30 / 20 / 10 %, docs/pravidla-rizika-s30.md). Při rozdílu do 1 p. b. vyhrává jednodušší pravidlo a pak menší velikost.
   Výběr jen na tvaru dnů S14f 2010–2019. Ověření na 2020–11/2026 a na skutečném pořadí dnů (začátek každý měsíc).
-  python3 scripts/risk_challenge.py -> vysledky/risk_challenge.json"""
+  python3 scripts/risk_challenge.py -> vysledky/risk_challenge.json; s parametrem dodatek -> vysledky/risk_dodatek.json"""
 import itertools, json, sys
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -81,11 +81,63 @@ def zacatky(r, w, t, pr, od, do, dnu=504):
     x = [pokus(a, b, k, True, dnu, *pr, .0002) for k in i]; return dict(zacatku=len(x), proslo=sum(q[0] == 1 for q in x), padlo=sum(q[0] == 0 for q in x), median_mesicu=round(float(np.median([q[1] for q in x if q[0] == 1])) / 21, 1))
 
 
-def main():
+def slozky(jen=None):
+    """Denní výsledek a nejhorší okamžik dne pro S14f, dvojici a tým; stejné riziko na model."""
     import test_tym as T
-    X = T.N.data(); D = X["D"]; U = T.modely(X, ["S14f"] + T.VADER + ["S43"]); od = np.asarray(D >= pd.Timestamp("2020")); sd = {k: float(U[k][2][od, -1].std()) for k in U}; M = {}
-    for nm, s in (("S14f", ["S14f"]), ("S14f + S43", ["S14f", "S43"]), ("Tým B", T.B)): d, m, *_ = T.ucet(U, {k: 1 / sd[k] / len(s) for k in s}); M[nm] = pd.Series(d, D), pd.Series(m, D)
-    r, w = M["S14f"]; a = (r[:"2019"].values, w[:"2019"].values); b = (r["2020":].values, w["2020":].values); G = []
+    X = T.N.data(); D = X["D"]; T_ = {"S14f": ["S14f"], "S14f + S43": ["S14f", "S43"], "Tým B": T.B}; T_ = {k: v for k, v in T_.items() if jen is None or k in jen}
+    U = T.modely(X, list(dict.fromkeys(k for s in T_.values() for k in s))); od = np.asarray(D >= pd.Timestamp("2020")); sd = {k: float(U[k][2][od, -1].std()) for k in U}; M = {}
+    for nm, s in T_.items(): d, m, *_ = T.ucet(U, {k: 1 / sd[k] / len(s) for k in s}); M[nm] = pd.Series(d, D), pd.Series(m, D)
+    return M
+
+
+@njit
+def dno(r, w, v1, v2, brzda, tvar, stop, skluz, dnu, cest, seed):
+    """Pro každou cestu jednoho pokusu: stav a nejnižší stav účtu."""
+    np.random.seed(seed); O = np.zeros((cest, 2))
+    for c in range(cest): s, _, m = pokus(r, w, 0, False, dnu, v1, v2, brzda, tvar, stop, skluz); O[c, 0] = s; O[c, 1] = m
+    return O
+
+
+@njit
+def funded(r, w, v, stop, skluz, dnu, cest, seed):
+    """Financovaný účet: stálá velikost, polovina pod −5 %, konec na −10 % nebo denně −3 %. Zisk se nevybírá. Vrací (zavřen, výsledek, největší propad)."""
+    np.random.seed(seed); O = np.zeros((cest, 3)); nd = len(r)
+    for c in range(cest):
+        E = 1.; vr = 1.; j = 0; blok = 0
+        for d in range(dnu):
+            if blok == 0: j = np.random.randint(0, nd - 20); blok = 20
+            blok -= 1; q = v * (.5 if E < .95 else 1.); a, m = r[j] * q, w[j] * q; j += 1
+            if m <= -stop: a = m = -stop - skluz
+            if E * m <= -.03 or E + E * m <= .9: O[c, 0] = 1; E = .9; break
+            E *= 1 + a; vr = max(vr, E); O[c, 2] = min(O[c, 2], E / vr - 1)
+        O[c, 1] = E - 1
+    return O
+
+
+def dodatek():
+    """Doplněk po hlavním běhu (popisný, nic se podle něj nevybírá): bez časového limitu, −6 %, funded, kolik musí umět druhá strategie."""
+    M = slozky(["S14f", "S14f + S43"]); S = slice("2020", None); r, w = (z[S].values for z in M["S14f"]); a, b = (z[S].values for z in M["S14f + S43"]); o = {}; V = [v for _, v in SMES]
+    for v in (.005, .0075, .01, .0125, .015):
+        e = o.setdefault("velikost", {})[str(v * 100)] = {}
+        for nm, dn, pk in (("bez limitu, 1 pokus", 2520, 1), ("bez limitu, 2 pokusy", 2520, 2), ("24 m, 2 pokusy", 504, 2), ("12 m, 2 pokusy", 252, 2)):
+            x = [mc(*posun(r, w, s), v, v, 1, 0, .02, .0002, dn, pk, 8000, 21) for s, _ in SMES]; p = [float((q[:, 0] > 0).mean()) * 100 for q in x]; t = x[2][:, 0]; e[nm] = dict(smes=round(float(np.dot(p, V)), 1), bez_vyhody=round(p[0], 1), sharpe_05=round(p[1], 1), sharpe_086=round(p[2], 1), median_mesicu_086=round(float(np.median(t[t > 0])) / 21, 1))
+    for s in (.86, .5, 0.):
+        x = dno(*posun(r, w, s), *S30, .0002, 2520, 20000, 22); u = x[:, 1] < .94; o.setdefault("pod −6 %", {})[str(s)] = dict(proslo_pct=round(float((x[:, 0] == 1).mean()) * 100, 1), z_uspesnych_bylo_pod_6_pct=round(float(u[x[:, 0] == 1].mean()) * 100, 1), sance_kdyz_klesne_pod_6_pct=round(float((x[u, 0] == 1).mean()) * 100, 1))
+    for v in (.004, .005, .0075, .01):
+        for s in (.86, .5, 0.): x = funded(*posun(r, w, s), v, .02, .0002, 252, 20000, 23); o.setdefault("funded rok", {}).setdefault(str(v * 100), {})[str(s)] = dict(zavren_pct=round(float(x[:, 0].mean()) * 100, 1), prumer_pct=round(float(x[:, 1].mean()) * 100, 1), median_propad_pct=round(float(np.median(x[:, 2])) * 100, 1))
+    s43 = 2 * M["S14f + S43"][0][S] - M["S14f"][0][S]; ro = float(s43.corr(M["S14f"][0][S])); o["korelace"] = round(ro, 2)
+    for z in (0., .25, .5, .75, 1.):  # S14f 0,86; druhá strategie s tímto Sharpe, stejné riziko, stejná celková volatilita
+        q = posun(a, b, (.86 + z) / (2 + 2 * ro) ** .5); x = mc(*q, *S30, .0002, 504, 2, 20000, 24); y = dno(*q, *S30, .0002, 2520, 20000, 24); o.setdefault("druhá strategie", {})[str(z)] = dict(sharpe_dvojice=round((.86 + z) / (2 + 2 * ro) ** .5, 2), do_24m_2_pokusy=round(float((x[:, 0] > 0).mean()) * 100, 1), jeden_pokus_bez_limitu=round(float((y[:, 0] == 1).mean()) * 100, 1))
+    KA = {"dnešní 1,25/1,00": S30, "1,00/1,00": (.01, .01, 1, 0, .02), "0,75/0,75": (.0075, .0075, 1, 0, .02)}  # stejný stop −2 % a brzda před cílem, liší se jen velikost
+    for nm, (x, y) in M.items():
+        for k, pr in KA.items(): o.setdefault("kandidáti", {})[f"{nm} | {k}"] = dict(smes_2010_19=round(sance(x[:"2019"].values, y[:"2019"].values, pr, cest=20000)[1] * 100, 1), smes_2020_26=round(sance(x["2020":].values, y["2020":].values, pr, cest=20000)[1] * 100, 1), skutecne_2020=zacatky(x, y, x, pr, 2020, 2026), skutecne_2010=zacatky(x, y, x, pr, 2010, 2019), **{q: v for q, v in popis(x["2020":].values, y["2020":].values, pr).items() if q in ("historie", "0.86", "0.5") or "skluz" in q})
+    c = lambda d: float(((1 + d * .01).cumprod() / (1 + d * .01).cumprod().cummax() - 1).min()) * 100
+    o["propad při 1 % vol"] = {nm: {k: round(c(z[0][j] / z[0]["2020":].std()), 1) for k, j in (("2010-19", slice(None, "2019")), ("2020-26", S))} for nm, z in M.items()}
+    (K / "vysledky/risk_dodatek.json").write_text(json.dumps(o, ensure_ascii=False, indent=1)); print(json.dumps(o, ensure_ascii=False, indent=1))
+
+
+def main():
+    M = slozky(); r, w = M["S14f"]; a = (r[:"2019"].values, w[:"2019"].values); b = (r["2020":].values, w["2020":].values); G = []
     for v, k, br, tv, st in itertools.product((.004, .005, .00625, .0075, .00875, .01, .0125, .015), (.75, 1.), (0, 1), (0, 1, 2), (.015, .02)):
         pr = (v, v * k, br, tv, st); s, p = sance(*a, pr); G.append((p, pr, s))
     G.sort(key=lambda g: -g[0]); naj = G[0][0]; blizko = [g for g in G if g[0] >= naj - .01]; slozitost = lambda pr: (pr[2] > 0) + (pr[3] > 0) + (pr[0] != pr[1])
@@ -99,4 +151,4 @@ def main():
     (K / "vysledky/risk_challenge.json").write_text(json.dumps(o, ensure_ascii=False, indent=1)); print(json.dumps(o, ensure_ascii=False))
 
 
-if __name__ == "__main__": main()
+if __name__ == "__main__": dodatek() if sys.argv[1:] == ["dodatek"] else main()

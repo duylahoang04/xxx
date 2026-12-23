@@ -1,0 +1,527 @@
+{
+ "velikost": {
+  "0.5": {
+   "bez limitu, 1 pokus": {
+    "smes": 79.9,
+    "bez_vyhody": 25.0,
+    "sharpe_05": 76.1,
+    "sharpe_086": 93.1,
+    "median_mesicu_086": 25.9
+   },
+   "bez limitu, 2 pokusy": {
+    "smes": 89.0,
+    "bez_vyhody": 40.6,
+    "sharpe_05": 92.4,
+    "sharpe_086": 99.4,
+    "median_mesicu_086": 26.9
+   },
+   "24 m, 2 pokusy": {
+    "smes": 36.9,
+    "bez_vyhody": 4.7,
+    "sharpe_05": 20.3,
+    "sharpe_086": 41.3,
+    "median_mesicu_086": 17.7
+   },
+   "12 m, 2 pokusy": {
+    "smes": 5.5,
+    "bez_vyhody": 0.4,
+    "sharpe_05": 2.1,
+    "sharpe_086": 5.5,
+    "median_mesicu_086": 10.3
+   }
+  },
+  "0.75": {
+   "bez limitu, 1 pokus": {
+    "smes": 69.2,
+    "bez_vyhody": 21.6,
+    "sharpe_05": 59.7,
+    "sharpe_086": 80.3,
+    "median_mesicu_086": 15.1
+   },
+   "bez limitu, 2 pokusy": {
+    "smes": 85.2,
+    "bez_vyhody": 38.6,
+    "sharpe_05": 83.7,
+    "sharpe_086": 95.9,
+    "median_mesicu_086": 16.7
+   },
+   "24 m, 2 pokusy": {
+    "smes": 61.5,
+    "bez_vyhody": 18.4,
+    "sharpe_05": 47.9,
+    "sharpe_086": 70.5,
+    "median_mesicu_086": 13.7
+   },
+   "12 m, 2 pokusy": {
+    "smes": 25.0,
+    "bez_vyhody": 5.3,
+    "sharpe_05": 15.5,
+    "sharpe_086": 27.0,
+    "median_mesicu_086": 9.0
+   }
+  },
+  "1.0": {
+   "bez limitu, 1 pokus": {
+    "smes": 59.4,
+    "bez_vyhody": 18.6,
+    "sharpe_05": 47.6,
+    "sharpe_086": 68.1,
+    "median_mesicu_086": 10.0
+   },
+   "bez limitu, 2 pokusy": {
+    "smes": 79.1,
+    "bez_vyhody": 34.0,
+    "sharpe_05": 72.6,
+    "sharpe_086": 90.1,
+    "median_mesicu_086": 11.8
+   },
+   "24 m, 2 pokusy": {
+    "smes": 70.5,
+    "bez_vyhody": 27.7,
+    "sharpe_05": 59.8,
+    "sharpe_086": 80.2,
+    "median_mesicu_086": 10.8
+   },
+   "12 m, 2 pokusy": {
+    "smes": 41.8,
+    "bez_vyhody": 13.6,
+    "sharpe_05": 30.2,
+    "sharpe_086": 46.1,
+    "median_mesicu_086": 7.8
+   }
+  },
+  "1.25": {
+   "bez limitu, 1 pokus": {
+    "smes": 52.8,
+    "bez_vyhody": 18.5,
+    "sharpe_05": 40.4,
+    "sharpe_086": 59.9,
+    "median_mesicu_086": 7.0
+   },
+   "bez limitu, 2 pokusy": {
+    "smes": 74.4,
+    "bez_vyhody": 33.9,
+    "sharpe_05": 65.0,
+    "sharpe_086": 84.3,
+    "median_mesicu_086": 8.7
+   },
+   "24 m, 2 pokusy": {
+    "smes": 72.5,
+    "bez_vyhody": 32.7,
+    "sharpe_05": 62.4,
+    "sharpe_086": 81.9,
+    "median_mesicu_086": 8.5
+   },
+   "12 m, 2 pokusy": {
+    "smes": 53.7,
+    "bez_vyhody": 21.7,
+    "sharpe_05": 43.0,
+    "sharpe_086": 59.9,
+    "median_mesicu_086": 6.8
+   }
+  },
+  "1.5": {
+   "bez limitu, 1 pokus": {
+    "smes": 42.9,
+    "bez_vyhody": 15.4,
+    "sharpe_05": 32.5,
+    "sharpe_086": 46.6,
+    "median_mesicu_086": 5.3
+   },
+   "bez limitu, 2 pokusy": {
+    "smes": 64.7,
+    "bez_vyhody": 28.2,
+    "sharpe_05": 53.9,
+    "sharpe_086": 71.7,
+    "median_mesicu_086": 6.9
+   },
+   "24 m, 2 pokusy": {
+    "smes": 64.3,
+    "bez_vyhody": 28.0,
+    "sharpe_05": 53.4,
+    "sharpe_086": 71.0,
+    "median_mesicu_086": 6.9
+   },
+   "12 m, 2 pokusy": {
+    "smes": 54.2,
+    "bez_vyhody": 23.1,
+    "sharpe_05": 43.6,
+    "sharpe_086": 59.1,
+    "median_mesicu_086": 6.0
+   }
+  }
+ },
+ "pod −6 %": {
+  "0.86": {
+   "proslo_pct": 63.6,
+   "z_uspesnych_bylo_pod_6_pct": 32.8,
+   "sance_kdyz_klesne_pod_6_pct": 36.4
+  },
+  "0.5": {
+   "proslo_pct": 43.7,
+   "z_uspesnych_bylo_pod_6_pct": 35.1,
+   "sance_kdyz_klesne_pod_6_pct": 21.4
+  },
+  "0.0": {
+   "proslo_pct": 19.3,
+   "z_uspesnych_bylo_pod_6_pct": 34.8,
+   "sance_kdyz_klesne_pod_6_pct": 7.7
+  }
+ },
+ "funded rok": {
+  "0.4": {
+   "0.86": {
+    "zavren_pct": 0.0,
+    "prumer_pct": 5.1,
+    "median_propad_pct": -3.8
+   },
+   "0.5": {
+    "zavren_pct": 0.1,
+    "prumer_pct": 2.7,
+    "median_propad_pct": -4.4
+   },
+   "0.0": {
+    "zavren_pct": 0.4,
+    "prumer_pct": -0.5,
+    "median_propad_pct": -5.5
+   }
+  },
+  "0.5": {
+   "0.86": {
+    "zavren_pct": 0.2,
+    "prumer_pct": 6.4,
+    "median_propad_pct": -4.6
+   },
+   "0.5": {
+    "zavren_pct": 0.6,
+    "prumer_pct": 3.4,
+    "median_propad_pct": -5.4
+   },
+   "0.0": {
+    "zavren_pct": 2.6,
+    "prumer_pct": -0.6,
+    "median_propad_pct": -6.7
+   }
+  },
+  "0.75": {
+   "0.86": {
+    "zavren_pct": 3.2,
+    "prumer_pct": 8.7,
+    "median_propad_pct": -7.1
+   },
+   "0.5": {
+    "zavren_pct": 6.8,
+    "prumer_pct": 4.2,
+    "median_propad_pct": -8.0
+   },
+   "0.0": {
+    "zavren_pct": 18.4,
+    "prumer_pct": -1.6,
+    "median_propad_pct": -9.5
+   }
+  },
+  "1.0": {
+   "0.86": {
+    "zavren_pct": 10.6,
+    "prumer_pct": 10.1,
+    "median_propad_pct": -9.3
+   },
+   "0.5": {
+    "zavren_pct": 18.9,
+    "prumer_pct": 4.1,
+    "median_propad_pct": -10.0
+   },
+   "0.0": {
+    "zavren_pct": 38.9,
+    "prumer_pct": -2.7,
+    "median_propad_pct": -10.8
+   }
+  }
+ },
+ "korelace": 0.19,
+ "druhá strategie": {
+  "0.0": {
+   "sharpe_dvojice": 0.56,
+   "do_24m_2_pokusy": 70.5,
+   "jeden_pokus_bez_limitu": 49.1
+  },
+  "0.25": {
+   "sharpe_dvojice": 0.72,
+   "do_24m_2_pokusy": 78.3,
+   "jeden_pokus_bez_limitu": 57.2
+  },
+  "0.5": {
+   "sharpe_dvojice": 0.88,
+   "do_24m_2_pokusy": 84.9,
+   "jeden_pokus_bez_limitu": 65.3
+  },
+  "0.75": {
+   "sharpe_dvojice": 1.05,
+   "do_24m_2_pokusy": 90.3,
+   "jeden_pokus_bez_limitu": 73.2
+  },
+  "1.0": {
+   "sharpe_dvojice": 1.21,
+   "do_24m_2_pokusy": 94.1,
+   "jeden_pokus_bez_limitu": 79.7
+  }
+ },
+ "kandidáti": {
+  "S14f | dnešní 1,25/1,00": {
+   "smes_2010_19": 74.8,
+   "smes_2020_26": 72.6,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 50,
+    "padlo": 9,
+    "median_mesicu": 6.7
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 60,
+    "padlo": 55,
+    "median_mesicu": 5.9
+   },
+   "historie": {
+    "jeden_pokus_pct": 78.7,
+    "median_mesicu": 7.3,
+    "devet_z_deseti_do_mesicu": 14.3,
+    "do_12m_2_pokusy_pct": 71.3,
+    "do_24m_2_pokusy_pct": 93.6,
+    "pokusu_prumer": 1.21
+   },
+   "0.86": {
+    "jeden_pokus_pct": 63.0,
+    "median_mesicu": 8.2,
+    "devet_z_deseti_do_mesicu": 16.1,
+    "do_12m_2_pokusy_pct": 55.0,
+    "do_24m_2_pokusy_pct": 81.9,
+    "pokusu_prumer": 1.37
+   },
+   "0.5": {
+    "jeden_pokus_pct": 42.9,
+    "median_mesicu": 8.5,
+    "devet_z_deseti_do_mesicu": 17.2,
+    "do_12m_2_pokusy_pct": 38.2,
+    "do_24m_2_pokusy_pct": 62.4,
+    "pokusu_prumer": 1.56
+   },
+   "skluz stopu 0,5 % (Sharpe 0,86, do 24 m)": 68.1
+  },
+  "S14f | 1,00/1,00": {
+   "smes_2010_19": 74.8,
+   "smes_2020_26": 70.1,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 55,
+    "padlo": 4,
+    "median_mesicu": 8.0
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 70,
+    "padlo": 44,
+    "median_mesicu": 6.9
+   },
+   "historie": {
+    "jeden_pokus_pct": 83.4,
+    "median_mesicu": 8.7,
+    "devet_z_deseti_do_mesicu": 16.7,
+    "do_12m_2_pokusy_pct": 63.5,
+    "do_24m_2_pokusy_pct": 92.9,
+    "pokusu_prumer": 1.17
+   },
+   "0.86": {
+    "jeden_pokus_pct": 67.4,
+    "median_mesicu": 10.0,
+    "devet_z_deseti_do_mesicu": 19.6,
+    "do_12m_2_pokusy_pct": 45.2,
+    "do_24m_2_pokusy_pct": 79.4,
+    "pokusu_prumer": 1.31
+   },
+   "0.5": {
+    "jeden_pokus_pct": 46.2,
+    "median_mesicu": 10.6,
+    "devet_z_deseti_do_mesicu": 21.3,
+    "do_12m_2_pokusy_pct": 29.8,
+    "do_24m_2_pokusy_pct": 59.0,
+    "pokusu_prumer": 1.51
+   },
+   "skluz stopu 0,5 % (Sharpe 0,86, do 24 m)": 70.5
+  },
+  "S14f | 0,75/0,75": {
+   "smes_2010_19": 67.0,
+   "smes_2020_26": 60.6,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 54,
+    "padlo": 2,
+    "median_mesicu": 11.3
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 81,
+    "padlo": 31,
+    "median_mesicu": 11.5
+   },
+   "historie": {
+    "jeden_pokus_pct": 90.1,
+    "median_mesicu": 12.3,
+    "devet_z_deseti_do_mesicu": 22.8,
+    "do_12m_2_pokusy_pct": 43.1,
+    "do_24m_2_pokusy_pct": 87.1,
+    "pokusu_prumer": 1.08
+   },
+   "0.86": {
+    "jeden_pokus_pct": 76.2,
+    "median_mesicu": 14.6,
+    "devet_z_deseti_do_mesicu": 26.6,
+    "do_12m_2_pokusy_pct": 27.3,
+    "do_24m_2_pokusy_pct": 70.1,
+    "pokusu_prumer": 1.18
+   },
+   "0.5": {
+    "jeden_pokus_pct": 52.8,
+    "median_mesicu": 16.4,
+    "devet_z_deseti_do_mesicu": 29.1,
+    "do_12m_2_pokusy_pct": 14.9,
+    "do_24m_2_pokusy_pct": 46.3,
+    "pokusu_prumer": 1.32
+   },
+   "skluz stopu 0,5 % (Sharpe 0,86, do 24 m)": 64.7
+  },
+  "S14f + S43 | dnešní 1,25/1,00": {
+   "smes_2010_19": 71.7,
+   "smes_2020_26": 76.4,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 52,
+    "padlo": 7,
+    "median_mesicu": 6.0
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 90,
+    "padlo": 25,
+    "median_mesicu": 7.5
+   },
+   "historie": {
+    "jeden_pokus_pct": 87.7,
+    "median_mesicu": 6.4,
+    "devet_z_deseti_do_mesicu": 12.5,
+    "do_12m_2_pokusy_pct": 82.3,
+    "do_24m_2_pokusy_pct": 97.8,
+    "pokusu_prumer": 1.12
+   },
+   "0.86": {
+    "jeden_pokus_pct": 64.6,
+    "median_mesicu": 7.3,
+    "devet_z_deseti_do_mesicu": 15.0,
+    "do_12m_2_pokusy_pct": 60.6,
+    "do_24m_2_pokusy_pct": 84.2,
+    "pokusu_prumer": 1.36
+   },
+   "0.5": {
+    "jeden_pokus_pct": 46.7,
+    "median_mesicu": 7.7,
+    "devet_z_deseti_do_mesicu": 15.8,
+    "do_12m_2_pokusy_pct": 45.4,
+    "do_24m_2_pokusy_pct": 67.9,
+    "pokusu_prumer": 1.53
+   },
+   "skluz stopu 0,5 % (Sharpe 0,86, do 24 m)": 78.8
+  },
+  "S14f + S43 | 1,00/1,00": {
+   "smes_2010_19": 71.9,
+   "smes_2020_26": 74.4,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 55,
+    "padlo": 4,
+    "median_mesicu": 6.6
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 92,
+    "padlo": 22,
+    "median_mesicu": 8.3
+   },
+   "historie": {
+    "jeden_pokus_pct": 91.5,
+    "median_mesicu": 7.5,
+    "devet_z_deseti_do_mesicu": 14.6,
+    "do_12m_2_pokusy_pct": 76.6,
+    "do_24m_2_pokusy_pct": 97.5,
+    "pokusu_prumer": 1.08
+   },
+   "0.86": {
+    "jeden_pokus_pct": 69.2,
+    "median_mesicu": 9.1,
+    "devet_z_deseti_do_mesicu": 18.4,
+    "do_12m_2_pokusy_pct": 51.3,
+    "do_24m_2_pokusy_pct": 82.2,
+    "pokusu_prumer": 1.3
+   },
+   "0.5": {
+    "jeden_pokus_pct": 49.7,
+    "median_mesicu": 9.7,
+    "devet_z_deseti_do_mesicu": 19.7,
+    "do_12m_2_pokusy_pct": 36.5,
+    "do_24m_2_pokusy_pct": 64.7,
+    "pokusu_prumer": 1.48
+   },
+   "skluz stopu 0,5 % (Sharpe 0,86, do 24 m)": 78.8
+  },
+  "S14f + S43 | 0,75/0,75": {
+   "smes_2010_19": 65.8,
+   "smes_2020_26": 65.5,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 58,
+    "padlo": 1,
+    "median_mesicu": 9.5
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 85,
+    "padlo": 14,
+    "median_mesicu": 10.7
+   },
+   "historie": {
+    "jeden_pokus_pct": 97.0,
+    "median_mesicu": 10.4,
+    "devet_z_deseti_do_mesicu": 19.1,
+    "do_12m_2_pokusy_pct": 59.7,
+    "do_24m_2_pokusy_pct": 94.9,
+    "pokusu_prumer": 1.03
+   },
+   "0.86": {
+    "jeden_pokus_pct": 80.2,
+    "median_mesicu": 13.9,
+    "devet_z_deseti_do_mesicu": 25.8,
+    "do_12m_2_pokusy_pct": 33.3,
+    "do_24m_2_pokusy_pct": 74.2,
+    "pokusu_prumer": 1.14
+   },
+   "0.5": {
+    "jeden_pokus_pct": 58.1,
+    "median_mesicu": 15.3,
+    "devet_z_deseti_do_mesicu": 28.5,
+    "do_12m_2_pokusy_pct": 20.3,
+    "do_24m_2_pokusy_pct": 53.5,
+    "pokusu_prumer": 1.29
+   },
+   "skluz stopu 0,5 % (Sharpe 0,86, do 24 m)": 73.7
+  }
+ },
+ "propad při 1 % vol": {
+  "S14f": {
+   "2010-19": -25.8,
+   "2020-26": -18.9
+  },
+  "S14f + S43": {
+   "2010-19": -17.2,
+   "2020-26": -14.7
+  }
+ }
+}
