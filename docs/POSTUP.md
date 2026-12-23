@@ -494,3 +494,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Kroky:** pravidla přečtena z obrazovek bota → jeho obchody a EMA ověřeny na datech → přibližná rekonstrukce zlaté části → běh 2010–11/2025 → přepočet jeho statistik.
 - **Výsledek:** bot je skutečný, ale „LIVE“ běží na zkušebním účtu Topstepu. Zlatá část před rokem 2025 po nákladech prodělává. `knihovna/neoverene/REGISTR.md`, `scripts/overeni_n17_vantor.py`.
 - **Zamítnuto:** kopírovat strategii; otevřít kvůli tomu holdout zlata 12/2025–11/2026.
+
+## 23. 12. 2026 – S50: model na akciích (Duy 3:19 a 3:41)
+- Data: minutové ceny všech US akcií 2004–3/2026 včetně zaniklých → denní tabulka (`scripts/data_akcie_denni.py`), uloženo v `/mnt/project-files/data/akcie/`, do repa ne (licence neuvedena).
+- 28 pravidel v 6 rodinách, každá zapsaná v gitu před výpočtem, jen 2005–2018. Neprošlo nic, `docs/test-s50.md`. N = 331 (bez KR1).
+- Chyba cestou: první verze simulace půl roku usekávala ztráty stopem na zavření, takže i bez výhody vycházelo 50 %. Opraveno na skutečný nejhorší bod dne, kontrola proti teoretickému stropu 31 % sedí.

@@ -105,3 +105,4 @@
 {"typ": "navrh", "strategie": "S41", "pocet": 3, "duvod": "pravidlo S40 na topném oleji, kukuřici a sóji, 2010-2019", "cas": "2026-12-23T00:23:21+00:00"}
 {"typ": "otevreni", "dataset": "wti_histdata_1m", "zona": "OOS", "strategie": "S33", "prereg": "docs/strategie-s33-prereg.md", "commit": "98e974322ef1ac5cee72eab9aa93fe4020434900", "uz_videno": false, "cas": "2026-12-23T00:29:59+00:00"}
 {"typ": "vysledek", "strategie": "S33", "dataset": "wti_histdata_1m", "zona": "OOS", "prereg": "docs/strategie-s33-prereg.md", "n": 278, "dni": 1825, "sharpe": -1.169, "latka_nahody": 1.067, "dsr": 0.0, "verdikt": "NEPROŠLO", "cas": "2026-12-23T00:30:43+00:00"}
+{"typ": "navrh", "strategie": "S50", "pocet": 28, "duvod": "akcie: V1-V3 + 6 signálů, G1-G6, H1-H5, I1-I4, J1-J2, K1-K2 na 2005–2018 (docs/vyvoj-s50-plan.md); 2019+ neotevřeno", "cas": "2026-12-23T02:56:05+00:00"}

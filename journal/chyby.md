@@ -131,3 +131,8 @@ Co: Yahoo přepnulo NQ=F na březnový kontrakt v pondělí 14. 12. v 17:30 pra�
 Skok zúžil pásmo šumu a paper 16. 12. zapsal nákup se ztrátou 45 bp, který by na správných datech nevznikl. Potvrzuje to i samotný index ^NDX. Pásmo by bylo zkreslené asi do 6. 1.
 Proč: backtest běží na očištěných datech, paper na surových, a nikdo to neporovnal.
 Změna: `s14_papir.py` přechod najde podle prémie futures nad indexem (103 bp proti nejvýš 19 bp v běžné minutě) a starší ceny přepočte. Hlídá to test. Den 16. 12. v deníku přepočítat po sloučení.
+
+## 23. 12. 2026: stop v simulaci přidával výhodu zadarmo (S50)
+- **Co:** simulace šance do půl roku ukázala 50 % na jeden pokus i pro strategii bez výhody (teoretický strop je 31 %).
+- **Proč:** denní stop −2 % se počítal z výsledku na konci dne, takže odřízl ztráty, ale nechal dny, které by stop zavřel a pak se vrátily.
+- **Změna:** stop se spouští podle skutečného nejhoršího bodu dne. Každou simulaci nejdřív pustit se Sharpe 0.

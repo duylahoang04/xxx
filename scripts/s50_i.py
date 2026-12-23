@@ -15,6 +15,8 @@ def var(v, t):
     if v == "I1": return nz(B("p1000")).clip(-2, 2), "p1000"
     if v == "I2": return nz(B("p1530")).clip(-2, 2), "p1530"
     if v == "I3": return (nz(B("p1000")) - nz(i("p1000"))).clip(-2, 2), "p1000"
+    if v in ("K1", "K2"):
+        t0 = "p1200" if v == "K1" else "p1000"; b = B(t0).abs(); return -np.sign(i(t0)) * (b < b.rolling(250, min_periods=120).quantile(1 / 3).shift()), t0
     b = B("p1200"); return np.sign(i("p1200")) * (b.abs() > b.abs().rolling(250, min_periods=120).quantile(2 / 3).shift()), "p1200"
 
 
@@ -32,6 +34,9 @@ def tisk(jm, o, o2, od="2005"):
 
 
 if __name__ == "__main__":
+    if len(sys.argv) > 3:
+        for v in sys.argv[3].split(","): tisk(v, kos([v], ["SPY", "QQQ"]), kos([v], ["SPY", "QQQ"], 1.))
+        sys.exit()
     for v in ("I1", "I2", "I3", "I4"): tisk(v, kos([v], ["SPY", "QQQ"]), kos([v], ["SPY", "QQQ"], 1.))
     J = {k: tisk(k, kos(["I1", "I2", "I4"], t), kos(["I1", "I2", "I4"], t, 1.)) for k, t in (("J1", ["SPY", "QQQ"]), ("J2", ["SPY", "QQQ", "DIA"]))}
     for k, m in J.items(): print(k, {y: round(float(g.n.sum() * 100), 1) for y, g in m.groupby(m.index.year)}, "prumerna vaha", round(float(m.w.abs().mean()), 2))

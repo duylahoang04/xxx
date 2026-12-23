@@ -116,3 +116,8 @@ I nejlepší možné váhy dají při těchto číslech jen 1,23: oba modely vyd
 Zrcadlo I4: když se index pohnul, ale akcie nejdou společně (|B| v dolní třetině za 250 dní), nestojí za pohybem velký tok a měl by se vrátit. Platí ten, kdo v tenkém trhu spěchal. To by vydělávalo právě v klidných dnech, kdy S14f ztrácí.
 - **K1** proti směru indexu od 12:00 do zavření při |B| v dolní třetině; **K2** totéž od 10:00. SPY a QQQ, náklad 0,5 bp na stranu.
 Laťka: čistě ≥ 0,5; poloviny kladné; společný účet se S14f 50:50 nebo 2:1 aspoň +0,1. Do N +2. Další varianty šíře trhu už nezkoušet.
+
+### Výsledek rodiny K na 2005–2018: neprošlo
+K1 čistě 0,25 (poloviny 0,24 / 0,26), korelace s S14f −0,09, S14f + polovina K1 1,16 → 1,28. Tvar doplňku je správný, samotná výhoda ale příliš slabá (laťka 0,5) a při 2× nákladech mizí (0,03). K2 0,05.
+
+Nákupy manažerů ze SEC (Form 4) nešly stáhnout: SEC cloudu vrací 403 a chce kontaktní e-mail, ten bez Duye neposíláme.
