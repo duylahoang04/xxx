@@ -230,3 +230,15 @@ proto smí rozhodovat jen tam, kde jedno rozhodnutí platí hodiny až dny (denn
 **Pomůže to k projití challenge?** Nepřímo ano: potvrzuje, že máme hledat výhodu na denním grafu (S6), ne v rychlosti.
 „Brutální zrychlení“ pro nás znamená zrychlit **výzkum**: nápad z TikToku → pravidla → test → verdikt za minuty,
 ne za den. To je návrh další práce (viz MOZEK §5.6).
+
+## N24: Instagram @hanzikvx, „11 skillů pro Claude pohřbilo tradery“ (23. 12. 2026)
+Zadání Duye: stáhnout a najít nástroje na obchody politiků a významných osob. Přečten jen popis příspěvku, video Instagram bez přihlášení nepustil.
+- **Balík samotný:** autor ho posílá za komentář „TRADER“, veřejný odkaz jsem nenašel. Známka **D** (nejde ověřit). Funkce z popisu máme jinde zdarma.
+- **Tvrzení „uvidíš, co kupují politici“:** pravda, ale pozdě. Zákon dává 45 dní. Ve vzorku 175 obchodů zveřejněných 17. 8.–3. 9. 2026 byl medián 27 dní,
+  17 % přes 45 dní, polovina obchodů za 1–15 tis. USD (data LuxAlgo market-trackers-data, malý vzorek).
+- **Vydělá to?** Průměrně ne: Chen a Sacerdote, NBER w35041 (2026), 2012–2023: portfolia zákonodárců trh nepřekonávají, drží se doporučení a nálady. Kopírování nákupů po zveřejnění 2020–2024
+  záporné (Göteborg, jen výtah). Výjimka: vedoucí členové Kongresu, efekt i ode dne zveřejnění, data 1995–2021 (Wei a Zhou, VoxEU, jen výtah).
+- **Vedení firem dohromady:** Seyhun (QJE 1992), data 1975–1989, čisté nákupy předpovídaly trh na rok dopředu. Staré a pomalé, pro S14f se nehodí.
+- **Nástroje:** `scripts/kdo_nakupuje.py` (AlphaYou, bez klíče, údaje do 21. 12. 2026), [market-trackers](https://github.com/LuxAlgo/market-trackers) (MIT, Kongres, vedení firem, fondy, COT, Fed; hotové
+  výpisy Kongresu končí zářím, novější si musí stáhnout sám). Kopie v `/mnt/project-files/sklad/politici-a-insideri/`, market-trackers jsme nespustili.
+- **Pomůže to k projití challenge?** Jako signál pro Nasdaq ne. Jako přehled ano. Trhem hýbou spíš výroky a rozhodnutí (cla, Fed), ty hlídá zpravodajský bot. Do N nic, netestováno.
