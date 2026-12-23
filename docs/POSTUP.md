@@ -489,14 +489,29 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 ## 23. 12. 2026 – rozhodující test ropy (S33, Duy 1:24)
 - Zámek 98e9743, jeden běh na 2019–11/2026: 1/6, hrubý Sharpe −0,38, čistý −1,17. Uzavřeno. `docs/test-s33.md`, dodatek. N = 278.
 
-## 23. 12. 2026 – prověrka TikTok účtu vantxr (N17 podruhé, Duy 1:27)
-- **Cíl:** zjistit strategii, nástroje a jestli je to jen předvádění. **Zdroje:** všech 10 příspěvků účtu, nápověda Topstepu, Yahoo 5min, naše 1min zlato do 11/2025.
-- **Kroky:** pravidla přečtena z obrazovek bota → jeho obchody a EMA ověřeny na datech → přibližná rekonstrukce zlaté části → běh 2010–11/2025 → přepočet jeho statistik.
-- **Výsledek:** bot je skutečný, ale „LIVE“ běží na zkušebním účtu Topstepu. Zlatá část před rokem 2025 po nákladech prodělává. `knihovna/neoverene/REGISTR.md`, `scripts/overeni_n17_vantor.py`.
-- **Zamítnuto:** kopírovat strategii; otevřít kvůli tomu holdout zlata 12/2025–11/2026.
-
 ## 23. 12. 2026: kde je FTMO levné a kde se dá vydělat
 - **Otázka (Duy):** kde má FTMO levný spread a kde bychom mohli vydělat slušné peníze.
 - **Kroky:** živé spready ze stránky ftmo.com/en/symbols (den 22. 12., noc 23. 12.), komise a swapy z jejího API, denní pohyb z Yahoo, přepočet už viděných testů pravidel S14f se skutečným nákladem (`scripts/naklady_ftmo.py`). Žádná nová varianta, N se nemění.
 - **Výsledek:** `docs/ftmo-spready.md`, poslední kapitola. Levné: US100, GER40, US30, pak US500, zlato, JP225, UK100. Zisk po nákladech drží jen US100.
 - **Zamítnuto:** DAX jako druhý trh (1,19 vs. 1,25), Nikkei (od 2019 nula i se správným spreadem), ropa, stříbro, krypto a zemědělské komodity kvůli nákladům.
+
+## 23. 12. 2026 – prověrka TikTok účtu vantxr (N17 podruhé, Duy 1:27)
+- **Cíl:** zjistit strategii, nástroje a jestli je to jen předvádění. **Zdroje:** všech 10 příspěvků účtu, nápověda Topstepu, Yahoo 5min, naše 1min zlato do 11/2025.
+- **Kroky:** pravidla přečtena z obrazovek bota → jeho obchody a EMA ověřeny na datech → přibližná rekonstrukce zlaté části → běh 2010–11/2025 → přepočet jeho statistik.
+- **Výsledek:** bot je skutečný, ale „LIVE“ běží na zkušebním účtu Topstepu. Zlatá část před rokem 2025 po nákladech prodělává. `knihovna/neoverene/REGISTR.md`, `scripts/overeni_n17_vantor.py`.
+- **Doplněk 1:39 (Duy: „udělali jsme test?“):** Nasdaq část rozluštěna přesně a puštěna na 2010–11/2026: od 2019 čistý Sharpe 0,84 na FTMO, korelace s S14f 0,25. Jen první pohled, řádný test čeká na OK.
+- **Zamítnuto:** kopírovat strategii; otevřít kvůli tomu holdout zlata 12/2025–11/2026.
+
+## 23. 12. 2026 – S42: soud nad řádným testem Nasdaq části vantxr (zadání koordinátora 1:44)
+- **Kroky:** návrh předregistrace a kód → zkrácený soud (obhájce, žalobce, soudce; jedno kolo jako u S26) → verdikt **nespouštět**, jistota 80 %. Test neběžel.
+- **Proč:** známe už 0,84 a strážce dat chce při N = 303 asi 1,73; zdroj peněz je doložený jen pro posledních 30 minut dne; ani úspěch na ES, Dow a Russellu by strategii nedostal do paperu.
+- **Poučení:** před psaním testu nejdřív spočítat, jestli už známá čísla vůbec můžou splnit laťku. Kritérium vymyšlené po výsledku (náklady přepočtené na dnešní poměr) není slepé.
+- **Záznam v registru** „otevreni es_1m IS“ s `commit: null` (23. 12. 0:48 UTC) vznikl při zkoušce, že zámek drží. Skript skončil chybou na zamčené zóně dřív, než načetl data. Nemazat.
+- Zóny ES 1m doplněny do `config/zony_dat.json` (do 11/2025 viděné S14b a SV1, rok 12/2025–11/2026 zamčený). N = 304.
+
+## 23. 12. 2026 – S43: upravený model vantxr (Duy 3:14 „zkus to“)
+- **Kroky:** 24 variant jen na 2010–2018 s pravidlem výběru daným předem → vybrán filtr 0,3 rozpětí, ostatní beze změny → zámek 78961ed → jeden běh 2019–11/2026 → srovnání se S14f → pokus o zabití. Soud se před testem znovu nedělal, Duy rozhodl po verdiktu S42.
+- **Výsledek:** 3/5, neprošla. Čistý Sharpe 1,05, spolu se S14f 1,38 (p 0,13), DSR 0,44. `docs/test-s43.md`.
+- **Zamítnuto:** širší stop (0,5 a 0,75) a zrušení posunu stopu, na 2010–2018 horší. Další varianty se nedělají, filtr je na kraji mřížky a hledání dál by bylo ladění.
+- **Stín v paperu (Duy 3:21, karta):** `paper/s43_papir.py`, podmínky konce zapsané předem v `docs/test-s43.md`. Rozběhne se po sloučení PR 65.
+- **Denní report (Duy 3:22):** `paper/report_papir.py` a šablona, křivka účtu, výsledky dnů, obchody na svíčkách, limity FTMO, srovnání s backtestem. Aktualizuje ho úloha ve 22:17.
