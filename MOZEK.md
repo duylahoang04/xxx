@@ -18,9 +18,10 @@
 | S14f (účet +2,70 % po 22. 12., 3 obchody) | 16. 12. | po 100 obchodech |
 | S43, upravený vantxr, riziko 0,5 % | 23. 12. | konec při −24,2 R od vrcholu nebo v mínusu po 50 obchodech, hodnocení po 100 |
 | Twin, věrná kopie a verze s malým stopem | 24. 12. | konec při −8,1 % / −6,1 %, hodnocení po 100 obchodech (~9 měsíců), první výsledek 28. 12. |
+| Tým: S14f + Twin (jen průlom) + S43 na jednom účtu, stejné riziko | 24. 12. | `docs/tym-stin.md`: konec při −14,8 %, pohled po 120 dnech, rozhodnutí po 250, první výsledek 28. 12. |
 | AI volí velikost (14:43) | 22. 12. | první pohled po 60 dnech, závěr po 250 |
 
-S43 a Twin jsou výjimky z Duyova pravidla (do paperu jen model, který projde testem), schválil je sám.
+S43, Twin a Tým jsou výjimky z Duyova pravidla (do paperu jen model, který projde testem), schválil je sám (Tým 23. 12. 21:19).
 
 **Riziko platí „Střed“ (Duy 16:16):** 0,75 % denní vol v obou fázích, stop obchodu i dne −1,5 %, týden −4 %, pauza −6 %, poloviční velikost 2 % před cílem, nejvýš 2 pokusy, funded 0,50 %. Zapsal ho i do `ai-obchodni-tym/config/pravidla.yaml`.
 
@@ -42,10 +43,10 @@ Výpočet bez AI (VIX, noční pohyb) 0,70, laťku těsně netrefil, jen stopa. 
 8. Zprávy a lidé: po označených příspěvcích Trumpa se NQ za 30 minut typicky hýbe jako jindy (619 příspěvků), výjimky jsou velké (9. 4. 2025 4,1 %). Obchody politiků se zveřejní za ~27 dní. Obojí jen přehled, ne signál.
 9. AI na své minulosti nejde poctivě testovat, protože ji zná. Starší AI na dnech po jejím vydání ano.
 
-**Hlídač osob (PR 74 sloučen, PR 81 čeká):** Trump, Bílý dům, Fed, Musk, Huang, Bessent. Zprávy čte Claude po–pá v 15:12 a 19:12 a Duyovi píše jen důležité. V prosinci hýbe Nvidií kauza kolem jejího šéfa, čekat prudké pohyby Nasdaqu.
+**Hlídač osob (PR 74 a 81 sloučené):** Trump, Bílý dům, Fed, Musk, Huang, Bessent. Zprávy čte Claude po–pá v 15:12 a 19:12 a Duyovi píše jen důležité. V prosinci hýbe Nvidií kauza kolem jejího šéfa, čekat prudké pohyby Nasdaqu.
 
-**Další kroky:** (1) klidné dny: hledat zdroj zisku, který nepotřebuje předpověď dne; (2) Duy rozhodne, jestli tým S14f + Twin + S43 sledovat nanečisto jako jeden účet (karta 23. 12.); (3) Free Trial FTMO 4.–31. 1. 2027 kvůli skluzu, indikátor MT5 do 3. 1. s `InpVelikost` 0,8564 (`docs/plan-challenge.md`); (4) koupě challenge nejdřív začátkem února a jen po Duyově schválení; (5) bot Metaculus čeká na otevření žádosti o kredit.
-**Čeká na Duye:** sloučit PR 79 (obsahuje i PR 82) a 81, karta o týmu, rozhodnout, jestli má být repo dál veřejné, a vyměnit staré klíče.
+**Další kroky:** (1) klidné dny: hledat zdroj zisku, který nepotřebuje předpověď dne; (2) tým S14f + Twin + S43 se sleduje nanečisto jako jeden účet (Duy schválil 23. 12.), podíly neladit; (3) Free Trial FTMO 4.–31. 1. 2027 kvůli skluzu, indikátor MT5 do 3. 1. s `InpVelikost` 0,8564 (`docs/plan-challenge.md`); (4) koupě challenge nejdřív začátkem února a jen po Duyově schválení; (5) bot Metaculus čeká na otevření žádosti o kredit.
+**Čeká na Duye:** rozhodnout, jestli má být repo dál veřejné, a vyměnit staré klíče.
 
 ## 1. Kdo je Duy a jak s ním mluvit
 - **Duy Hoang La**, ekonom/trader, neprogramuje (kód píše a spouští AI). Mluví česky. Piš česky, jednoduše, celými větami, bez žargonu
@@ -350,6 +351,6 @@ porušení ~0–0,5 % (ODHAD z OOS, `docs/ftmo-cas-projiti-s14f.md`). Bez pojist
 3. Všechno podstatné je v souborech, ne v hlavě AI. Proto vše nové hned zapisovat do repa a Notionu.
 
 ## 11. Otevřené PR v `duylahoang04/xxx` (stav 23. 12. 21:20)
-- **PR 79** tým modelů, tento MOZEK a obsah **PR 82** (test bota). **PR 81** hlídač bez e-mailů. Slučuje se jen na slovo Duye.
+- **PR 79** tým modelů, tento MOZEK a obsah **PR 82** (test bota). **PR 81** hlídač bez e-mailů. Všechny tři sloučené 23. 12. ve 21:22.
 - Všechny ostatní z 22. a 23. 12. (55–77) jsou sloučené.
 - Starší otevřené: PR 2 (zpravodajský bot), PR 1 a 13 (staré BTC, lze zavřít).
