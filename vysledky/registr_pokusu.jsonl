@@ -122,3 +122,10 @@
 {"typ": "navrh", "strategie": "S41", "pocet": 3, "duvod": "pravidlo S40 na topném oleji, kukuřici a sóji, 2010-2019", "cas": "2026-12-23T00:23:21+00:00"}
 {"typ": "otevreni", "dataset": "wti_histdata_1m", "zona": "OOS", "strategie": "S33", "prereg": "docs/strategie-s33-prereg.md", "commit": "98e974322ef1ac5cee72eab9aa93fe4020434900", "uz_videno": false, "cas": "2026-12-23T00:29:59+00:00"}
 {"typ": "vysledek", "strategie": "S33", "dataset": "wti_histdata_1m", "zona": "OOS", "prereg": "docs/strategie-s33-prereg.md", "n": 278, "dni": 1825, "sharpe": -1.169, "latka_nahody": 1.067, "dsr": 0.0, "verdikt": "NEPROŠLO", "cas": "2026-12-23T00:30:43+00:00"}
+{"typ": "navrh", "strategie": "S42", "pocet": 1, "duvod": "první pohled 23. 12. bez předregistrace (N17 podruhé), NQ 2010–11/2026", "cas": "2026-12-23T00:48:11+00:00"}
+{"typ": "otevreni", "dataset": "es_1m", "zona": "IS", "strategie": "S42", "prereg": "docs/strategie-s42-prereg.md", "commit": null, "uz_videno": true, "cas": "2026-12-23T00:48:31+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "IS", "strategie": "S43", "prereg": "None", "commit": null, "uz_videno": true, "cas": "2026-12-23T02:15:30+00:00"}
+{"typ": "navrh", "strategie": "S43", "pocet": 24, "duvod": "úpravy modelu vantxr na NQ 2010–2018 (filtr síly, stop, posun stopu)", "cas": "2026-12-23T02:15:33+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "OOS", "strategie": "S43", "prereg": "docs/strategie-s43-prereg.md", "commit": "78961ed4a3c79e58c493dfb825ad6e86054933a0", "uz_videno": true, "cas": "2026-12-23T02:16:33+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "HOLDOUT", "strategie": "S43", "prereg": "docs/strategie-s43-prereg.md", "commit": "78961ed4a3c79e58c493dfb825ad6e86054933a0", "uz_videno": true, "cas": "2026-12-23T02:16:34+00:00"}
+{"typ": "vysledek", "strategie": "S43", "dataset": "nq_1m", "zona": "OOS", "prereg": "docs/strategie-s43-prereg.md", "n": 329, "dni": 1757, "sharpe": 1.061, "latka_nahody": 1.108, "dsr": 0.444, "verdikt": "NEPROŠLO", "cas": "2026-12-23T02:16:47+00:00"}
