@@ -495,6 +495,12 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 ## 23. 12. 2026 – rozhodující test ropy (S33, Duy 1:24)
 - Zámek 98e9743, jeden běh na 2019–11/2026: 1/6, hrubý Sharpe −0,38, čistý −1,17. Uzavřeno. `docs/test-s33.md`, dodatek. N = 278.
 
+## 23. 12. 2026: kde je FTMO levné a kde se dá vydělat
+- **Otázka (Duy):** kde má FTMO levný spread a kde bychom mohli vydělat slušné peníze.
+- **Kroky:** živé spready ze stránky ftmo.com/en/symbols (den 22. 12., noc 23. 12.), komise a swapy z jejího API, denní pohyb z Yahoo, přepočet už viděných testů pravidel S14f se skutečným nákladem (`scripts/naklady_ftmo.py`). Žádná nová varianta, N se nemění.
+- **Výsledek:** `docs/ftmo-spready.md`, poslední kapitola. Levné: US100, GER40, US30, pak US500, zlato, JP225, UK100. Zisk po nákladech drží jen US100.
+- **Zamítnuto:** DAX jako druhý trh (1,19 vs. 1,25), Nikkei (od 2019 nula i se správným spreadem), ropa, stříbro, krypto a zemědělské komodity kvůli nákladům.
+
 ## 23. 12. 2026 – prověrka TikTok účtu vantxr (N17 podruhé, Duy 1:27)
 - **Cíl:** zjistit strategii, nástroje a jestli je to jen předvádění. **Zdroje:** všech 10 příspěvků účtu, nápověda Topstepu, Yahoo 5min, naše 1min zlato do 11/2025.
 - **Kroky:** pravidla přečtena z obrazovek bota → jeho obchody a EMA ověřeny na datech → přibližná rekonstrukce zlaté části → běh 2010–11/2025 → přepočet jeho statistik.

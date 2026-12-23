@@ -201,6 +201,8 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - Stop posouvaný s VWAP/pásmem je součást výhody S14 (bez stopu OOS 0,80, propad 2×); posun do zisku navíc nic nepřidá.
 - Než navrhnu nápad, zkontrolovat MOZEK §5.2 a docs/ (S18 už byl zamítnutý). Simulace bez testu na neviděných datech je hypotéza (S17 → S19 padla).
 - FTMO swap zabíjí carry a držení indexu přes noc; intradenní strategie swap neplatí.
+- **Kde je FTMO levné (23. 12., `docs/ftmo-spready.md`, `scripts/naklady_ftmo.py`):** náklad tam i zpět jako podíl denního pohybu: US100 0,5 %, GER40 0,6 %, US30 0,7 %, zlato 1,1 %,
+  US500 a JP225 1,2 %, měny 2–2,4 %, ropa a stříbro 3–4 %, krypto ~8 %. S14f se skutečným spreadem od 2019: US100 1,28, GER40 0,37, ostatní ≤ 0,2. Nízký spread je podmínka, ne zdroj zisku.
 
 ### 5.10 Závěry 22. 12. (všechna vlákna)
 - **Základ zůstává S14f. Do paperu nejde nic nového.** Duy 10:37: do paperu jen model, který projde backtestem, přežije pokus o zabití a doplňuje slabiny S14f. S30 a S32 dál neřešit.
