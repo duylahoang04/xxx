@@ -5,7 +5,7 @@ Postup a známky A–E: `POSTUP-OVERENI.md`. Nejnovější nahoře.
 | # | Datum | Odkud | Tvrzení | Známka | Kde je rozbor |
 |---|---|---|---|---|---|
 | N18 | 21. 12. 2026 | Instagram Nishant (@nishantaqc, reel 24. 10. 2026) | 3 projekty pro kvantové firmy: povrch volatility, režimy trhu, backtester po událostech | **B** (správné, kariérní obsah); režimy už testovány (S25, 0/4) | `../../docs/audit-nezavisly-2026-12-21.md` |
-| N17 | 20. 12. 2026, znovu 23. 12. | TikTok @vantor.quant (přezdívka vantxr, celý účet: 10 příspěvků 8.–15. 12. 2026) | „VNTR algo“ NQ+zlato (2 MNQ + 10 MGC), 431 dní, +143 690 USD, Sharpe 2,34, 90 %+ zelených měsíců, „live“ na Topstepu | **C** (backtest vnitřně sedí a bot existuje, ale „LIVE“ účet je Topstep Practice; 4 025 nastavení, jeho vlastní deflated Sharpe 0,27 „NOT PROVEN“; výhoda zlata jen 2025+) | tento soubor, N17 podruhé |
+| N17 | 20. 12. 2026, znovu 23. 12. | TikTok @vantor.quant (přezdívka vantxr, celý účet: 10 příspěvků 8.–15. 12. 2026) | „VNTR algo“ NQ+zlato (2 MNQ + 10 MGC), 431 dní, +143 690 USD, Sharpe 2,34, 90 %+ zelených měsíců, „live“ na Topstepu | **C** (backtest vnitřně sedí a bot existuje, ale „LIVE“ účet je Topstep Practice; 4 025 nastavení, jeho vlastní deflated Sharpe 0,27 „NOT PROVEN“; výhoda zlata jen 2025+; Nasdaq část má od 2019 čistý Sharpe 0,84) | tento soubor, N17 podruhé |
 | N16 | 20. 12. 2026 | TikTok @arc.light2 („Quantis“, foto, 12/2026) | NQ+zlato, 3 225 obchodů 2020–10/2026, 22/22 zelených měsíců, Sharpe 2,89, t 7,8 | **C** (vnitřně konzistentní, ale 2025–26 = 0,47 R/obchod vs průměr 0,136 R; roky 2020–23 jen ~7k/rok, 2021 +1k; dvě různá čísla pro 2025/2026; MC míchá obchody nezávisle) | tento soubor, N16–N17 |
 | N15 | 20. 12. 2026 | Instagram Bryan Liu (reel 11. 10. 2026) | 5 datových zdrojů zdarma pro quant projekty | **B** (zdroje existují); pro nás jen FRED, ostatní makro/krypto | tento soubor, N11–N15 |
 | N14 | 20. 12. 2026 | Instagram „After Hours Quant“ (Liam, reel 30. 11. 2026) | 6 typů strategií se vzorci | **B** (vzorce správné, sám píše „not backtested“); vše kromě párů a market makingu už máme otestované | tento soubor, N11–N15 |
@@ -25,7 +25,7 @@ Postup a známky A–E: `POSTUP-OVERENI.md`. Nejnovější nahoře.
 Zdroj: všech 10 veřejných příspěvků ([profil](https://www.tiktok.com/@vantor.quant)), hlavně obrazovky bota ve [videu z 12. 12.](https://www.tiktok.com/@vantor.quant/video/7718355821104614687).
 
 **Strategie (z jeho obrazovek):**
-- „NQ VWAP OPEN“: 2 MNQ, 5min svíčky, jeden obchod denně v 9:35 NY podle polohy ceny vůči VWAP seance (nad = long; ODHAD z jediného obchodu, který je vidět), stop 1 „risk unit“ (89,7 b), cíl 4× stop, konec 15:55.
+- „NQ VWAP OPEN“: 2 MNQ, jeden obchod denně v 9:35 NY podle polohy ceny vůči VWAP seance od 18:00 (nad = long, pod = short), stop 0,25 × průměrné denní rozpětí za 14 dní, cíl 1 × rozpětí, po zisku 1R stop na vstup, konec 15:55. Rozluštěno přesně (viz test níže).
 - „GOLD EMA BRACKET“: 10 MGC, 15min svíčky, EMA 9/21/50, long i short dle seřazení EMA, stop 10 USD, cíl 15 USD, konec 16:00, 4–6 obchodů denně. Nese skoro celý zisk (10/2025: zlato +28 000, NQ +1 821 USD).
 - Denní limit −1 500 USD. Běh přes API Topstepu, hlášky do Telegramu, obrazovky napodobují Bloomberg.
 
@@ -48,9 +48,21 @@ Zdroj: všech 10 veřejných příspěvků ([profil](https://www.tiktok.com/@van
 | 2010–2024 (5 úseků, 3 varianty) | −0,8 až 0,35 | −3,1 až −1,05 |
 | 1–11/2025 | 1,0 až 1,9 | 0,2 až 1,0 |
 
-Výhoda existuje jen v prudkém růstu zlata 2025. Holdout zlata 12/2025–11/2026 se neotevřel. Není to náš kandidát, do N se nepočítá (kdyby se jím stal, přičíst 3).
+Výhoda zlata existuje jen v prudkém růstu zlata 2025. Přesný vstup do zlata se nepodařilo rozluštit (přes 5 000 kombinací proti jeho 21 dnům, nejvýš 5 přesných shod). Holdout zlata 12/2025–11/2026 se neotevřel. Zlatá část není náš kandidát (kdyby se jím stala, přičíst všechny zkoušené varianty).
 
-**Pomůže to k projití challenge?** Ne. Oprava staršího zápisu níže: směrodatná chyba Sharpe 2,34 za 431 dní je 0,77 (ne 1,5); 95% interval 0,8–3,8.
+**Nasdaq část** (`scripts/overeni_n17_vantor_nq.py`, pravidla sedí: 7 ziskových obchodů z 10/2025 dává 711 b, u něj také; rok 2026 +10,7 tis. USD, u něj +10,9 tis.):
+
+| Období | Hrubý Sharpe | Futures (1,21 b/obchod) | FTMO (1,95 b/obchod) |
+|---|---|---|---|
+| 2010–2018 | 0,88 | −0,45 | −1,25 |
+| 2019–2024 (on tato data nejspíš neviděl, ODHAD) | 1,20 | 0,89 | 0,70 |
+| 2025–11/2026 | 1,51 | 1,35 | 1,26 |
+| 2019–11/2026 | 1,28 | 1,00 | **0,84** (t 2,4) |
+
+Kontroly s náklady FTMO od 2019: vstup o minutu později 0,68; dvojnásobné náklady 0,40; bez 10 nejlepších dnů 0,64. Korelace s S14f 0,25. Spojení 50:50 se S14f: Sharpe 1,34 vs 1,28 (S14f tu má starý nižší náklad), propad −12,8 vs −20,1 denních σ, p 0,38 = zlepšení není prokázané.
+**Není to důkaz:** bez předregistrace, na viděných datech NQ, při N ≈ 280 pokusech t 2,4 nestačí. Soud 23. 12. řádný test (S42) nedoporučil spouštět: laťka chce ~1,73 a není doložené, kdo ráno prodělává (`runs/S42-soud/verdikt.md`). Do N přičten 1. Upravená verze S43 (jen silné dny) na přání Duye: 2019–11/2026 čistě 1,05, neprošla 3/5, `docs/test-s43.md`.
+
+**Pomůže to k projití challenge?** Zlato ne, Nasdaq část možná jako doplněk S14f. Oprava staršího zápisu níže: směrodatná chyba Sharpe 2,34 za 431 dní je 0,77 (ne 1,5); 95% interval 0,8–3,8.
 
 ## N16–N17: dva „NQ + zlato“ algo účty z TikToku (20. 12. 2026)
 

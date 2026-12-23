@@ -1,0 +1,20 @@
+{
+ "základ": 1.051,
+ "stop o 2 b horší": 0.905,
+ "stop o 5 b horší": 0.689,
+ "stop o 10 b horší": 0.341,
+ "náklady 3×": 0.687,
+ "náklady 4×": 0.504,
+ "náklady 6×": 0.134,
+ "vstup za nejhorší cenu minuty": -0.057,
+ "vstup o 5 minut později": 1.201,
+ "vstup o 10 minut později": 0.744,
+ "bez 10 nejlepších dnů": 0.694,
+ "bez 20 nejlepších dnů": 0.284,
+ "jen long": 0.897,
+ "jen short": 0.595,
+ "opačný směr": -0.795,
+ "náhodný směr: podíl lepších": 0.0008,
+ "náhodný výběr dnů: podíl lepších": 0.0076,
+ "bodů na 1 R (medián 2026)": 93.6
+}
