@@ -43,7 +43,7 @@ def main():
     A = pd.DataFrame(dict(x=d.nl, w=np.minimum(d.wl, d.nl), n=d.n)); B = s43_2026(); B.index = pd.to_datetime(B.index)
     h = pd.read_csv(K / "vysledky/s43_dny.csv", index_col=0, parse_dates=True); H = h["2019":"2025"]
     HA = pd.DataFrame(dict(x=100 * H.a, w=100 * H.aw, n=H.n)); HB = pd.DataFrame(dict(x=4 * H.b, w=4 * H.bw, n=(H.smer != 0).astype(int)))
-    k = P.CH_K; ks = k * HA.x.std() / HB.x.std()  # S43 na stejnou denní volatilitu jako S14f ve fázi 1, měřeno jen na 2019–2025
+    k = P.CH_K_DRIV; ks = k * HA.x.std() / HB.x.std()  # S43 na stejnou denní volatilitu jako S14f ve fázi 1, měřeno jen na 2019–2025
     def spoj(a, b):
         i = a.index.union(b.index); a, b = a.reindex(i).fillna(0), b.reindex(i).fillna(0); return pd.DataFrame(dict(x=a.x * k / 2 + b.x * ks / 2, w=a.w * k / 2 + b.w * ks / 2, n=a.n + b.n))
     s = 1.0 * k * HA.x.std() / spoj(HA, HB).x.std()

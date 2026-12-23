@@ -73,3 +73,9 @@ def test_prechod_kontraktu():
     assert list(r.index) == [t[150]] and abs(r.iloc[0] - 1.0113 / 1.001) < 1e-6
     o = P.bez_rolovani(m, r)
     assert np.allclose(o.c, x * 1.0113) and m.c.iloc[0] == x[0] * 1.001  # vstup se nemění
+
+
+def test_stred_prepocte_i_starsi_dny():
+    d = pd.DataFrame(dict(ucet_CH_pct=[1.4273, 1.0], CH_k=[np.nan, P.CH_K])); x = P.ucet_ch(d)
+    assert list(x.round(4)) == [round(P.CH_K, 4), 1.0] and P.CH_R1 == 0.015
+    assert P.ucet_ch(d[["ucet_CH_pct"]]).iloc[0] == pytest.approx(P.CH_K)

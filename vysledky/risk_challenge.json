@@ -1,0 +1,762 @@
+{
+ "verzi": 192,
+ "nejlepsi": [
+  {
+   "sance": 75.7,
+   "pravidlo": [
+    0.0125,
+    0.009375000000000001,
+    1,
+    0,
+    0.015
+   ],
+   "podle_sharpe": [
+    46.6,
+    69.1,
+    81.7,
+    88.3,
+    92.1
+   ]
+  },
+  {
+   "sance": 75.3,
+   "pravidlo": [
+    0.0125,
+    0.0125,
+    1,
+    2,
+    0.02
+   ],
+   "podle_sharpe": [
+    47.2,
+    68.1,
+    81.4,
+    88.0,
+    92.0
+   ]
+  },
+  {
+   "sance": 75.2,
+   "pravidlo": [
+    0.015,
+    0.01125,
+    1,
+    2,
+    0.015
+   ],
+   "podle_sharpe": [
+    43.8,
+    68.5,
+    81.7,
+    88.6,
+    92.4
+   ]
+  },
+  {
+   "sance": 75.2,
+   "pravidlo": [
+    0.01,
+    0.01,
+    1,
+    0,
+    0.015
+   ],
+   "podle_sharpe": [
+    47.1,
+    67.5,
+    81.6,
+    87.7,
+    92.0
+   ]
+  },
+  {
+   "sance": 75.0,
+   "pravidlo": [
+    0.0125,
+    0.0125,
+    1,
+    2,
+    0.015
+   ],
+   "podle_sharpe": [
+    45.2,
+    68.5,
+    81.3,
+    87.5,
+    91.9
+   ]
+  },
+  {
+   "sance": 75.0,
+   "pravidlo": [
+    0.015,
+    0.01125,
+    1,
+    2,
+    0.02
+   ],
+   "podle_sharpe": [
+    46.1,
+    67.9,
+    81.2,
+    87.6,
+    92.0
+   ]
+  },
+  {
+   "sance": 74.8,
+   "pravidlo": [
+    0.0125,
+    0.009375000000000001,
+    0,
+    0,
+    0.015
+   ],
+   "podle_sharpe": [
+    46.0,
+    68.0,
+    80.7,
+    87.7,
+    91.5
+   ]
+  },
+  {
+   "sance": 74.8,
+   "pravidlo": [
+    0.01,
+    0.01,
+    0,
+    0,
+    0.015
+   ],
+   "podle_sharpe": [
+    45.9,
+    67.0,
+    81.3,
+    87.8,
+    91.9
+   ]
+  },
+  {
+   "sance": 74.8,
+   "pravidlo": [
+    0.015,
+    0.015,
+    1,
+    2,
+    0.015
+   ],
+   "podle_sharpe": [
+    44.4,
+    67.5,
+    80.8,
+    88.7,
+    92.3
+   ]
+  },
+  {
+   "sance": 74.6,
+   "pravidlo": [
+    0.0125,
+    0.0125,
+    0,
+    2,
+    0.02
+   ],
+   "podle_sharpe": [
+    46.0,
+    67.6,
+    80.6,
+    87.3,
+    91.5
+   ]
+  },
+  {
+   "sance": 74.6,
+   "pravidlo": [
+    0.015,
+    0.01125,
+    0,
+    2,
+    0.015
+   ],
+   "podle_sharpe": [
+    43.4,
+    67.2,
+    81.3,
+    88.2,
+    92.3
+   ]
+  },
+  {
+   "sance": 74.5,
+   "pravidlo": [
+    0.015,
+    0.015,
+    1,
+    2,
+    0.02
+   ],
+   "podle_sharpe": [
+    45.5,
+    67.2,
+    80.9,
+    87.2,
+    91.5
+   ]
+  }
+ ],
+ "blizko": 9,
+ "vitez": [
+  0.01,
+  0.01,
+  0,
+  0,
+  0.015
+ ],
+ "vitez_sance": 74.8,
+ "velikost": {
+  "0.3": {
+   "vyber_2010_19": 16.9,
+   "overeni_2020_26": 8.9
+  },
+  "0.4": {
+   "vyber_2010_19": 33.4,
+   "overeni_2020_26": 25.1
+  },
+  "0.5": {
+   "vyber_2010_19": 46.3,
+   "overeni_2020_26": 38.8
+  },
+  "0.625": {
+   "vyber_2010_19": 60.3,
+   "overeni_2020_26": 50.1
+  },
+  "0.75": {
+   "vyber_2010_19": 68.1,
+   "overeni_2020_26": 56.9
+  },
+  "0.8750000000000001": {
+   "vyber_2010_19": 72.6,
+   "overeni_2020_26": 61.3
+  },
+  "1.0": {
+   "vyber_2010_19": 75.1,
+   "overeni_2020_26": 60.7
+  },
+  "1.25": {
+   "vyber_2010_19": 74.1,
+   "overeni_2020_26": 60.1
+  },
+  "1.5": {
+   "vyber_2010_19": 71.9,
+   "overeni_2020_26": 58.1
+  }
+ },
+ "plany": {
+  "S14f | starý plán": {
+   "pravidlo": [
+    0.0125,
+    0.0075,
+    0,
+    0,
+    0.02
+   ],
+   "smes_2010_19": 73.3,
+   "smes_2020_26": 69.8,
+   "historie": {
+    "jeden_pokus_pct": 81.8,
+    "median_mesicu": 8.6,
+    "devet_z_deseti_do_mesicu": 17.1,
+    "do_12m_2_pokusy_pct": 64.7,
+    "do_24m_2_pokusy_pct": 92.6,
+    "pokusu_prumer": 1.18
+   },
+   "0.86": {
+    "jeden_pokus_pct": 66.8,
+    "median_mesicu": 9.9,
+    "devet_z_deseti_do_mesicu": 20.3,
+    "do_12m_2_pokusy_pct": 46.8,
+    "do_24m_2_pokusy_pct": 79.5,
+    "pokusu_prumer": 1.33
+   },
+   "0.5": {
+    "jeden_pokus_pct": 45.2,
+    "median_mesicu": 10.8,
+    "devet_z_deseti_do_mesicu": 22.6,
+    "do_12m_2_pokusy_pct": 30.3,
+    "do_24m_2_pokusy_pct": 58.6,
+    "pokusu_prumer": 1.53
+   },
+   "0.0": {
+    "jeden_pokus_pct": 18.3,
+    "median_mesicu": 10.7,
+    "devet_z_deseti_do_mesicu": 22.3,
+    "do_12m_2_pokusy_pct": 13.5,
+    "do_24m_2_pokusy_pct": 26.7,
+    "pokusu_prumer": 1.78
+   },
+   "skluz stopu 0,5 % (Sharpe 0,86, do 24 m)": 67.3,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 52,
+    "padlo": 6,
+    "median_mesicu": 8.1
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 67,
+    "padlo": 47,
+    "median_mesicu": 7.1
+   }
+  },
+  "S14f | plán S30": {
+   "pravidlo": [
+    0.0125,
+    0.01,
+    1,
+    0,
+    0.02
+   ],
+   "smes_2010_19": 74.8,
+   "smes_2020_26": 72.6,
+   "historie": {
+    "jeden_pokus_pct": 78.7,
+    "median_mesicu": 7.3,
+    "devet_z_deseti_do_mesicu": 14.3,
+    "do_12m_2_pokusy_pct": 71.3,
+    "do_24m_2_pokusy_pct": 93.6,
+    "pokusu_prumer": 1.21
+   },
+   "0.86": {
+    "jeden_pokus_pct": 63.0,
+    "median_mesicu": 8.2,
+    "devet_z_deseti_do_mesicu": 16.1,
+    "do_12m_2_pokusy_pct": 55.0,
+    "do_24m_2_pokusy_pct": 81.9,
+    "pokusu_prumer": 1.37
+   },
+   "0.5": {
+    "jeden_pokus_pct": 42.9,
+    "median_mesicu": 8.5,
+    "devet_z_deseti_do_mesicu": 17.2,
+    "do_12m_2_pokusy_pct": 38.2,
+    "do_24m_2_pokusy_pct": 62.4,
+    "pokusu_prumer": 1.56
+   },
+   "0.0": {
+    "jeden_pokus_pct": 19.1,
+    "median_mesicu": 8.3,
+    "devet_z_deseti_do_mesicu": 16.5,
+    "do_12m_2_pokusy_pct": 18.7,
+    "do_24m_2_pokusy_pct": 31.4,
+    "pokusu_prumer": 1.81
+   },
+   "skluz stopu 0,5 % (Sharpe 0,86, do 24 m)": 68.1,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 50,
+    "padlo": 9,
+    "median_mesicu": 6.7
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 60,
+    "padlo": 55,
+    "median_mesicu": 5.9
+   }
+  },
+  "S14f | vítěz": {
+   "pravidlo": [
+    0.01,
+    0.01,
+    0,
+    0,
+    0.015
+   ],
+   "smes_2010_19": 75.1,
+   "smes_2020_26": 60.7,
+   "historie": {
+    "jeden_pokus_pct": 78.6,
+    "median_mesicu": 8.7,
+    "devet_z_deseti_do_mesicu": 17.2,
+    "do_12m_2_pokusy_pct": 60.0,
+    "do_24m_2_pokusy_pct": 89.9,
+    "pokusu_prumer": 1.21
+   },
+   "0.86": {
+    "jeden_pokus_pct": 62.6,
+    "median_mesicu": 10.2,
+    "devet_z_deseti_do_mesicu": 20.4,
+    "do_12m_2_pokusy_pct": 41.4,
+    "do_24m_2_pokusy_pct": 74.3,
+    "pokusu_prumer": 1.36
+   },
+   "0.5": {
+    "jeden_pokus_pct": 30.0,
+    "median_mesicu": 11.6,
+    "devet_z_deseti_do_mesicu": 23.4,
+    "do_12m_2_pokusy_pct": 18.3,
+    "do_24m_2_pokusy_pct": 39.7,
+    "pokusu_prumer": 1.65
+   },
+   "0.0": {
+    "jeden_pokus_pct": 8.1,
+    "median_mesicu": 10.4,
+    "devet_z_deseti_do_mesicu": 21.4,
+    "do_12m_2_pokusy_pct": 5.8,
+    "do_24m_2_pokusy_pct": 12.8,
+    "pokusu_prumer": 1.89
+   },
+   "skluz stopu 0,5 % (Sharpe 0,86, do 24 m)": 47.7,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 53,
+    "padlo": 5,
+    "median_mesicu": 8.7
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 72,
+    "padlo": 40,
+    "median_mesicu": 6.3
+   }
+  },
+  "S14f + S43 | starý plán": {
+   "pravidlo": [
+    0.0125,
+    0.0075,
+    0,
+    0,
+    0.02
+   ],
+   "smes_2010_19": 71.2,
+   "smes_2020_26": 74.3,
+   "historie": {
+    "jeden_pokus_pct": 90.4,
+    "median_mesicu": 7.4,
+    "devet_z_deseti_do_mesicu": 14.7,
+    "do_12m_2_pokusy_pct": 77.0,
+    "do_24m_2_pokusy_pct": 97.5,
+    "pokusu_prumer": 1.1
+   },
+   "0.86": {
+    "jeden_pokus_pct": 69.6,
+    "median_mesicu": 9.3,
+    "devet_z_deseti_do_mesicu": 19.5,
+    "do_12m_2_pokusy_pct": 52.0,
+    "do_24m_2_pokusy_pct": 82.7,
+    "pokusu_prumer": 1.3
+   },
+   "0.5": {
+    "jeden_pokus_pct": 50.2,
+    "median_mesicu": 10.0,
+    "devet_z_deseti_do_mesicu": 21.5,
+    "do_12m_2_pokusy_pct": 37.1,
+    "do_24m_2_pokusy_pct": 64.8,
+    "pokusu_prumer": 1.48
+   },
+   "0.0": {
+    "jeden_pokus_pct": 23.7,
+    "median_mesicu": 9.8,
+    "devet_z_deseti_do_mesicu": 21.4,
+    "do_12m_2_pokusy_pct": 19.8,
+    "do_24m_2_pokusy_pct": 35.8,
+    "pokusu_prumer": 1.73
+   },
+   "skluz stopu 0,5 % (Sharpe 0,86, do 24 m)": 79.3,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 53,
+    "padlo": 6,
+    "median_mesicu": 6.6
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 89,
+    "padlo": 26,
+    "median_mesicu": 8.6
+   }
+  },
+  "S14f + S43 | plán S30": {
+   "pravidlo": [
+    0.0125,
+    0.01,
+    1,
+    0,
+    0.02
+   ],
+   "smes_2010_19": 71.7,
+   "smes_2020_26": 76.4,
+   "historie": {
+    "jeden_pokus_pct": 87.7,
+    "median_mesicu": 6.4,
+    "devet_z_deseti_do_mesicu": 12.5,
+    "do_12m_2_pokusy_pct": 82.3,
+    "do_24m_2_pokusy_pct": 97.8,
+    "pokusu_prumer": 1.12
+   },
+   "0.86": {
+    "jeden_pokus_pct": 64.6,
+    "median_mesicu": 7.3,
+    "devet_z_deseti_do_mesicu": 15.0,
+    "do_12m_2_pokusy_pct": 60.6,
+    "do_24m_2_pokusy_pct": 84.2,
+    "pokusu_prumer": 1.36
+   },
+   "0.5": {
+    "jeden_pokus_pct": 46.7,
+    "median_mesicu": 7.7,
+    "devet_z_deseti_do_mesicu": 15.8,
+    "do_12m_2_pokusy_pct": 45.4,
+    "do_24m_2_pokusy_pct": 67.9,
+    "pokusu_prumer": 1.53
+   },
+   "0.0": {
+    "jeden_pokus_pct": 24.6,
+    "median_mesicu": 7.6,
+    "devet_z_deseti_do_mesicu": 15.6,
+    "do_12m_2_pokusy_pct": 27.0,
+    "do_24m_2_pokusy_pct": 40.8,
+    "pokusu_prumer": 1.76
+   },
+   "skluz stopu 0,5 % (Sharpe 0,86, do 24 m)": 78.8,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 52,
+    "padlo": 7,
+    "median_mesicu": 6.0
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 90,
+    "padlo": 25,
+    "median_mesicu": 7.5
+   }
+  },
+  "S14f + S43 | vítěz": {
+   "pravidlo": [
+    0.01,
+    0.01,
+    0,
+    0,
+    0.015
+   ],
+   "smes_2010_19": 71.7,
+   "smes_2020_26": 71.6,
+   "historie": {
+    "jeden_pokus_pct": 91.6,
+    "median_mesicu": 7.4,
+    "devet_z_deseti_do_mesicu": 14.7,
+    "do_12m_2_pokusy_pct": 76.2,
+    "do_24m_2_pokusy_pct": 97.2,
+    "pokusu_prumer": 1.08
+   },
+   "0.86": {
+    "jeden_pokus_pct": 68.3,
+    "median_mesicu": 9.4,
+    "devet_z_deseti_do_mesicu": 19.3,
+    "do_12m_2_pokusy_pct": 48.8,
+    "do_24m_2_pokusy_pct": 80.1,
+    "pokusu_prumer": 1.31
+   },
+   "0.5": {
+    "jeden_pokus_pct": 47.5,
+    "median_mesicu": 9.9,
+    "devet_z_deseti_do_mesicu": 20.5,
+    "do_12m_2_pokusy_pct": 34.1,
+    "do_24m_2_pokusy_pct": 61.3,
+    "pokusu_prumer": 1.5
+   },
+   "0.0": {
+    "jeden_pokus_pct": 21.1,
+    "median_mesicu": 9.2,
+    "devet_z_deseti_do_mesicu": 19.8,
+    "do_12m_2_pokusy_pct": 17.4,
+    "do_24m_2_pokusy_pct": 32.5,
+    "pokusu_prumer": 1.76
+   },
+   "skluz stopu 0,5 % (Sharpe 0,86, do 24 m)": 70.2,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 55,
+    "padlo": 4,
+    "median_mesicu": 6.6
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 94,
+    "padlo": 18,
+    "median_mesicu": 8.8
+   }
+  },
+  "Tým B | starý plán": {
+   "pravidlo": [
+    0.0125,
+    0.0075,
+    0,
+    0,
+    0.02
+   ],
+   "smes_2010_19": 74.9,
+   "smes_2020_26": 74.9,
+   "historie": {
+    "jeden_pokus_pct": 88.9,
+    "median_mesicu": 6.8,
+    "devet_z_deseti_do_mesicu": 13.4,
+    "do_12m_2_pokusy_pct": 81.5,
+    "do_24m_2_pokusy_pct": 97.8,
+    "pokusu_prumer": 1.11
+   },
+   "0.86": {
+    "jeden_pokus_pct": 69.4,
+    "median_mesicu": 9.0,
+    "devet_z_deseti_do_mesicu": 18.5,
+    "do_12m_2_pokusy_pct": 54.5,
+    "do_24m_2_pokusy_pct": 83.9,
+    "pokusu_prumer": 1.3
+   },
+   "0.5": {
+    "jeden_pokus_pct": 51.2,
+    "median_mesicu": 10.0,
+    "devet_z_deseti_do_mesicu": 21.1,
+    "do_12m_2_pokusy_pct": 38.0,
+    "do_24m_2_pokusy_pct": 65.7,
+    "pokusu_prumer": 1.47
+   },
+   "0.0": {
+    "jeden_pokus_pct": 23.3,
+    "median_mesicu": 10.6,
+    "devet_z_deseti_do_mesicu": 22.2,
+    "do_12m_2_pokusy_pct": 17.4,
+    "do_24m_2_pokusy_pct": 34.1,
+    "pokusu_prumer": 1.74
+   },
+   "skluz stopu 0,5 % (Sharpe 0,86, do 24 m)": 80.9,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 54,
+    "padlo": 5,
+    "median_mesicu": 6.3
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 69,
+    "padlo": 44,
+    "median_mesicu": 7.2
+   }
+  },
+  "Tým B | plán S30": {
+   "pravidlo": [
+    0.0125,
+    0.01,
+    1,
+    0,
+    0.02
+   ],
+   "smes_2010_19": 75.9,
+   "smes_2020_26": 77.9,
+   "historie": {
+    "jeden_pokus_pct": 86.4,
+    "median_mesicu": 5.8,
+    "devet_z_deseti_do_mesicu": 11.1,
+    "do_12m_2_pokusy_pct": 87.0,
+    "do_24m_2_pokusy_pct": 97.7,
+    "pokusu_prumer": 1.14
+   },
+   "0.86": {
+    "jeden_pokus_pct": 65.7,
+    "median_mesicu": 7.1,
+    "devet_z_deseti_do_mesicu": 14.2,
+    "do_12m_2_pokusy_pct": 64.0,
+    "do_24m_2_pokusy_pct": 85.8,
+    "pokusu_prumer": 1.35
+   },
+   "0.5": {
+    "jeden_pokus_pct": 49.4,
+    "median_mesicu": 7.7,
+    "devet_z_deseti_do_mesicu": 15.4,
+    "do_12m_2_pokusy_pct": 47.9,
+    "do_24m_2_pokusy_pct": 70.5,
+    "pokusu_prumer": 1.51
+   },
+   "0.0": {
+    "jeden_pokus_pct": 25.4,
+    "median_mesicu": 8.1,
+    "devet_z_deseti_do_mesicu": 16.1,
+    "do_12m_2_pokusy_pct": 26.8,
+    "do_24m_2_pokusy_pct": 41.6,
+    "pokusu_prumer": 1.74
+   },
+   "skluz stopu 0,5 % (Sharpe 0,86, do 24 m)": 81.7,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 54,
+    "padlo": 5,
+    "median_mesicu": 5.4
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 68,
+    "padlo": 47,
+    "median_mesicu": 5.7
+   }
+  },
+  "Tým B | vítěz": {
+   "pravidlo": [
+    0.01,
+    0.01,
+    0,
+    0,
+    0.015
+   ],
+   "smes_2010_19": 75.2,
+   "smes_2020_26": 72.2,
+   "historie": {
+    "jeden_pokus_pct": 89.1,
+    "median_mesicu": 6.9,
+    "devet_z_deseti_do_mesicu": 13.5,
+    "do_12m_2_pokusy_pct": 79.4,
+    "do_24m_2_pokusy_pct": 97.5,
+    "pokusu_prumer": 1.1
+   },
+   "0.86": {
+    "jeden_pokus_pct": 66.5,
+    "median_mesicu": 9.0,
+    "devet_z_deseti_do_mesicu": 18.1,
+    "do_12m_2_pokusy_pct": 50.6,
+    "do_24m_2_pokusy_pct": 81.2,
+    "pokusu_prumer": 1.32
+   },
+   "0.5": {
+    "jeden_pokus_pct": 47.6,
+    "median_mesicu": 9.9,
+    "devet_z_deseti_do_mesicu": 20.5,
+    "do_12m_2_pokusy_pct": 34.5,
+    "do_24m_2_pokusy_pct": 61.9,
+    "pokusu_prumer": 1.5
+   },
+   "0.0": {
+    "jeden_pokus_pct": 21.3,
+    "median_mesicu": 10.2,
+    "devet_z_deseti_do_mesicu": 21.1,
+    "do_12m_2_pokusy_pct": 15.7,
+    "do_24m_2_pokusy_pct": 31.7,
+    "pokusu_prumer": 1.76
+   },
+   "skluz stopu 0,5 % (Sharpe 0,86, do 24 m)": 67.9,
+   "skutecne_2020": {
+    "zacatku": 59,
+    "proslo": 56,
+    "padlo": 3,
+    "median_mesicu": 6.3
+   },
+   "skutecne_2010": {
+    "zacatku": 115,
+    "proslo": 78,
+    "padlo": 37,
+    "median_mesicu": 8.9
+   }
+  }
+ }
+}
