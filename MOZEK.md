@@ -108,6 +108,8 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | **SV1 = strategie z Duyových videí** (`docs/test-sv1-videa.md`) | **Neprošlo.** Nákup propadu nad 200denním průměrem na 4 US indexech 5/7: čistý Sharpe 0,44 (2010–2026), korelace s S14f −0,09, nejlepší tvar doplňku, ale slabý. Rotherův VWAP scalping na ES prodělává ve všech 9 variantách i s jeho filtrem VIX (44–54 % výher místo 75–80 %). GARCH video = velikost pozice, tu máme. |
 | **SV2 = lineární regrese slabých signálů** (nápad z Quant Model Tier Listu, `docs/test-sv2-regrese.md`) | **neprošla 2/7**: čistý Sharpe 0,09, 98 % dnů long, tedy držení indexu mínus swap. S S14f horší (1,06 vs 1,19). N = 237 na větvi HLAVNÍ CHAT, vlákna se musí sečíst. |
 | **S33 = hledání doplňku S14f** (8 rodin, 53 variant, `docs/test-s33.md`) | **Neprošlo nic** (výběr na datech do 2018). Sázka na klid nevydělává přes cenu ani přes prodej opcí. Jediná stopa ropa WTI uvnitř dne: hrubě 1,4, na burze 0,6–0,8, na FTMO −0,95 (spread 8 centů). Soud ji odložil, data od 2019 otevřena 23. 12., viz řádek o ropě výš. N 274. |
+| **S50 model na akciích** (28 pravidel, 2005–2018, `docs/test-s50.md`) | **Neprošlo nic.** Víc slabých signálů na 500 akciích čistě 0,53. Akcie uvnitř dne hrubě 2,6, ale zisk 3–4 bp na stranu sní náklady. Nejlepší: šíře trhu jako signál pro index (J1) čistě 1,13, k S14f ale přidá jen 0,04–0,07. Na 2019–3/2026 pak J1 NEPROŠLA, viz řádek níže. |
+| **J1 šíře trhu na 2019–3/2026** (jeden test, `docs/test-j1.md`) | **NEPROŠLA 0/6.** Čistý Sharpe −0,44, hrubě −0,13 (2005–2018 1,01). S14f by zhoršila z 1,00 na 0,63. Stovky akcií nepřidaly nic proti samotnému indexu. Konec, bez variant. N = 358. |
 | S23 větší pozice ×1,5 v den reakce na výsledky 7 megafirem (`docs/test-s23.md`) | **KANDIDÁT**: 5/5 srovnání (2019+ 1,11→1,18 při 2× nákladech, challenge 61→63,5 %), DSR 0,68. Jen stín v paperu (`ucet_S23_pct`), rozhodne paper. N = 129. |
 | S22 S14f (opravený vstup) na zlatě (`docs/test-s22.md`) | **neprošla**: čistě 0,22 (poloviny −0,01/0,45), hrubě 0,88, 2× náklady −0,44. Zlato i Nikkei mají hrubý signál, ale náklady ho sní → rozhodne spread na FTMO. |
 | **S14f na zamčeném roce 12/2025–11/2026** (`docs/test-s14f-holdout.md`) | **POTVRZENO**: Sharpe 1,19 (2× náklady 1,11; NQ držení 0,28), interval −0,17–2,29. FTMO 0,5–0,75 % s R1+R2: +7,5/+11,4 %, DD −4,1/−6,2 %, fáze 1 nedokončena. Holdout spotřebován. |
@@ -207,6 +209,11 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - **Nová cesta mimo trading:** turnaje předpovědí jen pro AI (Metaculus, zdarma). Bot je napsaný a vypnutý, rozhoduje Duy.
 - **Počet pokusů N se musí sčítat přes vlákna:** po sloučení S27, S40, SV1, SV2 a S33, S41 a ropy je N = 303 (s prvním pohledem S42 a s S43 329), krypto KR1 se teprve přičte. Registry při slučování spojit, nepřepisovat.
 - Lekce: spread změřit před zamčením nákladů; podezřele dobrý výsledek = nejdřív hledat chybějící data; víc než 5 velkých agentů naráz vyčerpá limit účtu.
+
+### 5.11 Půl roku na FTMO (23. 12.)
+- Se S14f (opatrně 0,8) a dnešní velikostí 1,25 % je šance do půl roku jen asi 25 % i s opakováním; při 2 % asi 50 % a průměrně 1,7 pokusu; bez výhody 30 % (ODHAD, `docs/test-s50.md`). Do půl roku rozhoduje velikost víc než model.
+- S14f + S43 (korelace 0,19, spolu 1,38 na 2019–11/2026, přínos neprokázán, p 0,13): po stejné srážce asi Sharpe 1,0, při 2 % asi 57 % do půl roku (ODHAD).
+- Prop firmy s akciemi nejsou pro široký model vhodné (`docs/test-s50.md`).
 
 ## 6. Data
 - **NQ 1m 2010–11/2026** (Databento, zpětně upravené rolování): `/mnt/project-files/data/nq_1m_2010-2026_adj.parquet`, `docs/data-nasdaq-1m.md`.
