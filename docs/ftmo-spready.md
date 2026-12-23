@@ -52,4 +52,14 @@ Skluz zůstává neměřený. Jeden den měření; při velkých zprávách ček
 ### Večer 22. 12. 2026: měření se nepovedlo
 Plán byl odečet po 5 minutách od 16:16 do 22:00 Prahy. Skript se po dvou odečtech zastavil (cloudový stroj se nejspíš uspal), takže **večer 16:22–22:00 změřený není**.
 Oba odečty (16:16 a 16:21): US100 **1,45**, US30 2,10, US500 0,60, GER40 1,23, UK100 0,75, EU50 1,66, US2000 1,00 a 0,80, AUS200 1,00, JP225 10,0, HK50 9,84 bodu.
-Pro večer zatím platí jen dvě Duyova měření z 21. 12. (20:15 a 21:32, obě 1,45). Příště měřit přes naplánované krátké běhy, ne přes proces na pozadí.
+Pro večer platí Duyova měření z 21. 12. (20:15 a 21:32) a krátká kontrola 22. 12. v 19:35 níže, všechna 1,45. Příště měřit přes naplánované krátké běhy, ne přes proces na pozadí.
+
+## Živé spready přímo od FTMO (22. 12. 2026, 14:45–14:53 Praha, medián, bp na stranu bez skluzu)
+Zdroj: veřejná stránka [ftmo.com/en/symbols](https://ftmo.com/en/symbols/), bez přihlášení, `scripts/ftmo_spready_zapis.js`. Měřeno před otevřením americké burzy, v seanci se může lišit.
+
+| Levné | Střední | Drahé |
+|---|---|---|
+| GER40 0,22 · US30 0,25 · UK100 0,30 · US100 0,33 · US500 0,41 | AUS200 0,56 · XAUUSD 0,60 · JP225 0,83 · EU50 1,02 | HK50 1,6 · US2000 2,0 · UKOIL 3,8 · XAGUSD 4,0 · USOIL 4,8 · COFFEE 5,3 · SOYBEAN 7,9 · COCOA 14 · XPTUSD 16 · WHEAT 18 · XPDUSD 32 |
+
+**Kontrola v americké seanci (22. 12., 19:35–19:36 Praha, 5 odečtů, medián, bp na stranu):** USOIL 7,2 centu = 4,3 · UKOIL 6,4 centu = 3,4 · US100 1,45 bodu = 0,26 · US30 0,21 · US500 0,41 · GER40 0,26 · XAUUSD 0,59 · XAGUSD 6,4.
+Ropa je tedy drahá i v seanci a závěr S33 platí. Vzorek je krátký, jen jeden den a jedna minuta.

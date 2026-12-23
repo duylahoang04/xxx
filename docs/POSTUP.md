@@ -434,6 +434,17 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Výsledek:** Sharpe 1,23 → 1,36, ale jen 3 ze 6 podmínek. Zůstává stín. **Zamítnuto:** výstup na VWAP (Maróy), RSI5, NR4, živá první půlhodina, kontrola po 15 a 60 minutách.
 - **Poznatek:** na challenge nerozhoduje jen Sharpe. Soustředěnější zisk ubere asi 3 p. b. šance při stejném Sharpe. `docs/test-s32.md`. N = 212.
 
+### Futures prop firmy (Duy 10:04 přes HLAVNÍ CHAT)
+- Pravidla a poplatky staženy z webů Topstep, Lucid a FTMO Futures (`docs/futures-prop-pravidla.md`), plán napsán před výpočtem. Simulace na celé mikro kontrakty, s výplatami a poplatky, 24 měsíců.
+- **Výsledek:** FTMO 2-Step 100k vychází lépe než všech 12 futures účtů, i při drahých nákladech a nejlepší velikosti (`docs/sim-futures-prop.md`). Ověřeno nezávislým přepisem. Signály se neměnily, N zůstává 212.
+- Duy 10:37: stíny S30 a S32 z paperu pryč, hledá se model na klidné dny.
+
+### S33: model, který doplní S14f (Duy 10:37 a 10:42, „maximum effort“)
+- **Kroky:** podmínky zamčené předem, 8 rodin po 4–10 variantách, každá rodina zapsaná v gitu před výpočtem, jen data do 2018. Tři rodiny počítali agenti, zbytek hlavní relace. Soud (obhájce, žalobce, soudce) nad jedinou stopou, ropou.
+- **Výsledek:** neprošlo nic, 53 variant, `docs/test-s33.md`. Ropa odložena, data od 2019 neotevřena. N = 274.
+- **Nová data zdarma:** minutové ceny všech amerických akcií a fondů 1992–3/2026 (Hugging Face mito0o852/OHLCV-1m, licence neuvedena, jen výzkum), denní indexy opčních strategií Cboe, ropa HistData od 11/2010, živé spready FTMO na ftmo.com/en/symbols.
+- **Zamítnuto:** otevřít data ropy 2019+ bez účtu, kde by se dala obchodovat.
+
 ## 22. 12. 2026 10:40 – Spojení S30 + S32 (Duy: „jak vypadají výsledky obou modelů, kdybychom je sloučili“)
 - `scripts/spojeni_s30_s32.py`, 50:50 při stejné vol, bez hledání vah, jen z už spočítaných řad (přehled, ne test). 2019–11/2026: Sharpe 1,28 (S32 1,24, S30 1,15, S14f 1,13), 19,7 %/rok, propad −16,0 %.
 - Lepší než S14f s p 0,12, než S32 s p 0,34 → neprokázáno. Základ zůstává S14f.
