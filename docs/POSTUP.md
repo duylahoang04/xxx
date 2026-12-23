@@ -523,7 +523,7 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Výsledek:** jen přehled, ne signál. Podrobně zápis N24 v `knihovna/neoverene/REGISTR.md`.
 
 ## 23. 12. 2026 – hlídač důležitých osob (Duy 18:50)
-- **Kroky:** ověření zdrojů zdarma → filtr podle slov → měření na 619 příspěvcích Trumpa z roku 2025 → spouštění přes GitHub. Vše v `docs/hlidac-osob.md`.
+- **Kroky:** ověření zdrojů zdarma → filtr podle slov → měření na 619 příspěvcích Trumpa z roku 2025 → spouštění přes GitHub s e-maily, večer nahrazené tím, že zprávy čte Claude (Duy 19:52). Vše v `docs/hlidac-osob.md`.
 - **Výsledek:** upozorňuje, ale typické upozornění trhem nepohne (1,00× obvyklého pohybu). Slouží k přehledu, ne ke vstupům.
 - **Zamítnuto:** AI hodnocení zpráv (placené), obchodování podle upozornění, starší zpravodajský bot z PR 2 (musel by běžet na Duyově počítači).
 
