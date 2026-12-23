@@ -577,3 +577,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Kroky:** modely a váhy z `docs/test-tym.md` → prosinec doplněný z Yahoo (na 24., 25. a 30. 11. dalo Yahoo u 37 ze 45 kontrol tytéž obchody jako Databento) → účet po minutách se stopem −1,5 % → S14f sedí den po dni s `rok_2026.json`, ostatní korelace > 0,999 s dřívějšími testy → stránka s kalendáři.
 - **Výsledek:** čísla v `vysledky/report_2026.json`, souhrn v MOZEK 5.12. Je to přehrání viděných dat, N se nemění a nic se podle něj nevybírá.
 - **Pozor:** pětice Vader byla vybraná podle let 2020–2026, letošek jí lichotí. Rozdíl 3 % proti S14f je menší než jeho běžné roční kolísání (~8 %).
+
+## 23. 12. 2026 – N22: „kontext, místo, potvrzení“ z TikToku (Duy 16:08)
+- **Kroky:** přepis videa a dalších 18 videí autora → pravidla do kódu → 14 losování na zamíchaných minutách (výsledek nula, jak má být) → zámek 469207b → jeden běh na ES a NQ → popisná kontrola na BTC se skutečným objemem kupujících.
+- **Výsledek:** 0 z 5 na obou trzích, `docs/test-n22.md`. N 384 → 391 (2 trhy, 2× nákup naslepo, 3× BTC).
+- **Zamítnuto:** kupovat data order flow. Na BTC skutečné nákupy a prodeje proti odhadu ze svíček nepomohly. Zamítnuto i hledání lepší varianty, celé okolí 27 nastavení je v průměru záporné.
