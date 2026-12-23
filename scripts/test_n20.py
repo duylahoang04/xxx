@@ -1,7 +1,8 @@
 """N20 podrobně: všech 15 z 22 strategií „Vader“ (@astongilltrading), u kterých autor ukázal pravidla (Duy 23. 12. 2026 11:12). Prereg docs/test-n20-prereg.md.
 Skrytá čísla (stop, cíl, prahy) neříká. Verze se proto vybírá podle OTISKU: kolik obchodů, úspěšnost a podíl longů sám ukázal. Zisk se při výběru nepočítá ani nevypisuje.
   python3 scripts/test_n20.py otisk  -> 10 nejbližších verzí každé strategie do vysledky/n20_otisk.json (bez zisku)
-  python3 scripts/test_n20.py test   -> jeden běh vybraných verzí, jen se zamčenou předregistrací (strážce dat)"""
+  python3 scripts/test_n20.py test   -> jeden běh vybraných verzí, jen se zamčenou předregistrací (strážce dat)
+  python3 scripts/test_n20.py dodatek -> po testu, jen popis: strop mřížky, častá chyba vstupu, šance bez výhody"""
 import itertools, json, multiprocessing as mp, sys, warnings
 from pathlib import Path
 import numpy as np, pandas as pd
@@ -60,7 +61,7 @@ def obchod(o, h, l, j, e, d, risk, cil, be, T):
 
 
 @njit
-def pruraz(M, s, hi, lo, A, smer, zac, tf, posl, konec, st, sx, cil, be, drz, maxn, telo, zav, adx, obj, vola, dotek, maxr, maxe, vwap, jednou, fade, rev):
+def pruraz(M, s, hi, lo, A, smer, zac, tf, posl, konec, st, sx, cil, be, drz, maxn, telo, zav, adx, obj, vola, dotek, maxr, maxe, vwap, jednou, fade, rev, chyba=False):
     """Průraz úrovní hi/lo. s = začátek seance (minuta), zac/posl/konec minuty od něj, tf = délka spouštěcí svíčky (0 = dotyk). st: 0 stop sx × šířka, 1 za svíčkou, 2 sx × denní rozpětí.
     smer: 0 oba, ±1 jen tím směrem, 9 neobchodovat. Vrací řádky (den, směr, risk, výsledek, nejhorší, minuta vstupu, minuta konce)."""
     N = M.shape[1]; R = np.zeros((N * max(1, maxn + rev), 7)); n = 0
@@ -74,7 +75,7 @@ def pruraz(M, s, hi, lo, A, smer, zac, tf, posl, konec, st, sx, cil, be, drz, ma
                 d = 1 if h[q] > H else (-1 if l[q] < L else 0); j = q; e = max(H, o[q]) if d > 0 else min(L, o[q]); ch = cl = e
             else:
                 if (q + 1 - S - zac) % tf: q += 1; continue
-                d = 1 if c[q] > H else (-1 if c[q] < L else 0); j = q + 1; e = o[j]; ch = h[q - tf + 1:q + 1].max(); cl = l[q - tf + 1:q + 1].min()
+                d = 1 if c[q] > H else (-1 if c[q] < L else 0); j = q + 1; e = o[j] if not chyba else (H if d > 0 else L); ch = h[q - tf + 1:q + 1].max(); cl = l[q - tf + 1:q + 1].min()
                 if d == 0: dh += ch >= H - .1 * w; dl += cl <= L + .1 * w
             if d == 0 or (smer[i] != 0 and d != smer[i]): q += 1; continue
             ok = M[5, i, q] >= adx and M[6, i, q] >= obj and M[7, i, q] >= vola
@@ -137,7 +138,7 @@ def spust(X, jm, p):
 
 
 def _p(X, s, hi, lo, smer, p, A=None):
-    q = dict(zac=0, tf=5, posl=330, konec=385, st=0, sx=1., cil=0., be=0., drz=2000, maxn=1, telo=-9., zav=-9., adx=0., obj=0., vola=0., dotek=0, maxr=99., maxe=99., vwap=False, jednou=False, fade=False, rev=False)
+    q = dict(zac=0, tf=5, posl=330, konec=385, st=0, sx=1., cil=0., be=0., drz=2000, maxn=1, telo=-9., zav=-9., adx=0., obj=0., vola=0., dotek=0, maxr=99., maxe=99., vwap=False, jednou=False, fade=False, rev=False, chyba=False)
     assert not set(p) - set(q), set(p) - set(q); q.update(p); return pruraz(X["M"], s, hi, lo, X["A"] if A is None else A, smer, *q.values())
 
 
@@ -219,7 +220,7 @@ def test():
         g = R[10 * n:10 * n + 10]; h, d, w = g[0][1], g[0][2], g[0][3]; vse[jm], W[jm] = d, w; md = lambda k: round(float(np.median([z[1][k] for z in g])), 2); h["verze"] = V[jm][0][4]; h["vzdalenost"] = V[jm][0][0]
         h["deset_verzi"] = {k: [md(k), min(z[1][k] for z in g), max(z[1][k] for z in g)] for k in ("pf_jeho_naklady", "sharpe_2010_19", "sharpe_2020_26", "sharpe_2020_26_2x")}; h["s14f"] = spolu(d)
         h["ftmo_do_roka_pct"] = {"2020-26": Z.sance(d["2020":].values, w["2020":].values), "2010-19": Z.sance(d[:"2019"].values, w[:"2019"].values)}; e = d["2020":].cumsum() / d["2020":].std(); h["propad_v_dennich_sd"] = round(float((e - np.maximum.accumulate(np.maximum(e, 0))).min()), 1)
-        h["strazce"] = {k: SD.zapis("N20 " + jm, "nq_1m", "OOS", P, d["2019":"2025-11-30"])[k] for k in ("n", "dsr", "verdikt")}; c, m = h["s14f"], h["deset_verzi"]; cil = OTISK[jm][4]
+        q = SD.zapis("N20 " + jm, "nq_1m", "OOS", P, d["2019":"2025-11-30"]); h["strazce"] = {k: q[k] for k in ("n", "dsr", "verdikt")}; c, m = h["s14f"], h["deset_verzi"]; cil = OTISK[jm][4]
         h["A"] = None if cil is None else bool(h["pf_jeho_naklady"] >= cil - .1)
         h["B"] = [bool(z) for z in (h["sharpe_2010_19"] >= .5, h["sharpe_2020_26"] >= .5 and h["sharpe_2020_26_2x"] >= .3, c["prinos_2010_19"] >= .1 and c["prinos_2020_26"] >= .1 and c["p"] < .1, m["sharpe_2010_19"][0] >= .5 and m["sharpe_2020_26"][0] >= .5 and m["sharpe_2020_26_2x"][0] >= .3, h["strazce"]["dsr"] >= .95)]; o[jm] = h
     T = pd.DataFrame(vse); w = pd.DataFrame(W); sk = {"Blackout + Legion": ["Blackout", "Legion"], "jeho 7 nejlepších": ["Legion", "Blackout", "Reaper", "Sovereign", "Havoc", "Onslaught", "Eclipse"], "všech 15": list(OTISK)}; sp = {}
@@ -232,5 +233,33 @@ def test():
     for j, h in sp.items(): print(j, h)
 
 
+def _strop(a):
+    jm, V, chyba = a; X = X_; z = int(np.searchsorted(X["D"], pd.Timestamp(OTISK[jm][0]))); r = []
+    for p in V:
+        t = spust(X, jm, dict(p, chyba=True) if chyba else p); t = t[t[:, 0] >= z]
+        if len(t) < 50: continue
+        x = (t[:, 3] - JEHO) / t[:, 2]; cn, cw, cl = OTISK[jm][1:4]; w = float((x > 0).mean()); lg = float((t[:, 1] > 0).mean())
+        r.append((((np.log(len(t) / cn) / .10) ** 2 + (0 if cw is None else ((w - cw) / .02) ** 2) + (0 if cl is None or cl == 1 else ((lg - cl) / .03) ** 2)) ** .5, pf(x), len(t), round(w, 3)))
+    return jm, chyba, r
+
+
+def dodatek():
+    """Po testu, jen popis: a) jaký PF dá nejlepší nastavení z celé mřížky, b) co udělá častá chyba backtestu (vstup za cenu úrovně, i když se čeká na závěr svíčky),
+    c) šance na FTMO bez výhody pro každou strategii (průměr 0), d) zkouška dopředu 9–11/2026 u Legionu."""
+    global X_
+    X_ = data(); V = {j: verze(j) for j in OTISK}; pr = ["Legion", "Sovereign", "Reaper", "Blackout", "Havoc", "Onslaught", "Bastion"]; [spust(X_, j, V[j][0]) for j in ("Sovereign", "Eclipse")]
+    ukoly = [(j, v[i:i + 60], c) for c in (False, True) for j, v in V.items() if not c or j in pr for i in range(0, len(v), 60)]; G = {}
+    with mp.get_context("fork").Pool(4) as pool:
+        for j, c, r in pool.imap_unordered(_strop, ukoly): G.setdefault((j, c), []).extend(r)
+    o = {}; T = pd.read_csv(K / "vysledky/n20_dny.csv", index_col=0, parse_dates=True); B = json.loads((K / "vysledky/n20_vsech.json").read_text()); W = json.loads((K / "vysledky/n20_otisk.json").read_text())["nejblizsi"]
+    for j in OTISK:
+        r = G[j, False]; bl = [q for q in r if q[0] <= 3]; h = o[j] = dict(verzi=len(r), jeho_pf=OTISK[j][4], nejlepsi_pf_ze_vsech=max(q[1] for q in r if q[2] >= 300), nejlepsi_pf_s_podobnym_otiskem=max((q[1] for q in bl), default=None), verzi_s_podobnym_otiskem=len(bl))
+        if j in pr: q = sorted(G[j, True])[:10]; h["s_chybou_vstupu"] = dict(pf=q[0][1], pf_stred_10=round(float(np.median([z[1] for z in q])), 2), obchodu=q[0][2], uspesnost=q[0][3], vzdalenost=round(q[0][0], 2))
+        t = spust(X_, j, W[j][0][4]); _, w = denne(X_, t, np.full(len(X_["D"]), FTMO)); d = T[j]["2020":]; w = w["2020":]; m = d.mean(); h["ftmo_bez_vyhody_pct"] = Z.sance((d - m).values, np.minimum(w - m, d - m).values)
+        if j == "Legion": k = np.asarray(X_["D"][t[:, 0].astype(int)] >= "2026-09-01"); x = (t[k, 3] - JEHO) / t[k, 2]; h["dopredu_9_11_2026"] = dict(obchodu=int(k.sum()), uspesnost=round(float((x > 0).mean()), 3), pf=pf(x))
+        print(j, h)
+    B["dodatek"] = o; (K / "vysledky/n20_vsech.json").write_text(json.dumps(B, ensure_ascii=False, indent=1, default=str))
+
+
 if __name__ == "__main__":
-    {"otisk": otisk, "test": test}[sys.argv[1]]() if sys.argv[1:] else print(__doc__)
+    {"otisk": otisk, "test": test, "dodatek": dodatek}[sys.argv[1]]() if sys.argv[1:] else print(__doc__)

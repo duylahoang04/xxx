@@ -146,3 +146,8 @@ Změna: `s14_papir.py` přechod najde podle prémie futures nad indexem (103 bp 
 Co: autor ukazuje 7 strategií se všemi roky 2020–2026 v zisku.
 Proč je to málo: tabulka začíná v roce 2020, kdy na Nasdaqu začalo fungovat skoro každé pravidlo „jdi s ranním pohybem“, a vybírá 7 z 22.
 Jak to poznat příště: chtít roky před 2020, počet zkoušených variant a výsledek po zmrazení pravidel. U jeho největší strategie klesl o ~70 %.
+
+## 23. 12. 2026: otisk sedí, zisk ne (N20, cizí čísla)
+- **Co:** u Legionu, Sovereignu a Reaperu trefíme počet obchodů i úspěšnost autora, ale profit faktor vyjde 0,94–1,06 místo 1,52–1,63.
+- **Proč:** nevíme. Průlomy jsou velmi citlivé na vstupní cenu: vstup na hraně místo na další otevření zvedne Legion z 0,94 na 2,26.
+- **Změna:** u cizí strategie vždy zkusit i strop mřížky (nejlepší možné nastavení). Když ani ten na slíbené číslo nedosáhne, popsaná pravidla ho nevysvětlují. Vlastní průlomy účtovat jen na otevření další minuty.

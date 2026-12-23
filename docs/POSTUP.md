@@ -552,3 +552,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Kroky:** přepis reelu a 17 videí autora → pravidla čtyř strategií → přehrání 526 nastavení na NQ 2010–11/2026 → srovnání s obdobím před rokem 2020, se S14f a s čistým štěstím. `knihovna/neoverene/REGISTR.md` (N20), `scripts/overeni_n20_vader.py`.
 - **Výsledek:** známka C. Zelené roky 2020–2026 jdou zopakovat (Blackout 75 ze 150 nastavení), protože Nasdaq od roku 2020 přes den trenduje. Je to stejný zdroj zisku jako u S14f, ne nový model. N se nemění, audit nic nevybíral.
 - **Oprava během práce:** první srovnání s lety 2010–2019 používalo pevný náklad v bodech, který je při nízké ceně nepoměrně drahý, a efekt před rokem 2020 vypadal nulový. S nákladem v podílu z ceny je třetinový až poloviční.
+
+## 23. 12. 2026 – N20: test všech strategií Vader (Duy 11:12)
+- **Kroky:** přepis všech 73 videí → pravidla 15 strategií (7 nemá pravidlo nebo data) → 17 240 nastavení, vybraná jen podle otisku (počet obchodů, úspěšnost, longy), zisk skrytý → zkouška nanečisto se zamíchanými zisky → zámek 3d35a2f → jeden běh → dodatek (strop mřížky, citlivost na vstupní cenu, šance bez výhody).
+- **Výsledek:** 0 z 15, `docs/test-n20.md`. Nejblíž Eclipse 3/5. N 358 → 373.
+- **Zamítnuto:** ladit dál Eclipse nebo Blackout. Zdroj zisku mají stejný jako S14f a prokazatelně nic nepřidají.

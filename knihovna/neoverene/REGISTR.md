@@ -4,7 +4,7 @@ Postup a známky A–E: `POSTUP-OVERENI.md`. Nejnovější nahoře.
 
 | # | Datum | Odkud | Tvrzení | Známka | Kde je rozbor |
 |---|---|---|---|---|---|
-| N20 | 23. 12. 2026 | Instagram a TikTok @astongilltrading (Aston Gill, [reel 17. 12. 2026](https://www.instagram.com/reel/DhDdOQbJO_Y/)) | „7 strategií, 608 313 USD v simulaci 2020–2026, ani jeden ztrátový rok“, postavila je AI „Vader“ | **C**: jen simulace, vybráno 7 z 22; Blackout a Havoc jdou přibližně zopakovat, Sovereign a Reaper ne; největší strategie po zmrazení pravidel vydělává o ~70 % míň; prodává licence | tento soubor, N20 |
+| N20 | 23. 12. 2026 | Instagram a TikTok @astongilltrading (Aston Gill, [reel 17. 12. 2026](https://www.instagram.com/reel/DhDdOQbJO_Y/)) | „7 strategií, 608 313 USD v simulaci 2020–2026, ani jeden ztrátový rok“, postavila je AI „Vader“ | **C**: jen simulace, vybráno 7 z 22; Blackout a Havoc jdou přibližně zopakovat, Sovereign a Reaper ne; z 15 testovaných strategií neprošla žádná (`../../docs/test-n20.md`); největší strategie po zmrazení pravidel vydělává o ~70 % míň; prodává licence | tento soubor, N20 |
 | N18 | 21. 12. 2026 | Instagram Nishant (@nishantaqc, reel 24. 10. 2026) | 3 projekty pro kvantové firmy: povrch volatility, režimy trhu, backtester po událostech | **B** (správné, kariérní obsah); režimy už testovány (S25, 0/4) | `../../docs/audit-nezavisly-2026-12-21.md` |
 | N17 | 20. 12. 2026, znovu 23. 12. | TikTok @vantor.quant (přezdívka vantxr, celý účet: 10 příspěvků 8.–15. 12. 2026) | „VNTR algo“ NQ+zlato (2 MNQ + 10 MGC), 431 dní, +143 690 USD, Sharpe 2,34, 90 %+ zelených měsíců, „live“ na Topstepu | **C** (backtest vnitřně sedí a bot existuje, ale „LIVE“ účet je Topstep Practice; 4 025 nastavení, jeho vlastní deflated Sharpe 0,27 „NOT PROVEN“; výhoda zlata jen 2025+; Nasdaq část má od 2019 čistý Sharpe 0,84) | tento soubor, N17 podruhé |
 | N16 | 20. 12. 2026 | TikTok @arc.light2 („Quantis“, foto, 12/2026) | NQ+zlato, 3 225 obchodů 2020–10/2026, 22/22 zelených měsíců, Sharpe 2,89, t 7,8 | **C** (vnitřně konzistentní, ale 2025–26 = 0,47 R/obchod vs průměr 0,136 R; roky 2020–23 jen ~7k/rok, 2021 +1k; dvě různá čísla pro 2025/2026; MC míchá obchody nezávisle) | tento soubor, N16–N17 |
@@ -48,6 +48,8 @@ Přehrání: `scripts/overeni_n20_vader.py`, `vysledky/n20_vader.json`.
 Audit nic nevybírá, proto se N nemění. Kdyby se z něj něco bralo, přičíst všech 526 nastavení.
 
 **Pomůže to k projití challenge?** Nepřímo: potvrzuje S14f z jiné strany. Kupovat ani napojovat na účet nic.
+
+**Úplný test (Duy 23. 12. 11:12):** 15 z 22 strategií podle všech 73 videí, plán zamčený předem. **0 z 15 prošlo.** Nejblíž Eclipse (3 z 5), v podstatě S14f jen na long. Legion, Sovereign a Reaper na jeho čísla nedosáhnou žádným nastavením. Tabulka: `../../docs/test-n20.md`.
 
 ## N17 podruhé: celý účet @vantor.quant (23. 12. 2026)
 
