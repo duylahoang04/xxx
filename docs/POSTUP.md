@@ -449,3 +449,6 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 ## 23. 12. 2026 – S41: předpověď počasí na dalších trzích (jen vývoj 2010–2019)
 - Duy 1:22 chce vážný model, který vydělá. Ověřeno, jestli je S40 obecný efekt: stejné pravidlo na topném oleji (zima, severovýchod), kukuřici a sóji (červen–srpen, Corn Belt), 6 bp na stranu (ODHAD), směr daný předem.
 - **Zamítnuto už ve vývoji:** čistý Sharpe v sezoně −0,35 / −0,25 / 0,50, součet −0,18. Roky 2020–2026 se neotevřely. Efekt počasí tedy není obecný a i výsledek plynu je tím o něco slabší důkaz. `scripts/s41_vyvoj.py`, +3 do N.
+
+## 23. 12. 2026 – rozhodující test ropy (S33, Duy 1:24)
+- Zámek 98e9743, jeden běh na 2019–11/2026: 1/6, hrubý Sharpe −0,38, čistý −1,17. Uzavřeno. `docs/test-s33.md`, dodatek. N = 278.
