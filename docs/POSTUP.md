@@ -509,3 +509,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Zamítnuto:** širší stop (0,5 a 0,75) a zrušení posunu stopu, na 2010–2018 horší. Další varianty se nedělají, filtr je na kraji mřížky a hledání dál by bylo ladění.
 - **Stín v paperu (Duy 3:21, karta):** `paper/s43_papir.py`, podmínky konce zapsané předem v `docs/test-s43.md`. Rozběhne se po sloučení PR 65.
 - **Denní report (Duy 3:22):** `paper/report_papir.py` a šablona, křivka účtu, výsledky dnů, obchody na svíčkách, limity FTMO, srovnání s backtestem. Aktualizuje ho úloha ve 22:17.
+
+## 23. 12. 2026 – kdyby challenge začala v lednu 2026 (Duy 3:33)
+- **Kroky:** `scripts/rok_2026.py` (nově čistí přechod kontraktu na Yahoo a ukládá výsledky bez stopu) → `scripts/challenge_2026.py` přehrál S14f a S43 podle pravidel FTMO → kontrola proti deníku paperu, jiné velikosti, starty v lednu 2019–2025. `docs/challenge-2026.md`.
+- **Výsledek:** S14f by první pokus ztratila 30. 1. a druhý prošla 3. 8. S43 při 0,5 % riziku fázi 1 do 22. 12. nedokončila. Jeden rok o výhodě skoro nic nedokáže, zisk nese 5 dní.
+- **Kontrola, která vypadala jako chyba:** účet bez brzdy byl 8. 5. na +7,5 %, s brzdou na +10 %. Rozdíl vznikl 31. 3., kdy poloviční velikost nezasáhla denní stop.

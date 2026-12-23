@@ -240,6 +240,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 ## 9. Další krok k cíli (stav 22. 12. 2026, 17:30)
 **Platí teď:** (1) S14f dál v paperu do ≥ 100 obchodů; (2) hledání druhého modelu zastavit (doporučení, viz 5.10); (3) napsat plán challenge na dva pokusy;
 (4) před koupí změřit skluz; (5) koupi rozhoduje Duy. Níže jsou starší poznámky, kde se liší, platí tento odstavec a 5.10.
+**Rok 2026 přehraný jako challenge (23. 12., `docs/challenge-2026.md`):** S14f první pokus od 2. 1. propadla 30. 1. (−10,9 %), druhý od 2. 2. prošla 3. 8.; rok +19,7 % ve velikosti challenge. S43 +10,7 % při riziku 0,5 %, fáze 1 nedokončená. Leden 2019–2026 na první pokus: 4 z 8. Návrh Duyovi: 4–6 týdnů Free Trial kvůli skluzu, pak jeden pokus s rozpočtem na dva; na rok papíru nečekat.
 **Nejnovější (22. 12. noc):** přehled roku a model S30 pro Duye https://claude.ai/artifact/PTncr8juYvd5j8Vg6svckV.
 Report S30 po letech a měsících (22. 12., stejná podoba jako report S14f): https://claude.ai/artifact/NWavobpxGZ8HzBMhrbhY6S (`scripts/report_s30.py`).
 **Základ zůstává S14f s novými pravidly rizika** (56 → 63 % do roka s opakováním po srážce, úplná data S31), S30 vypnutá: 1,25 % / 1,00 %, polovina na posledních 2 % před cílem, stop −2 % (`docs/pravidla-rizika-s30.md`). Váhy ani okna nepřelaďovat.
