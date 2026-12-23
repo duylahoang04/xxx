@@ -231,6 +231,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - Risk manažer vetoval 1,00 % se stopem −2 %. `ai-obchodni-tym/config/pravidla.yaml` počítá s denním limitem 5 %, Duyův účet má 3 %. Denní stop Duy opravil na 1,5 %; zbývá mu `riziko_na_obchod_pct` a `max_otevrene_riziko_pct` na 1.5. Před každým návrhem velikosti ten soubor přečíst.
 - Druhý model pomůže až od Sharpe ~0,5 při korelaci 0,19; při 0 škodí.
 - **Rok 2026 se „Středem“** (`scripts/report_2026.py`, přehrání, ne test): S14f +14,7 % (propad −5,7), 5× Vader +9,9 % (−6,0), S14f + Vader +11,7 % (−4,9), s S43 +14,9 % (−5,3). Všech 15 strategií Vader v průměru +0,3 %. Challenge s S14f od 2. 1.: 2. fáze +4,1 %, se starou velikostí padla 30. 1. Report: https://claude.ai/artifact/GouNLGgjhpkdP74vonmYNW
+- **Report Twin** (`scripts/report_twin.py`, `reporty/`, přehrání, ne test): 2018–26 +18,5 % ročně, 2010–17 −1,6 %, 2026 +20,6 %; bez 5 nejlepších dnů v roce od 2018 +4,5 % (S14f −0,9 %).
 
 - **Plán krok za krokem:** `docs/plan-challenge.md` (Free Trial 4.–31. 1. 2027, podmínky koupě, pravidla za běhu, nejvýš 2 pokusy). Se „Středem“ je šance do půl roku jen 3–11 %, do roka 25–39 %, do 3 let se 2 pokusy 85–87 % (ODHAD). FTMO může účet zrušit po 30 dnech bez obchodu nebo při ztrátě 8–10 % déle než 30 dní. Koupi zatím Duy neschválil.
 

@@ -620,3 +620,8 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Úpravy (Duy 18:52):** pět úprav s důvodem zamčeno předem, spuštěno na NQ a S&P jako kontrole. Žádná neprošla, nejblíž je menší stop (2 × ATR). N 562 → 574.
 - **Stín v paperu (Duy 19:03, karta „Sledovat nanečisto“):** dvě verze (kopie a malý stop), pravidla zamčena f137cec v `docs/twin-stin.md`, začátek 24. 12. 2026. Noční ceny bere z archivu Yahoo; 25. 11. seděl obchod s Databento na minutu, obchod z 30. 11. Yahoo nemá, protože archiv začíná až 22. 11. a chybí starší hladiny.
 - **Poučení:** poměrově navázaná data NQ nemají skutečné ceny, USD na kontrakt se musí počítat přes c_raw.
+
+## 23. 12. 2026 – vizuální report Twin Continuation (N23)
+- **Kroky:** `scripts/report_twin.py` přehraje obě verze Twin, S14f a účet ¾ S14f + ¼ Twin s malým stopem s rizikem „Střed“ po minutách → `reporty/twin_stranka.py` sestaví stránku. Přehrání viděných dat, N se nemění.
+- **Výsledek:** Twin 2018–2026 +18,5 % ročně (propad −11,7 %), 2010–2017 −1,6 % (propad −34,1 %), rok 2026 +20,6 %. Bez 5 nejlepších dnů v roce mu od 2018 zbude +4,5 %, S14f −0,9 %.
+- **Kontrola:** bez denního stopu stejný Sharpe jako `docs/test-n23.md` (−0,26 a 1,57), všech 950 cen obchodů leží uvnitř svíček. Svíčky se do repa nedávají (cizí data).

@@ -7,3 +7,4 @@ knihovna/texty/*.pdf
 data/*.parquet
 vysledky/*.parquet
 *.pkl
+vysledky/report_twin_svicky.json
