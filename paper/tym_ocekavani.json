@@ -1,0 +1,60 @@
+{
+ "podily": {
+  "S14f": 0.515,
+  "S43": 0.976,
+  "Twin průlom": 1.3279
+ },
+ "tym": {
+  "2011-18": {
+   "rocne_pct": 8.6,
+   "sharpe": 0.71,
+   "propad_pct": -15.2
+  },
+  "2019+": {
+   "rocne_pct": 20.7,
+   "sharpe": 1.74,
+   "propad_pct": -11.8
+  }
+ },
+ "s14f": {
+  "2011-18": {
+   "rocne_pct": 15.4,
+   "sharpe": 1.16,
+   "propad_pct": -19.8
+  },
+  "2019+": {
+   "rocne_pct": 13.6,
+   "sharpe": 1.14,
+   "propad_pct": -15.6
+  }
+ },
+ "sd": {
+  "S14f": 0.749,
+  "S43": 0.395,
+  "Twin průlom": 0.29
+ },
+ "korelace": {
+  "S14f": {
+   "S14f": 1.0,
+   "S43": 0.19,
+   "Twin průlom": 0.16
+  },
+  "S43": {
+   "S14f": 0.19,
+   "S43": 1.0,
+   "Twin průlom": 0.04
+  },
+  "Twin průlom": {
+   "S14f": 0.16,
+   "S43": 0.04,
+   "Twin průlom": 1.0
+  }
+ },
+ "dnu_pod_15_rocne": 4.4,
+ "propad_konec_pct": 14.8,
+ "rok_sum_5_50_95": [
+  4.9,
+  20.6,
+  36.5
+ ]
+}
