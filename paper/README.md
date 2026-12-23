@@ -9,7 +9,7 @@
 - Výstupy (sdílená složka projektu): `/mnt/project-files/paper/denik.md` (lidský deník), `s14_dny.csv`, `s14_obchody.csv`, archiv dat `nq_yahoo_1m.parquet`.
 - Archiv začíná 23. 11. 2026 jen kvůli 14denní historii pro pásmo šumu; obchody se počítají od 16. 12. 2026 (po konci holdoutu 11/2026).
 
-**Omezení:** Yahoo nedává bid/ask, takže spread FTMO neměří (náklad 0,975 bodu/stranu = změřený spread FTMO 1,45/2 + skluz 0,25 ODHAD). Den se skokem > 3 % (rolování na Yahoo) se vynechá.
+**Omezení:** Yahoo nedává bid/ask, takže spread FTMO neměří (náklad 0,975 bodu/stranu = změřený spread FTMO 1,45/2 + skluz 0,25 ODHAD). Přechod na další kontrakt (4× ročně, skok asi 1 %) se pozná proti indexu ^NDX a starší ceny se přepočtou; nalezené přechody jsou v `/mnt/project-files/paper/rolovani.csv`, archiv zůstává surový. Den se skokem > 3 % se vynechá.
 Skutečný spread a plnění změří až FTMO Free Trial v MT5.
 
 Spuštění: `python3 paper/s14_papir.py` (dnešek) nebo `--dopln` (všechny chybějící dny). Potřebuje numba, scipy, pyarrow.
