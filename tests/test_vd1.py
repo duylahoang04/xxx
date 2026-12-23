@@ -25,3 +25,12 @@ def test_ai_se_zpravou_pozna_a_bez_ni_ne():
 
 def test_cteni_odpovedi():
     assert cislo("text Probability: 32%") == .32 and cislo("nic") is None
+
+
+def test_s14f_nasobek_nevidi_dopredu_a_dobry_bot_projde():
+    import test_velky_den_s14f as V
+    g = np.random.default_rng(5); i = pd.bdate_range("2024-08-01", periods=500); p = pd.Series(g.random(500), i)
+    q = p.copy(); q.iloc[300:] = 0
+    assert (V.nasobek(p)[:300] == V.nasobek(q)[:300]).all() and (V.nasobek(p)[:60] == 1).all()
+    r = pd.Series(.01 * g.standard_normal(500) + .006 * (p > .5) - .004 * (p <= .5), i)
+    assert V.srovnej(r, V.nasobek(p), 300)["rozdil"] > 0
