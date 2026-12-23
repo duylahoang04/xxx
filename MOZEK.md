@@ -112,6 +112,7 @@ FTMO do 6 měsíců potřebuje Sharpe ~1,0; štěstím projde 20–30 %. Efektiv
 | **J1 šíře trhu na 2019–3/2026** (jeden test, `docs/test-j1.md`) | **NEPROŠLA 0/6.** Čistý Sharpe −0,44, hrubě −0,13 (2005–2018 1,01). S14f by zhoršila z 1,00 na 0,63. Stovky akcií nepřidaly nic proti samotnému indexu. Konec, bez variant. N = 358. |
 | **N20 strategie Vader z TikToku** (15 z 22, `docs/test-n20.md`) | **Neprošlo nic (0 z 15).** Eclipse 3/5 = S14f jen na long, přidá +0,18 / +0,09, p 0,14. Legion, Sovereign, Reaper nejdou zopakovat. Nekupovat, dál neladit. N 373. |
 | **Tým S14f + 5 strategií Vader (+ S43)** (`docs/test-tym.md`) | **NEPROŠLO 2/6.** Při stejném riziku od 2020 +13 / +23 % zisku, 2010–2019 −14 / −3 %, p 0,47 / 0,19. Výběr bez znalosti budoucnosti 1,01 proti S14f 1,14. Neladit. N 383. |
+| **N21 průlom prvních 30 minut NQ** (reel @thatonequant, vítěz ze 100 000 verzí, `docs/test-n21.md`) | **NEPROŠLO 0/5.** 2023–24 Sharpe 1,99 (tam vybráno), 2010–22 −0,43, 2025–26 0,03. Čísla z videa sedí, autor sám ukazuje přeučení. Ranní průlomy NQ uzavřené (S10, N20, N21). N 384. |
 | S23 větší pozice ×1,5 v den reakce na výsledky 7 megafirem (`docs/test-s23.md`) | **KANDIDÁT**: 5/5 srovnání (2019+ 1,11→1,18 při 2× nákladech, challenge 61→63,5 %), DSR 0,68. Jen stín v paperu (`ucet_S23_pct`), rozhodne paper. N = 129. |
 | S22 S14f (opravený vstup) na zlatě (`docs/test-s22.md`) | **neprošla**: čistě 0,22 (poloviny −0,01/0,45), hrubě 0,88, 2× náklady −0,44. Zlato i Nikkei mají hrubý signál, ale náklady ho sní → rozhodne spread na FTMO. |
 | **S14f na zamčeném roce 12/2025–11/2026** (`docs/test-s14f-holdout.md`) | **POTVRZENO**: Sharpe 1,19 (2× náklady 1,11; NQ držení 0,28), interval −0,17–2,29. FTMO 0,5–0,75 % s R1+R2: +7,5/+11,4 %, DD −4,1/−6,2 %, fáze 1 nedokončena. Holdout spotřebován. |
@@ -224,6 +225,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 - Druhý model pomůže až od Sharpe ~0,5 při korelaci 0,19; při 0 škodí.
 
 ## 6. Data
+- V souboru NQ 1 min chybí 4 pátky ročně, kdy končí kontrakt (zjištěno 23. 12. při N21, 1,6 % dnů). Týká se všech testů na něm, zatím nedoplněno.
 - **NQ 1m 2010–11/2026** (Databento, zpětně upravené rolování): `/mnt/project-files/data/nq_1m_2010-2026_adj.parquet`, `docs/data-nasdaq-1m.md`.
 - **30 futures trhů denně** (S9): `/mnt/project-files/data/s9/`. **ES + ZN 1h**: `data/s12f/`. **Zlato GC + 6J 1h**: `data/s16/`.
 - **Databento:** z kreditu 125 USD utraceno ~26 USD, zbývá **~99 USD**. Klíč je jen v `.env` vlákna „Spustit test S9“, v cloudu
