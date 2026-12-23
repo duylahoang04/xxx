@@ -181,18 +181,27 @@ bool PripravHistorii(datetime dnes)
    return true;
 }
 
-// Přehraje dnešek do rozhodnutí číslo j (0 = 10:00 NY). Vrací cílovou pozici: 1 nákup, -1 prodej, 0 nic.
 // gVysl = výsledek už zavřených dnešních obchodů (podíl ceny, bez nákladů)
 double gVysl = 0;
+bool   gKonec = false;    // denní stop padl, dnes už se neobchoduje
+double StopCena(int po, double cena, double paka) { return cena * (1 - po * (InpStopUctu / 100.0 + gVysl * paka) / paka); }
+
+// Přehraje dnešek do rozhodnutí číslo j (0 = 10:00 NY). Vrací cílovou pozici: 1 nákup, -1 prodej, 0 nic.
 int Rozhodni(datetime dnes, int j)
 {
    double pc = gC[DNU - 1][MIN - 1], o0 = gO[DNU][0];
-   double suma = 0, vstup = 0; int poz = 0, a = 0; gVysl = 0;
+   double suma = 0, vstup = 0; int poz = 0, a = 0; gVysl = 0; gKonec = false;
+   double paka = MathMin(4.0, gPaka * InpVelikost), sl = 0;
    bool pred = PredZavrenim(dnes), fomc = Fomc(dnes);
    for(int q = 0; q <= j; q++)
    {
       int T = 600 + 30 * q, k = T - ZAC - 1;
-      for(; a <= k; a++) suma += (gH[DNU][a] + gL[DNU][a] + gC[DNU][a]) / 3.0;
+      for(; a <= k; a++)
+      {
+         suma += (gH[DNU][a] + gL[DNU][a] + gC[DNU][a]) / 3.0;
+         // stop z minulé zprávy; svíčky jsou z bid cen, prodej tedy v MT5 padne o spread dřív
+         if((poz > 0 && gL[DNU][a] <= sl) || (poz < 0 && gH[DNU][a] >= sl)) { poz = 0; gKonec = true; }
+      }
       gPrumer = suma / (k + 1);
       gHorni = MathMax(MathMax(o0, pc) * (1 + gSig[k]), gPrumer);
       gDolni = MathMin(MathMin(o0, pc) * (1 - gSig[k]), gPrumer);
@@ -200,10 +209,13 @@ int Rozhodni(datetime dnes, int j)
       int cil = px > gHorni ? 1 : (px < gDolni ? -1 : 0);
       if(fomc && (T == 810 || T == 840)) cil = 0;              // zasedání Fedu: 13:30 zavřít, 13:30 a 14:00 neotvírat
       else if(pred && T >= 900 && cil != poz) cil = 0;         // pátek / před svátkem: od 15:00 NY žádný nový vstup
+      if(gKonec) cil = 0;
       if(cil != poz)
       {
          if(poz != 0) gVysl += (px / vstup - 1) * poz;
+         if(gVysl * paka <= -InpStopUctu / 100.0) { gKonec = true; cil = 0; }
          poz = cil; vstup = px;
+         if(poz != 0 && paka > 0) sl = StopCena(poz, px, paka);
       }
       gCil[q] = poz;
    }
@@ -242,7 +254,7 @@ string TextZmeny(int pred, int po, double cena, string kdy)
    double zbyva = InpStopUctu / 100.0 + gVysl * paka; // kolik smí účet dnes ještě ztratit
    string z = pred != 0 ? "ZAVŘI " + Drzim(pred) + " a " : "";
    if(zbyva <= 0 || paka <= 0) return kdy + " " + (pred != 0 ? z + "dnes už neobchoduj" : "dnes už neobchoduj") + " (denní stop)";
-   double sl = cena * (1 - po * zbyva / paka), l = Loty(cena, paka);
+   double sl = StopCena(po, cena, paka), l = Loty(cena, paka);
    return kdy + " " + z + Smer(po) + " " + _Symbol + " " + (l > 0 ? DoubleToString(l, 2) + " lotu" : "(velikost nejde spočítat)")
           + ", cena " + DoubleToString(cena, 1) + ", stop " + DoubleToString(sl, 1);
 }
@@ -277,7 +289,7 @@ void Krok()
    if(sek >= 595 * 60 && sek < 600 * 60 && GlobalVariableGet(Klic("kontrola")) != (double)(long)dnes)
    {
       GlobalVariableSet(Klic("kontrola"), (double)(long)dnes);
-      string p = Fomc(dnes) ? " Dnes Fed: v 13:30 NY se zavírá." : (PredZavrenim(dnes) ? " Od 21:00 žádný nový obchod." : "");
+      string p = Fomc(dnes) ? " Dnes Fed: v 13:30 NY se zavírá." : (PredZavrenim(dnes) ? " Od " + Praha((datetime)((long)utc + 900 * 60 - sek)) + " žádný nový obchod." : "");
       Posli(gHist ? "S14f běží, data v pořádku." + p : "S14f: data nejsou připravena: " + gChyba);
    }
    if(!gHist) { gStav = "Čekám na data: " + gChyba; return; }
@@ -317,7 +329,8 @@ void Krok()
       else Print("S14f: konec dne bez pozice");
       return;
    }
-   if(po != pred) Posli(TextZmeny(pred, po, cena, kdy) + pozde);
+   if(gKonec && pred != 0) Posli(kdy + " DENNÍ STOP. Zkontroluj, že je pozice zavřená, jinak ji ZAVŘI. Dnes už neobchoduj, další signály dnes nepřijdou." + pozde);
+   else if(po != pred) Posli(TextZmeny(pred, po, cena, kdy) + pozde);
    else if(jj > 0 && GlobalVariableGet(Klic("min")) != (double)((long)bod - 1800))
       Posli("S14f: předchozí kontrolu jsem zmeškal. Teď má být: " + Drzim(po) + ".");
    else Print("S14f: ", kdy, " beze změny, pozice ", po);

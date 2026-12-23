@@ -26,6 +26,7 @@ Hesla zadávej jen přímo do MT5, nikdy do chatu.
 - Do 15:50 zapni Mac a MT5. Mac v nabíječce, víko otevřené, automatické uspání vypnuté.
 - **15:55** přijde „S14f běží, data v pořádku“. **Když nepřijde, indikátor neběží.**
 - 16:00–21:30 přijde zpráva jen při změně pozice. Zadej ji hned a stop dej do MT5 jako skutečný příkaz.
+- Když cena zasáhne stop, další kontrola pošle „DENNÍ STOP“ a ten den už žádný obchod nepřijde. Do té doby nic nového neotvírej (indikátor nevidí tvůj účet, počítá ze svíček).
 - **21:58** přijde „ZAVŘI vše“, když máš otevřený obchod.
 - Asi 2 týdny v březnu (14.–27. 3. 2027) a týden na přelomu října a listopadu je všechno o hodinu dřív (jiný letní čas v USA).
 

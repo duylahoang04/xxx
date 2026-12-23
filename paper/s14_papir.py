@@ -104,8 +104,7 @@ def bez_rolovani(m: pd.DataFrame, rol: pd.Series | None = None) -> pd.DataFrame:
 
 def aktualizuj_rolovani(m: pd.DataFrame) -> None:
     ted = int(time.time())
-    kusy = [stahni_yahoo(od, min(od + 7 * 86400, ted), "%5ENDX") for od in range(ted - 6 * 86400, ted, 7 * 86400)] if ROLOVANI.exists() else \
-           [stahni_yahoo(od, min(od + 7 * 86400, ted), "%5ENDX") for od in range(ted - 29 * 86400, ted, 7 * 86400)]
+    kusy = [stahni_yahoo(od, min(od + 7 * 86400, ted), "%5ENDX") for od in range(ted - 29 * 86400, ted, 7 * 86400)]  # celé okno Yahoo, ať přechod najde i po výpadku
     n = pd.concat(kusy); n = n[~n.index.duplicated(keep="last")].sort_index()
     nove = najdi_rolovani(m, n)
     stare = pd.read_csv(ROLOVANI, index_col=0, parse_dates=True).pomer if ROLOVANI.exists() else pd.Series(dtype=float)
@@ -232,7 +231,7 @@ def zapis_md(v: dict) -> None:
         DENIK_MD.write_text("# Deník paper tradingu S14 (stínový, NQ, data Yahoo)\n\n"
                             "Pravidla: docs/strategie-s14-prereg.md. Vstup, když cena v půlhodině 10:00–15:30 NY vyjde z pásma šumu; "
                             "výstup pod VWAP/hranicí pásma nebo v 16:00.\n\n| Den | Obchody (směr: čistě bp) | Den čistě bp | Účet S14 | Nejhorší bod dne | Účet varianta A | Účet s R1+R2 |\n|---|---|---|---|---|---|---|\n")
-    if v["den"] in DENIK_MD.read_text():
+    if f"| {v['den']} |" in DENIK_MD.read_text():  # datum je i v poznámkách
         return
     ob = ", ".join(f"{'long' if o['smer'] > 0 else 'short'}: {o['ciste_bp']:+.1f}" for o in v["obchody"]) or "žádný signál"
     with DENIK_MD.open("a") as f:

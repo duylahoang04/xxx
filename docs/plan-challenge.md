@@ -50,6 +50,8 @@ Když nevyjde bod 2, challenge se nekupuje. Když nevyjdou body 3–5, opravit a
 | Pátek a den před svátkem od 21:00 | Žádný nový obchod |
 | Den rozhodnutí Fedu (FOMC) od 19:30 | Zavřít a ten den už neotvírat |
 
+Časy jsou pražské. Od 14. do 27. 3. a od 31. 10. do 6. 11. 2027 je všechno o hodinu dřív (USA mění čas jindy než Evropa), takže Fed 17. 3. vychází na 18:30. Zprávy z indikátoru už správný čas píšou.
+
 **Proč pauza nejvýš 2 týdny:** FTMO může účet zrušit, když 30 dní v kuse neotevřeš obchod, nebo když je ztráta mezi 8 a 10 % déle než 30 dní ([podmínky, článek 13.2.3](https://cdn.ftmo.com/docs/terms-and-conditions/b1d80f4da76c4bd4bcd42a5807727e34)). Obchod jen na oko, aby se to obešlo, se počítá jako porušení.
 Limity FTMO: denně 3 000 USD, celkem 10 000 USD. Náš denní stop je polovina denního limitu.
 Týdenní stop, pauzu a poloviční velikost indikátor nehlídá, hlídá je Duy s Claudem v pátečním souhrnu.

@@ -180,3 +180,12 @@ Jak to poznat příště: chtít roky před 2020, počet zkoušených variant a 
 - **Co:** skript bral sloupec `ciste` z `beh()`, který je bez páky. Skutečná S14f je `ciste * lev`. Test tak měřil jinou strategii než paper.
 - **Proč:** kontroloval jsem jen Sharpe (1,14 vypadal věrohodně), ne shodu po dnech.
 - **Změna:** každou řadu S14f před testem porovnat po dnech s `test_tym.s14f` (korelace 1,00), teprve pak spustit.
+
+## 23. 12. 2026: indikátor po denním stopu posílal další obchody
+- **Co:** `mt5/S14f_signaly.mq5` nevěděl, že cena zasáhla stop, a ten den mohl poslat nový obchod.
+- **Proč:** test porovnával signály se strategií bez stopu, takže se shodl na stejné chybě.
+- **Změna:** stop se hlídá na minutových svíčkách, po zásahu přijde „DENNÍ STOP“. Nezávislý test počítá stop také.
+
+## 23. 12. 2026: v deníku paperu chyběl řádek 23. 12.
+- **Co:** `zapis_md` hledal datum kdekoli v souboru a našel ho v poznámce o záloze. CSV i report byly v pořádku.
+- **Změna:** hledá se jen začátek řádku tabulky, přidán test.
