@@ -269,7 +269,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 ### 5.12 Velikost sázky a propad (23. 12., ROZHODNUTO: „Střed“)
 - **Platí (Duy 16:16):** 0,75 % vol v obou fázích, stop obchodu i dne −1,5 %, funded 0,50 %. První pokus do 3 let 67–74 % proti 56–63 % u dosavadních 1,25 / 1,00 % (Sharpe 0,86, ODHAD), medián 11–15 místo 6–8 měsíců. `docs/risk-plan-challenge.md`.
 - Opatrná varianta 0,50 % a stop −1 % splní pravidlo 1 % na obchod: bez limitu 81–91 %, medián ~2 roky. Do půl roku (5.11) naopak rozhoduje velká sázka, oba cíle najednou nejdou.
-- Risk manažer vetoval 1,00 % se stopem −2 %. `ai-obchodni-tym/config/pravidla.yaml` počítá s denním limitem 5 %, Duyův účet má 3 %. Denní stop Duy opravil na 1,5 %; zbývá mu `riziko_na_obchod_pct` a `max_otevrene_riziko_pct` na 1.5. Před každým návrhem velikosti ten soubor přečíst.
+- Risk manažer vetoval 1,00 % se stopem −2 %. Duy pak v `ai-obchodni-tym/config/pravidla.yaml` nastavil 1.5 u denního stopu, rizika na obchod i otevřeného rizika (ověřeno 24. 12.). Limit účtu je 3 %; komentář v souboru ještě píše 5 %, hodnoty to neovlivňuje. Před každým návrhem velikosti ten soubor přečíst.
 - Druhý model pomůže až od Sharpe ~0,5 při korelaci 0,19; při 0 škodí.
 - **Rok 2026 se „Středem“** (`scripts/report_2026.py`, přehrání, ne test): S14f +14,7 % (propad −5,7), 5× Vader +9,9 % (−6,0), S14f + Vader +11,7 % (−4,9), s S43 +14,9 % (−5,3). Všech 15 strategií Vader v průměru +0,3 %. Challenge s S14f od 2. 1.: 2. fáze +4,1 %, se starou velikostí padla 30. 1. Report: https://claude.ai/artifact/GouNLGgjhpkdP74vonmYNW
 - **Report Twin** (`scripts/report_twin.py`, `reporty/`, přehrání, ne test): 2018–26 +18,5 % ročně, 2010–17 −1,6 %, 2026 +20,6 %; bez 5 nejlepších dnů v roce od 2018 +4,5 % (S14f −0,9 %).
