@@ -7,6 +7,7 @@ Upozorní Duye, když Trump, Fed nebo další lidé řeknou něco, co může poh
 - **Kdy běží:** Claude ho pouští sám ve všední dny v 15:12 (před otevřením burzy) a v 19:12, vyhodnotí zprávy a Duyovi napíše jen to důležité.
   Duy nechtěl e-maily (23. 12. 19:52), proto se odesílání přes GitHub zrušilo; okamžité doručení komentáře z GitHubu ke Claudovi při zkoušce nedošlo.
 - **Ručně:** `python3 scripts/hlidac_osob.py 24` (hodin zpět).
+- **Oprava 24. 12.:** filtr minul příměří USA a Číny a zprávu o podpisu zákona o čipech, protože je Trump nenapsal sám. Přibyl zdroj „Trump v médiích“ a slova truce, export curbs, rare earth.
 - **Slabiny:** mezi kontrolami může velká zpráva počkat i hodiny; zpoždění archivu Trumpa nevíme; filtr mine zprávu bez klíčových slov.
 
 ## Hýbe se po upozornění Nasdaq? (`scripts/hlidac_osob_mereni.py`)
