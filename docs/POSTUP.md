@@ -652,3 +652,11 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Opraveno:** indikátor po denním stopu mlčí a pošle „DENNÍ STOP“; deník paperu přeskočil den, když bylo jeho datum v poznámce; přechod kontraktu se hledá 29 dní zpět místo 6; pražské časy při změně času.
 - **Ověření:** přehrání 1 937 dnů proti nezávislému výpočtu v Pythonu, shoda 23 199 z 23 244 rozhodnutí. Neshody jsou dny s dírou v datech. V MT5 zatím nezkompilováno.
 - **Zamítnuto:** tvrzení agentů, která kontrolou neprošla, jsou dole v registru.
+
+---
+
+## 24. 12. 2026, 23:00 – druhý roj na slepá místa a indikátor po výpadku Macu
+- **Kroky:** 10 agentů ve dvou vlnách (šance challenge, stíny, podmínky FTMO, bezpečnost, provedení, síla pokusů, rozpory v dokumentech, kam jde práce, indikátor, zdroj zisku) → kontrola v souborech → řádky 28 až 47 v `docs/slepa-mista.md`.
+- **Opraveno:** indikátor počítá zprávy proti poslední oznámené pozici, zavře den i bez dat, opakuje nedoručenou zprávu a drží velikost celý den. Paper nepřijme seanci bez konce. Plán sladěn s kódem (Fed, zpoždění, stop od začátku dne).
+- **Ověření:** běžné dny beze změny (23 199 z 23 244 rozhodnutí), nový test výpadků na 1 921 dnech bez chyby, stará verze v něm neprošla. V MetaEditoru zatím nepřeloženo.
+- **Nepřepočítáno:** co je v registru označené „výpočet agenta“, stojí na jeho simulaci.

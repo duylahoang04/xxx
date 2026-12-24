@@ -27,9 +27,15 @@ Duy zapíše u každého obchodu cenu ze zprávy a skutečnou cenu, Claude to po
 **Koupit jen když platí všechno:**
 1. Aspoň 30 plnění (vstup i výstup se počítá zvlášť). Když jich je méně, měřit déle.
 2. Polovina spreadu + skluz v průměru **nejvýš 1,1 bodu na stranu** (`docs/zabij-s14f.md`).
-3. Aspoň 9 z 10 signálů zadaných do 1 minuty. Zpoždění 5 minut sníží Sharpe z 1,10 na 0,95.
+3. Aspoň 9 z 10 signálů zadaných do 1 minuty. Bez zpoždění je Sharpe 1,33, s 1 minutou 1,10, s 5 minutami 0,95 (před spreadem FTMO), takže záleží na každé vteřině.
 4. Žádný obchod bez stopu, žádný vynechaný výstup.
 5. Sledování nanečisto nehlásí chybu dat ani neshodu se signály.
+
+**Vyřešit před koupí (registr `docs/slepa-mista.md`):**
+- Daně z odměn, dotaz na poradce (7).
+- Typ účtu Swing, nebo Standard (9), a měna účtu **USD**. Při jiné měně FTMO strhává 0,7 % z každého zisku i ztráty (podmínky 5.3.4).
+- Písemná odpověď FTMO na vstupy v čase velkých zpráv (10) a vzor smlouvy k financovanému účtu (41).
+- Rozhodnutí Duye: propad 6 % od vrcholu, nebo od startu (34), počet obchodů v paperu před koupí (31), konečný termín projektu (37).
 
 Když nevyjde bod 2, challenge se nekupuje. Když nevyjdou body 3–5, opravit a zopakovat 14 dní.
 
@@ -48,7 +54,9 @@ Když nevyjde bod 2, challenge se nekupuje. Když nevyjdou body 3–5, opravit a
 | Do cíle zbývají 2 % (fáze 1 od 108 000, fáze 2 od 104 000 USD) | Poloviční velikost, `InpVelikost` 0.4282 |
 | Cíl fáze: +10 %, pak +6 %, aspoň 4 obchodní dny | Přestat obchodovat a počkat na ověření |
 | Pátek a den před svátkem od 21:00 | Žádný nový obchod |
-| Den rozhodnutí Fedu (FOMC) od 19:30 | Zavřít a ten den už neotvírat |
+| Den rozhodnutí Fedu (FOMC) od 19:30 | Zavřít, od 19:30 do 20:30 nic neotvírat. Signál od 20:30 už platí |
+
+Stop 1,5 % se počítá od začátku dne. Po ziskovém obchodu je proto další stop dál, jeden obchod tak může vrátit i dnešní zisk.
 
 Časy jsou pražské. Od 14. do 27. 3. a od 31. 10. do 6. 11. 2027 je všechno o hodinu dřív (USA mění čas jindy než Evropa), takže Fed 17. 3. vychází na 18:30. Zprávy z indikátoru už správný čas píšou.
 

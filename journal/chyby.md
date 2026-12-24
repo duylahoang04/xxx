@@ -189,3 +189,8 @@ Jak to poznat příště: chtít roky před 2020, počet zkoušených variant a 
 ## 23. 12. 2026: v deníku paperu chyběl řádek 23. 12.
 - **Co:** `zapis_md` hledal datum kdekoli v souboru a našel ho v poznámce o záloze. CSV i report byly v pořádku.
 - **Změna:** hledá se jen začátek řádku tabulky, přidán test.
+
+## 24. 12. 2026: indikátor po zmeškané kontrole posílal druhý stejný obchod
+- **Co:** změnu pozice počítal proti předchozí kontrole, i když ta vypadla a nic neposlala. Po probuzení Macu navíc zahodil i „ZAVŘI vše“.
+- **Proč:** test přehrával jen dny bez výpadku.
+- **Změna:** pamatuje si poslední oznámenou pozici. Test `mt5/test/vypadek.cpp` vynechává kontroly, uspává Mac a mění velikost.
