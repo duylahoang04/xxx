@@ -123,7 +123,7 @@ def matice_dnu(m: pd.DataFrame):
     idx = np.arange(570, 960)
     dny, O, H, L, C, V = [], [], [], [], [], []
     for d, g in m.groupby("den", sort=True):
-        if len(g) < 370 or g.mn.values[0] != 570:
+        if len(g) < 370 or g.mn.values[0] != 570 or g.mn.values[-1] < 955:  # poslední podmínka: seance ještě neskončila
             continue  # neúplná seance (svátek, výpadek dat)
         g = g.set_index("mn").reindex(idx)
         g["c"] = g.c.ffill()
