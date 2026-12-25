@@ -194,3 +194,8 @@ Jak to poznat příště: chtít roky před 2020, počet zkoušených variant a 
 - **Co:** změnu pozice počítal proti předchozí kontrole, i když ta vypadla a nic neposlala. Po probuzení Macu navíc zahodil i „ZAVŘI vše“.
 - **Proč:** test přehrával jen dny bez výpadku.
 - **Změna:** pamatuje si poslední oznámenou pozici. Test `mt5/test/vypadek.cpp` vynechává kontroly, uspává Mac a mění velikost.
+
+## 25. 12. 2026: oprava indikátoru z 24. 12. přidala novou chybu
+- **Co:** neposlané zprávy čekaly ve frontě v paměti, ale pozice se uložila jako oznámená. Po restartu nebo při dlouhém výpadku se „ZAVŘI“ ztratilo.
+- **Proč:** test jsem psal k vlastní opravě a restart v něm chyběl.
+- **Změna:** stav se ukládá až po odeslání, fronta zrušena. Opravu indikátoru vždy zkouší rozbít ještě někdo jiný než autor.

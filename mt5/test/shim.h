@@ -27,11 +27,11 @@ template<class A,class B>auto MathMax(A a,B b)->decltype(a+b){return a>b?a:b;} t
 extern datetime NOW; extern double BAL; extern vector<MqlRates> R; extern vector<pair<datetime,string>> MSG; extern int SRV; 
 string _Symbol="US100.cash"; map<string,double> GV;
 inline double GlobalVariableGet(string k){return GV.count(k)?GV[k]:0;} inline void GlobalVariableSet(string k,double v){GV[k]=v;}
-inline datetime TimeGMT(){return NOW;} inline datetime TimeCurrent(){return NOW+SRV;}
+static int HODINY=0; /* o kolik s jdou hodiny PC napřed */ inline void GlobalVariablesFlush(){} inline datetime TimeGMT(){return NOW;} inline datetime TimeCurrent(){return NOW-HODINY+SRV;}
 inline int GetLastError(){return 0;} inline void Comment(string){} inline void EventSetTimer(int){} inline void EventKillTimer(){}
 template<class...A>void Print(A...){} static bool PUSH=true; inline bool SendNotification(string s){if(!PUSH)return false;MSG.push_back({NOW,s});return true;}
 inline double SymbolInfoDouble(string,int k){return k==SYMBOL_TRADE_TICK_VALUE?0.01:k==SYMBOL_TRADE_TICK_SIZE?0.01:0.01;}
 inline double AccountInfoDouble(int){return BAL;} inline int TerminalInfoInteger(int){return 1;}
-inline int CopyRates(string,int,datetime a,datetime b,vector<MqlRates>&o){o.clear();datetime sn=NOW+SRV;
+inline int CopyRates(string,int,datetime a,datetime b,vector<MqlRates>&o){o.clear();datetime sn=NOW-HODINY+SRV;
  auto i=lower_bound(R.begin(),R.end(),a,[](const MqlRates&r,datetime t){return r.time<t;});for(;i!=R.end()&&i->time<=b&&i->time<=sn&&i->time<HIDE;++i)o.push_back(*i);return o.size();}
 #define input static

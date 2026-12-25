@@ -15,14 +15,15 @@
 FTMO časový limit nemá, takže „Střed“ kupuje větší šanci za delší čekání. Přepočet: `scripts/plan_challenge_sance.py`.
 
 ## Krok 1: příprava do 3. 1. 2027
-- [ ] Duy: MT5 na Mac a do telefonu a indikátor signálů podle `docs/mt5-signaly-navod.md`. Heslo jen přímo do MT5.
+- [ ] Duy: MT5 na Mac a do telefonu a indikátor signálů podle `docs/mt5-signaly-navod.md`. Heslo jen přímo do MT5. Účet pro Free Trial založit už **v sobotu 2. 1.**, bez něj indikátor vyzkoušet nejde. Nejdřív v Client Area zkontrolovat, zda neběží starý trial.
 - [ ] Duy: v indikátoru změnit `InpVelikost` z 0.4011 na **0.8564** (velikost „Střed“), `InpStopUctu` nechat 1.5.
 - [ ] Claude: sledování nanečisto běží dál každý všední den ve 22:17.
 
 ## Krok 2: Free Trial 4.–31. 1. 2027 (zdarma)
 Free Trial trvá 14 dní, končí i při splnění cíle 5 %, porušení limitu nebo když se prvních 7 dní neobchoduje. Dá se opakovat, vždy jen jeden najednou ([FTMO](https://ftmo.com/en/ftmo-free-trial/)). Plán jsou dva za sebou, 2-Step 100k, pokud nabídne typ Swing, tak ten.
 Měří se provedení, ne zisk. Čtyři týdny o výhodě nic neřeknou, ani když vydělají.
-Duy zapíše u každého obchodu cenu ze zprávy a skutečnou cenu, Claude to porovná se sledováním nanečisto.
+Duy zapíše u každého obchodu cenu ze zprávy a skutečnou cenu, k tomu cenu bid a ask US100 ve chvíli kliknutí. Skluz se počítá proti ní. Se sledováním nanečisto Claude porovná jen čas a směr, protože futures NQ a CFD US100 se liší o stovky bodů.
+Každý pátek a hned po konci trialu Duy uloží z MT5 historii obchodů a pošle ji sem. Do repa patří jen tabulka bez jména a čísla účtu.
 
 **Koupit jen když platí všechno:**
 1. Aspoň 30 plnění (vstup i výstup se počítá zvlášť). Když jich je méně, měřit déle.
@@ -34,6 +35,7 @@ Duy zapíše u každého obchodu cenu ze zprávy a skutečnou cenu, Claude to po
 **Vyřešit před koupí (registr `docs/slepa-mista.md`):**
 - Daně z odměn, dotaz na poradce (7).
 - Typ účtu Swing, nebo Standard (9), a měna účtu **USD**. Při jiné měně FTMO strhává 0,7 % z každého zisku i ztráty (podmínky 5.3.4).
+- Přepočet 1-Step proti 2-Step (51).
 - Písemná odpověď FTMO na vstupy v čase velkých zpráv (10) a vzor smlouvy k financovanému účtu (41).
 - Rozhodnutí Duye: propad 6 % od vrcholu, nebo od startu (34), počet obchodů v paperu před koupí (31), konečný termín projektu (37).
 

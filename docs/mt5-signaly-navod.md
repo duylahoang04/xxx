@@ -39,6 +39,8 @@ Hesla zadávej jen přímo do MT5, nikdy do chatu.
 | `předchozí kontrola vypadla, nic se nemění: prodej` | Zkontroluj, že držíš, co zpráva píše |
 | `18:30 ZAVŘI prodej US100.cash` | Zavři otevřený prodej |
 | `POZOR, 7 min pozdě!` | Mac spal. Nový obchod raději vynech, zavření proveď |
+| `ZAVŘI HNED pozici z minulého dne` | Mac včera spal při konci dne. Zkontroluj MT5 a zavři |
+| `data nejsou připravena: chybí celý den` | Dnes zatím žádné signály. Nech MT5 běžet, data se stahují |
 | `chybí dnešní data` | Kontrola se vynechává. Podívej se na otevřenou pozici |
 
 ## Pro techniky
@@ -49,6 +51,6 @@ Hesla zadávej jen přímo do MT5, nikdy do chatu.
 - Test: `mt5/test/` přehraje indikátor (přeložený jako C++ s náhradou funkcí MT5) na datech NQ 2019–11/2026 a porovná s Pythonem.
 - Překlad ověřen v pravém MetaEditoru (21. 12. 2026, Wine 12): 0 errors, 0 warnings. Shoda s Pythonem na NQ 2019–11/2026: 23 199 z 23 244 rozhodnutí;
   všech 12 odlišných dnů leží v okně po 19. 6. 2019 (tehdy se obchodovalo) a kolem burzovních zastávek v březnu 2020 (jiná hranice úplného dne).
-- Výpadky (`mt5/test/vypadek.cpp`): 1 921 dnů, vynechaná kontrola, spánek Macu, nedoručená zpráva i změna velikosti, 0 chyb. Po úpravách 23. a 24. 12. znovu nepřeloženo v MetaEditoru.
+- Výpadky (`mt5/test/vypadek.cpp`): 1 921 dnů, vynechaná kontrola, spánek Macu, spánek přes noc, restart, nedostupný mobil, hodiny napřed i změna velikosti, 0 chyb. Po úpravách 23. až 25. 12. znovu nepřeloženo v MetaEditoru.
 - Čas serveru se řídí USA ([FTMO](https://ftmo.com/en/blog/trading-updates/trading-update-5-mar-2026/)).
 - Neověřeno: běh na živých cenách FTMO, doručení na mobil.
