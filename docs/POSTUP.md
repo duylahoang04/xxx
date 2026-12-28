@@ -667,3 +667,11 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Kroky:** kód se od 24. 12. nezměnil, proto jen 5 agentů na nepokryté oblasti (kontrola PR 90, typ a velikost účtu, čísla v reportech, S43, příprava Free Trialu) → kontrola v souborech → 12 řádků (48 až 59) v `docs/slepa-mista.md`. Na 20 jich poctivě nebylo dost.
 - **Opraveno:** tři chyby indikátoru, jednu z nich zavedla oprava z 24. 12. Test výpadků nově zkouší restart, noc, nedostupný mobil a hodiny napřed. Verze z 24. 12. v něm má 1 669 chyb, nová 0. Běžné dny beze změny.
 - **Nepřepočítáno:** simulace 1-Step a růstu účtu jsou z jednoho výpočtu agenta.
+
+---
+
+## 28. 12. 2026, 22:50 – 1-Step proti 2-Step, nezávislý přepočet
+- **Kroky:** pravidla obou typů z webu FTMO zapsaná v hlavičce skriptu → vlastní simulace z hotové denní řady S14f (20 000 cest, tvar 2010–19 / 2020–26), nic se neladilo.
+- **Výsledek (ODHAD, Sharpe 0,86, jeden pokus):** do roka 1-Step 58 / 46 %, 2-Step 36 / 24 %. Do 3 let 67 / 73 % proti 67 / 75 %. Při Sharpe 0,5 do roka 47 / 30 % proti 25 / 13 %.
+- **Co 1-Step nemá:** poplatek 499 EUR se nevrací, typ Swing neexistuje a na financovaném účtu platí zákaz provádět příkazy 2 minuty kolem velkých zpráv. Bez výhody projde také snáz, takže projití méně dokazuje.
+- **Nepočítáno:** výplaty a zákaz kolem zpráv.
