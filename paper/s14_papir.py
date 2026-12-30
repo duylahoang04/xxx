@@ -69,13 +69,17 @@ def aktualizuj_archiv() -> pd.DataFrame:
     SLOZKA.mkdir(parents=True, exist_ok=True)
     stary = pd.read_parquet(ARCHIV) if ARCHIV.exists() else pd.DataFrame()
     ted = int(time.time())
-    od = ted - 29 * 86400 if stary.empty else int(stary.index.max().timestamp()) - 3600
+    # po výpadku Yahoo se zpětně hledá 7 dní, jinak by den doplněný později zůstal navždy pryč; hotové minuty se nepřepisují
+    hotove = stary if stary.empty else stary[stary.index < stary.index.max() - pd.Timedelta("1h")]
+    od = ted - (29 if stary.empty else 7) * 86400
+    if not stary.empty:
+        od = min(od, int(stary.index.max().timestamp()) - 3600)
     kusy = []
     while od < ted:  # Yahoo dává 1min data nejvýš po 7 dnech
         do = min(od + 7 * 86400, ted)
         kusy.append(stahni_yahoo(od, do))
         od = do
-    novy = pd.concat([stary] + kusy)
+    novy = pd.concat([stary] + kusy + [hotove])
     novy = novy[~novy.index.duplicated(keep="last")].sort_index()
     novy.to_parquet(ARCHIV)
     return novy

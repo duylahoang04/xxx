@@ -199,3 +199,5 @@ Jak to poznat příště: chtít roky před 2020, počet zkoušených variant a 
 - **Co:** neposlané zprávy čekaly ve frontě v paměti, ale pozice se uložila jako oznámená. Po restartu nebo při dlouhém výpadku se „ZAVŘI“ ztratilo.
 - **Proč:** test jsem psal k vlastní opravě a restart v něm chyběl.
 - **Změna:** stav se ukládá až po odeslání, fronta zrušena. Opravu indikátoru vždy zkouší rozbít ještě někdo jiný než autor.
+
+- 30. 12. 2026 – archiv paperu se ptal Yahoo jen od poslední uložené minuty, takže den doplněný se zpožděním by zůstal pryč. Nyní hledá 7 dní zpět.

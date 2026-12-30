@@ -675,3 +675,10 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Výsledek (ODHAD, Sharpe 0,86, jeden pokus):** do roka 1-Step 58 / 46 %, 2-Step 36 / 24 %. Do 3 let 67 / 73 % proti 67 / 75 %. Při Sharpe 0,5 do roka 47 / 30 % proti 25 / 13 %.
 - **Co 1-Step nemá:** poplatek 499 EUR se nevrací, typ Swing neexistuje a na financovaném účtu platí zákaz provádět příkazy 2 minuty kolem velkých zpráv. Bez výhody projde také snáz, takže projití méně dokazuje.
 - **Nepočítáno:** výplaty a zákaz kolem zpráv.
+
+---
+
+## 30. 12. 2026, 22:50 – výpadek minutových dat Yahoo
+- **Co se stalo:** Yahoo večer neposílalo minuty žádných futures, index ^NDX a QQQ ano. Paper za 30. 12. zatím chybí.
+- **Kroky:** dotaz na 8 symbolů → kontrola, jak archiv doplňuje mezery → oprava v `paper/s14_papir.py` (hledá 7 dní zpět) a test, který bez opravy padá.
+- **Zamítnuto:** počítat den z ^NDX, protože 23. 12. dal jiné obchody než NQ.
