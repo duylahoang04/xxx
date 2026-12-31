@@ -682,3 +682,4 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Co se stalo:** Yahoo večer neposílalo minuty žádných futures, index ^NDX a QQQ ano. Paper za 30. 12. zatím chybí.
 - **Kroky:** dotaz na 8 symbolů → kontrola, jak archiv doplňuje mezery → oprava v `paper/s14_papir.py` (hledá 7 dní zpět) a test, který bez opravy padá.
 - **Zamítnuto:** počítat den z ^NDX, protože 23. 12. dal jiné obchody než NQ.
+- **31. 12.:** výpadek trvá druhý den. Prověřeny Dukascopy (odmítá) a HistData (neúplný listopad 2026), ani jeden není spolehlivá náhrada. Další cesta je export minut US100 z MT5.
