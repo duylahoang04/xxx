@@ -1,0 +1,56 @@
+---
+tags: [mapa]
+popis: "Kde se řeší: Deflated Sharpe"
+stav: "4d6bf05 24. 12. 2026"
+---
+
+# Deflated Sharpe
+
+Poznámky, pro které je tenhle pojem typický, seřazené podle počtu zmínek. Souvisí: [[Mapa/Pojmy/Holdout|Holdout]], [[Mapa/Pojmy/SP500|SP500]], [[Mapa/Pojmy/Nasdaq|Nasdaq]], [[Mapa/Pojmy/Stop-loss|Stop-loss]].
+
+- [[knihovna/kvant/09-statistika-preuceni|09 Statistika backtestů a přeučení]] (23×)
+- [[knihovna/vyzkum/2026-12-22-rok2026-metodika|Rok 2026: co má quant researcher dělat (stav 22. 12. 2026)]] (18×)
+- [[runs/S13v2/2-zalobce|S13 v2 – Žalobce, 2. kolo · 19. 12. 2026]] (9×)
+- [[knihovna/vyzkum/2026-12-22-doplnek-matematika|Doplněk k S14f: co musí umět a jak ho spravedlivě testovat (matematika), 22. 12. 2026]] (7×)
+- [[runs/S13v2/verdikt|S13 v2 – Verdikt soudce · 19. 12. 2026]] (6×)
+- [[runs/S14c-soud/1-obhajce|Obhájce, 1. kolo (S14c, před testem)]] (5×)
+- [[docs/strategie-s14d-prereg|S14d předregistrace: D = S14 bez posuvného stopu, A2 = varianta A s opravenou velikostí (21. 12. 2026)]] (4×)
+- [[runs/S12-navrh/1-zalobce|S12 – Žalobce (návrh předregistrace, před testem)]] (4×)
+- [[runs/S14b-soud/verdikt|Verdikt soudce – S14b]] (4×)
+- [[runs/S14d-soud/verdikt|Verdikt soudce S14d (před testem, 21. 12. 2026) – upravit a testovat, jistota 80 %]] (4×)
+- [[runs/S14g-soud/1-zalobce|1-zalobce.md]] (4×)
+- [[docs/audit-s14-podle-seznamu|Audit S14/S14b podle `docs/jak-backtest-lze.md` (21. 12. 2026, nezávislý agent Auditor)]] (3×)
+- [[docs/strategie-s14b-prereg|S14b předregistrace: „pásmo šumu“ na NQ + ES, velikost pro FTMO (20. 12. 2026)]] (3×)
+- [[docs/strategie-s14c-prereg|S14c předregistrace: S14 + velikost podle síly dne, dny zpráv, posun stopu do zisku (21. 12. 2026)]] (3×)
+- [[docs/strategie-s42-prereg|Předregistrace S42: ranní směr podle VWAP na NQ (pravidlo z účtu vantxr), návrh 23. 12. 2026]] (3×)
+- [[docs/strategie-s7-prereg|S7 předregistrace: trend + carry s cílovou volatilitou, robustní test se „miliony scénářů“]] (3×)
+- [[docs/test-s14f|Test S14f: S14 s opraveným vstupem podle studie (21. 12. 2026)]] (3×)
+- [[runs/ER-zdroj/1-obhajce|1. kolo – Obhájce: ER filtr pro NQ]] (3×)
+- [[runs/ER-zdroj/verdikt|Verdikt soudu: ER + logistická regrese jako filtr režimu (NQ) · 20. 12. 2026]] (3×)
+- [[runs/S13v2/1-zalobce|S13 v2 – Žalobce (Ďáblův advokát), 19. 12. 2026]] (3×)
+- [[runs/S14b-soud/1-obhajce|Obhajoba S14b (1. kolo)]] (3×)
+- [[runs/S14b-soud/1-zalobce|Žalobce – 1. kolo, S14b]] (3×)
+- [[runs/S14c-soud/1-zalobce|Žalobce, 1. kolo (S14c, před testem)]] (3×)
+- [[runs/S20-soud/1-zalobce|Žalobce S20, 1. kolo]] (3×)
+- [[docs/jak-backtest-lze|Jak backtest lže: kontrolní seznam před každým testem]] (2×)
+- [[docs/mcpt-permutacni-test|Monte Carlo permutační test (MCPT) podle neurotrader888 / Masters]] (2×)
+- [[docs/strategie-kr1-prereg|Předregistrace S33: krypto, tři nové zdroje peněz na 10 největších mincích, 22. 12. 2026]] (2×)
+- [[docs/strategie-s11-prereg|S11 předregistrace (ZAMČENO po soudu 18. 12. 2026): momentum poslední půlhodiny NQ]] (2×)
+- [[docs/strategie-s20-prereg|S20 předregistrace: S14f na Nikkei 225 (NKD) v tokijských hodinách – druhý nezávislý trh (21. 12. 2026)]] (2×)
+- [[docs/strazce-dat|Strážce dat (od 21. 12. 2026)]] (2×)
+- [[docs/test-s12|S12 výsledek (18. 12. 2026): převažování 60/40 na US500 CFD – NEPROŠLA (1/10)]] (2×)
+- [[docs/test-s14c|Test S14c: S14 na NQ + varianty A, B, C – všechny NEPROŠLY, A je nejsilnější stopa projektu]] (2×)
+- [[docs/test-s23|Test S23: větší pozice v den výsledků velkých firem (21. 12. 2026)]] (2×)
+- [[knihovna/videa/sest-kanalu/smb-lewis|SMB Capital + Lewis Jackson: kritický výtah (výtahy Gemini, ne přepisy)]] (2×)
+- [[knihovna/vyzkum/2026-12-21-s14-souhrn|Jak zlepšit S14 – souhrn rešerše (21. 12. 2026)]] (2×)
+- [[knihovna/vyzkum/2026-12-21-s14-velikost|S14: co z výzkumu prokazatelně zvedá Sharpe a co jen páku]] (2×)
+- [[runs/ER-zdroj/1-zalobce|1. kolo – Žalobce: ER + logistická regrese jako filtr režimu (NQ)]] (2×)
+- [[runs/S11-navrh/1-zalobce|Žalobce, 1. kolo – S11 (momentum poslední půlhodiny NQ)]] (2×)
+- [[runs/S11-navrh/2-zalobce|Žalobce, 2. kolo – S11]] (2×)
+- [[runs/S11-navrh/verdikt|Verdikt soudce – S11 návrh (momentum poslední půlhodiny NQ)]] (2×)
+- [[runs/S12-navrh/verdikt|S12 – Verdikt Soudce (návrh předregistrace, před testem) – 18. 12. 2026]] (2×)
+- [[runs/S13v2/2-obhajce|S13 v2 – Obhájce, 2. kolo · 19. 12. 2026]] (2×)
+- [[runs/S14d-soud/byk|Býk S14d (21. 12. 2026)]] (2×)
+- [[runs/S14d-soud/dablu-advokat|Ďáblův advokát S14d (21. 12. 2026)]] (2×)
+- [[runs/S14g-soud/1-obhajce|1-obhajce.md]] (2×)
+- [[runs/S14g-soud/verdikt|Verdikt S14g (soudce, 21. 12. 2026): upravit a pak testovat (jistota 75 %)]] (2×)

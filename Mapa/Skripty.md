@@ -1,0 +1,134 @@
+---
+tags: [mapa]
+popis: "Obsah složky scripts"
+stav: "4d6bf05 24. 12. 2026"
+---
+
+# Skripty
+
+Programy, které testy počítají a stahují data. Složka `scripts`, 124 souborů, 0,7 MB. Zpět na [[Mapa/Mapa složek|mapu]].
+
+- [[scripts/audit_nezavisly_s14f.py|audit_nezavisly_s14f.py]]: Nezávislý audit S14f (21. 12. 2026, jiný model než autor). Vlastní implementace od nuly z minutových dat, bez importu z test_s14.
+- [[scripts/audit_s14_vs_studie.py|audit_s14_vs_studie.py]]: Audit S14 vs. studie Zarattini, Aziz, Barbon 2024 (SFI 24-97, PDF alexandria.unisg.ch, str. 6-9, 12-14).
+- [[scripts/cas_projiti_ftmo.py|cas_projiti_ftmo.py]]: Odhad času do projití FTMO 2-Step (bez časového limitu) pro S14f, s pojistkami R1+R2 a bez nich. Bootstrap bloků 20 dnů z OOS 2019–11/2025 (ODHAD, ne 
+- [[scripts/challenge_2026.py|challenge_2026.py]]: Kdyby challenge začala v lednu 2026 (Duy 23. 12. 2026 3:33). Přehrání už viděných dat, ne nový test: nic se neladí ani nevybírá.
+- [[scripts/challenge_do_roka.py|challenge_do_roka.py]]: Šance projít FTMO 2-Step (100k) do 12 měsíců se S14f: velikost sázky po fázích, pojistky R1+R2, opakované pokusy.
+- [[scripts/data_akcie_denni.py|data_akcie_denni.py]]: Minutové ceny všech US akcií (Hugging Face mito0o852/OHLCV-1m, licence neuvedena -> jen výzkum, data nedávat do repa)
+- [[scripts/data_dax_fxopen.py|data_dax_fxopen.py]]: DAX 1 min z brokera FXOpen (bid i ask, GMT, 20. 2. 2020 – 30. 6. 2026) -> doplnění díry HistData 15. 6. 2020 – 31. 12. 2023. python3 scripts/data_dax_
+- [[scripts/data_etf_zpozdeni.py|data_etf_zpozdeni.py]]: Ceny SPY a QQQ minutu po signálu (pro zpožděné plnění v testu J1). python3 scripts/data_etf_zpozdeni.py ADRESAR OD_ROK DO_ROK
+- [[scripts/data_fx_histdata.py|data_fx_histdata.py]]: Zipy HistData (M1 bid, čas −5 h S LETNÍM ČASEM, i když FAQ tvrdí opak; ověřeno proti CME 6J, zdarma) -> parquet v UTC. python3 scripts/data_fx_histdat
+- [[scripts/data_histdata_indexy.py|data_histdata_indexy.py]]: HistData indexy (M1 bid, zdarma; GRXEUR = GER40/DAX, UKXGBP, FRXEUR, ETXEUR, JPXJPY, HKXHKD, AUXAUD) -> parquet. Stáhne roky 2010–2025 a měsíce 1–11/2
+- [[scripts/data_histdata_ropa.py|data_histdata_ropa.py]]: HistData ropa (WTIUSD, BCOUSD), minutové nabídkové ceny, zdarma. Ceny se do repa nedávají (jen výzkum).
+- [[scripts/data_indexy_cisti.py|data_indexy_cisti.py]]: HistData indexy (bid, „původní čas“) -> čistá minutová data v UTC, jen správný index. python3 scripts/data_indexy_cisti.py
+- [[scripts/data_krypto.py|data_krypto.py]]: Zdarma stažení krypto dat z data.binance.vision (perpetual futures USDT-M).
+- [[scripts/doplnek_matematika.py|doplnek_matematika.py]]: Co musí umět DOPLNĚK, aby S14f na FTMO 2-Step opravdu pomohl, a jak ho poctivě testovat. 22. 12. 2026.
+- [[scripts/er_nq_kontrola.py|er_nq_kontrola.py]]: Rychlá kontrola: dá se předpovědět Kaufmanův efficiency ratio NQ (RTH, 5m) na další den? Holdout >= 2025-12-01 se nečte.
+- [[scripts/ftmo_soulad_s14f.py|ftmo_soulad_s14f.py]]: Kontrola souladu S14f s pravidly FTMO (zakázané praktiky, ftmo.com/en/forbidden-trading-practices, čteno 21. 12. 2026).
+- [[scripts/ftmo_spready_zapis.js|ftmo_spready_zapis.js]] (1 kB)
+- [[scripts/hledej_studie.py|hledej_studie.py]]: Najde studie přes OpenAlex (zdarma, indexuje i SSRN, arXiv, časopisy).
+- [[scripts/hlidac_osob.py|hlidac_osob.py]]: Hlídač lidí, kteří hýbou trhem: Trump, Bílý dům, Fed, Musk, Huang, Bessent. Jen upozorní, není to signál. Bez klíče.
+- [[scripts/hlidac_osob_mereni.py|hlidac_osob_mereni.py]]: Hýbe se Nasdaq po Trumpových příspěvcích, které hlídač označí? Popis, ne strategie (nic se neobchoduje, do N se nepočítá).
+- [[scripts/kalendar_zprav.py|kalendar_zprav.py]]: Historický kalendář zpráv USA 2010–dnes: FOMC, CPI, NFP (bod 3 plánu, 21. 12. 2026).
+- [[scripts/kdo_nakupuje.py|kdo_nakupuje.py]]: Kdo hlásí nákupy a prodeje akcií: politici (Kongres) a vedení firem. Jen přehled, ne signál. Bez klíče, zdroj AlphaYou (veřejná hlášení).
+- [[scripts/kombinace.py|kombinace.py]]: Generátor kombinací nástrojů R × L × T × C × X (viz knihovna/v6-kombinace.md).
+- [[scripts/kontroly_s12_gemini.py|kontroly_s12_gemini.py]]: Levné kontroly námitek Gemini k S12 (18. 12. 2026). Jen známá data (holdout v jiném souboru). Futures bez swapu,
+- [[scripts/kronos_diagnostika.py|kronos_diagnostika.py]] (2 kB)
+- [[scripts/kronos_volatilita.py|kronos_volatilita.py]]: Kronos vs. log-HAR: předpověď volatility seance NQ. Prereg: docs/kronos-volatilita-prereg.md
+- [[scripts/krypto_10_signalu.py|krypto_10_signalu.py]]: Zopakování TikToku @williamgiskegjerde0 (22. 12. 2026): 10 slavných signálů, 15min BTC od 2020, „měl pravdu?“ po 2 hodinách.
+- [[scripts/krypto_10_signalu_trhy.py|krypto_10_signalu_trhy.py]]: 10 signálů z TikToku na 10 největších kryptech, Nasdaqu, zlatu, DAX, Dow a EUR/USD (15 min, výstup po 2 h). Popisné, nic se neladí.
+- [[scripts/krypto_strategie.py|krypto_strategie.py]]: Tři nové krypto strategie na 10 největších mincích podle tehdejšího stavu trhu (docs/strategie-kr1-prereg.md).
+- [[scripts/krypto_theta_unik.py|krypto_theta_unik.py]]: Může být 58,7 % (a 71,8 % na nejjistější desetině) hodinových tipů na BTC pravda? Kontrola AI „Theta“ z TikToku.
+- [[scripts/krypto_vesmir.py|krypto_vesmir.py]]: Deset největších kryptoměn podle toho, co se vědělo tehdy (medián denního obratu za 30 dní, mění se 1. den v měsíci).
+- [[scripts/market_pulse_test.py|market_pulse_test.py]]: Test číselného modelu Market Pulse: ladeni (2008-2018) / selftest / test (2019+, jen jednou po zámku).
+- [[scripts/metaculus_vysledky.py|metaculus_vysledky.py]]: Je předpovídání AI dovednost, nebo náhoda? Skutečné výsledky a výplaty turnajů botů Metaculus z veřejného API (bez přihlášení).
+- [[scripts/motor_s30.py|motor_s30.py]]: Obecný motor „pásma šumu“ pro libovolný trh a seanci, s jedním členem (S14f) nebo radou členů (průměr hlasů). S29, S30.
+- [[scripts/naklady_ftmo.py|naklady_ftmo.py]]: Kolik zbude z pravidel S14f na každém trhu se skutečným nákladem FTMO (živé spready 22. 12. 2026, denní seance). Jen přepočet už viděných testů do 11/
+- [[scripts/overeni_n17_vantor.py|overeni_n17_vantor.py]]: Ověření N17 (TikTok @vantor.quant): přibližná rekonstrukce jeho „GOLD EMA BRACKET“ ze záznamu v jeho videích.
+- [[scripts/overeni_n17_vantor_nq.py|overeni_n17_vantor_nq.py]]: Ověření N17 (TikTok @vantor.quant): jeho „NQ VWAP OPEN“, pravidla přečtená z obrazovek bota a dopočítaná z jeho záznamu 10/2025.
+- [[scripts/overeni_n20_vader.py|overeni_n20_vader.py]]: Ověření N20: Instagram/TikTok @astongilltrading, „7 strategií Vader bez ztrátového roku“ (Duy 23. 12. 2026 11:00).
+- [[scripts/pad_a_odraz_trhy.py|pad_a_odraz_trhy.py]]: Funguje nákup po hodinovém pádu > 4 σ i mimo krypto? Prodej po 4 hodinách, hrubě v bp. Popisné. python scripts/pad_a_odraz_trhy.py <složka krypto>
+- [[scripts/paper_ocekavani.py|paper_ocekavani.py]]: Srovnávací čísla a velikost režimu challenge pro paper (audit 21. 12. 2026, body 1 a 4). Není nový test: S14f + pravidla FTMO, jen náklad 0,975 bodu/s
+- [[scripts/plan_challenge_sance.py|plan_challenge_sance.py]]: Šance plánu „Střed“ a starého plánu do 6/12/24/36 měsíců, 1 a 2 pokusy (docs/plan-challenge.md). python3 scripts/plan_challenge_sance.py
+- [[scripts/politika_s30.py|politika_s30.py]]: Politika velikosti sázky pro FTMO 2-Step Swing (100k) + Monte Carlo pro libovolnou řadu denních výnosů. S30, 22. 12. 2026.
+- [[scripts/report_2026.py|report_2026.py]]: Rok 2026 po dnech: S14f, 5 strategií Vader, společný účet a S43 s rizikem „Střed“ (0,75 % denní vol, stop −1,5 %). Přehrání, ne nový test: nic se nevy
+- [[scripts/report_s14f.py|report_s14f.py]]: Report S14f: metriky tradera + měsíční zisky. Velikost 1 % denní vol (cíl ~16 %/rok), náklady 2× (spread FTMO), denní stop −2 %.
+- [[scripts/report_s30.py|report_s30.py]]: Report S30 (2/3 Nasdaq + 1/3 DAX) ve stejné podobě jako report_s14f.py. Nic se netestuje ani neladí, jen přehled už spočítaných pravidel.
+- [[scripts/report_twin.py|report_twin.py]]: Podklady pro vizuální report strategie Twin Continuation (N23): roky, měsíce, dny a obchody roku 2026, srovnání s S14f. Přehrání viděných dat, ne nový
+- [[scripts/report_tym2.py|report_tym2.py]]: Podklady reportu Tým 2 (popis po testu, docs/test-tym2.md). Navíc tříčlenný tým z modelů, které už běží nanečisto. Čísla jsou bez denního stopu, stejn
+- [[scripts/report_vd2.py|report_vd2.py]]: Podklady pro vizuální report VD2 (S14f samotná a s botem, 6/2025–11/2026). Přehrání hotového testu, nic se nevybírá, N se nemění.
+- [[scripts/risk_challenge.py|risk_challenge.py]]: Jak nastavit velikost, aby FTMO 2-Step co nejspíš vyšla (Duy 23. 12. 2026 12:04). Mění se jen velikost sázky, signály ne.
+- [[scripts/rok_2026.py|rok_2026.py]]: Přehled S14f za rok 2026 po měsících (přehrání, ne nový test): pravidla FTMO, náklad 0,975 bodu/stranu, velikosti jako paper.
+- [[scripts/rychle_kontroly_nq.py|rychle_kontroly_nq.py]]: 4 hrubé kontroly na denních datech NQ (zadání Duye 18. 12. 2026, z rešerše knihovna/vyzkum/2026-12-18-prehled-5-temat.md).
+- [[scripts/s12_den_vs_noc_nq.py|s12_den_vs_noc_nq.py]]: S12 diagnostika zdarma: jaká část výhody vzniká během seance 9:30–16:00 ET? Váha S12 z denních ES/ZN (UTC close dne t,
+- [[scripts/s30_dira.py|s30_dira.py]]: Kontrola S30: co vyjde, když díru v datech DAX (6/2020–12/2023) doplní Francie, Británie nebo Euro Stoxx s náklady DAX (ODHAD).
+- [[scripts/s32_motor.py|s32_motor.py]]: Motor S32: S14f s volitelným výstupem na VWAP a násobkem velikosti určeným při vstupu. S mult=None a vystup_vwap=False dává přesně S14f (motor_s30).
+- [[scripts/s32_vyvoj.py|s32_vyvoj.py]]: Vývoj S32 podle docs/vyvoj-s32-plan.md. python3 scripts/s32_vyvoj.py   (stupeň 1 a 2, žádný Nasdaq od 2019)
+- [[scripts/s33_vyvoj.py|s33_vyvoj.py]]: S33 rodina A: nákup po slabém zavření světových indexů (docs/vyvoj-s33-plan.md). Výběr JEN na datech do 31. 12. 2018.
+- [[scripts/s40_data.py|s40_data.py]]: S40: 2m teploty z archivu GEFS (NOAA, volná data) a denostupně pro 12 metropolí USA.
+- [[scripts/s41_vyvoj.py|s41_vyvoj.py]]: S41 vývoj, jen 2010-2019: stejné pravidlo jako S40 na jiných trzích, směr podle ekonomiky předem.
+- [[scripts/s50_akcie.py|s50_akcie.py]]: S50: akciový model z více slabých signálů (docs/vyvoj-s50-plan.md).
+- [[scripts/s50_h.py|s50_h.py]]: S50 rodina H: návrat pohybu bez objemu, očištěno o trh (docs/vyvoj-s50-plan.md, dodatek 2). python3 scripts/s50_h.py PRIPRAVA.pkl
+- [[scripts/s50_i.py|s50_i.py]]: S50 rodina I: šíře akcií jako signál pro index uvnitř dne (dodatek 3). python3 scripts/s50_i.py PRIPRAVA.pkl ADRESAR
+- [[scripts/s50_pul_roku.py|s50_pul_roku.py]]: Šance projít FTMO 2-Step do půl roku (126 obchodních dní) podle Sharpe, velikosti a počtu pokusů. Tvar dnů ze S14f, průměr přepsaný na zadaný Sharpe.
+- [[scripts/s50_uvnitr_dne.py|s50_uvnitr_dne.py]]: S50 rodina G: obchody uvnitř dne na akciích bez stopu (docs/vyvoj-s50-plan.md, dodatek 1). python3 scripts/s50_uvnitr_dne.py ADRESAR OD DO
+- [[scripts/s51_klidne_dny.py|s51_klidne_dny.py]]: S51: model na klidné dny na NQ vedle S14f, jen data do 2018. Pravidla docs/vyvoj-s51-plan.md. Spuštění: python3 scripts/s51_klidne_dny.py
+- [[scripts/sim_futures_prop.py|sim_futures_prop.py]]: S14f a S32 podle pravidel futures prop firem vs. FTMO 2-Step 100k. Plán docs/futures-prop-plan.md, pravidla se zdroji docs/futures-prop-pravidla.md (2
+- [[scripts/sim_s17_nq_zlato_ftmo.py|sim_s17_nq_zlato_ftmo.py]]: Simulace (NE nový verdikt): pravidla S14 „pásmo šumu“ beze změny na NQ + zlato GC, 1/2020–11/2025, velikost pro FTMO.
+- [[scripts/spojeni_s30_s32.py|spojeni_s30_s32.py]]: Spojení S30 (Nasdaq + DAX) a S32 (S14f s velikostí podle síly dne) na jednom účtu. Jen přehled z už spočítaných denních řad, nic se neladí ani netestu
+- [[scripts/stahni_texty.py|stahni_texty.py]]: Stáhne volně dostupná PDF z knihovna/nalezene.jsonl a převede je na celý text,
+- [[scripts/strazce_dat.py|strazce_dat.py]]: Strážce dat: aby šlo testovat různé strategie na stejných datech opakovaně a poctivě.
+- [[scripts/strop_predpovedi_vol.py|strop_predpovedi_vol.py]]: Strop: o kolik by S14f zlepšila DOKONALÁ předpověď výkyvů? Diagnostika pro soud nad Kronosem, žádná obchodovatelná varianta.
+- [[scripts/test_j1.py|test_j1.py]]: J1 „šíře trhu“ (docs/strategie-j1-prereg.md): 500 akcií řekne směr, drží se SPY a QQQ do zavření.
+- [[scripts/test_kr1_krypto.py|test_kr1_krypto.py]]: Test KR1 podle docs/strategie-kr1-prereg.md. python scripts/test_kr1_krypto.py <složka dat> OOS/HOLDOUT [nohy]
+- [[scripts/test_n20.py|test_n20.py]]: N20 podrobně: všech 15 z 22 strategií „Vader“ (@astongilltrading), u kterých autor ukázal pravidla (Duy 23. 12. 2026 11:12). Prereg docs/test-n20-prer
+- [[scripts/test_n21.py|test_n21.py]]: N21: průlom prvních 30 minut na NQ z reelu @thatonequant (Duy 23. 12. 2026 16:02). Prereg docs/test-n21-prereg.md.
+- [[scripts/test_n22.py|test_n22.py]]: N22: „CLC“ z TikToku @tradingelder (Duy 23. 12. 2026 16:08): kontext, místo, potvrzení na hranicích včerejší value area. Prereg docs/test-n22-prereg.m
+- [[scripts/test_n23.py|test_n23.py]]: N23: „Twin Continuation“ z TikToku @matfinaps (Duy 23. 12. 2026 18:28): průlom swingu + ranní momentum na NQ. Prereg docs/test-n23-prereg.md.
+- [[scripts/test_n23_upravy.py|test_n23_upravy.py]]: N23U: pět úprav průlomu swingu z N23, aby vydělával i v letech 2010–2017 (Duy 23. 12. 2026 18:52). Prereg docs/test-n23-upravy-prereg.md.
+- [[scripts/test_nber_prevazovani.py|test_nber_prevazovani.py]]: Replikace NBER w33554 (Harvey, Mazzoleni, Melone 2025) na ES+ZN, Databento denní 2010-06..2025-11.
+- [[scripts/test_s10_orb_gap.py|test_s10_orb_gap.py]]: Test S10: ORB 9:30–10:00 (1:1, stop druhá strana OR) jen ve dnech s velkým nočním gapem, NQ 1m.
+- [[scripts/test_s11_posledni_pulhodina.py|test_s11_posledni_pulhodina.py]]: Test S11: momentum poslední půlhodiny NQ (Baltussen et al. 2021).
+- [[scripts/test_s12_prevazovani.py|test_s12_prevazovani.py]]: S12 test podle zamčené předregistrace docs/strategie-s12-prereg.md (převažování 60/40, obchod jen US500 ~ ES).
+- [[scripts/test_s13_seance.py|test_s13_seance.py]]: S13 dle docs/strategie-s13-prereg.md. Holdout (>= 2025-12-01) se nečte. Použití: python3 scripts/test_s13_seance.py
+- [[scripts/test_s13v2.py|test_s13v2.py]]: S13 v2 dle docs/strategie-s13v2-prereg.md (verdikt runs/S13v2/verdikt.md). Holdout (>= 2025-12-01 NY) se nečte.
+- [[scripts/test_s14_noise_area.py|test_s14_noise_area.py]]: Test S14: intradenní momentum „pásmo šumu“ (Zarattini, Aziz, Barbon 2024) na NQ 1m.
+- [[scripts/test_s14b.py|test_s14b.py]]: Test S14b: „pásmo šumu“ na NQ + ES, velikost pro FTMO. Předregistrace docs/strategie-s14b-prereg.md (commit acf28a0).
+- [[scripts/test_s14c.py|test_s14c.py]]: Test S14c: S14 na NQ + varianty A (velikost podle síly dne), B (dny zpráv), C (posun stopu do zisku).
+- [[scripts/test_s14d.py|test_s14d.py]]: Test S14d: D = S14 bez posuvného stopu (drží do 16:00), A2 = varianta A s normalizací efektivní expozice.
+- [[scripts/test_s14e.py|test_s14e.py]]: Test S14e: risk pravidla R1 (denní stop), R2 (riziko na ½ v propadu), R3 (pauza) jako překryv na S14 základ.
+- [[scripts/test_s14f.py|test_s14f.py]]: Test S14f: S14 s opravenou logikou vstupu (cílová pozice podle studie). Prereg docs/strategie-s14f-prereg.md.
+- [[scripts/test_s14f_holdout.py|test_s14f_holdout.py]]: S14f jednorázově na holdoutu 12/2025–11/2026 (prereg docs/strategie-s14f-holdout-prereg.md, zámek f5ef8d7).
+- [[scripts/test_s14g.py|test_s14g.py]]: Test S14g: walk-forward S14f (přelaďování délky okna σ a šířky pásma po roce, klouzavé okno 3 roky).
+- [[scripts/test_s15_ibs_tt.py|test_s15_ibs_tt.py]]: Test S15: IBS a Turnaround Tuesday na NQ 1m (Instagram @danielbuilds.ai).
+- [[scripts/test_s16_zlato_jpy.py|test_s16_zlato_jpy.py]]: Test S16: kanálový průraz zlato (175 h) a denní rozsah USD/JPY (6J), hodinová data Databento.
+- [[scripts/test_s19.py|test_s19.py]]: Test S19: S14 na zlatě GC na nových datech 2010-06..2019-10 + portfolio s NQ. Předregistrace docs/strategie-s19-prereg.md.
+- [[scripts/test_s20.py|test_s20.py]]: Test S20: S14f na Nikkei 225 (NKD) v tokijské seanci 9:00–15:00. Prereg docs/strategie-s20-prereg.md. Přes strážce dat.
+- [[scripts/test_s21.py|test_s21.py]]: Test S21: S14f na NQ s potvrzením ES (cíl NQ jen když ES má stejný cíl). Prereg docs/strategie-s21-prereg.md.
+- [[scripts/test_s22.py|test_s22.py]]: Test S22: S14f (cílová pozice) na zlatě GC, seance COMEX 8:20–13:30 ET. Prereg docs/strategie-s22-prereg.md. Motor z test_s20.
+- [[scripts/test_s23.py|test_s23.py]]: Test S23: S14f (FTMO V3) + páka ×1,5 v den reakce na výsledky 7 megafirem. Prereg docs/strategie-s23-prereg.md (zámek 7941ae9).
+- [[scripts/test_s24.py|test_s24.py]]: Test S24: S14f na YM a RTY (US seance 9:30–16:00 ET). Prereg docs/strategie-s24-prereg.md (zámek c37bb9c). Motor z test_s20.
+- [[scripts/test_s25_hmm.py|test_s25_hmm.py]]: S25: Markovovy režimy (Hamilton 1989, 2 stavy) jako filtr S14f. Prereg docs/strategie-s25-prereg.md.
+- [[scripts/test_s26.py|test_s26.py]]: Test S26: návrat do value area po neúspěšném průrazu (NQ 1m). Prereg docs/strategie-s26-prereg.md. Holdout se nečte.
+- [[scripts/test_s27.py|test_s27.py]]: Test S27: obrat po dni se zápornou gammou dealerů (NQ). Prereg docs/strategie-s27-prereg.md. Holdout se nečte.
+- [[scripts/test_s27_rok2026.py|test_s27_rok2026.py]]: S27 na roce 12/2025–11/2026, jeden běh beze změny pravidel. Prereg docs/strategie-s27-rok2026-prereg.md.
+- [[scripts/test_s28.py|test_s28.py]]: Test S28: návrat dolaru kolem denních fixingů (EUR/USD, USD/JPY, GBP/USD). Prereg docs/strategie-s28-prereg.md.
+- [[scripts/test_s29.py|test_s29.py]]: Test S29: pásmo šumu S14f beze změny na indexech v domácí seanci (DAX hlavní, koš Evropa-3, svět jako kontrola mechanismu).
+- [[scripts/test_s30.py|test_s30.py]]: Test S30: portfolio NQ (S14f) + DAX (S29) s riziky 2 : 1 a pravidly rizika. Prereg docs/strategie-s30-prereg.md.
+- [[scripts/test_s31.py|test_s31.py]]: Test S31: S29-GER40 a S30 beze změny na úplných datech DAX (díra 6/2020–12/2023 doplněná z FXOpen). Prereg docs/strategie-s31-prereg.md.
+- [[scripts/test_s32.py|test_s32.py]]: Test S32: S14f s velikostí podle síly dne a směru noci, Nasdaq 2019–11/2026. Prereg docs/strategie-s32-prereg.md. Jednou: python3 scripts/test_s32.py
+- [[scripts/test_s33.py|test_s33.py]]: S33: pravidla S14f na ropě WTI (docs/strategie-s33-prereg.md). Data HistData ve složce z argumentu, ceny se necommitují.
+- [[scripts/test_s40.py|test_s40.py]]: S40: předpověď počasí → zemní plyn. Pravidla docs/strategie-s40-prereg.md. python3 scripts/test_s40.py IS/OOS
+- [[scripts/test_s42.py|test_s42.py]]: NESPUŠTĚNO, zamítnuto soudem 23. 12. 2026. Známé vady před případným zámkem jsou v runs/S42-soud/verdikt.md.
+- [[scripts/test_s43.py|test_s43.py]]: S43: upravený model vantxr (Duy 23. 12. 2026 3:14 „zkus to“). NQ 1m, jeden obchod denně v 9:35 NY ve směru ceny vůči VWAP od 18:00.
+- [[scripts/test_sv1_videa.py|test_sv1_videa.py]]: SV1 část A+B: denní strategie z videa Quantified Strategies na amerických indexech. Prereg docs/strategie-sv1-videa-prereg.md.
+- [[scripts/test_sv1_vwap.py|test_sv1_vwap.py]]: SV1 část C: scalping „odraz od VWAP“ (R. Rother, IQ Capital / Bookmap) na ES 1m. Prereg docs/strategie-sv1-videa-prereg.md, 6 variant, nic se nevybírá
+- [[scripts/test_sv2_regrese.py|test_sv2_regrese.py]]: SV2: lineární regrese slabých signálů na 4 amerických indexech, učení jen na minulých letech. Prereg docs/strategie-sv2-regrese-prereg.md.
+- [[scripts/test_tym.py|test_tym.py]]: Tým: S14f a modely, které po roce 2020 vydělávají, na jednom účtu minutu po minutě. Předregistrace docs/test-tym-prereg.md.
+- [[scripts/test_tym2.py|test_tym2.py]]: Tým 2: S14f, Twin průlom, S43, S27, DAX. Pravidla docs/test-tym2-prereg.md. python3 scripts/test_tym2.py -> vysledky/tym2.json, tym2_dny.csv
+- [[scripts/test_velky_den.py|test_velky_den.py]]: Vyhodnocení VD1 podle docs/velky-den-prereg.md. Spuštění: python3 scripts/test_velky_den.py odpovedi.jsonl zpravy.jsonl
+- [[scripts/test_velky_den_s14f.py|test_velky_den_s14f.py]]: VD2: S14f s poloviční velikostí ve dnech, které bot čeká klidné (docs/velky-den-s14f-prereg.md).
+- [[scripts/velky_den_ai.py|velky_den_ai.py]]: Starší AI (Qwen3-30B-A3B, zveřejněná 28. 4. 2025) odhaduje šanci na velký den. Spuštění: python3 velky_den_ai.py OD DO zpravy.jsonl vystup.jsonl model
+- [[scripts/velky_den_data.py|velky_den_data.py]]: Data pro test „bude dnes velký den?“ (docs/velky-den-prereg.md). Vše známé do 9:20 New York.
+- [[scripts/zabij_kr1.py|zabij_kr1.py]]: Pokus o zabití kandidáta KR1 K (trend + likvidace + nové mince), 1/2024–11/2026. Jen kontroly, nic se nevybírá.
+- [[scripts/zabij_s14f.py|zabij_s14f.py]]: Pokus zabít S14f na NQ (diagnostika, žádný výběr varianty → N se nemění). Data 2010–11/2026 (vše už viděné).
+- [[scripts/zabij_s43.py|zabij_s43.py]]: Pokus zabít S43 (diagnostika hotového výsledku na viděných datech 2019–11/2026, nic se nevybírá, N se nemění).
