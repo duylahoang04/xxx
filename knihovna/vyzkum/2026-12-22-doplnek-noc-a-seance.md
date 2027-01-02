@@ -76,3 +76,10 @@ Poslední půlhodinu DAX + FTSE jsem zvažoval nejdéle a **testovat ji nedoporu
 ## 7. Otevřené
 - Den trojnásobného swapu u indexů (MT5 → Specifikace) a spread FRA40.
 - Spread HK50, JP225, AUS200 v jejich seanci a všech indexů kolem 22:45 a 00:05.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Swap a držení přes noc|Swap a držení přes noc]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Asijské trhy|Asijské trhy]]
+- **Zmiňuje ji:** [[knihovna/vyzkum/2026-12-22-doplnek-praktici|Doplněk k S14f – zdroje mimo akademii (praktici) · 22. 12. 2026]]
+<!-- /souvisi -->

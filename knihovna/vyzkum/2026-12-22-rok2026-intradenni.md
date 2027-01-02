@@ -87,3 +87,10 @@ Druhou nezávislou strategii (korelace ≈ 0) z tohoto tématu **nenavrhuji** �
 5. Nenalezeno: nezávislá strategie s jiným zdrojem peněz v intradenním tématu 2026. Ve které z ostatních výzkumných složek (nucené toky, volatilita/události, FX/komodity) je nejblíž? Doporučuji hledat tam, ne v intradenních pravidlech.
 
 Poznámka k metodě: hledal jsem po měsících přes OpenAlex (publication_year:2026) a arXiv API (sortBy=submittedDate), dotazy: intraday momentum, noise area, opening range, 0DTE, dealer gamma, VWAP, closing/opening auction, overnight vs intraday, last half-hour, leveraged ETF rebalancing, prop firm challenge, index CFD spread/impact, VIX1D, time-of-day. Přes 150 titulů prohlédnuto, ~60 relevantních posouzeno, 14 do tabulky. Zdroje: arXiv API https://export.arxiv.org/api/query, OpenAlex https://api.openalex.org/works, Zenodo https://zenodo.org/api/records.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14f|S14f]]
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Opce|Opce]] · [[Mapa/Pojmy/Průraz|Průraz]]
+<!-- /souvisi -->

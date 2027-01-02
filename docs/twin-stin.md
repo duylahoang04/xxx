@@ -26,3 +26,12 @@ Každá verze zvlášť, bez změny pravidel během sledování.
 
 **Poctivě:** 100 obchodů je málo. Výsledek má chybu ± 6 bp (kopie) a ± 5 bp (malý stop), takže i strategie bez výhody projde bodem 2 asi v jednom případě ze čtyř. Proto je to jen postup ke kandidátovi, ne povolení obchodovat.
 Sledují se dvě verze, šance na náhodný úspěch jedné z nich je vyšší. Do N jde 1 pokus navíc (celá strategie s malým stopem).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/N23|N23]]
+- **Témata:** [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/Paper trading|Paper trading]] · [[Mapa/Pojmy/Průraz|Průraz]]
+- **Zmiňuje:** [[docs/test-n23|N23: „Twin Continuation“ z TikToku @matfinaps (23. 12. 2026)]]
+- **Zmiňuje ji:** [[docs/tym-stin|Stín „Tým“: S14f + Twin + S43 na jednom účtu nanečisto (zamčeno 23.…]] · [[paper/README|Paper trading S14 (bod 4 a 5 plánu, 21. 12. 2026)]]
+<!-- /souvisi -->

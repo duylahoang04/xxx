@@ -41,3 +41,12 @@ Skripty jsem jen četl, nespouštěl.
 
 ### Pro Duye
 Kronos teď nedoučuj: i kdyby předpovídal výkyvy o trochu lépe, šanci projít FTMO by to nejspíš skoro nezměnilo. Doučení do dneška by nic nerozbilo, ale neměli bychom na čem ověřit, že funguje, a čekali bychom přes rok. Že teď nemá přednost, je dost jisté; že by nikdy nepomohlo, to nevíme.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/Kronos|Kronos]]
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Volatilita|Volatilita]]
+- **Stejný soud:** [[runs/KRONOS-soud/1-obhajce|KRONOS-soud: 1-obhajce]] · [[runs/KRONOS-soud/1-zalobce|KRONOS-soud: 1-zalobce]] · [[runs/KRONOS-soud/2-obhajce|KRONOS-soud: 2-obhajce]] · [[runs/KRONOS-soud/2-zalobce|KRONOS-soud: 2-zalobce]]
+- **Zmiňuje:** [[docs/test-kronos-volatilita|Test: Kronos jako předpověď volatility Nasdaqu (23. 12. 2026)]] · [[runs/KRONOS-soud/podklady|KRONOS-soud: podklady]] · [[MOZEK|MOZEK]]
+<!-- /souvisi -->

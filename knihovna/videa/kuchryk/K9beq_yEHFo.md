@@ -27,3 +27,9 @@ Jako kritický kvantitativní analytik ti přináším přesné shrnutí informa
 ### (5) Co autor prodává nebo propaguje
 * **Interaktivní návod zdarma:** Návod krok za krokem, který provádí základy backtestingu (cílený na lidi bez zkušeností s profesionálním programatickým backtestem), dostupný přes odkaz v popisku videa (čas 02:35–02:45).
 * **Odběr kanálu:** Autor vyzývá k odběru pro více obsahu ze světa profesionálního tradingu (čas 02:47).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Propad účtu|Propad účtu]] · [[Mapa/Pojmy/Monte Carlo|Monte Carlo]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]]
+<!-- /souvisi -->

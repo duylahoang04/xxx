@@ -69,3 +69,10 @@ Fondy je veřejně nepotvrzují. Berme je jako ODHAD „typického“ nastavení
    Přísné stopy snižují riziko krachu, ale prodlužují dobu – kompromis nezbytně spočítat, nepředpokládat.
 2. Čísla fondů necitovat jako fakt; vždy „údajně, WSJ přes sekundární zdroje, neověřeno“.
 3. Dále ověřit: primární WSJ/Bloomberg články (paywall – neobcházeno), přednášky/rozhovory PM, SSRN „multi-strategy hedge fund“.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]]
+- **Zmiňuje ji:** [[knihovna/risk-management/0-souhrn|Risk management: souhrn a návrh pravidel pro FTMO (21. 12. 2026)]]
+<!-- /souvisi -->

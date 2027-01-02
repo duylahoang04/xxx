@@ -202,3 +202,11 @@ Doplněk **[Z PAMĚTI – ověřit; v cyklu 4 neověřitelné: ESL (hastie.su.do
 4. Girsanov v nekompletních trzích a perpetuálních futures s funding rate: ocenění perp (např. Ackerer–Hugonnier–Jermann 2023) – ověřit.
 5. Optional stopping a bariéry při diskrétním hlídání: Broadie–Glasserman–Kou (1997) korekce $e^{\pm0{,}5826\sigma\sqrt{\Delta t}}$ [OVĚŘENO cyklus 4 jen konstanta: $-\zeta(1/2)/\sqrt{2\pi}=0{,}58260$ (mpmath); znění věty a směr posunu bariéry nečteny].
 6. Cross-validation v závislých datech: Racine (2000), Burman–Chow–Nolan (1994, h-block CV); porovnání s purged/embargo z kap. 09.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Přeučení|Přeučení]] · [[Mapa/Pojmy/Funding a perpetuals|Funding a perpetuals]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/10-rozhodovani-hry|10 Rozhodování, pravděpodobnost a teorie her]] · [[knihovna/kvant/12-nizkolatencni-architektura|12 Architektura nízkolatenčních obchodních systémů]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje ji:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

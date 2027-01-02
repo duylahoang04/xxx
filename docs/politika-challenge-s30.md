@@ -37,3 +37,12 @@ Velikost: 63 pravidel × 2 stopy, 64 konstant a 28 běhů DP, funded 150 + 18 na
 ## Soubory
 `politika.py` (velikost, mc, mc_funded; teorie 31,25 %, mc 31,0 ± 0,5), `dp.py`, `01`–`12_*.py`, `04_funded_konst.csv`, `09_jednoducha.csv`, `10_srovnani.csv`, `pravidla.md`.
 Metoda DP přes více modelů: [Su & Petrik, UAI 2023](https://proceedings.mlr.press/v216/su23a.html) (čten jen abstrakt).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S30|S30]]
+- **Témata:** [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]]
+- **Zmiňuje:** [[docs/challenge-do-roka|Jak projít FTMO 2-Step do roka s > 50 % (21. 12. 2026) – ODHAD,…]]
+- **Zmiňuje ji:** [[docs/test-s30|Test S30: „Frankfurt + New York“, nový model s pravidly rizika (22.…]] · [[knihovna/vyzkum/2026-12-22-doplnek-oponent|Doplněk k S14f – téma OPONENT (útok + řešení mimo zajeté koleje) –…]]
+<!-- /souvisi -->

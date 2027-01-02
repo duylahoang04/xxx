@@ -53,3 +53,12 @@ K zápisu: registr už má `otevreni es_1m IS` pro S42 s `commit: null` (`vysled
 3. Teprve potom paper na NQ se změřeným skluzem (teď 1 tick je ODHAD) a doložené zlepšení proti S14f s p < 0,10.
 
 Bez bodu 1 navrhuji nespouštět nic.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S42|S42]]
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/SP500|SP500]]
+- **Stejný soud:** [[runs/S42-soud/1-obhajce|S42-soud: 1-obhajce]] · [[runs/S42-soud/podklady|S42-soud: podklady]] · [[runs/S42-soud/verdikt|S42-soud: verdikt]]
+- **Zmiňuje:** [[docs/strategie-s42-prereg|Předregistrace S42: ranní směr podle VWAP na NQ (pravidlo z účtu…]] · [[knihovna/neoverene/REGISTR|Registr neověřených zdrojů]] · [[docs/test-s14b|Test S14b: „pásmo šumu“ NQ + ES, velikost pro FTMO – NEPROŠLA (7 z…]]
+<!-- /souvisi -->

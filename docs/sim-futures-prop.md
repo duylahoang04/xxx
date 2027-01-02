@@ -32,3 +32,11 @@
 - Teorie bez výhody: 24,5 %; simulace se zmenšujícím se krokem 35,6 → 30,5 → 27,7 %, blíží se k ní.
 
 **Co výpočet neumí:** přechod na živý účet po pár výplatách, rozšiřování účtu u FTMO, skutečný spread NQ v minutě obchodu (ODHAD), ceny Lucid z neoficiálních webů.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]]
+- **Zmiňuje:** [[docs/futures-prop-plan|Simulace S14f podle pravidel futures prop firem – plán (22. 12.…]] · [[docs/futures-prop-pravidla|Futures prop firmy: pravidla ověřená 22. 12. 2026 na stránkách firem]]
+- **Zmiňuje ji:** [[docs/ftmo-spready|Spready FTMO z internetu (21. 12. 2026, 11:55 SEČ) – ODHAD, ne…]] · [[runs/S33/doplneni|S33: doplneni]]
+<!-- /souvisi -->

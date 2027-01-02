@@ -70,3 +70,11 @@ Jinak S6 **neprošla**.
 
 ## Otevřené riziko
 Pravidlo „30 dní bez uzavřeného obchodu“ může denní trend porušit, když pozice dlouho drží. Test to bude měřit. Případné řešení, například částečné uzavření, je až další verze. Je potřeba ověřit u podpory HyroTrader.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S6|S6]]
+- **Témata:** [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/Permutační test|Permutační test]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]]
+- **Zmiňuje:** [[knihovna/karticky/v4-ziskovost-po-nakladech|Vlna 4 (samostudium 16. 12.): Co na BTC vydělává po nákladech a…]] · [[docs/prop-firmy|Prop firmy pro náš projekt (ověřeno 2026-12-15)]]
+<!-- /souvisi -->

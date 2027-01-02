@@ -36,3 +36,9 @@ Na základě poskytnutého videa uvádím přehled požadovaných informací, p�
 * **00:34–01:10** – Autor propaguje a otevírá akci/event s názvem **Core X** (pětidenní živý online event od 3. do 7. května, nabízený jako „zadarmo“ s odkazem pod videem), kde má ukázat napojení kapitálové arbitráže na AI agenty. 
 
 *Poznámka: Video je primárně reakční kritikou (třetí osoba/analytik rozporuje tvrzení původního autora „Honzíka“, který ve videu vystupuje na začátku a jehož slova jsou následně podrobena kritické analýze a technickým dotazům).*
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/AI agenti|AI agenti]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]]
+<!-- /souvisi -->

@@ -4,3 +4,9 @@
 - **Měřítko:** OI = (B − S)/(B + S) denně; propad = výnos ≤ průměr − 1 SD (8,9 % dnů)
 - **Výsledek:** OI významná do 7 dnů zpětně; ale lineární R² výnosů na OI jen **0,013**. Model zachytí 89 % propadů za cenu 30 % falešných poplachů. **Žádný out-of-sample test.**
 - **Bereme:** slabý filtr rizika; nepoužívat jako signál.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Propad účtu|Propad účtu]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]]
+<!-- /souvisi -->

@@ -33,3 +33,12 @@
 
 ## Pro Duye
 Nápad stojí na kvalitní studii, ale ta nepočítala poplatky a efekt postupně slábne. Test pustíme až po zpřísnění: musí vydělávat i na úplně nových datech po roce 2020 a i při Vašem ručním vstupu o pár minut později. Pozor, nová pravidla FTMO mohou snížit denní limit na 3 %, a to ověříme dřív, než cokoli koupíte.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S11|S11]]
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Holdout|Holdout]]
+- **Stejný soud:** [[runs/S11-navrh/1-obhajce|S11-navrh: 1-obhajce]] · [[runs/S11-navrh/1-zalobce|S11-navrh: 1-zalobce]] · [[runs/S11-navrh/2-obhajce|S11-navrh: 2-obhajce]] · [[runs/S11-navrh/2-zalobce|S11-navrh: 2-zalobce]] · [[runs/S11-navrh/podklady|S11-navrh: podklady]]
+- **Zmiňuje:** [[knihovna/karticky/baltussen-2021|Baltussen, Da, Lammers, Martens (2021) – Hedging Demand and Market…]] · [[docs/test-s10|Test S10: ORB + velký noční gap na NQ – NEPROŠLA (2 ze 6 kritérií)]] · [[docs/nasdaq-prop-a-data|Nasdaq: prop firmy a data (rešerše 2026-12-17)]] · [[docs/POSTUP|Postup: co jsme udělali a jak jsme k tomu došli]]
+<!-- /souvisi -->

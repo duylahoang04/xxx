@@ -20,3 +20,9 @@ On-chain velryby (> 50 mil. USD) 2015–2025: po alertu roste účast ostatních
 
 ## Závěr skupiny C
 Velké obchody samy o sobě nejsou spolehlivý signál směru. Hlavní přínos: **odmocninový model slippage pro BTC** (Donier & Bonart) do backtestu.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Volatilita|Volatilita]]
+<!-- /souvisi -->

@@ -20,3 +20,9 @@ Jako kritický kvantitativní analytik přináším shrnutí obsahu a požadovan
 
 ### (5) Co autor prodává nebo propaguje
 * V průběhu celého videa (00:00 – 02:44) **autor nic neprodává ani nepropaguje**. Video má naopak skeptický až demaskující charakter vůči day tradingu a „mentorům“ (např. kritika na 00:00–00:40).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Propad účtu|Propad účtu]] · [[Mapa/Pojmy/Monte Carlo|Monte Carlo]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]]
+<!-- /souvisi -->

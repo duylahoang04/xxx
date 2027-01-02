@@ -14,3 +14,9 @@ Binance perp 2020–2022: carry (long spot, short perp) 21,8 % p.a., Sharpe 7–
 
 ## Závěr N
 Žádný intraday signál směru. Kandidáti na denní filtr: funding (přeplnění) a basis/sentiment.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Funding a perpetuals|Funding a perpetuals]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Momentum|Momentum]]
+<!-- /souvisi -->

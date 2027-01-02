@@ -146,3 +146,9 @@ NIC KONKRÉTNÍHO + Video ukazuje dovolenou v Mykonosu, kde autor jí, řídí a
 - **Zdroj zisku:** Makroekonomické změny (např. americko-čínská jednání o clech a dopad na globální růst a měny, časy [12:35]–[13:40]).
 - **Náklady, prop firmy:** Žádné poplatky prop firem nejsou zmíněny (autor přímo varuje před prop firmami a doporučuje správu kapitálu pro třetí strany, čas [04:30]).
 - **Co autor prodává:** Autor neprodává konkrétní kurz (videa a výzvy směřují na sledování jeho YouTube a Instagramu, kde sdílí svůj životní styl a názory na trading, časy [19:40]–[19:50]).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Stop-loss|Stop-loss]]
+<!-- /souvisi -->

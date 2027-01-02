@@ -46,3 +46,11 @@ Nenalezeno/neověřeno: konkrétní studie „denní limit ztráty“ jako prop-
 - Dohledat a přečíst přesná čísla u č. 3, 4 (SSRN 403 – neobcházet; zkusit autorovy webové stránky, NBER, arXiv).
 - Udělat skript s reálnou historií S14 s intradenním průběhem a poplatky (viz `skills/performance-metrics`, `forward-risk`) a ověřit, zda deleveraging + denní stop zvedá výsledek. Jinak ho nepoužívat.
 - Do `docs/POSTUP.md` zapsat: zdroje výše, simulace, co se zamítlo (Browne s termínem; CPPI jako primární pravidlo kvůli gapům).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]]
+- **Zmiňuje:** [[docs/ftmo-pravidla-2step-swing|FTMO 2-Step Swing: oficiální pravidla (ověřeno 18. 12. 2026, 22:55…]] · [[docs/POSTUP|Postup: co jsme udělali a jak jsme k tomu došli]]
+- **Zmiňuje ji:** [[knihovna/risk-management/0-souhrn|Risk management: souhrn a návrh pravidel pro FTMO (21. 12. 2026)]]
+<!-- /souvisi -->

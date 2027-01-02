@@ -131,3 +131,9 @@ Jako skeptický kvantitativní analytik hodnotím obsah videa následovně:
   * Ve videu nezaznělo nic o transakčních nákladech, skluzech, financování ani prop firmách [00:00–04:58].
 * **(5) Co autor prodává:**
   * Placené členství na YouTube kanálu od 3 £ měsíčně za přednostní přístup k tipům [slyšeno i viděno na obrazovce v 04:22–04:29].
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/AI agenti|AI agenti]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]]
+<!-- /souvisi -->

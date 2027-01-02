@@ -11,6 +11,8 @@ Zpět na [[Mapa/Mapa složek|mapu]]. Aktuální stav je v [[MOZEK|MOZKU]], sekce
 > [!success] Hlavní strategie: [[Mapa/Strategie/S14f|S14f, intradenní momentum na Nasdaqu]]
 > Jediná potvrzená: po nákladech vydělala i na zamčeném roce (Sharpe 1,19). Běží nanečisto, o koupi účtu se rozhodne nejdřív v únoru.
 
+Podle čeho se strategie posuzují: [[docs/latka-a-konec|pevná laťka a konec]].
+
 ## Běží nanečisto vedle S14f
 
 Testem neprošly, sledují se jako výjimky schválené Duyem.

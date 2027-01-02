@@ -4,3 +4,11 @@ Argumenty: A IS 0,25→0,66 (p 0,0003), OOS 1,21→1,33; krit. 0 IS +5,7 vs −2
 Zdroj peněz: D nucení účastníci (Baltussen 2021), slabé (S11 0,4 bp); A2 objem zajištění roste s pohybem, data částečně potvrzují.
 Uznávám: A2 je druhý pokus – rozhodne jen holdout; oprava může snížit DSR i FTMO; D bude horší; zdroj peněz D slabý.
 Úpravy: (1) c jen z IS, zapsat před během; hlásit podíl na stropu 4× a bp/obchod vážené velikostí; (2) hlásit zisk na jednotku expozice; (3) D stejná páka a náklady, IS i OOS, nejhorší den proti limitu 3 % – při porušení D neobchodovatelná na FTMO bez pojistky; (4) zákaz dalších variant; (5) audit znovu spočítá základ.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14d|S14d]]
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+- **Stejný soud:** [[runs/S14d-soud/1-zalobce|S14d-soud: 1-zalobce]] · [[runs/S14d-soud/audit-po-testu|S14d-soud: audit-po-testu]] · [[runs/S14d-soud/byk|S14d-soud: byk]] · [[runs/S14d-soud/dablu-advokat|S14d-soud: dablu-advokat]] · [[runs/S14d-soud/podklady|S14d-soud: podklady]] · [[runs/S14d-soud/verdikt|S14d-soud: verdikt]]
+<!-- /souvisi -->

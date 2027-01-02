@@ -28,3 +28,11 @@ Bez 3/2020: 0,95. Korelace s ES +0,06 (nezávislé na trhu). Průměrná |váha|
 - Ale: po zveřejnění slábne (0,43–0,50 na 2,7 roku, SE Sharpe ±0,6 → statisticky neprůkazné). Sharpe táhne Threshold složka, která je zčásti krátkodobý návrat XA.
 - Neřešeno: vstup na close téhož dne (v praxi signál ~15 min před close nebo vstup další den), CFD swap/přirážka FTMO (S9: ~2,5 %/rok z nominálu), škálování na vol 15–20 % pro FTMO, denní limit 3 %.
 - Další krok: předregistrace + `/soud` + plný test se zpožděním, CFD náklady a FTMO Monte Carlo (3 % / 10 % / 6 %). Zjistit v MT5, zda FTMO nabízí US dluhopis.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Korelace|Korelace]]
+- **Zmiňuje:** [[knihovna/karticky/nber-w33554-prevazovani|Harvey, Mazzoleni, Melone (2025/2026) – The Unintended Consequences…]]
+- **Zmiňuje ji:** [[docs/strategie-s12-prereg|S12 předregistrace (ZAMČENO po soudu 18. 12. 2026): převažování…]] · [[runs/S12-navrh/1-obhajce|S12-navrh: 1-obhajce]] · [[runs/S12-navrh/1-zalobce|S12-navrh: 1-zalobce]] · [[runs/S12-navrh/podklady|S12-navrh: podklady]]
+<!-- /souvisi -->

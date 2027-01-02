@@ -71,3 +71,9 @@
 - **SPX / SPY:** index S&P 500 / ETF na něj. **NDX / QQQ:** to samé pro Nasdaq.
 - **RTH:** běžné obchodní hodiny USA 9:30–16:00 New York (15:30–22:00 u nás).
 - **Tick:** nejmenší krok ceny (ES 0,25 bodu = 12,50 USD).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Opce|Opce]] · [[Mapa/Pojmy/Order flow|Order flow]] · [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]]
+<!-- /souvisi -->

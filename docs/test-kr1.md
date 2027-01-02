@@ -47,3 +47,12 @@ Opraveno po prvním běhu, před otevřením zamčeného roku: celé dny událos
 - **Dnešní top 10 místo tehdejší:** trend 28 dní 1,43 proti 0,64. Test na dnešních vítězích by lhal.
 - **Funding (long spot, short perpetual):** BTC vynášel 30,6 % v roce 2021, ale jen 5,1 % v 2025 a 3,1 % v 2026.
 - **Carry mezi mincemi, denní obrat, hodiny dne:** po roce 2022 nic, nebo to sní poplatky.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/KR1|KR1]]
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]]
+- **Zmiňuje:** [[docs/strategie-kr1-prereg|Předregistrace S33: krypto, tři nové zdroje peněz na 10 největších…]]
+- **Zmiňuje ji:** [[journal/chyby|Deník chyb]]
+<!-- /souvisi -->

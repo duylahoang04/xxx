@@ -28,3 +28,11 @@ Rizika: stop −2,5 % je těsně pod limitem (skluz/mezera = porušení) → zvo
 > 23. 12. 2026: Duy vybral menší velikost „Střed“ (0,75 % vol, stop −1,5 %), viz `docs/risk-plan-challenge.md`. Paper ji používá.
 
 Paper od 21. 12. 2026 zapisuje stínový sloupec `ucet_CH_pct` (fáze 1, stop −2 %).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+- **Zmiňuje:** [[docs/risk-plan-challenge|Jak zmenšit riziko propadu a zvednout šanci na FTMO (23. 12. 2026)]]
+- **Zmiňuje ji:** [[docs/politika-challenge-s30|Politika velikosti sázky pro challenge: závěr (22. 12. 2026)]] · [[docs/strategie-s23-prereg|Předregistrace S23: S14f + větší pozice v den reakce na výsledky…]] · [[runs/S20-soud/1-obhajce|S20-soud: 1-obhajce]] · [[runs/S20-soud/podklady|S20-soud: podklady]] · [[runs/S21-soud/verdikt|S21-soud: verdikt]]
+<!-- /souvisi -->

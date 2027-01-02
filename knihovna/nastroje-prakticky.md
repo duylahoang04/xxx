@@ -38,3 +38,10 @@ Ověřený výsledek (audit) nemá skoro nikdo; níže stav důkazu.
 - **Noel Smith / Kai (Cem Karsan)**: opce/volatilita, CAGR „přes 16 %" od 2017, volatilita ~10 % (vlastní údaj).
 - **QVR (Benn Eifert)**: volatilitní fond 1,6 mld. $, 2026 ztráta ~30 % a ukončení → i špičky v opcích prodělávají.
 **Pro nás:** soutěže odměňují nejvyšší % výnos (riziko, přežívající vítězové), prop challenge odměňuje přežití. Bereme risk management (0,25 %/obchod, stop po 3 ztrátách, velikost podle kvality setupu), ne scalping na 15 s (studie: automatizovaně po poplatcích nevychází).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Order flow|Order flow]] · [[Mapa/Pojmy/Volatilita|Volatilita]]
+- **Zmiňuje ji:** [[mozek/prepis-chatu|Přepis chatu Duy ↔ Claude (projekt mf-millionaire-trading)]]
+<!-- /souvisi -->

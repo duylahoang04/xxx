@@ -19,3 +19,12 @@ Předregistrace `docs/strategie-s11-prereg.md` (commit 6dca05c, zamčena po soud
 Proč: studie počítá bez nákladů a přes koš trhů 1974–2020; na NQ 2010–2025 je efekt po nákladech pryč a po roce 2020 i hrubě
 (stejně jako Shen na BTC). Soud nad návrhem tohle riziko (slábnutí, náklady) správně označil jako hlavní.
 Efektivní počet pokusů ≈ 107. Kandidát č. 1 uzavřen.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S11|S11]]
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Zmiňuje:** [[docs/strategie-s11-prereg|S11 předregistrace (ZAMČENO po soudu 18. 12. 2026): momentum…]]
+- **Zmiňuje ji:** [[docs/strategie-s12-prereg|S12 předregistrace (ZAMČENO po soudu 18. 12. 2026): převažování…]] · [[runs/S27-soud/podklady|S27-soud: podklady]]
+<!-- /souvisi -->

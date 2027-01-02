@@ -22,3 +22,9 @@ PDF a text: /mnt/project-files/studie/2026-12-20/ (arXiv / ACL, zdarma). Každou
 3. Každý nápad od LLM/agentů = pokus do N; levný filtr předem (studie 5).
 4. Zpravodajský bot: ukládat čas příjmu, sentiment jen filtr ano/ne (studie 4).
 5. Tým agentů: opakovat běh vícekrát a hlásit rozptyl verdiktu (studie 6).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/AI agenti|AI agenti]] · [[Mapa/Pojmy/Kniha příkazů|Kniha příkazů]]
+<!-- /souvisi -->

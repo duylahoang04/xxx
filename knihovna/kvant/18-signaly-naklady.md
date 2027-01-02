@@ -165,3 +165,11 @@ BTC/ETH perp na denním horizontu přes prop firmu, objem kolem $10^{-6}$ denní
 4. **Novy-Marx–Velikov 2016**: čísla (obrat, náklady, mitigace) a vztah k lineárním nákladům; navazuje na kap. 09 (přeučení při výběru anomálií).
 5. **GP s lineárními (spread) náklady**: Muhle-Karbe–Reppen–Soner (2017, „A primer on portfolio choice with small transaction costs“) a Ekren–Muhle-Karbe (2019, „Portfolio choice with small temporary and transient price impact“, arXiv 1705.00672) **[Z PAMĚTI – ověřit autory a rok]**; relevantní pro náš případ lineárních poplatků.
 6. **Abi Jaber–Neuman 2022** (arXiv 2211.00447): obecný propagátor se signálem, vazba na kap. 02.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Order flow|Order flow]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/17-cross-impact|17 Cross-impact a portfoliová mikrostruktura]] · [[knihovna/kvant/19-ml-lob-validace|19 Strojové učení na limitní knize: co z publikovaných čísel platí]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje ji:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

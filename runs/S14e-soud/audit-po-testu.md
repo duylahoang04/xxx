@@ -9,3 +9,11 @@ Verdikt: důvěryhodné, „DOPLNIT DŮKAZ“ se nemění. Look-ahead prošel, h
 | Look-ahead | prošel | lev, σ z minulých 14 dnů; vstup na open další svíčky; k z IS |
 Nálezy: OOS pokles −98 % stojí na 45–51 cestách ze 100 000 → důkaz je v IS. R3 v challenge mění porušení na pauzy (IS 21,5 % pauz vs. 8,6 % porušení) a pauza = neprojití; R2 sám snižuje porušení i bez R3.
 Drobné: adv zahrnuje i výstupní svíčku (opatrné); R1 s 1 tickem skluzu může v prudkém pohybu podhodnotit ztrátu.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14e|S14e]]
+- **Stejný soud:** [[runs/S14e-soud/1-obhajce|S14e-soud: 1-obhajce]] · [[runs/S14e-soud/1-zalobce|S14e-soud: 1-zalobce]] · [[runs/S14e-soud/podklady|S14e-soud: podklady]] · [[runs/S14e-soud/verdikt|S14e-soud: verdikt]]
+- **Zmiňuje ji:** [[docs/test-s14e|Test S14e: risk pravidla jako pojistka na S14 (21. 12. 2026)]]
+<!-- /souvisi -->

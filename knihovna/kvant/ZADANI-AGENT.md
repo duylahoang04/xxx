@@ -39,3 +39,9 @@ Vzor stylu: /home/user/mf-millionaire-trading/knihovna/kvant/01-lob-tvorba-ceny.
 ## Výstup
 - Zapiš soubor přesně na cestu, kterou dostaneš. Nic jiného v repu neměň, NEcommituj, NEpushuj.
 - Jako finální odpověď vrať jen: 1) cestu souboru, 2) seznam zdrojů s hloubkou čtení (1 řádek na zdroj), 3) max. 3 řádky nejdůležitějších nesrovnalostí, 4) položky [Z PAMĚTI – ověřit], které zůstaly neověřené. Nic víc.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Patří k:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

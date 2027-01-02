@@ -68,3 +68,12 @@ Doplňující fakt ze skriptu (můj výpočet, jen ES, bez škálování): vol 6
 Nápad je zajímavý a je převzatý ze studie bez úprav, ale všechna čísla, která máme, jsme už viděli, takže samy o sobě nic nedokazují.
 Než ho začneme testovat, musíme schovat poslední rok dat tak, aby se na něj nikdo nemohl podívat, a zjistit v MT5 skutečný poplatek
 za držení přes noc a páku. Teprve pak se ukáže, jestli vydrží na datech, která nikdo neviděl, a následně na papíře.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S12|S12]]
+- **Témata:** [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/Swap a držení přes noc|Swap a držení přes noc]]
+- **Stejný soud:** [[runs/S12-navrh/1-obhajce|S12-navrh: 1-obhajce]] · [[runs/S12-navrh/1-zalobce|S12-navrh: 1-zalobce]] · [[runs/S12-navrh/podklady|S12-navrh: podklady]]
+- **Zmiňuje:** [[docs/nasdaq-prop-a-data|Nasdaq: prop firmy a data (rešerše 2026-12-17)]]
+<!-- /souvisi -->

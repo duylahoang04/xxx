@@ -145,3 +145,6 @@ Naměřená čísla z testů: CSV a JSON ke každé strategii. Složka `vysledky
 - [[vysledky/s14f/s14_dny.csv|s14_dny.csv]] (0,4 MB)
 - [[vysledky/s14f/s14_obchody.csv|s14_obchody.csv]] (0,2 MB)
 - [[vysledky/s14f/s14_vysledky.json|s14_vysledky.json]] (3 kB)
+- [[vysledky/s14f_casy.json|s14f_casy.json]]
+- [[vysledky/s14x.json|s14x.json]]
+- [[vysledky/s14x_mapa.json|s14x_mapa.json]]

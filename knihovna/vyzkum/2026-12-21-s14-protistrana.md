@@ -45,3 +45,10 @@ Typ: **nucený účastník** (dealeři s krátkou gammou a LETF musí dokupovat 
 - Čísla Baltussen tab. 7 ověřit v PDF před předregistrací.
 - Dohledat 0DTE a LETF 2023–26 (nepodařilo se), Cheng & Madhavan, Gamma fragility.
 - Test F1 jen jako rozdělení výsledků IS/OOS S14 podle znaménka GEX (bez ladění prahu), holdout 2025-12+ nechat zamčený.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14f|S14f]] · [[Mapa/Strategie/S27|S27]]
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Opce|Opce]] · [[Mapa/Pojmy/Momentum|Momentum]]
+<!-- /souvisi -->

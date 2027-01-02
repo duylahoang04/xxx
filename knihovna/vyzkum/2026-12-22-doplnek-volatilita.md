@@ -78,3 +78,11 @@ CBOE CSV: VIX1D od 13. 5. 2022, VIX9D od 4. 1. 2011, VIX3M od 18. 9. 2009 (`cdn.
 
 ## 8. Doporučení
 K1+K2 nedávat před kandidáty z ostatních témat. Pustit jen tehdy, když bude místo v N a test bude skoro zadarmo; čekat „nerozhodnuto“. **Osobní pravděpodobnost, že projde zamčeným testem: ~10 %** (že efekt v nějaké síle pořád existuje: ~45 %, obojí ODHAD).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Opce|Opce]] · [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/SP500|SP500]]
+- **Zmiňuje:** [[docs/data-dax-kontrola|DAX (HistData GRXEUR) – kontrola kvality, 22. 12. 2026]] · [[knihovna/vyzkum/2026-12-22-rok2026-volatilita-udalosti|Rok 2026: signály z volatility a událostí (VIX, GEX, FOMC/CPI/NFP,…]]
+- **Zmiňuje ji:** [[knihovna/vyzkum/2026-12-22-doplnek-udalosti|Doplněk k S14f – téma UDÁLOSTI (Fed, makrodata, ECB, aukce,…]]
+<!-- /souvisi -->

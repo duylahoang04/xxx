@@ -23,3 +23,11 @@ Bez filtru klidu (všechny dny): 0,11 / −1,72 / −0,10. Filtr tedy pomáhá v
 ## Chyby cestou
 - První běh četl u S14f sloupec s nákladem v pevných bodech, který roky před 2020 přehnaně trestá (vyšlo −0,25 místo 1,07). Opraveno na náklad v bp, stejný jako u S51. Pravidel S51 se to netýká.
 - Náklad byl v prvním zápisu kódu započtený dvakrát, opraveno před prvním výsledkem.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S51|S51]]
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Korelace|Korelace]]
+- **Zmiňuje:** [[docs/vyvoj-s51-plan|S51: samostatný model na klidné dny na Nasdaqu, vedle S14f (23. 12.…]]
+<!-- /souvisi -->

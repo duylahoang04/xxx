@@ -408,3 +408,11 @@ TradingView skript BTC spot vs perp CVD (jen popis, kód ne).
   Rozdíl cen mezi Binance a Bybit při výprodeji 10/2025 až 643 USD po minuty.
 - **Prakticky:** DOM jedné burzy ukazuje jen část trhu. Pro BTC sledovat Binance (perp + spot) a Coinbase (US tok).
   Článek o „toxických hodinách“ nešel otevřít.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Order flow|Order flow]] · [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]]
+- **Zmiňuje:** [[knihovna/karticky/v3U-market-profile-likvidita|Vlna 3 – U: Market profile a likvidita (praxe)]] · [[knihovna/karticky/v3T-gex-praxe|Vlna 3 – T: GEX v praxi (white papery, testy, kritika)]]
+- **Zmiňuje ji:** [[docs/prop-firmy-platformy|Prop firmy × platformy × naše nástroje (16. 12. 2026)]] · [[knihovna/v6-kombinace|Kombinace nástrojů: katalog a plán testu (16. 12. 2026)]]
+<!-- /souvisi -->

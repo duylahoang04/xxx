@@ -21,3 +21,9 @@ Jako kritický kvantitativní analytik přináším shrnutí obsahu videa podle 
 ### 5. Co autor prodává nebo propaguje
 * Ve videu autor **nic neprodává**. 
 * **01:35** – Autor propaguje sledování svého profilu (výzva k odběru/sledování): „...pokud by vás zajímalo víc ze světa profesionálního tradingu, tak mě sledujte.“
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]]
+<!-- /souvisi -->

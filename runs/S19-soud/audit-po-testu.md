@@ -9,3 +9,12 @@
 | Look-ahead | prošel | useknutí dat k 2015-02-27 a náhodné budoucí ceny nemění výsledky do toho dne |
 | Verdikt | OK | k1, k2, k5 neprošly; portfolio se správně neposuzuje |
 Drobné: Sharpe zlata po letech skáče (2017 −2,38, 2012 +1,0); hrubý Sharpe ~+0,8 (ODHAD přímkou), ziskové jen při nákladu výrazně pod 1,5 ticku/stranu – u CFD nereálné.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S19|S19]]
+- **Témata:** [[Mapa/Pojmy/Zlato|Zlato]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+- **Stejný soud:** [[runs/S19-soud/1-obhajce|S19-soud: 1-obhajce]] · [[runs/S19-soud/1-zalobce|S19-soud: 1-zalobce]] · [[runs/S19-soud/podklady|S19-soud: podklady]] · [[runs/S19-soud/verdikt|S19-soud: verdikt]]
+- **Zmiňuje ji:** [[docs/test-s19|Test S19: S14 na zlatě na nových datech 2010–2019 (21. 12. 2026) —…]]
+<!-- /souvisi -->

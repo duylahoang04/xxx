@@ -21,3 +21,12 @@ Věrohodný, ale neověřený. Druhá strana (dealeři v záporné gammě, ETF s
 
 ## Pro Duye
 Strategie je nejslibnější, kterou máme, ale ES je skoro stejný trh jako NQ, takže to není tvrdý důkaz. Než ji pustíme do testu, doplníme měření, proč by měla vydělávat, a srovnáme laťky, aby se nedaly splnit jen náhodou. Holdout zůstává zamčený.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14b|S14b]]
+- **Témata:** [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/Deflated Sharpe|Deflated Sharpe]] · [[Mapa/Pojmy/SP500|SP500]]
+- **Stejný soud:** [[runs/S14b-soud/1-obhajce|S14b-soud: 1-obhajce]] · [[runs/S14b-soud/1-zalobce|S14b-soud: 1-zalobce]]
+- **Zmiňuje:** [[docs/test-s14|Test S14: intradenní momentum „pásmo šumu“ na NQ – NEPROŠLA (6 z…]]
+<!-- /souvisi -->

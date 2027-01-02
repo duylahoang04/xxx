@@ -32,3 +32,10 @@ Korelace denních výsledků v roce 2026 je 0,34. Funded účet S14f (běžná v
 2. S14f zůstává jediný model pro challenge. Rok čekání na papíře o výhodě moc neřekne, papír má ověřit hlavně provedení: skluz a vlastní chyby.
 3. Nejdřív 4–6 týdnů FTMO Free Trial se signály S14f. Když je spread se skluzem do 1,1 bodu na stranu (`docs/zabij-s14f.md`), koupit jeden 2-Step 100k s rozpočtem na dva pokusy (~2 × 540 EUR, cena ověřena 21. 12. 2026). Po dvou neúspěších stop.
 Koupi rozhoduje Duy.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Paper trading|Paper trading]] · [[Mapa/Pojmy/Stop-loss|Stop-loss]]
+- **Zmiňuje:** [[docs/ftmo-pravidla-2step-swing|FTMO 2-Step Swing: oficiální pravidla (ověřeno 18. 12. 2026, 22:55…]] · [[docs/pravidla-rizika-s30|Pravidla rizika pro FTMO 2-Step Swing 100k (návrh, 22. 12. 2026)]] · [[docs/test-s43|Test S43: upravený model vantxr (jen silné dny) – NEPROŠLA, 3 z 5…]] · [[docs/zabij-s14f|Pokus zabít S14f na NQ (21. 12. 2026) – diagnostika, žádný výběr…]]
+<!-- /souvisi -->

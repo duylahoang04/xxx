@@ -26,3 +26,12 @@ zpětně upravená poměrem při rolování. Fill na open další hodiny; stop/c
 - **USD/JPY:** malá skutečná výhoda ve směru (p 0,002), ale hrubě jen ~3 bp na obchod; dvojnásobné náklady ji smažou.
 - Tvrzení „10 z 11 let ziskových“ u obou **nesedí** (u nás 4/10 a 6/10) → známka C. Pozor: my máme hodinová data, autor minutová;
   hrubá výhoda je ale tak malá, že to verdikt nezmění (ODHAD).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S16|S16]]
+- **Témata:** [[Mapa/Pojmy/Zlato|Zlato]] · [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+- **Zmiňuje:** [[docs/strategie-s16-prereg|S16 předregistrace: Instagram @danielbuilds.ai – kanálový průraz…]]
+- **Zmiňuje ji:** [[knihovna/neoverene/REGISTR|Registr neověřených zdrojů]] · [[runs/S28-soud/podklady|S28-soud: podklady]]
+<!-- /souvisi -->

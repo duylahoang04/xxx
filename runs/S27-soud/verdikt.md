@@ -7,3 +7,11 @@
 - (e) FTMO kritérium
 - (f) DSR ≥ 0,95 při N = 134
 Zdroj peněz: věrohodný, ne doložený (karta Baltussena uvádí obrat bez podmínky gammy). Šance projít ≤ 5 % (ODHAD).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S27|S27]]
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]]
+- **Stejný soud:** [[runs/S27-soud/1-obhajce|S27-soud: 1-obhajce]] · [[runs/S27-soud/1-zalobce|S27-soud: 1-zalobce]] · [[runs/S27-soud/podklady|S27-soud: podklady]]
+<!-- /souvisi -->

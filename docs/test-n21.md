@@ -34,3 +34,12 @@ Topstep (20 z 24 před, 14 z 24 zrušených po) jsme nepřepočítávali.
 - Whiteův test prošel na 94–98 %, a strategie přesto selhala. Jeden test náhody nestačí, rozhodly starší roky a zamčená data.
 - Jeho postup je stejný jako náš (zamčená data, laťka podle počtu pokusů). My navíc chceme roky před obdobím výběru.
 - Průlomy ráno na NQ jsou tím uzavřené: S10, N20 (Legion, Sovereign, Reaper) i N21 neprošly. Kdyby se z mřížky něco bralo, přičíst k N všech 100 000 verzí.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/N21|N21]]
+- **Témata:** [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+- **Zmiňuje:** [[docs/test-n21-prereg|N21: předregistrace testu „průlom prvních 30 minut“ (23. 12. 2026,…]]
+- **Zmiňuje ji:** [[knihovna/neoverene/REGISTR|Registr neověřených zdrojů]]
+<!-- /souvisi -->

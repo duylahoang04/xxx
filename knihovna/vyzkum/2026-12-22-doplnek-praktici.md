@@ -68,3 +68,11 @@ K testu ho **nedoporučuji**, chybí zdroj peněz. Kdyby se to změnilo, zmrazil
 
 ## 7. Video „The ULTIMATE Quant Model Tier List“ (HURDCdJNsgA)
 Ověřeno jen to, že existuje: autor Roman Paolucci (Quant Guild), délka 1 138 s. **Které modely hodnotí a jak, se z veřejných textů zjistit nedá.** Popisek ve výsledcích hledání obsahuje jen pozvánku do jeho školy, veřejný README knihovny Quant-Guild-Library video ani žebříček neuvádí, Medium vrátilo 403, YouTube kontrolu proti botům. Nic nedomýšlím. Autor prodává školu, takže střet zájmů. Stačil by přepis vložený do chatu.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S33|S33]]
+- **Témata:** [[Mapa/Pojmy/Swap a držení přes noc|Swap a držení přes noc]] · [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Návrat k průměru|Návrat k průměru]]
+- **Zmiňuje:** [[knihovna/vyzkum/2026-12-22-doplnek-noc-a-seance|Doplněk k S14f – téma NOC A SEANCE (efekty podle části dne) –…]]
+<!-- /souvisi -->

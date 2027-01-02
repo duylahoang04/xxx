@@ -257,3 +257,11 @@ modely CdL/QR jsou relevantnější než pro akcie s malým tickem; **nic netest
 4. Robert & Rosenbaum (2011): odhad $\eta$, asymptotika; srovnání s Dayri–Rosenbaum pro krypto perpetuály.
 5. Nutná studie: Huang–Lehalle–Rosenbaum na krypto datech? (Jen otázka ke čtení – nikoli test.) Existuje literatura o QR/queue modelech pro BTC (např. Cont, Cucuringu, Zhang 2021 *Cross-impact of order flow imbalance*; Kolm, Turiel, Westray 2021 *Deep order flow imbalance* **[Z PAMĚTI – ověřit]**)?
 6. Gould et al. (2013), Cont–Stoikov–Talreja: srovnat předpoklady o stavové závislosti intenzit s empirií QR (Huang–Lehalle–Rosenbaum Fig. 3, 5).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Order flow|Order flow]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/06-hawkes|06 Hawkesovy procesy v toku příkazů]] · [[knihovna/kvant/08-latence-hft|08 Fragmentace trhu, latence a HFT závody]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje ji:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

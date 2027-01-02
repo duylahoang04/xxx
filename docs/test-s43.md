@@ -47,3 +47,12 @@ Riziko 0,5 % účtu na obchod, náklad 1,95 b. Data Yahoo: na 24., 25. a 30. 11.
 Podmínky dané předem, neměnit:
 - **Konec bez dalších variant:** propad 24,2 R od maxima (nejhorší v backtestu), nebo po 50 obchodech celkový výsledek pod nulou.
 - **První hodnocení po 100 obchodech** (asi 2 roky). Ani pak to nebude důkaz: i když backtest platí, čeká se t jen asi 1,5.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14f|S14f]] · [[Mapa/Strategie/S43|S43]]
+- **Témata:** [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Paper trading|Paper trading]]
+- **Zmiňuje:** [[docs/strategie-s43-prereg|Předregistrace S43: upravený model vantxr (NQ, 9:35 podle VWAP, jen…]]
+- **Zmiňuje ji:** [[docs/challenge-2026|Kdyby challenge začala v lednu 2026 (Duy 23. 12. 2026 3:33)]] · [[docs/test-s50|S50: nový model na akciích (23. 12. 2026)]] · [[docs/tym-stin|Stín „Tým“: S14f + Twin + S43 na jednom účtu nanečisto (zamčeno 23.…]] · [[knihovna/neoverene/REGISTR|Registr neověřených zdrojů]] · [[paper/README|Paper trading S14 (bod 4 a 5 plánu, 21. 12. 2026)]]
+<!-- /souvisi -->

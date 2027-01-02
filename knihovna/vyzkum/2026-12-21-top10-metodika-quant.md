@@ -22,3 +22,9 @@ Zdroj: OpenAlex (metadata, abstrakty) a arXiv. Plné texty nečteny. Kde abstrak
 ✓ předregistrace, soud, walk-forward, PBO, DSR s kumulativním N, náklady, zamčený holdout.
 ➕ CPCV (kombinatorická křížová validace) vedle walk-forward (#3). ➕ průměrovat varianty místo výběru vítěze (#2).
 ➕ prověřit intradenní předpověď trhu z faktorů (#5) – nejdřív zjistit, zda jsou data zdarma.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Přeučení|Přeučení]] · [[Mapa/Pojmy/Strojové učení|Strojové učení]] · [[Mapa/Pojmy/AI agenti|AI agenti]]
+<!-- /souvisi -->

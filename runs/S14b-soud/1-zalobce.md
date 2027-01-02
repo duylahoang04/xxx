@@ -22,3 +22,12 @@
 **Uznávám:** zjevný look-ahead v kódu jsem nenašel. Audit a holdout jsou správně.
 
 **Přesvědčí mě:** ES samo Sharpe ≥ 0,7 a vzor P&L podle mechanismu.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14b|S14b]]
+- **Témata:** [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/Deflated Sharpe|Deflated Sharpe]]
+- **Stejný soud:** [[runs/S14b-soud/1-obhajce|S14b-soud: 1-obhajce]] · [[runs/S14b-soud/verdikt|S14b-soud: verdikt]]
+- **Zmiňuje:** [[docs/test-s14|Test S14: intradenní momentum „pásmo šumu“ na NQ – NEPROŠLA (6 z…]]
+<!-- /souvisi -->

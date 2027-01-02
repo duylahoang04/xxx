@@ -31,3 +31,11 @@ Tvar dnů a nejhorší bod dne ze S14f od 2019, výnos snížený na opatrný Sh
 
 **S14f + S43 (jiné vlákno, `docs/test-s43.md`):** korelace 0,19, společně 1,38 proti 1,06, ale rozdíl není prokázaný (p 0,13) a S43 svým testem neprošla. Po stejné opatrné srážce (0,8 / 1,06) vychází společný Sharpe asi 1,04.
 Šance do půl roku s opakováním je pak asi 33 % při 1,25 % a **57 % při 2 %** (řádek Sharpe 1,07 ve skriptu, tvar dnů ze S14f, ODHAD). To je lepší partner než J1.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S50|S50]]
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Swap a držení přes noc|Swap a držení přes noc]]
+- **Zmiňuje:** [[docs/vyvoj-s50-plan|S50: akciový model z více slabých signálů (plán před výpočtem, 23.…]] · [[docs/test-j1|Test J1 „šíře trhu“ na 2019–3/2026: NEPROŠLA 0/6 (23. 12. 2026)]] · [[docs/test-s43|Test S43: upravený model vantxr (jen silné dny) – NEPROŠLA, 3 z 5…]]
+<!-- /souvisi -->

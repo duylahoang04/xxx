@@ -29,6 +29,7 @@
 - Architektura: kód = motor (každý tick), Claude = mozek (jen v rozhodovacích bodech). Viz `docs/ARCHITEKTURA.md`.
 - Nejdřív čti `docs/` a `config/`, teprve potom hledej na webu. Nové zjištění hned zapiš do `docs/`.
 - Opakované úkoly převeď na skript, nedělej je ručně znovu.
+- Po přidání poznámky, skriptu nebo výsledku spusť `python3 scripts/propoj_mozek.py`, ať v mozku (Obsidian) nic neplave. Novou strategii navíc zapiš do `Mapa/Strategie/`.
 - Velké soubory nečti celé: nejdřív `grep -n '^#'`, pak jen potřebnou kapitolu. `MOZEK.md` (~12 tis. tokenů): začni §2, §3 a §9.
 - Výstup příkazů zkracuj u zdroje (`| tail`, `| head`, `--stat`, `-q`), dlouhý log do souboru a z něj jen chyby a souhrn.
 - Hledání faktu ve 3+ velkých souborech dej jednomu levnému agentovi (Haiku), ať vrátí jen odpověď. Úsudek a ladění nech hlavnímu modelu.

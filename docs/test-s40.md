@@ -38,3 +38,11 @@ První výpočet na 2010–2019 ukazoval Sharpe až 1,5. Středeční běhy arch
 ## K studii „příplatek za extrémní počasí“
 Monteux a kol. 2025 (NAJEF) uvádí na plynu Sharpe 1,3. Její zisk v říjnu a listopadu má i naivní řada bez jakéhokoli počasí (+2,2 a +7,9 % ročně), po správném očištění o přechod
 mezi kontrakty zmizí (−0,9 a +0,7 %). Proto jsme ji netestovali.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S40|S40]]
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Swap a držení přes noc|Swap a držení přes noc]]
+- **Zmiňuje:** [[docs/strategie-s40-prereg|Předregistrace S40: předpověď počasí a zemní plyn, 22. 12. 2026]] · [[journal/chyby|Deník chyb]]
+<!-- /souvisi -->

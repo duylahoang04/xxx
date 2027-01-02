@@ -272,3 +272,11 @@ Pozn. k metodě: veškeré čtení šlo přes WebFetch, který vrací shrnutí m
 ## Položky [Z PAMĚTI – ověřit]
 - Odkazy v „Otevřené otázky“ 1–4: cyklus 4 ověřil existenci a metadata (1, 2, 4 potvrzeno; 3 opraveno), obsah studií stále nečten.
 - BFL Eq. 6.10: arXiv verze potvrzena doslova (cyklus 4); vydaná verze nedostupná, mohou existovat opravy.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Korelace|Korelace]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/01-lob-tvorba-ceny|01 Anatomie LOB a mechanismy tvorby ceny]] · [[knihovna/kvant/03-asymetricka-informace|03 Asymetrická informace a adverse selection]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje ji:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

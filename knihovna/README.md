@@ -28,3 +28,10 @@ Každá studie nebo kniha → jedna kartička v `karticky/`. Každá session čt
 5. **Hlavní zdroj znalostí jsou naše vlastní data:** backtest na BTC ukáže, co funguje, lépe než jakákoli studie.
 
 Vyžaduje cloudové prostředí `mf-millionaire-trading` (povoluje OpenAlex, Semantic Scholar, arXiv, Binance, Bybit, Deribit).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Patří k:** [[knihovna/SEZNAM|Seznam studií (cíl: 100 přečtených celých)]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]] · [[Mapa/Studie|Studie]]
+- **Zmiňuje:** [[docs/strategie-zdroje|Order flow a option flow: co říká výzkum (ověřeno 2026-12-15)]]
+<!-- /souvisi -->

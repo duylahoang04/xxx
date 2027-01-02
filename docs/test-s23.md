@@ -15,3 +15,11 @@ Vše při nákladech 2× (spread FTMO) a s pravidly FTMO (V3). 345 dnů reakce (
 Verdikt: **KANDIDÁT**. Zlepšení je malé a na viděných datech, absolutní laťku náhody (DSR) nesplní ani S23, ani S14f.
 Rozhodne paper: od 22. 12. 2026 stínový sloupec `ucet_S23_pct` (velikost challenge ×1,5 v den reakce).
 Pravidla FTMO: obchoduje se až po zveřejnění (reakce), ne před ním; zvětšení 1,5× je menší než běžný rozptyl velikosti podle volatility.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S23|S23]]
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Deflated Sharpe|Deflated Sharpe]]
+- **Zmiňuje:** [[docs/strategie-s23-prereg|Předregistrace S23: S14f + větší pozice v den reakce na výsledky…]]
+<!-- /souvisi -->

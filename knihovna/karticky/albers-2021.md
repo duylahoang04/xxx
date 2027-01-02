@@ -8,3 +8,9 @@
 - **Po poplatcích?** **Ne.** Před poplatky zisk, po běžných i VIP poplatcích ztráta; strategie „často neškálovatelná".
 - **Bereme:** důkaz, že sub-sekundový order flow scalping nemá smysl pro nás.
 - **Slabiny:** krátké období (dny).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Bitcoin|Bitcoin]]
+<!-- /souvisi -->

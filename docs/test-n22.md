@@ -48,3 +48,12 @@ Rozdíl mezi odhadem a skutečností (0,013 R) je menší než chyba každého z
 ## Co si z toho vzít
 - Potvrzuje to S26: návraty k hranicím včerejší value area na indexech nevydělávají. Další varianty neladit.
 - Zdroj peněz byl slabý už předem (chyba lidí, kterou nic nenutí opakovat).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/N22|N22]]
+- **Témata:** [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+- **Zmiňuje:** [[docs/test-n22-prereg|N22: předregistrace testu „CLC“ (kontext, místo, potvrzení) z…]]
+- **Zmiňuje ji:** [[knihovna/neoverene/REGISTR|Registr neověřených zdrojů]]
+<!-- /souvisi -->

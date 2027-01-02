@@ -26,3 +26,9 @@ Jako kritický kvantitativní analytik zde přináhám detailní strukturované 
 
 ### 5) Co autor prodává nebo propaguje
 * V průběhu celého zhlédnutého videa autor **nic neprodává ani nepropaguje** (pouze popisuje technickou architekturu vlastního trading enginu).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]]
+<!-- /souvisi -->

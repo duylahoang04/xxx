@@ -36,3 +36,11 @@ Doporučuji: nejdřív spočítat hrubý průměr a počet událostí na NQ 2010
 - Přečíst celé Nagel 2012 (NBER blokován; zkusit povolit host nebo arXiv/SSRN kopii) a Dunis et al. 2011, hlavně tabulky počtu pozorování.
 - Zjistit, zda efekt po velkých propadech nezmizel po 2015 (neověřeno, nemám zdroj).
 - Je počet událostí pro FTMO vůbec dostatečný (pravidlo minimálních obchodních dnů)?
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S33|S33]]
+- **Témata:** [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]]
+- **Zmiňuje:** [[MOZEK|MOZEK]]
+<!-- /souvisi -->

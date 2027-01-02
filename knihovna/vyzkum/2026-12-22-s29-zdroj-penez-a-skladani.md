@@ -96,3 +96,11 @@
 21. https://blog.thinknewfound.com/2019/12/timing-trend-model-specification-with-momentum/ – C (části)
 22. https://arxiv.org/abs/2504.10914 – C (části)
 - R: Klinger, Paz, Delgado v knihovna/vyzkum/2026-12-22-rok2026-evropa-asie.md; McLean & Pontiff v CLAUDE.md repa.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/DAX|DAX]] · [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Asijské trhy|Asijské trhy]]
+- **Zmiňuje:** [[knihovna/vyzkum/2026-12-22-rok2026-evropa-asie|Rok 2026: Evropa a Asie (GER40, UK100, EuroStoxx, JP225, Hang Seng,…]]
+- **Zmiňuje ji:** [[docs/strategie-s29-prereg|S29 předregistrace: pásmo šumu (S14f beze změny) na DAX a dalších…]]
+<!-- /souvisi -->

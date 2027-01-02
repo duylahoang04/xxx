@@ -10,3 +10,12 @@ Povinné úpravy:
 7. DSR i pro N = 200; výsledky 06/2024–11/2025 pro D i A2.
 8. Žádné další varianty na těchto datech; zámek commitem; audit znovu spočítá základ.
 Zdroj peněz: D slabý (jen odpověď na otázku, živě nikdy bez pevné denní pojistky 3 %); A2 přijatelná hypotéza (nucený účastník, IS +5,7 vs −2,0 bp), počítat se slábnutím.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14d|S14d]]
+- **Témata:** [[Mapa/Pojmy/Deflated Sharpe|Deflated Sharpe]]
+- **Stejný soud:** [[runs/S14d-soud/1-obhajce|S14d-soud: 1-obhajce]] · [[runs/S14d-soud/1-zalobce|S14d-soud: 1-zalobce]] · [[runs/S14d-soud/audit-po-testu|S14d-soud: audit-po-testu]] · [[runs/S14d-soud/byk|S14d-soud: byk]] · [[runs/S14d-soud/dablu-advokat|S14d-soud: dablu-advokat]] · [[runs/S14d-soud/podklady|S14d-soud: podklady]]
+- **Zmiňuje ji:** [[docs/strategie-s14d-prereg|S14d předregistrace: D = S14 bez posuvného stopu, A2 = varianta A s…]] · [[docs/test-s14d|Test S14d: bez stopu (D) a opravená velikost podle síly dne (A2) —…]]
+<!-- /souvisi -->

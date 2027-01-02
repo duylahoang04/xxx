@@ -26,3 +26,12 @@
 Slabina bodu 1: v ladicí zóně 2012–2018 měla S14f záporný Sharpe, takže test může selhat kvůli strategii, ne kvůli předpovědi.
 
 Čísla z doplňku jsem převzal z `/home/user/mf-millionaire-trading/runs/KRONOS-soud/podklady.md`, výpočet jsem znovu neověřoval.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/Kronos|Kronos]]
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Stejný soud:** [[runs/KRONOS-soud/1-obhajce|KRONOS-soud: 1-obhajce]] · [[runs/KRONOS-soud/1-zalobce|KRONOS-soud: 1-zalobce]] · [[runs/KRONOS-soud/2-obhajce|KRONOS-soud: 2-obhajce]] · [[runs/KRONOS-soud/verdikt|KRONOS-soud: verdikt]]
+- **Zmiňuje:** [[runs/KRONOS-soud/podklady|KRONOS-soud: podklady]]
+<!-- /souvisi -->

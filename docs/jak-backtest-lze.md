@@ -27,3 +27,11 @@ Masters (MCPT, `docs/mcpt-permutacni-test.md`). Konkrétní příklady z našich
 | 16 | **Chyba v kódu** | Druhá nezávislá implementace dá jiné číslo | Nezávislý audit (agent auditor), reprodukce na 30 náhodných dnech ručně |
 
 **Pravidlo:** dokud test neprojde body 1–16, výsledek není důkaz. I pak je to jen důkaz z minulosti; skutečnou kontrolou je paper trading.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/Permutační test|Permutační test]] · [[Mapa/Pojmy/Stop-loss|Stop-loss]]
+- **Zmiňuje:** [[docs/mcpt-permutacni-test|Monte Carlo permutační test (MCPT) podle neurotrader888 / Masters]] · [[journal/chyby|Deník chyb]]
+- **Zmiňuje ji:** [[docs/audit-s14-podle-seznamu|Audit S14/S14b podle docs/jak-backtest-lze.md (21. 12. 2026,…]] · [[docs/kalendar-zprav|Kalendář zpráv USA 2010–2026 (bod 3 plánu, 21. 12. 2026)]] · [[docs/risk-management|Risk management projektu (21. 12. 2026, návrh v1)]] · [[docs/strategie-s14c-prereg|S14c předregistrace: S14 + velikost podle síly dne, dny zpráv,…]] · [[runs/S14c-soud/podklady|S14c-soud: podklady]]
+<!-- /souvisi -->

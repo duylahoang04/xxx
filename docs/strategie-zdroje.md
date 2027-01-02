@@ -58,3 +58,10 @@ neotestoval**. Přesně to může být náš důkaz, že AI trading není slop.
 ## 5. Data zdarma (dostupnost v prostředí zatím nepovolena)
 - BTC obchody (order flow): Binance `data.binance.vision`, Bybit `public.bybit.com`.
 - Opce BTC (option flow): Deribit `history.deribit.com` (veřejné API).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Order flow|Order flow]]
+- **Zmiňuje ji:** [[knihovna/README|Knihovna znalostí (mozek projektu)]] · [[mozek/prepis-chatu|Přepis chatu Duy ↔ Claude (projekt mf-millionaire-trading)]]
+<!-- /souvisi -->

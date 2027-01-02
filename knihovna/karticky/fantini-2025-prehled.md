@@ -6,3 +6,9 @@
   Balcilar 2017: objem předpovídá výnos mimo býčí/medvědí režim; Urquhart 2018: pozornost nepředpovídá výnos.
 - **Doporučení autorů:** režimové modely, vysvětlitelná AI (SHAP), on-chain data.
 - **Bereme:** BTC je čím dál efektivnější → edge malý, nutný režimový filtr a přísný test.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Režim trhu|Režim trhu]]
+<!-- /souvisi -->

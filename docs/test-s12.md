@@ -50,3 +50,12 @@ Bez look-ahead (váha je známá ~14 h před vstupem). Náklad ODHAD 2 bp za den
 **Většina výhody vzniká během seance** (80 % zisku), po roce 2020 skoro celá. To je obchodovatelné na FTMO Futures (bez držení přes noc)
 i na CFD bez swapu. Je to ale **nová varianta zjištěná po prohlédnutí dat** (N + 1) → potřebuje vlastní předregistraci (S13), ES místo NQ
 (hodinová data ES/ZN 1,94 USD) a holdout 12/2025–11/2026 (zatím zamčený).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S12|S12]]
+- **Témata:** [[Mapa/Pojmy/Swap a držení přes noc|Swap a držení přes noc]] · [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Zmiňuje:** [[docs/strategie-s12-prereg|S12 předregistrace (ZAMČENO po soudu 18. 12. 2026): převažování…]]
+- **Zmiňuje ji:** [[docs/ftmo-futures-pravidla|FTMO Futures: pravidla důležitá pro S12 (ověřeno 18. 12. 2026,…]] · [[docs/ftmo-naklady-us100|Náklady FTMO US100.cash / US500.cash (bod 2 plánu, ověřeno 21. 12.…]] · [[docs/strategie-s13-prereg|S13 předregistrace (ZAMČENO 18. 12. 2026, bez soudu – Duy: šetřit…]] · [[runs/S13v2/1-obhajce|S13v2: 1-obhajce]] · [[runs/S13v2/1-zalobce|S13v2: 1-zalobce]]
+<!-- /souvisi -->

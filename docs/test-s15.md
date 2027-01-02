@@ -36,3 +36,12 @@ OOS: buy & hold NQ Sharpe 0,99. Ziskové roky: IBS 14 z 16, TT 15 z 16.
 
 Netestováno (chybí data, Databento klíč v prostředí není): Channel Breakout zlato (175 h), Daily Range Breakout USD/JPY, TT na DAX.
 Odhad ceny: zlato + jen 6J hodinová data 2016–2026 z Databento ~1–3 USD (ODHAD, přesně get_cost); DAX (Eurex) zjistit.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S15|S15]]
+- **Témata:** [[Mapa/Pojmy/Návrat k průměru|Návrat k průměru]] · [[Mapa/Pojmy/DAX|DAX]] · [[Mapa/Pojmy/Swap a držení přes noc|Swap a držení přes noc]]
+- **Zmiňuje:** [[docs/strategie-s15-prereg|S15 předregistrace: Instagram @danielbuilds.ai – IBS a „Turnaround…]]
+- **Zmiňuje ji:** [[knihovna/neoverene/REGISTR|Registr neověřených zdrojů]] · [[knihovna/vyzkum/2026-12-22-doplnek-interni|Doplněk k S14f – téma INTERNÍ (co už v projektu leží a co bylo…]]
+<!-- /souvisi -->

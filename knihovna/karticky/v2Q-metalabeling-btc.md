@@ -16,3 +16,9 @@ Arbitráž perp–spot BTC: Sharpe 3,53 → 1,80 po vysokých poplatcích; 2022 
 
 ## Závěr Q
 Meta-labeling + triple barrier je správný rámec. Realisticky +2–5 p.b. přesnosti. Velikost pozice podle jistoty je bezpečnější než tvrdý filtr.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Velikost pozice|Velikost pozice]] · [[Mapa/Pojmy/Funding a perpetuals|Funding a perpetuals]]
+<!-- /souvisi -->

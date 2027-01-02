@@ -99,3 +99,10 @@ audit (beta −0,04, t 3,1): zisk není jen růst Nasdaqu. Není to důkaz do bu
 Verdikty výše zůstávají jako doporučení, ale Duy rozhodl stáhnout vše. Skills jsou ve `sklad/` (rejstřík `sklad/INDEX.md`, nenačítají se do vláken),
 úplné kopie všech 7 repozitářů a modely Kronos v souborech projektu `/mnt/project-files/sklad/`. Omniroute je jen uložený, nespouští se a žádné účty
 se k němu nepřipojují. Kronos: běží v cloudu na procesoru, první test předpovědi volatility viz `docs/kronos-volatilita-prereg.md`.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Velikost pozice|Velikost pozice]] · [[Mapa/Pojmy/AI agenti|AI agenti]]
+- **Zmiňuje:** [[MOZEK|MOZEK]] · [[docs/kronos-volatilita-prereg|Kronos na Nasdaqu: umí předpovědět volatilitu lépe než náš HAR?…]]
+<!-- /souvisi -->

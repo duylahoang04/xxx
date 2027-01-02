@@ -72,3 +72,12 @@ Zhlédl Gemini, dvakrát, pořadí se shodlo. Žebříček **nástrojů**, ne st
 | D | binomické stromy, Nelson-Siegel | nepoužíváme |
 
 Test regrese: `docs/test-sv2-regrese.md`.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/SV1|SV1]]
+- **Témata:** [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/SP500|SP500]]
+- **Zmiňuje:** [[docs/strategie-sv1-videa-prereg|Předregistrace SV1: strategie z videí, která poslal Duy 22. 12.…]] · [[docs/vol-har-kontrola|Předpověď volatility seance NQ (9:30–16:00 NY), jen data do 31. 12.…]] · [[docs/test-sv2-regrese|Test SV2: lineární regrese slabých signálů (22. 12. 2026) –…]]
+- **Zmiňuje ji:** [[runs/S42-soud/podklady|S42-soud: podklady]]
+<!-- /souvisi -->

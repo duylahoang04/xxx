@@ -17,3 +17,9 @@ Market making; malý přenos.
 
 ## Závěr S
 Nová pravidla: (1) klást maker tam, kde je **naše fronta malá a protější velká** (vyšší plnění, menší adverse selection); (2) když se limit nevyplní do X min, **obchod vynechat** (taker by edge zabil – break-even 10 bps); (3) v backtestu modelovat neplnění a −1 bp po plnění.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Market making|Market making]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Latence|Latence]]
+<!-- /souvisi -->

@@ -23,3 +23,10 @@ Coinbase 2018, LSTM. Živě BTC-USD **78 % přesnost směru dalšího ticku**, a
 
 ## Závěr skupiny B
 Vysoké přesnosti (70–85 %) existují **jen na sekundy** a bez poplatků. S delším horizontem klesají k 52–62 %. Pro win rate je užitečné: **nevstupovat limitním příkazem proti silné nerovnováze knihy** (Lipton 2013).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Order flow|Order flow]] · [[Mapa/Pojmy/Strojové učení|Strojové učení]]
+- **Zmiňuje ji:** [[knihovna/kvant/19-ml-lob-validace|19 Strojové učení na limitní knize: co z publikovaných čísel platí]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

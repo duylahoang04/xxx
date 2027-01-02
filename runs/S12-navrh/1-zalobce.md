@@ -37,3 +37,12 @@ Rozhodující kritéria jsou nastavena na čísla, která už známe, a jediné 
 6. Popsat denní bar (RTH/24h), ošetření rolování ZN/ES a svátků; ověřit max. datum parquet souboru.
 7. DSR: zdokumentovat N a rozptyl Sharpe mezi pokusy z reálného seznamu pokusů projektu (S1–S12 + 15 + 4), jinak DSR nezapočítávat jako splněné.
 8. Ověřit v kódu/P, zda 1. den měsíce přepisuje i Threshold část, a sjednotit popis.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S12|S12]]
+- **Témata:** [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Deflated Sharpe|Deflated Sharpe]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Stejný soud:** [[runs/S12-navrh/1-obhajce|S12-navrh: 1-obhajce]] · [[runs/S12-navrh/podklady|S12-navrh: podklady]] · [[runs/S12-navrh/verdikt|S12-navrh: verdikt]]
+- **Zmiňuje:** [[docs/strategie-s12-prereg|S12 předregistrace (ZAMČENO po soudu 18. 12. 2026): převažování…]] · [[docs/replikace-nber-prevazovani|Replikace NBER w33554 (převažování 60/40) na ES + ZN – 18. 12. 2026]] · [[knihovna/karticky/nber-w33554-prevazovani|Harvey, Mazzoleni, Melone (2025/2026) – The Unintended Consequences…]] · [[docs/rychle-kontroly-nq|4 hrubé kontroly na NQ (18. 12. 2026)]] · [[docs/ftmo-pravidla-2step-swing|FTMO 2-Step Swing: oficiální pravidla (ověřeno 18. 12. 2026, 22:55…]]
+<!-- /souvisi -->

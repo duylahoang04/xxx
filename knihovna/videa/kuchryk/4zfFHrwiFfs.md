@@ -24,3 +24,9 @@ Jako kritický kvantitativní analytik přináším shrnutí na základě dostup
 
 ### 5. Co autor prodává nebo propaguje
 * **Ve videu autor nic neprodává ani nepropaguje.** Video je čistě kritické (kritizuje sociální sítě, „Lambo tradery“, kurzy a diskreční trading bez dat).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/Stop-loss|Stop-loss]]
+<!-- /souvisi -->

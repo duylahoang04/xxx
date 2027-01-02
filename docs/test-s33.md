@@ -38,3 +38,11 @@ Výhoda zmizela i bez nákladů, takže levnější účet nepomůže. Brent sá
 WTI ze zdroje končí 11/2023, potom je použitý Brent. Ropa je tím uzavřená: žádné přelaďování ani obrácení směru.
 
 **Poučení:** soud měl pravdu, že výhoda vybraná z 53 variant je slabá. Tři řady (USO, WTI, Brent) vypadaly jako tři důkazy, ale je to jeden trh ve stejných letech, tedy jeden důkaz.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S33|S33]]
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Korelace|Korelace]]
+- **Zmiňuje:** [[runs/S33/verdikt|S33: verdikt]] · [[docs/strategie-s33-prereg|S33 předregistrace: ropa WTI uvnitř dne (zamčeno 23. 12. 2026 před…]] · [[docs/vyvoj-s33-plan|Plán vývoje S33: model na klidné dny, kdy S14f ztrácí (22. 12. 2026)]]
+<!-- /souvisi -->

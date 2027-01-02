@@ -19,3 +19,9 @@ Zde je shrnutí videa ve formátu kvantitativního analytika se všemi požadova
 
 ### 5. Co autor prodává nebo propaguje
 * **Autor nic neprodává ani nepropaguje.** Video je satirické – autor ironicky paroduje podvodné prodejce kurzů, „get-rich-quick“ reklamy a daytradingové webináře (např. fiktivní reklamy a nápisy jako „SCAMPAD“, „Daytrading S&P 500“, „Vydělávej tradingem za to vše za 15 485 965 Kč...“, prodej školení na splátky) a staví se do pozice člověka, který se od takových praktik distancuje (00:23–00:39, 01:52–02:17).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]]
+<!-- /souvisi -->

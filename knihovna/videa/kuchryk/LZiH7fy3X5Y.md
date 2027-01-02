@@ -18,3 +18,9 @@ Jako kritický kvantitativní analytik přináším shrnutí a odpovědi na vaš
 
 5. **Co autor prodává nebo propaguje:**
    * *Autor ve videu nic neprodává ani nepropaguje.* Naopak ve svém sdílení varuje před nákupem kurzů, odmítá placenou reklamu (00:20) a odkazuje pouze na Veřejnou knihovnu reklam na Facebooku, kde si diváci mohou ověřit výdaje na reklamu jiných účtů (01:45).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Monte Carlo|Monte Carlo]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]]
+<!-- /souvisi -->

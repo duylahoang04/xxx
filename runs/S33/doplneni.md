@@ -4,3 +4,12 @@
 - Na FTMO (jediný účet, který Duy plánuje) se to obchodovat nedá: USOIL 7,7–8 centů spread, tedy 4 centy na stranu, tam je čistý Sharpe −0,95. Futures firmy vyšly pro S14f hůř než FTMO (`docs/sim-futures-prop.md`).
 - Spread a skluz MCL nikdo neměřil, 1,3 i 2,0 c je ODHAD.
 - Neviděný úsek ropy nemá jiné plánované využití, ale otevřít jde jen jednou.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S33|S33]]
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Stejný soud:** [[runs/S33/1-obhajce|S33: 1-obhajce]] · [[runs/S33/1-zalobce|S33: 1-zalobce]] · [[runs/S33/podklady|S33: podklady]] · [[runs/S33/verdikt|S33: verdikt]]
+- **Zmiňuje:** [[docs/sim-futures-prop|S14f na futures prop účtech vs. FTMO 2-Step 100k (22. 12. 2026)]]
+<!-- /souvisi -->

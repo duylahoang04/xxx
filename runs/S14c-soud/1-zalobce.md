@@ -13,3 +13,11 @@
 3. Zdroj peněz: A – teorie zajišťovatelů v S14b daty nepotvrzena (a, b neprošly), zbývá obecné „velký den = trendový den“; B – long prémie, zveřejněno 2013, protistrana nepojmenovaná; C – žádná.
 4. Uznávám: předpověď neúspěchu předem, holdout filtrovaný při čtení, kalendář před pohledem na výsledky, samostatná zátěž CFD.
 5. Přesvědčilo by mě: zlepšení na IS i OOS (A p < 0,05), body 3–6 + kontroly 2, 3, 9, DSR ≥ 0,95 při N = 500.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14c|S14c]]
+- **Témata:** [[Mapa/Pojmy/Deflated Sharpe|Deflated Sharpe]] · [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+- **Stejný soud:** [[runs/S14c-soud/1-obhajce|S14c-soud: 1-obhajce]] · [[runs/S14c-soud/podklady|S14c-soud: podklady]] · [[runs/S14c-soud/verdikt|S14c-soud: verdikt]]
+<!-- /souvisi -->

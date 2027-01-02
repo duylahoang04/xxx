@@ -47,3 +47,13 @@ Cena N důvodem není: 304 → 307 zvedne laťku asi o 0,001 Sharpe.
 Tenhle test nedoporučuji spouštět, protože ať dopadne jakkoli, strategie se k tobě do zkušebního obchodování nedostane. Na Nasdaqu od roku 2019 po nákladech vydělávala, ale na naši laťku je to málo a nikdo neumí říct, kdo ty peníze ráno prodělává. Zůstaň u S14f; kdybys test přesto chtěl ze zvědavosti, je skoro zadarmo a podmínky jsou sepsané výš.
 
 (Cesty jsou od `/home/user/xxx/`; prereg = `docs/strategie-s42-prereg.md`, `REGISTR.md` je v `knihovna/neoverene/`, `.py` ve `scripts/`, `zony_dat.json` v `config/`, ostatní `.md` v `docs/`, `MOZEK.md` v kořeni.)
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S42|S42]]
+- **Témata:** [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/SP500|SP500]]
+- **Stejný soud:** [[runs/S42-soud/1-obhajce|S42-soud: 1-obhajce]] · [[runs/S42-soud/1-zalobce|S42-soud: 1-zalobce]] · [[runs/S42-soud/podklady|S42-soud: podklady]]
+- **Zmiňuje:** [[knihovna/neoverene/REGISTR|Registr neověřených zdrojů]] · [[docs/test-s10|Test S10: ORB + velký noční gap na NQ – NEPROŠLA (2 ze 6 kritérií)]] · [[docs/ftmo-spready|Spready FTMO z internetu (21. 12. 2026, 11:55 SEČ) – ODHAD, ne…]] · [[docs/POSTUP|Postup: co jsme udělali a jak jsme k tomu došli]] · [[MOZEK|MOZEK]] · [[docs/strategie-s42-prereg|Předregistrace S42: ranní směr podle VWAP na NQ (pravidlo z účtu…]]
+- **Zmiňuje ji:** [[docs/strategie-s43-prereg|Předregistrace S43: upravený model vantxr (NQ, 9:35 podle VWAP, jen…]]
+<!-- /souvisi -->

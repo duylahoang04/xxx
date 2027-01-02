@@ -27,3 +27,9 @@ Jako kritický kvantitativní analytik přináším shrnutí a exaktní analýzu
 * **04:35–05:00:** Autor propaguje **anglický trh** jako zdroj relevantních materiálů o algoritmickém tradingu a zároveň **svůj vlastní profil** („případně sleduj samozřejmě náš profil, protože to je taková naše my Chceme tady trošku napravit jméno tomu tradingu...“).
 * **05:00–05:11:** Vyzývá diváky, aby video poslali svým kamarádům/trading buddy.
 * Autor přímo ve videu neprodává žádný placený produkt ani kurz (pouze varuje před jinými kurzy za 5 000 Kč v čase **03:55**).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]]
+<!-- /souvisi -->

@@ -8,3 +8,11 @@ Největší riziko: A2 není nový test, D měří hlavně horší variantu, hol
 6. Zdroj peněz: D slabý (IS 0,25, mechanismus a) neprošel), A2 jedna potvrzená stopa na IS (+5,7 vs −2,0 bp); doplnit období po zveřejnění 06/2024+ i pro D.
 7. DSR hlásit i pro N = 200, rozhodovat konzervativně.
 Uznávám: zámek, holdout filtrovaný při čtení, náklady, zpoždění, bez 10 nejlepších dnů.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14d|S14d]]
+- **Témata:** [[Mapa/Pojmy/Holdout|Holdout]]
+- **Stejný soud:** [[runs/S14d-soud/1-obhajce|S14d-soud: 1-obhajce]] · [[runs/S14d-soud/audit-po-testu|S14d-soud: audit-po-testu]] · [[runs/S14d-soud/byk|S14d-soud: byk]] · [[runs/S14d-soud/dablu-advokat|S14d-soud: dablu-advokat]] · [[runs/S14d-soud/podklady|S14d-soud: podklady]] · [[runs/S14d-soud/verdikt|S14d-soud: verdikt]]
+<!-- /souvisi -->

@@ -25,3 +25,9 @@ Slova i 30 minut byly zvolené předem. Popis, ne strategie, do N se nepočítá
 - Výjimky jsou obrovské: 9. 4. 2025 (pauza cel) 4,1 % za 30 minut.
 - **Závěr:** hlídač slouží k přehledu a riziku, ne ke vstupům. S14f se podle něj nemění.
 - Četnost: 1,3 označeného příspěvku denně, v obchodní době zhruba jeden za všední den.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Zprávy a události|Zprávy a události]]
+<!-- /souvisi -->

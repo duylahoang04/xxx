@@ -25,3 +25,9 @@ Podrobné shrnutí videa z pohledu kritického kvantitativního analytika:
 
 ### (5) Co autor prodává nebo propaguje
 * **11:15** – Autor **neprodává žádný konkrétní produkt ani službu**, pouze vybízí diváky k odběru kanálu („pokud by vás zajímalo více kontentu ze světa algoritmického obchodování tak určitě tady nechte odběr“).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Monte Carlo|Monte Carlo]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+<!-- /souvisi -->

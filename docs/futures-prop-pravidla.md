@@ -15,3 +15,10 @@ Všude: konec dne bez pozice (S14f vyhovuje), dno se počítá i z otevřené zt
 Zdroje: Topstep [zkouška](https://help.topstep.com/en/articles/8284197), [funded](https://help.topstep.com/en/articles/8284215), [výplaty](https://help.topstep.com/en/articles/8284233), [poplatky](https://help.topstep.com/en/articles/8284213), [ceny](https://www.topstep.com/pricing/);
 Lucid [zkouška](https://support.lucidtrading.com/en/articles/12945790), [funded a dno](https://support.lucidtrading.com/en/articles/12945815), [výplaty](https://support.lucidtrading.com/en/articles/12945796), [poplatky](https://support.lucidtrading.com/en/articles/11508978-approved-products-and-commissions);
 [FTMO Futures](https://ftmo.com/en/futures/trading-objectives-and-rules/). Tabulku růstu počtu kontraktů má Topstep jen jako obrázek, který se nenačetl; naše 1–3 mikro kontrakty jsou hluboko pod každým stropem.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+- **Zmiňuje ji:** [[docs/sim-futures-prop|S14f na futures prop účtech vs. FTMO 2-Step 100k (22. 12. 2026)]]
+<!-- /souvisi -->

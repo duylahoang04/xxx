@@ -308,3 +308,11 @@ vs. odhad z dat (kap. 02).
 5. Abad & Yagüe (2012), Wei, Gerace, Frino (2013) — alternativy BVC/VPIN a jejich přesnost **[Z PAMĚTI – ověřit existenci; cyklus 4 nehledáno]**.
 6. Studie VPIN na kryptu s predikcí skoků (hledat konkrétně, např. na SSRN/arXiv q-fin.TR): ověřit zdroj, burzu a design testu out-of-sample.
 7. Rozhodnout spor ELO vs. AB pomocí novějších nezávislých replikací.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Zprávy a události|Zprávy a události]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/02-propagator-pamet|02 Propagátor, dlouhá paměť toku příkazů a efektivita trhu]] · [[knihovna/kvant/04-market-making|04 Optimální market making]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje ji:** [[knihovna/kvant/10-rozhodovani-hry|10 Rozhodování, pravděpodobnost a teorie her]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

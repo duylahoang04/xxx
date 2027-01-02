@@ -24,3 +24,11 @@ lepší než „obchodovat vždy“ v IS i OOS zároveň (OOS nejlépe 1,30 vs 1
 - Ani jednoduchá volatilita, ani HMM nepomáhají; S14f si volatilitu řeší sama (velikost pozice, šířka pásma).
 - Neotestováno: „jump model“ (Shu, Yu, Mulvey 2024) s menším zpožděním – víc parametrů, na viděných datech NQ by dal nanejvýš kandidáta.
 - S14f beze změny.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S25|S25]]
+- **Témata:** [[Mapa/Pojmy/Režim trhu|Režim trhu]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Volatilita|Volatilita]]
+- **Zmiňuje:** [[docs/strategie-s25-prereg|S25 předregistrace: Markovovy režimy (HMM) jako filtr S14f (21. 12.…]]
+<!-- /souvisi -->

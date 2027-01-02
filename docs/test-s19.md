@@ -14,3 +14,12 @@ Posun mřížky ±30 min: −0,13 / −0,04. Pro srovnání viděná data 2020�
 **Verdikt:** zlato NEPROŠLO (k1, k2, k5), portfolio se neposuzuje, holdout zavřený. Audit: neúspěch je skutečný, ne chyba.
 **Co to znamená:** zlato 0,41 v letech 2020–25 bylo režim/štěstí, ne trvalá výhoda. Simulace S17 (NQ + zlato, FTMO 43 %) tím padá.
 Hrubý zisk existuje (ODHAD Sharpe ~0,8), ale náklady ho sní; na CFD by byl ještě horší. N = 120.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S19|S19]]
+- **Témata:** [[Mapa/Pojmy/Zlato|Zlato]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Zmiňuje:** [[docs/strategie-s19-prereg|S19 předregistrace: S14 na zlatě – test na nových datech 2010–2019…]] · [[runs/S19-soud/verdikt|S19-soud: verdikt]] · [[runs/S19-soud/audit-po-testu|S19-soud: audit-po-testu]]
+- **Zmiňuje ji:** [[runs/S20-soud/1-obhajce|S20-soud: 1-obhajce]] · [[runs/S20-soud/podklady|S20-soud: podklady]]
+<!-- /souvisi -->

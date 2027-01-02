@@ -28,3 +28,12 @@
 - Portfolio při 2× nákladech ≤ 0 nebo půlka OOS ≤ 0.
 - Audit najde chybu a kritéria 1–8 po opravě padnou.
 - DSR < 0,95; holdout Sharpe ≤ 0 nebo propad ≥ 10 %.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14b|S14b]]
+- **Témata:** [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Deflated Sharpe|Deflated Sharpe]]
+- **Stejný soud:** [[runs/S14b-soud/1-zalobce|S14b-soud: 1-zalobce]] · [[runs/S14b-soud/verdikt|S14b-soud: verdikt]]
+- **Zmiňuje:** [[docs/test-s14|Test S14: intradenní momentum „pásmo šumu“ na NQ – NEPROŠLA (6 z…]]
+<!-- /souvisi -->

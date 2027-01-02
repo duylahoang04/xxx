@@ -16,3 +16,10 @@ MNQ Topstep 0,305 + 0,5 = 0,805; Lucid 0,25 + 0,5 = 0,75; FTMO Futures poplatek 
 vlastní denní stop 20 % limitu. Celé kontrakty MNQ, nejméně 1. Výplata, když je zůstatek ≥ 1× limit ztráty. Citlivost: velikost ×0,5/×2/×3, výplata od 0,5×/2×.
 
 **Co by znamenalo „ano, futures“:** čistý výsledek na jeden účet i na nejvyšší povolený počet účtů vyšší než u FTMO 2-Step, a to i při drahých nákladech.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Zmiňuje ji:** [[docs/sim-futures-prop|S14f na futures prop účtech vs. FTMO 2-Step 100k (22. 12. 2026)]]
+<!-- /souvisi -->

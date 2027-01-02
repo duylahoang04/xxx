@@ -67,3 +67,10 @@ Bez ocasů (normální rozdělení) by se denní limit nikdy nedotkl; v tlustýc
 ## Otevřené kroky (aby byla tabulka bez [Z PAMĚTI])
 - Stáhnout abstrakty/plné texty z arXiv/NBER/AQR: Moreira–Muir (NBER w22208), Cederburg et al. (SSRN 403 – zkusit autorovu stránku), Asness–Frazzini–Pedersen (AQR).
 - Přepočítat simulaci na skutečných denních výnosech S14 (bootstrap bloků) místo t-rozdělení.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Velikost pozice|Velikost pozice]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Volatilita|Volatilita]]
+- **Zmiňuje ji:** [[knihovna/risk-management/0-souhrn|Risk management: souhrn a návrh pravidel pro FTMO (21. 12. 2026)]]
+<!-- /souvisi -->

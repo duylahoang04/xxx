@@ -29,3 +29,10 @@ S&P futures: kladný čistý Sharpe při nákladu 1 tick (bez čísel).
 - Pro BTC: gamma z opcí Deribit stejným vzorcem (a alternativně taker-flow metodou Glassnode).
 - Nejsilnější efekt je na Nasdaqu (NQ) → kandidát pro škálování na futures.
 - **Na BTC netestováno.** Krypto nemá close cash trhu → použijeme 17:00 EST jako Shen 2022.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/SP500|SP500]]
+- **Zmiňuje ji:** [[docs/strategie-s11-prereg|S11 předregistrace (ZAMČENO po soudu 18. 12. 2026): momentum…]] · [[docs/strategie-s14b-prereg|S14b předregistrace: „pásmo šumu“ na NQ + ES, velikost pro FTMO…]] · [[runs/S11-navrh/1-obhajce|S11-navrh: 1-obhajce]] · [[runs/S11-navrh/1-zalobce|S11-navrh: 1-zalobce]] · [[runs/S11-navrh/2-obhajce|S11-navrh: 2-obhajce]]
+<!-- /souvisi -->

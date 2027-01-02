@@ -403,3 +403,12 @@ Glosten–Milgrom: $A=E[V\mid\text{nákup}]$, $B=E[V\mid\text{prodej}]$, spread 
 5. **Common-value aukce a GM:** Milgrom & Weber (1982) „A theory of auctions and competitive bidding“ (Econometrica), Wilson (1977) **[Z PAMĚTI – ověřit]**; formální důkaz analogie ask = nabídka v aukci.
 6. **Optimální zastavení s funding costs** (perp): Longstaff & Schwartz (2001) „Valuing American options by simulation“ (RFS) **[Z PAMĚTI – ověřit]** jako metoda pro numerickou hranici zastavení.
 7. **Empirie:** velikost „prokletí vítěze“ u výběru strategií (Harvey–Liu a kol., viz kap. 09).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Velikost pozice|Velikost pozice]] · [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/09-statistika-preuceni|09 Statistika backtestů a přeučení]] · [[knihovna/kvant/11-stochasticky-pocet|11 Stochastický počet a statistický aparát]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje:** [[knihovna/v7-poznatky-zscored|v7 Poznatky ze série TikTok @zscored (17. 12. 2026)]] · [[knihovna/kvant/03-asymetricka-informace|03 Asymetrická informace a adverse selection]]
+- **Zmiňuje ji:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

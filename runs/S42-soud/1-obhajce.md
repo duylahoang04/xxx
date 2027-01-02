@@ -44,3 +44,12 @@ Přísná verze je spíš proti strategii: kdo v minutě vstupu dosáhne +1R, sk
 - Kritérium 1: t < 2, nebo záporný průměr v některém období, nebo kladný nejvýš jeden trh. Pak konec bez dalších variant.
 - NQ v přísné verzi od 2019: čistý Sharpe < 0,5 nebo při 2× nákladech < 0,3.
 - Společně se S14f: rozdíl Sharpe ≤ 0, nebo šance na FTMO vyšší o méně než 3 p. b.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S42|S42]]
+- **Témata:** [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/SP500|SP500]]
+- **Stejný soud:** [[runs/S42-soud/1-zalobce|S42-soud: 1-zalobce]] · [[runs/S42-soud/podklady|S42-soud: podklady]] · [[runs/S42-soud/verdikt|S42-soud: verdikt]]
+- **Zmiňuje:** [[knihovna/neoverene/REGISTR|Registr neověřených zdrojů]] · [[docs/test-s10|Test S10: ORB + velký noční gap na NQ – NEPROŠLA (2 ze 6 kritérií)]] · [[docs/ftmo-spready|Spready FTMO z internetu (21. 12. 2026, 11:55 SEČ) – ODHAD, ne…]] · [[docs/POSTUP|Postup: co jsme udělali a jak jsme k tomu došli]] · [[docs/test-s14b|Test S14b: „pásmo šumu“ NQ + ES, velikost pro FTMO – NEPROŠLA (7 z…]] · [[docs/test-s24|Test S24: S14f na Dow (YM) a Russell 2000 (RTY) – NEPROŠLA (21. 12.…]]
+<!-- /souvisi -->

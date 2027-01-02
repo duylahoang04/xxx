@@ -28,3 +28,12 @@ FTMO −0,8 p. b. Předpověď „Sharpe klesne“ se nesplnila: pravidlo **nic 
 1. Velikost podle síly dne je **první vylepšení, které prošlo na nezávislém vzorku** (IS) s p < 0,001. Pořád ale nestačí na laťku náhody projektu.
 2. Pravidla se nepřelaďují. Další krok: holdout se neotevírá. Variantu A sledovat v paper tradingu jako stín (bez nového testu na stejných datech).
 3. N = 116 (efektivní).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14c|S14c]]
+- **Témata:** [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]]
+- **Zmiňuje:** [[docs/strategie-s14c-prereg|S14c předregistrace: S14 + velikost podle síly dne, dny zpráv,…]] · [[journal/chyby|Deník chyb]]
+- **Zmiňuje ji:** [[runs/S14d-soud/podklady|S14d-soud: podklady]]
+<!-- /souvisi -->

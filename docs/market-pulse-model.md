@@ -33,3 +33,9 @@ Podle let není lepší vždy: 2021 prohrál s historií 5 let a 2026 těsně s 
 
 **Pro bota:** `pro_otazku("NQ-ES", -5, 5)` vrátí 201 hodnot distribuční funkce. Před ostrým použitím: přečíst na Metaculus přesné znění výpočtu, spustit `stahni`
 a budoucí dny výsledků firem doplnit do `vysledky_firem.csv` (SEC zná jen minulé).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]]
+<!-- /souvisi -->

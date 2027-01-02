@@ -45,3 +45,9 @@ Výstup u každé: (a) pevně 2R, (b) „silný běh“: po 2R posuvný stop 1R 
 - Vítěz: Wilsonova dolní mez úspěšnosti > hranice zisku při 2R po nákladech, OOS čistý zisk > 0, deflated Sharpe > 0,95 při N = 32, permutační test p < 0,05.
 - Pro Duye: úspěšnost, zisk na obchod (bps a R), profit factor, Sharpe, max propad, nejhorší den/týden, počet obchodů za měsíc,
   pravděpodobnost projití HyroTrader 2-Step a 1-Step (Monte Carlo 100 000 cest).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/VWAP|VWAP]] · [[Mapa/Pojmy/Zprávy a události|Zprávy a události]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+<!-- /souvisi -->

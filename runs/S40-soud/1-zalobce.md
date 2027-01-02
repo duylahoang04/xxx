@@ -11,3 +11,11 @@ Největší riziko: vývoj 2010–2019 stojí na reforecastu, který tehdy nikdo
 9. Náklady o půlnoci UTC jsou neměřené, při 10 bp Sharpe 0,24.
 Uznává: v kódu pohled do budoucnosti nenašel; p posunů 0,0058; hrubé t 2,36.
 Povinné: otisky dat a kódu, kontrola úplnosti, čas vydání běhu, test na 3 členech, zápis 7 variant, přiznat 1 a 2, kritérium bez nejlepšího roku.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S40|S40]]
+- **Stejný soud:** [[runs/S40-soud/podklady|S40-soud: podklady]]
+- **Zmiňuje ji:** [[docs/strategie-s40-prereg|Předregistrace S40: předpověď počasí a zemní plyn, 22. 12. 2026]]
+<!-- /souvisi -->

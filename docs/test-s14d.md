@@ -23,3 +23,12 @@ zdrojem výhody (Býk: OOS 1,21 vs. 0,80, max DD poloviční) nebo jen omezuje o
 
 **Rozhodnutí:** stop (trailing přes VWAP/pásmo) zůstává jako pojistka (poloviční propad). A2 nejde na holdout; varianta A běží dál jen
 jako stín v paper tradingu. Další otevřená otázka (bez testu): omezit počet vstupů za den — zapsat jako hypotézu, nezkoušet na stejných datech.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14d|S14d]]
+- **Témata:** [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]]
+- **Zmiňuje:** [[docs/strategie-s14d-prereg|S14d předregistrace: D = S14 bez posuvného stopu, A2 = varianta A s…]] · [[runs/S14d-soud/verdikt|S14d-soud: verdikt]] · [[runs/S14d-soud/audit-po-testu|S14d-soud: audit-po-testu]] · [[runs/S14d-soud/byk|S14d-soud: byk]] · [[runs/S14d-soud/dablu-advokat|S14d-soud: dablu-advokat]]
+- **Zmiňuje ji:** [[runs/S14e-soud/podklady|S14e-soud: podklady]]
+<!-- /souvisi -->

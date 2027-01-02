@@ -58,3 +58,12 @@ Nucený účastník: dealeři musí zajišťovat hned a za každou cenu. Platí 
 | Obrat během dne při vysoké gammě | Studie ho vidí, ale zmizí asi do hodiny a pohyby jsou malé. S26 podobný obrat zabily náklady. |
 | GEX jako filtr S14f | Další ladění S14f na viděných datech. V S25 obyčejný filtr volatility výsledek zhoršil (1,13 vs 1,33). |
 | Noční drift 2–3 h ráno | Autoři z NY Fed v 7/2026 píšou, že v letech 2021–25 [zmizel](https://libertystreeteconomics.newyorkfed.org/2026/07/the-disappearing-overnight-drift/). |
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S27|S27]]
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Swap a držení přes noc|Swap a držení přes noc]]
+- **Zmiňuje:** [[docs/test-s27|Test S27: obrat po dni se zápornou gammou dealerů (NQ), 22. 12. 2026]] · [[docs/strategie-s27-prereg|Předregistrace S27: obrat po dni s nízkou gammou dealerů (NQ), 22.…]]
+- **Zmiňuje ji:** [[runs/S27-soud/podklady|S27-soud: podklady]]
+<!-- /souvisi -->

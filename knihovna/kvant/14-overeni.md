@@ -317,3 +317,11 @@ Nesrovnalosti a překlepy: ZMA výtah měl $\eta$ místo $\eta^2$ (potvrzeno jak
 | „1M: nástroje nepomohly“ | | text závěru ano, Tab. 10 SVCJ-calm −2,20 → −1,01 | OPRAVENO (upřesněno) |
 
 Nesrovnalosti mezi autory: Hagan (A.65) vs (2.17a) (Obłój, pozn. 4); Hagan–Woodward vs Hagan/Berestycki pro $\nu=0$; 2112.06807 si v závěru protiřečí s vlastní Tab. 10; G–J vynechává $e^{-k}$ u $\partial^2C/\partial K^2$. Autoři studií byli doplněni (Alexander–Deng–Feng–Wan; Matic–Packham–Härdle).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Paper trading|Paper trading]] · [[Mapa/Pojmy/Velikost pozice|Velikost pozice]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/13-opce-vol-surface|13 Opce, volatilitní plocha, SABR/SVI a inventářové riziko opčního…]] · [[knihovna/kvant/15-krypto-mikrostruktura|15 Krypto mikrostruktura: perpetuals, likvidace, ADL a cenové…]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje ji:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

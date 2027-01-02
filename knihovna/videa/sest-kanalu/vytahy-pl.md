@@ -28,3 +28,9 @@ NIC KONKRÉTNÍHO + Video je o globální makrostrategii George Soros a jeho spe
 * **NIC KONKRÉTNÍHO** + Video je obecný profil o investiční strategii Setha Klarmana a jeho fondu Baupost Group se zaměřením na dluhopisy v úpadku (distressed securities).
 ### Bill Ackman’s Investment Strategy Explained (BP4sB1DsAQg)
 NIC KONKRÉTNÍHO. Video se zabývá nesrozumitelným povídáním, hudbou a útržky rozhovorů bez jakýchkoliv obchodních pravidel, strategií nebo finančních dat.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Patří k:** [[docs/videa-6-kanalu|6 YouTube kanálů: co nám pomůže (21. 12. 2026)]]
+<!-- /souvisi -->

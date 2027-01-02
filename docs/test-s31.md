@@ -35,3 +35,11 @@ Rozdíl Sharpe S30 − S14f +0,05, 90% interval −0,13 až +0,22; od 2019 +0,01
 1. Podle rozhodnutí zapsaného předem **S30 nenahradí S14f**. Stín v paperu běží dál jen pro kontrolu. Váhy se nepřelaďují.
 2. Závěr auditu „S30 je horší v 6 z 6“ stál na odhadu díry ze sousedních trhů. Skutečný DAX si v těch letech vedl líp než Francie a Británie. Správně je: **S30 a S14f vycházejí nastejno**.
 3. DAX je slabá, ale skutečně nezávislá stopa (korelace 0,07). Na pomoc portfoliu je malá: S30 má o něco méně ztrátových měsíců a jinak nic měřitelného.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S31|S31]]
+- **Témata:** [[Mapa/Pojmy/DAX|DAX]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Korelace|Korelace]]
+- **Zmiňuje ji:** [[docs/test-s29|Test S29: pásmo šumu na DAX a dalších indexech (22. 12. 2026)]] · [[docs/test-s30|Test S30: „Frankfurt + New York“, nový model s pravidly rizika (22.…]]
+<!-- /souvisi -->

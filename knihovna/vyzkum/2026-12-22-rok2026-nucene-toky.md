@@ -103,3 +103,9 @@ Data: denní zlato a ropa od 2000 (zdarma: Stooq/Yahoo/EIA); náklady FTMO swapy
 4. K1 (FOMC noc) – lze testovat zdarma, ale statisticky málo událostí (~120 od 2011); i kladný výsledek nedosáhne deflated Sharpe významnosti → doporučuji jen jako doplněk, ne jako druhou strategii.
 5. Pro ECB, makro zprávy (NFP/CPI), opční expirace na GER40/UK100 nebyla nalezena žádná použitelná studie z 2026; GER40 (ECB, Eurex expirace) zůstává nepokrytý.
 6. Čísla z oddílu K1/K3 označená ODHAD nejsou ze zdroje.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Zprávy a události|Zprávy a události]] · [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Opce|Opce]]
+<!-- /souvisi -->

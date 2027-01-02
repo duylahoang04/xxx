@@ -60,3 +60,11 @@ Moje slabiny: (1) bez čísel po 2015; (2) Sharpe táhne vol; (3) Threshold sign
 
 ## Hloubka čtení
 Celý hlavní text a Příl. A–C; příloha D (robustnost) jen nadpisy. Čísla z tab. 1, 3, 4, 5, 6 přečtena přímo.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Paper trading|Paper trading]] · [[Mapa/Pojmy/Převažování portfolií|Převažování portfolií]]
+- **Zmiňuje:** [[docs/rychle-kontroly-nq|4 hrubé kontroly na NQ (18. 12. 2026)]]
+- **Zmiňuje ji:** [[docs/replikace-nber-prevazovani|Replikace NBER w33554 (převažování 60/40) na ES + ZN – 18. 12. 2026]] · [[docs/strategie-s12-prereg|S12 předregistrace (ZAMČENO po soudu 18. 12. 2026): převažování…]] · [[runs/S12-navrh/1-zalobce|S12-navrh: 1-zalobce]] · [[runs/S12-navrh/podklady|S12-navrh: podklady]] · [[runs/S13v2/1-zalobce|S13v2: 1-zalobce]]
+<!-- /souvisi -->

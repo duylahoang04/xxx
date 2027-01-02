@@ -26,3 +26,9 @@ Zde je podrobné shrnutí a analýza videa z pozice kritického kvantitativního
 
 ### 5. Co autor prodává nebo propaguje
 * **Propagace:** Autor odkazuje na projekt **Clark** (resp. **Clark.cz/education**), kde prezentuje vzdělávání a ukazuje, že oni sami v Clark obchodují top 50 coinů (08:35, 08:50).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]]
+<!-- /souvisi -->

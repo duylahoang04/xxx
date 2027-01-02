@@ -21,3 +21,10 @@
 
 ## 4. Fundovaný účet (červen)
 - Jeden challenge. Projde → škálovat k 10 účtům. Neprojde → hypotéza neplatí.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Order flow|Order flow]]
+- **Zmiňuje ji:** [[docs/slepa-mista|Registr slepých míst]]
+<!-- /souvisi -->

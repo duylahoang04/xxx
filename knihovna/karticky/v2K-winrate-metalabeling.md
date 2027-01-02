@@ -15,3 +15,9 @@ Neočekávaný objem, OI a likvidace souvisí se stejnodenní volatilitou (R² 0
 
 ## Závěr K
 Win rate se dá zvednout filtrem, ale typicky o pár p.b. a riziko je, že klesne očekávaný zisk. Měřit **očekávání na obchod po nákladech**, ne win rate samotný.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Funding a perpetuals|Funding a perpetuals]] · [[Mapa/Pojmy/Volatilita|Volatilita]]
+<!-- /souvisi -->

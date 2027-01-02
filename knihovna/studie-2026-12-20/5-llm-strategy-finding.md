@@ -40,3 +40,9 @@ GPT-4o přečte 11 výzkumných dokumentů a vyrobí 100 „semínkových alf" (
 
 ## 6) Míra přečtení
 Celý text (1143 řádků) včetně příloh A.1–A.8, algoritmů, promptů a tabulek 1–11. Obrázky (Obr. 1–4, křivka výnosu) jen v textové extrakci – nevidím je. Odkazy v seznamu literatury a GitHub kód nečteny.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/AI agenti|AI agenti]] · [[Mapa/Pojmy/Režim trhu|Režim trhu]] · [[Mapa/Pojmy/Strojové učení|Strojové učení]]
+<!-- /souvisi -->

@@ -110,3 +110,11 @@ Doporučení: pro K1 stáhnout HistData GRXEUR 2010–2026 (≈ 16 zip souborů 
 
 ## Postup (POSTUP.md – podklady)
 Dotazy: OpenAlex `filter=publication_year:2026,title_and_abstract.search:` pro ~60 frází (intraday momentum, opening auction, noise area, DAX, Nikkei 225, Hang Seng, FTSE 100, Euro Stoxx, TOPIX, Eurex, 0DTE, GEX, overnight, pre-announcement drift, prop firm challenge, ORB…); abstrakty z OpenAlex a z `api.crossref.org/works/<DOI>`; arXiv q-fin.* za 2026 (kontrola klíčových slov); PDF: Klinger (Zenodo records/25252522, čteno), Kurth (arXiv 2607.01550, částečně). Zamítnuto: SSRN stránky (403, neobcházeno), stooq/Yahoo/Dukascopy (omezení sítě), arXiv výsledky na téma Evropa/Asie intradenně: žádné.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/DAX|DAX]] · [[Mapa/Pojmy/Asijské trhy|Asijské trhy]] · [[Mapa/Pojmy/Opce|Opce]]
+- **Zmiňuje:** [[docs/ftmo-spready|Spready FTMO z internetu (21. 12. 2026, 11:55 SEČ) – ODHAD, ne…]] · [[docs/POSTUP|Postup: co jsme udělali a jak jsme k tomu došli]]
+- **Zmiňuje ji:** [[knihovna/vyzkum/2026-12-22-s29-zdroj-penez-a-skladani|Zdroj peněz (DAX a domácí seance) + skládání nastavení – jen…]]
+<!-- /souvisi -->

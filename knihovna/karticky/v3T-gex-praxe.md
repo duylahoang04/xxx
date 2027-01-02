@@ -17,3 +17,10 @@ GEX chyba 30–50 % (tvrzení); rámec 3 ze 4 (gamma, vega, risk reversal, term 
 
 ## Závěr T
 GEX zůstává hypotézou. Vylepšení: místo prostého znaménka testovat **4 režimy (GEX × DOOD)** a „gamma blízko nuly = menší pozice".
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Režim trhu|Režim trhu]] · [[Mapa/Pojmy/Volatilita|Volatilita]]
+- **Zmiňuje ji:** [[knihovna/kvant/13-opce-vol-surface|13 Opce, volatilitní plocha, SABR/SVI a inventářové riziko opčního…]] · [[knihovna/v5-manual-nastroju|Manuál nástrojů order flow a option flow (BTC, Nasdaq, S&P 500)]] · [[runs/S27-soud/podklady|S27-soud: podklady]]
+<!-- /souvisi -->

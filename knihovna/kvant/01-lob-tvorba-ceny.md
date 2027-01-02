@@ -246,3 +246,12 @@ $$\boxed{\ \langle S\rangle=c\,\sigma_1,\qquad c=\frac{2\hat\lambda\,b'}{\sqrt a
 4. Huang–Lehalle–Rosenbaum (2015) *Queue-reactive model* – intenzity závislé na stavu fronty (oprava hlavního omezení CST).
 5. Velký vs. malý tick: jak tick mění dynamiku (Dayri–Rosenbaum, „uncertainty zones“).
 6. Doplnit volně dostupnou učebnici: Bouchaud, Bonart, Donier, Gould (2018) *Trades, Quotes and Prices* (ověřit legální volnou verzi) a Cartea–Jaimungal–Penalva (ověřit dostupnost).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Kniha příkazů|Kniha příkazů]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/02-propagator-pamet|02 Propagátor, dlouhá paměť toku příkazů a efektivita trhu]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje:** [[knihovna/karticky/cont-2014|Cont, Kukanov, Stoikov (2014) – The Price Impact of Order Book Events]]
+- **Zmiňuje ji:** [[knihovna/kvant/09-statistika-preuceni|09 Statistika backtestů a přeučení]] · [[knihovna/kvant/19-ml-lob-validace|19 Strojové učení na limitní knize: co z publikovaných čísel platí]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

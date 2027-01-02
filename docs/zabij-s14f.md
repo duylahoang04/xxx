@@ -20,3 +20,11 @@ S14f se nedá zabít náklady do ~3× (2019+), zpožděním, sousedními paramet
 dní – nesmí se vynechávat dny; (2) **kvalita plnění**: když se plní systematicky za horší cenu (celá minuta proti nám), výhoda zmizí.
 → Na FTMO změřit nejen spread US100, ale i skutečný skluz tržních příkazů v 10:00–15:30 ET; laťka: celkem ≤ ~3× náš model
 (≈ 1,1 bodu na stranu včetně spreadu).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14f|S14f]]
+- **Témata:** [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Zmiňuje ji:** [[docs/challenge-2026|Kdyby challenge začala v lednu 2026 (Duy 23. 12. 2026 3:33)]] · [[docs/plan-challenge|Plán FTMO challenge se S14f (23. 12. 2026)]] · [[docs/sebereflexe-2026-12-21|Sebereflexe 21. 12. 2026: co děláme špatně a co musíme udělat (Duy…]] · [[runs/S33/podklady|S33: podklady]]
+<!-- /souvisi -->

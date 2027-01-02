@@ -11,3 +11,12 @@ Povinné úpravy:
 7. DSR pro N = 116, 150, 500; rozhoduje N = 150.
 Zdroj peněz: A protistrana pojmenovaná, data ji potvrzují částečně – na test stačí; B slabá hypotéza (long prémie, slábne); C žádný.
 C zůstává v N, testuje se jako odpověď na Duyovu otázku, hlásit úspěšnost, výhra/ztráta, počet spuštění stopu, rozdíl FTMO.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14c|S14c]]
+- **Témata:** [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/Zprávy a události|Zprávy a události]]
+- **Stejný soud:** [[runs/S14c-soud/1-obhajce|S14c-soud: 1-obhajce]] · [[runs/S14c-soud/1-zalobce|S14c-soud: 1-zalobce]] · [[runs/S14c-soud/podklady|S14c-soud: podklady]]
+- **Zmiňuje ji:** [[runs/S14d-soud/podklady|S14d-soud: podklady]]
+<!-- /souvisi -->

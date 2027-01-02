@@ -27,3 +27,11 @@ Vady kontrolního skriptu (nemění výsledek): třetiny predikce z celého OOS 
 - ER denní seance NQ (RTH, 5m) je skoro nepředvídatelný: autokorelace −0,07 (lag 1), 0,00 (lag 5); po efektivním dni spíš chop.
 - Z 12 „režimových“ vstupů jde předpovědět hlavně zítřejší volatilita, ne trend vs chop.
 - Kaufmanův ER a variance ratio (Lo & MacKinlay 1988) jsou legitimní míry; původ ER zatím jen z paměti.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Deflated Sharpe|Deflated Sharpe]]
+- **Stejný soud:** [[runs/ER-zdroj/1-obhajce|ER-zdroj: 1-obhajce]] · [[runs/ER-zdroj/1-zalobce|ER-zdroj: 1-zalobce]]
+- **Zmiňuje:** [[runs/ER-zdroj/podklady|ER-zdroj: podklady]] · [[docs/test-s14|Test S14: intradenní momentum „pásmo šumu“ na NQ – NEPROŠLA (6 z…]] · [[docs/POSTUP|Postup: co jsme udělali a jak jsme k tomu došli]] · [[journal/chyby|Deník chyb]]
+<!-- /souvisi -->

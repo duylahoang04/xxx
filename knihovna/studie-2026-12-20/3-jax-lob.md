@@ -47,3 +47,9 @@ obchodování se netvrdí. Článek je krátká ukázka (workshop styl), ne hoto
 
 ## 6) Míra přečtení
 Přečteno celé: 585 řádků textu (Abstrakt, Sekce 1–7, tabulky 1–6, popisy Obr. 1–4, reference). Obrázky 3 a 4 jen z titulků (čísla kroků/s jsou ze Sekce 1). Nic nebylo ověřováno mimo text článku.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Zprávy a události|Zprávy a události]] · [[Mapa/Pojmy/Kniha příkazů|Kniha příkazů]] · [[Mapa/Pojmy/AI agenti|AI agenti]]
+<!-- /souvisi -->

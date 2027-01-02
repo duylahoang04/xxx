@@ -31,3 +31,9 @@ Video popisuje každodenní pracovní rutinu investičního analytika v long/sho
 ### What Traders Actually Do (2s_C0munebg)
 NIC KONKRÉTNÍHO + 1 věta o čem je. 
 Video vysvětluje rozdíly mezi rolemi a způsoby vydělávání peněz obchodníků v hedgeových fondech, investičních bankách a high-frequency trading firmách.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Patří k:** [[docs/videa-6-kanalu|6 YouTube kanálů: co nám pomůže (21. 12. 2026)]]
+<!-- /souvisi -->

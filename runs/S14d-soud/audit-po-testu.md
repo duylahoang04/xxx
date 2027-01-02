@@ -19,3 +19,13 @@ Drobnosti (nemění verdikt):
 - MC počítá denní limit 3 % z kapitálu na začátku dne; ověřit proti pravidlům FTMO (`docs/ftmo-pravidla-2step-swing.md`).
 - DSR s rozptylem 1/T (ODHAD, označeno v kódu).
 - Tvrzení soudu „Sharpe nezávisí na velikosti“ platí jen pro konstantu c; násobky podle síly dne Sharpe mění (IS +0,42). Zlepšení je uvnitř vzorku (prahy z IS).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14d|S14d]]
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Stejný soud:** [[runs/S14d-soud/1-obhajce|S14d-soud: 1-obhajce]] · [[runs/S14d-soud/1-zalobce|S14d-soud: 1-zalobce]] · [[runs/S14d-soud/byk|S14d-soud: byk]] · [[runs/S14d-soud/dablu-advokat|S14d-soud: dablu-advokat]] · [[runs/S14d-soud/podklady|S14d-soud: podklady]] · [[runs/S14d-soud/verdikt|S14d-soud: verdikt]]
+- **Zmiňuje:** [[docs/ftmo-pravidla-2step-swing|FTMO 2-Step Swing: oficiální pravidla (ověřeno 18. 12. 2026, 22:55…]]
+- **Zmiňuje ji:** [[docs/test-s14d|Test S14d: bez stopu (D) a opravená velikost podle síly dne (A2) —…]]
+<!-- /souvisi -->

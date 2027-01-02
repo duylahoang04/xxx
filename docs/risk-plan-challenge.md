@@ -52,3 +52,12 @@ S14f 0,86, korelace 0,19, stejné riziko, 0,75 % vol, stop −1,5 %, první poku
 - Sharpe 0,86 je ODHAD po zveřejnění studie a nákladech. Bez výhody žádné nastavení nepomůže.
 - Stop se počítá na celý den, S14f mívá 1,45 obchodu na aktivní den; pauza −6 % a týdenní stop v těchto číslech nejsou (týdenní −4 % při 1,00 % vol šanci neubral, přepočet risk manažera).
 - „Bez limitu“ předpokládá, že výhoda vydrží roky.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14f|S14f]]
+- **Témata:** [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]]
+- **Zmiňuje:** [[docs/pravidla-rizika-s30|Pravidla rizika pro FTMO 2-Step Swing 100k (návrh, 22. 12. 2026)]]
+- **Zmiňuje ji:** [[agenti/nastaveni/Riziko|Riziko]] · [[agenti/strategie/S14f QQQ|S14f na QQQ]] · [[agenti/strategie/S14f|S14f (pásmo šumu, Nasdaq)]] · [[docs/challenge-do-roka|Jak projít FTMO 2-Step do roka s > 50 % (21. 12. 2026) – ODHAD,…]] · [[docs/plan-challenge|Plán FTMO challenge se S14f (23. 12. 2026)]]
+<!-- /souvisi -->

@@ -69,3 +69,11 @@ paka = min(4, 0.0179 / s)                    # stejná vol open->close jako dne�
 ```
 `minuty` = minutové bary s indexem UTC a sloupci o, h, l, c, aspoň 500 plných seancí před daným dnem (jinak vrátí NaN).
 Testy: 18 prošlo. Přepsání, posunutí ani smazání dat od 9:30 daného dne předpověď nezmění; změna včerejška ano.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Zlato|Zlato]] · [[Mapa/Pojmy/SP500|SP500]]
+- **Zmiňuje:** [[knihovna/vyzkum/2026-12-22-rok2026-ml-ai|Rok 2026: strojové učení a AI pro predikci výnosů a volatility…]]
+- **Zmiňuje ji:** [[docs/test-sv1-videa|Test SV1: strategie z videí od Duye (22. 12. 2026) – nic neprošlo,…]] · [[knihovna/neoverene/N19-giskegjerde-10-signalu|N19: TikTok @williamgiskegjerde0, „I tested 10 famous trading…]] · [[knihovna/vyzkum/2026-12-22-doplnek-oponent|Doplněk k S14f – téma OPONENT (útok + řešení mimo zajeté koleje) –…]] · [[knihovna/vyzkum/2026-12-23-presny-predpovidac|Jak postavit přesného předpovídače (23. 12. 2026, zadal Duy 3:48)]] · [[runs/KRONOS-soud/1-obhajce|KRONOS-soud: 1-obhajce]]
+<!-- /souvisi -->

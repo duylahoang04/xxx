@@ -15,3 +15,10 @@ Hyperliquid, 26 dní. Pokles hloubky > 30 % za 12 h = varování; pro BTC skoro 
 
 ## Závěr L
 Žádný směrový signál. Pravidla rizika: po likvidační kaskádě snížit velikost; měřit hloubku knihy před vstupem.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Hawkesův proces|Hawkesův proces]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+- **Zmiňuje ji:** [[knihovna/kvant/06-hawkes|06 Hawkesovy procesy v toku příkazů]]
+<!-- /souvisi -->

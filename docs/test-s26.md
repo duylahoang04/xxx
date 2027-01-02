@@ -37,3 +37,12 @@ Podle předregistrace se žádné varianty nezkouší (cíl protilehlá hrana, j
 Import `ftmo_soulad_s14f` přepsal `OOS_END` na 11/2026, takže se načetl i holdout NQ 12/2025–11/2026. Ten už byl spotřebovaný testem S14f.
 Do žádného kritéria nevstoupil, protože OOS i IS se filtrují podle data. Rok 2026 jsme smazali z výsledků a kód opravili
 (`S.OOS_END` se nastaví po importech).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S26|S26]]
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Stop-loss|Stop-loss]]
+- **Zmiňuje:** [[docs/strategie-s26-prereg|Předregistrace S26: návrat do value area po neúspěšném průrazu (NQ…]] · [[journal/chyby|Deník chyb]]
+- **Zmiňuje ji:** [[docs/videa-6-kanalu|6 YouTube kanálů: co nám pomůže (21. 12. 2026)]] · [[runs/S27-soud/podklady|S27-soud: podklady]]
+<!-- /souvisi -->

@@ -6,3 +6,11 @@ Největší riziko: jsme na straně, která podle studie po nákladech prodělá
 4. K7 odměňuje větší riziko. → součet přeškálován na volatilitu S14f.
 5. Náklady jsou odhad, bid ceny. → spread změřen v minutách vstupu a výstupu (HistData tick 10/2026), sedí s modelem. FTMO spread změřený není.
 6. Zóny a verze S14f. → doplněno. Vážný look-ahead nenalezen, časová pásma v pořádku.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S28|S28]]
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+- **Stejný soud:** [[runs/S28-soud/1-obhajce|S28-soud: 1-obhajce]] · [[runs/S28-soud/podklady|S28-soud: podklady]]
+<!-- /souvisi -->

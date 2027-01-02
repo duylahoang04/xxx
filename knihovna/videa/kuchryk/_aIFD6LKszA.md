@@ -37,3 +37,9 @@ Jako kritický kvantitativní analytik přináším shrnutí dostupných faktů 
 ### (5) Co autor prodává nebo propaguje
 * **01:07–01:13** – Propagace projektu / komunity **Fundedmind Core X** (viděno na logu a grafice v časech **01:07–01:13** a **01:23**).
 * **02:45–02:49** – Propagace YouTube kanálu / organizace **ClarQ Investments** (vizuálně zobrazeno na závěrečné obrazovce v čase **02:45–02:49**).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Monte Carlo|Monte Carlo]]
+<!-- /souvisi -->

@@ -18,3 +18,11 @@ Filtr vyřadil 30 % rozhodnutí s pozicí (0,65 vs 0,85 obchodu/den). Bootstrap 
 Potvrzení S&P pomáhalo ve starších letech (méně falešných průlomů, levnější při vyšších nákladech), ale v posledních 3 letech ubralo
 nejlepší dny Nasdaqu (tech rally, kdy S&P zaostával). Celkově nepomáhá a sníží šanci na challenge. Kritéria 1, 2, 4 ✗.
 Další filtry (VIX, dluhopisy, jen) se podle soudu nezkouší – každý je další pokus a laťka náhody už je Sharpe ~1,0.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S21|S21]]
+- **Témata:** [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+- **Zmiňuje:** [[docs/strategie-s21-prereg|S21 předregistrace: S14f s potvrzením S&P 500 (ES) – filtr bez…]]
+<!-- /souvisi -->

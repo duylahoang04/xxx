@@ -41,3 +41,9 @@ prodejců kurzů, diskrečního tradingu a prop firem.
 Nepřímo ano: ukazuje směr, který jsme ještě nezkusili – **portfolio několika jednoduchých, nekorelovaných strategií**
 (trend + breakout + mean reversion, long + short) místo hledání jedné „zázračné“. Návrh dalšího testu (po OK Duye
 a soudu): portfolio S14 (pásmo šumu, nejlepší dosud) + 2–3 jednoduché nekorelované strategie z bodu 3 na koši trhů, které FTMO nabízí, verdikt podle Sharpe **portfolia** po nákladech.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/Momentum|Momentum]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]]
+<!-- /souvisi -->

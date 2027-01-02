@@ -243,3 +243,11 @@ parametr $k$ musí být odhadnut na datech burzy (ne z těchto prací).
 4. **Priorita fronty a latence v MM**: Moallemi & Yuan (2017) *A model for queue position valuation in a limit order book* **[Z PAMĚTI – ověřit; cyklus 4 nehledáno]**; Huang, Lehalle, Rosenbaum (2015) *Simulating and analyzing order book data: the queue-reactive model* (arXiv 1312.0563 [OVĚŘENO cyklus 4: arXiv API, název souhlasí; časopis JASA neověřen]).
 5. **MM v kryptu / perpetuálech**: empirické studie fill-rate a adverse selection na krypto burzách (hledat arXiv q-fin.TR) – zatím nic nečteno.
 6. **Převod $\gamma\leftrightarrow\phi$** mezi CARA a kvadratickou penalizací (Cartea–Jaimungal–Penalva, kap. o MM – kniha nepoužita; hledat volný ekvivalent).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Latence|Latence]] · [[Mapa/Pojmy/Kniha příkazů|Kniha příkazů]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/03-asymetricka-informace|03 Asymetrická informace a adverse selection]] · [[knihovna/kvant/05-optimalni-exekuce|05 Optimální exekuce a metapříkazy]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje ji:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

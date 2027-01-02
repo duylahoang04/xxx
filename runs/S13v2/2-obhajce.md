@@ -30,3 +30,12 @@ Co NEUZNÁVÁM: že je to „nulový signál“. Hrubý Sharpe je kladný ve vš
 ## 4. Stop pravidlo
 - Selže libovolné kritérium 1–8 → S13 **uzavřena**, žádné v3, žádné „ještě jedno okno“. Zapsat do journal/chyby.md a docs/POSTUP.md.
 - Cena: skript pár sekund, 0 Kč. Před během zapsat očekávání: ~15–25 % šance (ODHAD), takže výchozí závěr je „převažování uzavřeno“.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S13v2|S13v2]]
+- **Témata:** [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Přeučení|Přeučení]]
+- **Stejný soud:** [[runs/S13v2/1-obhajce|S13v2: 1-obhajce]] · [[runs/S13v2/1-zalobce|S13v2: 1-zalobce]] · [[runs/S13v2/2-zalobce|S13v2: 2-zalobce]] · [[runs/S13v2/podklady|S13v2: podklady]] · [[runs/S13v2/verdikt|S13v2: verdikt]]
+- **Zmiňuje:** [[docs/test-s13|S13 výsledek (18. 12. 2026): převažování jen během seance na ES –…]] · [[docs/test-s12|S12 výsledek (18. 12. 2026): převažování 60/40 na US500 CFD –…]] · [[journal/chyby|Deník chyb]] · [[docs/POSTUP|Postup: co jsme udělali a jak jsme k tomu došli]]
+<!-- /souvisi -->

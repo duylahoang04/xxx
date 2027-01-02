@@ -18,3 +18,11 @@
 - OOS horní vs dolní třetina predikce: ER zítra 0,136 vs 0,126; |pohyb| zítra 107 vs 77 bp (hlavně vyšší volatilita).
 - Jeho vlastní celé období: model zlepšil Sharpe jen o +0,01 (1,42 → 1,43). Zlepšení 0,87 → 1,24 je na ~1,5 roku (SE Sharpe ≈ 0,8).
 - Projekt: N = 141 pokusů; FTMO 2-Step Swing / Futures (denní limit 3 %, futures bez přenocování). Holdout 12/2025+ zamčen – jeho OOS období 2025–26 se s ním překrývá, nesmíme ho použít.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Holdout|Holdout]]
+- **Stejný soud:** [[runs/ER-zdroj/1-obhajce|ER-zdroj: 1-obhajce]] · [[runs/ER-zdroj/1-zalobce|ER-zdroj: 1-zalobce]] · [[runs/ER-zdroj/verdikt|ER-zdroj: verdikt]]
+- **Zmiňuje ji:** [[runs/ER-zdroj/1-obhajce|ER-zdroj: 1-obhajce]] · [[runs/ER-zdroj/1-zalobce|ER-zdroj: 1-zalobce]] · [[runs/ER-zdroj/verdikt|ER-zdroj: verdikt]]
+<!-- /souvisi -->

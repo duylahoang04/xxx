@@ -71,3 +71,10 @@ ex post; tisíce stejně disciplinovaných traderů zmizely a nikdo o nich nepí
 2. Pro FTMO platí hlavně: malé fixní riziko na obchod, tvrdý denní/celkový stop v kódu, žádné averagování, žádné 5:1 sny.
 3. Nic z toho není signál, jen rámec rizika; jejich výnosy nelze kopírovat, protože neznáme mrtvé fondy.
 4. Mezery: Thorp 2006 (503), Dalio Principles, Market Wizards a Lost Tree přepis nebyly načteny z primárního zdroje – nutno doplnit; nic placeného jsem nepoužil.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Velikost pozice|Velikost pozice]] · [[Mapa/Pojmy/Korelace|Korelace]] · [[Mapa/Pojmy/SP500|SP500]]
+- **Zmiňuje ji:** [[knihovna/risk-management/0-souhrn|Risk management: souhrn a návrh pravidel pro FTMO (21. 12. 2026)]]
+<!-- /souvisi -->

@@ -31,3 +31,10 @@ Swapy FTMO (https://ftmo.com/wp-json/ftmo/symbols, 21. 12. 2026; přepočet na %
 AUD/JPY long +1,51 % (short −5,06 %), GBP/JPY long +0,90 %, USD/JPY long +0,42 %, NZD/JPY long +0,32 %, USD/MXN short +0,13 %,
 AUD/USD long −1,60 %, NZD/USD long −2,83 %. FTMO tedy z úrokového rozdílu vyplácí nanejvýš ~1,5 %/rok (u USD/MXN skoro nic).
 Při vol měn ~10 %/rok (ODHAD) to dává Sharpe řádově ~0,1 před spreadem → **carry na FTMO zamítnut bez testu**.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Swap a držení přes noc|Swap a držení přes noc]] · [[Mapa/Pojmy/Momentum|Momentum]]
+- **Zmiňuje:** [[knihovna/vyzkum/2026-12-18-t4-rizikove-premie|T4: Rizikové prémie obchodovatelné u FTMO (FX carry, komoditní…]]
+<!-- /souvisi -->

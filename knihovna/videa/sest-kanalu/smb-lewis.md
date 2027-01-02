@@ -22,3 +22,9 @@ Jiné kandidáty jsem zamítl: 5denní průraz na futures s kreditními spready 
 
 ## 4) Marketing / neověřitelné
 Většina videí SMB (cca 60 z ~95) je „NIC KONKRÉTNÍHO“ nebo rozbor jednoho obchodu; tvrzení „25 tis. USD za měsíc“ je ústní. Polymarket boti nejdou na FTMO. Lewisovy „32 agentů“, „self-improving agent“, Bittensor výzva (+20 %, vlastní token) a kopírovací prompty jsou bez ověřených výsledků. SMB kurz stojí na příbězích, ne datech; výtahy jsou od Gemini, ne přepisy.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/VWAP|VWAP]] · [[Mapa/Pojmy/Volatilita|Volatilita]]
+<!-- /souvisi -->

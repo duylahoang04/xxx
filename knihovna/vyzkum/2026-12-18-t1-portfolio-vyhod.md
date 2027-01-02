@@ -42,3 +42,10 @@ Pravidla podle studie: jen přibližně z abstraktu. Přesné vstupy (okno, žeb
 - Zvětšuje korelace krypto-CFD s indexy při výprodejích limit ztráty FTMO? (potřeba tabulka krizových dnů)
 - Přečíst celé: Asness-Moskowitz-Pedersen 2013 (SSRN/AQR zdarma) a Hurst-Ooi-Pedersen „century of evidence on trend following“ [Z PAMĚTI, ověřit existenci a odkaz].
 - Čísla Sharpe výše jsou z abstraktů, nikoliv z tabulek; před použitím dohledat stránku.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/Tým|Tým]]
+- **Témata:** [[Mapa/Pojmy/Momentum|Momentum]] · [[Mapa/Pojmy/Korelace|Korelace]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+<!-- /souvisi -->

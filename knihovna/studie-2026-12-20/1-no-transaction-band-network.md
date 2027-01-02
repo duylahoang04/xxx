@@ -42,3 +42,9 @@ Strategii z ní opisovat nelze (nemáme opce k zajištění). Použitelné je **
 
 ## 6) Míra přečtení
 Přečteno celé: 1020 řádků textu (Sekce 1–6, důkaz 4.1, Příloha A, tabulky B1–B4, seznam literatury přelétnut). Obrázky 2–6 mám jen jako extrahovaný text (osy, popisky), ne vizuálně; hodnoty jsem bral z tabulek. Zdrojový kód (GitHub pfnet-research) neověřován.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Opce|Opce]] · [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]]
+<!-- /souvisi -->

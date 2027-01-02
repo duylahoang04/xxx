@@ -26,3 +26,9 @@ Video tvrdí, že největší lží v tradingovém průmyslu je svádění neús
 ### (5) Co autor prodává nebo propaguje
 * **01:39 – 01:44:** Autor propaguje sledování svého profilu („pokud vás zajímá víc ze světa profesionálního tradingu tak mě sledujte“).
 * Žádný konkrétní produkt, kurz, mentoring ani placenou službu v tomto videu autor přímo **neprodává** (pouze kritizuje ostatní mentory, kteří kurzy prodávají).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/Monte Carlo|Monte Carlo]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]]
+<!-- /souvisi -->

@@ -29,3 +29,10 @@ Když se 30minutová kontrola posune o 10 nebo 20 minut (10:10, 10:40… / 10:20
 - 30 minut od 10:00 se rovná testu S14x bez cíle, největší rozdíl 0,0.
 - Dřívější test S32 (V7 po 15 min, V8 po 60 min) na 7 cizích trzích také neprošel (`docs/test-s32.md`).
 - Zákaz vstupu před volnem a v den Fedu platí u všech frekvencí ve stejných úsecích dne.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Patří k:** [[Mapa/Strategie/S14f|S14f]] · [[docs/zabij-s14f|Pokus zabít S14f na NQ (21. 12. 2026) – diagnostika, žádný výběr…]]
+- **Zmiňuje:** [[docs/test-s32|Test S32: S14f s velikostí podle síly dne a směru noci (22. 12. 2026)]]
+<!-- /souvisi -->

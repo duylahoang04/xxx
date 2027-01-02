@@ -117,3 +117,10 @@ Projít do roka v ≥ 70 % na **jeden pokus** chce čistý Sharpe **~1,6–1,7**
 - Šikmé tvary jsou přísný případ (celá ztráta naráz). Kdyby stop část zachytil, škoda je menší.
 - Předpoklady o podílu dobrých kandidátů jsou ODHAD. Průběh dne u doplňku je Brownův most, ne skutečná data.
 - Základ metody: DSR Bailey & López de Prado (vzorec v `scripts/strazce_dat.py`); test přírůstku = test alfy ke stávajícímu portfoliu, [Gibbons, Ross, Shanken 1989](https://doi.org/10.2307/1913625) (ověřen název a časopis, text nečten).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Korelace|Korelace]] · [[Mapa/Pojmy/Deflated Sharpe|Deflated Sharpe]] · [[Mapa/Pojmy/Holdout|Holdout]]
+- **Zmiňuje:** [[docs/pravidla-rizika-s30|Pravidla rizika pro FTMO 2-Step Swing 100k (návrh, 22. 12. 2026)]] · [[docs/test-s32|Test S32: S14f s velikostí podle síly dne a směru noci (22. 12. 2026)]]
+<!-- /souvisi -->

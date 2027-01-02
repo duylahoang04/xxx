@@ -38,3 +38,11 @@ Diagnostika: `scripts/ftmo_soulad_s14f.py` → `vysledky/ftmo_soulad_s14f.csv`. 
 Text pravidla říká „to be eligible for a Reward on an FTMO Account“ a neříká jen 1-Step. Kdyby platilo i u 2-Step,
 S14f má zisk soustředěný do málo dní: po 14denním cyklu by podmínku splnilo jen ~8 % cyklů, medián čekání
 na výplatu ~50 obchodních dní (90 % do ~160). Není to porušení, jen pozdější výplata. Zeptat se FTMO podpory.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14f|S14f]]
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Zprávy a události|Zprávy a události]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]]
+- **Zmiňuje ji:** [[agenti/strategie/S14f QQQ|S14f na QQQ]] · [[agenti/strategie/S14f|S14f (pásmo šumu, Nasdaq)]] · [[docs/plan-challenge|Plán FTMO challenge se S14f (23. 12. 2026)]] · [[docs/pravidla-rizika-s30|Pravidla rizika pro FTMO 2-Step Swing 100k (návrh, 22. 12. 2026)]] · [[runs/S27-soud/podklady|S27-soud: podklady]]
+<!-- /souvisi -->

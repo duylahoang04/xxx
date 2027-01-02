@@ -29,3 +29,9 @@ Výpočet `scripts/konec_s14f.py` (dny 2019–11/2026, bloky 10 dnů, 20 000 ces
 | prodělává stejně, jako dřív vydělávala | 74 % | 88 % |
 
 Po 100 obchodech by v mínusu byla ve 22 % případů i fungující S14f a v 51 % S14f bez výhody, proto se tam ještě nerozhoduje. Přísnější hranice −10 % od vrcholu by do 250 dnů zastavila 22 % fungujících a 55 % nefungujících.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Patří k:** [[Mapa/Strategie|Strategie]] · [[Mapa/Strategie/S14f|S14f]] · [[docs/strazce-dat|Strážce dat (od 21. 12. 2026)]]
+<!-- /souvisi -->

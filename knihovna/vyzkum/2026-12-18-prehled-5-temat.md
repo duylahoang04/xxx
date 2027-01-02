@@ -12,3 +12,10 @@ RePEc, FTMO a univerzitní weby. Nic z toho není otestované.
 | 5 | Návrat po propadu | Doloženo hlavně u jednotlivých akcií, u indexu slabé | Nagel 2012 (nepřečteno, blokováno) | Event-study NQ: výnos 1/3/5 dní po dni ≤ −2σ, počet epizod | t5-navrat-po-propadu.md |
 
 Poznámka z rešerše: `config/ftmo.yaml` v repu neexistuje; pravidla FTMO (denní limit 5 % vs. nově 3 %) ověřit na oficiální stránce.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]]
+- **Zmiňuje ji:** [[docs/rychle-kontroly-nq|4 hrubé kontroly na NQ (18. 12. 2026)]]
+<!-- /souvisi -->

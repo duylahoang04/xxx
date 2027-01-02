@@ -71,3 +71,10 @@ Kontext mimo 2026 (jen z vyhledávání, ne do tabulky podle pravidla): Krohn, M
 4. Chybějící přístup k SSRN abstraktům: požádat Duye o ruční vložení abstraktů u Seeck 7008318, Mahadzva 7435081, Sakemoto–Suda 6618279, Kelly *Gold and Silver Shine During the Day* 5976178.
 5. Gold overnight/denní asymetrie (Blose a kol. 2014/2018, znaménko se mění podle vzorku [z vyhledávání]) – ověřit na 2020–2026 vlastními daty, pokud bude čas.
 6. Korelace k Nasdaqu: nikde v těchto studiích není spočítána pro konkrétní návrhy; musí se změřit u K1–K3 na našich datech.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S28|S28]]
+- **Témata:** [[Mapa/Pojmy/Zlato|Zlato]] · [[Mapa/Pojmy/Momentum|Momentum]] · [[Mapa/Pojmy/Zprávy a události|Zprávy a události]]
+<!-- /souvisi -->

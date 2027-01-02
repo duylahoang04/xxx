@@ -32,3 +32,12 @@ Tým A = S14f + Blackout, Havoc, Eclipse, Tyrant X, Revenant. Tým B = A + S43. 
 - Modely Vader jsou rekonstrukce. Data NQ jsou viděná. N 373 → 383.
 
 **Doporučení:** S14f beze změny, S43 dál jako stín, tým do paperu nedávat a sestavu neladit.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/Tým|Tým]]
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Korelace|Korelace]] · [[Mapa/Pojmy/Paper trading|Paper trading]]
+- **Zmiňuje:** [[docs/test-tym-prereg|Tým: S14f a modely, které po roce 2020 vydělávají. Předregistrace…]]
+- **Zmiňuje ji:** [[docs/test-tym2-prereg|Tým 2: modely, které si navzájem kryjí mezery (23. 12. 2026,…]]
+<!-- /souvisi -->

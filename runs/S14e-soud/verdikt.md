@@ -14,3 +14,13 @@ Kritéria −25 % rel. při základu 3,0 % a 0 dnech pod −3 % jsou slabá → 
 
 Verdikt rozhodne jen, zda pravidla sníží porušení a ztrátu účtu bez zničení výnosu. Neříká nic o vhodnosti S14 pro FTMO (projití 3 % je pod laťkou náhody 20–30 %). Holdout zavřený.
 Zdroj peněz: překryv výhodu nevytváří; protistrana jako S14 (nucení zajišťovatelé, pákové ETF; Baltussen 2021).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14e|S14e]]
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Stejný soud:** [[runs/S14e-soud/1-obhajce|S14e-soud: 1-obhajce]] · [[runs/S14e-soud/1-zalobce|S14e-soud: 1-zalobce]] · [[runs/S14e-soud/audit-po-testu|S14e-soud: audit-po-testu]] · [[runs/S14e-soud/podklady|S14e-soud: podklady]]
+- **Zmiňuje:** [[docs/ftmo-pravidla-2step-swing|FTMO 2-Step Swing: oficiální pravidla (ověřeno 18. 12. 2026, 22:55…]]
+- **Zmiňuje ji:** [[docs/strategie-s14e-prereg|S14e předregistrace: risk pravidla (překryv) na S14 (21. 12. 2026)]] · [[docs/test-s14e|Test S14e: risk pravidla jako pojistka na S14 (21. 12. 2026)]]
+<!-- /souvisi -->

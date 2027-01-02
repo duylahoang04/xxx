@@ -28,3 +28,11 @@ Kritéria: (1) rozdíl +0,15, ale bootstrap p = 0,14 > 0,10 ✗; (2) 2019+ o −
 ## Audit po testu (vlastní, krátký)
 Výběr používá jen roky < obchodovaný rok (`walk`), stejné dny pro obě varianty, holdout odříznut v `S.nacti`, pevná varianta reprodukuje
 1,33. Začátek od 30. dne (kvůli oknu 28) mění jen 2010, ne 2013+. Bez dalších nálezů.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14g|S14g]]
+- **Témata:** [[Mapa/Pojmy/Holdout|Holdout]]
+- **Zmiňuje:** [[docs/strategie-s14g-prereg|S14g předregistrace: walk-forward S14f – přelaďování po roce jen z…]] · [[docs/test-s14f|Test S14f: S14 s opraveným vstupem podle studie (21. 12. 2026)]]
+<!-- /souvisi -->

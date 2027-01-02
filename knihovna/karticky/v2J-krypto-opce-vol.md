@@ -14,3 +14,9 @@ Mt. Gox 2011–13: skoky ~14 % dní; **předcházejí jim širší spread, abnor
 
 ## Závěr J
 Opce = informace o volatilitě, ne směru (potvrzuje Alexander 2022).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Opce|Opce]]
+<!-- /souvisi -->

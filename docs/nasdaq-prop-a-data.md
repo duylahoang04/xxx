@@ -41,3 +41,10 @@ Nejlépe sedí FTMO Swing (US100 CFD): jediný doložený pro držení přes noc
 ## C) Opce/gamma
 - Cboe delayed quotes (SPX): stránka uvádí "STRICTLY PROHIBITED TO DOWNLOAD DELAYED QUOTE TABLE DATA ... BY USING AUTO-EXTRACTION PROGRAMS"; stahovat jen "manual ticker symbol entry". Délka zpoždění na stránce nenalezena (obvykle 15 min = NEOVĚŘENO). https://www.cboe.com/delayed_quotes/spx/quote_table
 - Bot nesmí scrapovat Cboe. Zdarma GEX zdroj: NEOVĚŘENO. Pro filtr použít jen ručně/licencovaně.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Swap a držení přes noc|Swap a držení přes noc]]
+- **Zmiňuje ji:** [[docs/prop-firmy-vice-uctu|Prop firmy: boti, více účtů, kopírování mezi účty (21. 12. 2026)]] · [[knihovna/vyzkum/2026-12-18-t4-rizikove-premie|T4: Rizikové prémie obchodovatelné u FTMO (FX carry, komoditní…]] · [[runs/S11-navrh/verdikt|S11-navrh: verdikt]] · [[runs/S12-navrh/verdikt|S12-navrh: verdikt]]
+<!-- /souvisi -->

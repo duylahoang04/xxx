@@ -29,3 +29,12 @@ S14b portfolio 1,063 (t 2,78), ES 0,755 (t 1,96), DSR 0,725 / 0,590.
 3. Data číst rovnou s filtrem data (holdout nenačítat do paměti).
 4. Regrese na long-only s alfa t; malá mřížka citlivosti (14 dní, 30 min) jen pro informaci.
 5. Odstranit změnu globální proměnné `TICKY` uvnitř funkce.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14|S14]]
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Deflated Sharpe|Deflated Sharpe]] · [[Mapa/Pojmy/Holdout|Holdout]]
+- **Zmiňuje:** [[docs/jak-backtest-lze|Jak backtest lže: kontrolní seznam před každým testem]]
+- **Zmiňuje ji:** [[docs/strategie-s14c-prereg|S14c předregistrace: S14 + velikost podle síly dne, dny zpráv,…]] · [[runs/S14c-soud/podklady|S14c-soud: podklady]]
+<!-- /souvisi -->

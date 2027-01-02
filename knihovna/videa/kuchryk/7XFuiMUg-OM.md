@@ -26,3 +26,9 @@ Video reaguje na nekvalitní a zavádějící postupy při backtestování, kde 
 
 ### (5) Co autor prodává nebo propaguje
 * **01:00 – 01:15** – Autor propaguje a nabízí "interaktivní návod zdarma" určený pro backtesting a pochopení základních principů profesionálního backtestingu. Podmínkou pro jeho získání je napsání slova *"backtesting"* do komentářů pod videem.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Monte Carlo|Monte Carlo]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]]
+<!-- /souvisi -->

@@ -244,3 +244,11 @@ Možná vysvětlení (ODHAD, netestováno): Almgren mísí trvalou složku, kter
 4. **Krypto empirie:** studie *A Million Metaorder Analysis of Market Impact on the Bitcoin* (arXiv 1412.4503; Donier a Bonart, v3 září 2015 [OVĚŘENO cyklus 4: titulní strana PDF]; v cyklu 4 čten jen abstrakt: čtvercový zákon „na čtyři dekády“, bez čísel koeficientu) – ověřit exponent a koeficient na BTC.
 5. **Tři různé exponenty $T$:** nová studie Bouchaud a kol. / Zarinelli, Treccani, Farmer, Lillo (2015), *Beyond the square root: evidence for logarithmic dependence of market impact on size and participation rate* [**OVĚŘENO cyklus 4: Bacry a kol. 2015, seznam literatury, uvádí „In preparation“; obsah studie dosud nečten, tedy tvrzení „testuje odmocninu proti logaritmu“ vychází jen z názvu**] – testuje odmocninu proti logaritmu.
 6. Bouchaud, Bonart, Donier, Gould (2018), *Trades, Quotes and Prices* (kniha, kapitoly o dopadu) – jen pokud je dostupná volná verze; **Z PAMĚTI – ověřit** [cyklus 4: NEOVĚŘITELNÉ, zdroj nebyl stahován (kniha, neexistuje oficiální volné PDF dohledané v tomto cyklu)].
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Volatilita|Volatilita]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/04-market-making|04 Optimální market making]] · [[knihovna/kvant/06-hawkes|06 Hawkesovy procesy v toku příkazů]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje ji:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

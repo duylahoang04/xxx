@@ -28,3 +28,10 @@ backtest je ověří. Tím je systém rychlý, levný a opakovatelný.
 - Co se jednou zjistí, zapíše se do `docs/` a příště se čte ze souboru, ne znovu z webu.
 - Krátké, soustředěné sessions s jedním cílem. Opakované kroky jako skripty (`scripts/`).
 - Velký průzkum (např. prop firmy) jen jednou a pak jen aktualizace změn.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Order flow|Order flow]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/Zprávy a události|Zprávy a události]]
+- **Zmiňuje ji:** [[knihovna/neoverene/REGISTR|Registr neověřených zdrojů]] · [[mozek/prepis-chatu|Přepis chatu Duy ↔ Claude (projekt mf-millionaire-trading)]]
+<!-- /souvisi -->
