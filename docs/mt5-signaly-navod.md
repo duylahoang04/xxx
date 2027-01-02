@@ -24,18 +24,23 @@ Hesla zadávej jen přímo do MT5, nikdy do chatu.
 
 ## Každý všední den
 - Do 15:50 zapni Mac a MT5. Mac v nabíječce, víko otevřené, automatické uspání vypnuté.
-- **15:55** přijde „S14f běží, data v pořádku“. **Když nepřijde, indikátor neběží.**
+- **15:55** přijde „S14f běží, data v pořádku“ a dnešní velikost a účet. Velikost zkontroluj, po novém přetažení na graf se vrací na 0.4011. **Když nepřijde, indikátor neběží.**
 - 16:00–21:30 přijde zpráva jen při změně pozice. Zadej ji hned a stop dej do MT5 jako skutečný příkaz.
 - Když cena zasáhne stop, další kontrola pošle „DENNÍ STOP“ a ten den už žádný obchod nepřijde. Do té doby nic nového neotvírej (indikátor nevidí tvůj účet, počítá ze svíček).
+- Velikost měň jen mimo obchodování. Změna po 16:00 platí až další den. Indikátor měj jen na jednom grafu.
 - **21:58** přijde „ZAVŘI vše“, když máš otevřený obchod.
 - Asi 2 týdny v březnu (14.–27. 3. 2027) a týden na přelomu října a listopadu je všechno o hodinu dřív (jiný letní čas v USA).
 
 ## Co zprávy znamenají
 | Zpráva | Co udělat |
 |---|---|
-| `16:30 PRODEJ US100.cash 2.57 lotu, cena 26049.5, stop 27212.7` | Prodej 2,57 lotu, stop 27212.7 |
+| `16:30 PRODEJ US100.cash 2.75 lotu, cena 26049.5, stop 26594.3` | Prodej 2,75 lotu, stop 26594.3 (příklad pro účet 100 000 a velikost 0.8564) |
+| `Vstup měl být už dřív, kontrola vypadla.` | Zmeškaný vstup, raději vynech |
+| `předchozí kontrola vypadla, nic se nemění: prodej` | Zkontroluj, že držíš, co zpráva píše |
 | `18:30 ZAVŘI prodej US100.cash` | Zavři otevřený prodej |
 | `POZOR, 7 min pozdě!` | Mac spal. Nový obchod raději vynech, zavření proveď |
+| `ZAVŘI HNED pozici z minulého dne` | Mac včera spal při konci dne. Zkontroluj MT5 a zavři |
+| `data nejsou připravena: chybí celý den` | Dnes zatím žádné signály. Nech MT5 běžet, data se stahují |
 | `chybí dnešní data` | Kontrola se vynechává. Podívej se na otevřenou pozici |
 
 ## Pro techniky
@@ -46,4 +51,6 @@ Hesla zadávej jen přímo do MT5, nikdy do chatu.
 - Test: `mt5/test/` přehraje indikátor (přeložený jako C++ s náhradou funkcí MT5) na datech NQ 2019–11/2026 a porovná s Pythonem.
 - Překlad ověřen v pravém MetaEditoru (21. 12. 2026, Wine 12): 0 errors, 0 warnings. Shoda s Pythonem na NQ 2019–11/2026: 23 199 z 23 244 rozhodnutí;
   všech 12 odlišných dnů leží v okně po 19. 6. 2019 (tehdy se obchodovalo) a kolem burzovních zastávek v březnu 2020 (jiná hranice úplného dne).
-- Neověřeno: běh na živých cenách FTMO, zda server mění čas podle USA (kontroluje se sám, jinak zprávu neposílá), doručení na mobil.
+- Výpadky (`mt5/test/vypadek.cpp`): 1 921 dnů, vynechaná kontrola, spánek Macu, spánek přes noc, restart, nedostupný mobil, hodiny napřed i změna velikosti, 0 chyb. Po úpravách 23. až 25. 12. znovu nepřeloženo v MetaEditoru.
+- Čas serveru se řídí USA ([FTMO](https://ftmo.com/en/blog/trading-updates/trading-update-5-mar-2026/)).
+- Neověřeno: běh na živých cenách FTMO, doručení na mobil.
