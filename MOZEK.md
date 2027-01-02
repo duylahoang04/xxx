@@ -8,7 +8,7 @@
 
 ---
 
-## 0. Stav teď (23. 12. 2026, 21:20): kde se liší od textu níž, platí tohle
+## 0. Stav teď (23. 12. 2026, doplněno 2. 1. 2027): kde se liší od textu níž, platí tohle
 **Kde jsme:** jediná strategie, která po nákladech vydělala i na datech, na kterých se neladila, je **S14f** na Nasdaqu. Nic jiného testem neprošlo, celkem N = 582 pokusů.
 **Co chce Duy (23. 12. 19:47):** nevěří žádnému jednomu modelu, ani S14f. Chce **sadu modelů, které si navzájem kryjí mezery**. Změny trhu bere jako normální věc.
 
@@ -46,6 +46,12 @@ Výpočet bez AI (VIX, noční pohyb) 0,70, laťku těsně netrefil, jen stopa. 
 **Hlídač osob (PR 74 a 81 sloučené):** Trump, Bílý dům, Fed, Musk, Huang, Bessent. Zprávy čte Claude po–pá v 15:12 a 19:12 a Duyovi píše jen důležité. V prosinci hýbe Nvidií kauza kolem jejího šéfa, čekat prudké pohyby Nasdaqu.
 
 **Další kroky:** (1) klidné dny: hledat zdroj zisku, který nepotřebuje předpověď dne; (2) tým S14f + Twin + S43 se sleduje nanečisto jako jeden účet (Duy schválil 23. 12.), podíly neladit; (3) Free Trial FTMO 4.–31. 1. 2027 kvůli skluzu, indikátor MT5 do 3. 1. s `InpVelikost` 0,8564 (`docs/plan-challenge.md`); (4) koupě challenge nejdřív začátkem února a jen po Duyově schválení; (5) bot Metaculus čeká na otevření žádosti o kredit.
+**Novinky 2. 1. 2027:** kamarád (GitHub Dragonyxxer) přidal PR 91: `agenti/` (pět agentů pro Windows), `Mapa/` (poznámky z Obsidianu) a `Návody/`. Sloučeno spolu s PR 89 (hlídač) a 90 (opravy indikátoru).
+- Jeho S14f dává stejné obchody i výsledky jako naše na 517 dnech 2024–11/2026.
+- Příkazy do MT5 nechat vypnuté (`nastaveni/Exekuce.md`, `kam: nanecisto`): pravidlo projektu je, že systém neobchoduje. Kontrola „jen demo“ placenou challenge nezastaví, u FTMO jsou demo všechny účty.
+- Obsidian se s repem nesynchronizuje sám, změny se posílají jako PR.
+- Paper: S14f +1,62 % (3 obchody, stav k 29. 12.), Twin −0,13 %, Tým −0,17 %. Dny 30. a 31. 12. chybí, Yahoo k nim nemá ceny.
+
 **Čeká na Duye:** rozhodnout, jestli má být repo dál veřejné, a vyměnit staré klíče.
 
 ## 1. Kdo je Duy a jak s ním mluvit
@@ -269,7 +275,7 @@ Neověřený zdroj = hypotéza. Dohledáme původní studii, otestujeme, a teprv
 ### 5.12 Velikost sázky a propad (23. 12., ROZHODNUTO: „Střed“)
 - **Platí (Duy 16:16):** 0,75 % vol v obou fázích, stop obchodu i dne −1,5 %, funded 0,50 %. První pokus do 3 let 67–74 % proti 56–63 % u dosavadních 1,25 / 1,00 % (Sharpe 0,86, ODHAD), medián 11–15 místo 6–8 měsíců. `docs/risk-plan-challenge.md`.
 - Opatrná varianta 0,50 % a stop −1 % splní pravidlo 1 % na obchod: bez limitu 81–91 %, medián ~2 roky. Do půl roku (5.11) naopak rozhoduje velká sázka, oba cíle najednou nejdou.
-- Risk manažer vetoval 1,00 % se stopem −2 %. Duy pak v `ai-obchodni-tym/config/pravidla.yaml` nastavil 1.5 u denního stopu, rizika na obchod i otevřeného rizika (ověřeno 24. 12.). Limit účtu je 3 %; komentář v souboru ještě píše 5 %, hodnoty to neovlivňuje. Před každým návrhem velikosti ten soubor přečíst.
+- Risk manažer vetoval 1,00 % se stopem −2 %. Duy pak v `ai-obchodni-tym/config/pravidla.yaml` nastavil 1.5 u denního stopu, rizika na obchod i otevřeného rizika (ověřeno 24. 12.). Limit účtu je 3 %, komentář v souboru Duy opravil 24. 12. Před každým návrhem velikosti ten soubor přečíst.
 - Druhý model pomůže až od Sharpe ~0,5 při korelaci 0,19; při 0 škodí.
 - **Rok 2026 se „Středem“** (`scripts/report_2026.py`, přehrání, ne test): S14f +14,7 % (propad −5,7), 5× Vader +9,9 % (−6,0), S14f + Vader +11,7 % (−4,9), s S43 +14,9 % (−5,3). Všech 15 strategií Vader v průměru +0,3 %. Challenge s S14f od 2. 1.: 2. fáze +4,1 %, se starou velikostí padla 30. 1. Report: https://claude.ai/artifact/GouNLGgjhpkdP74vonmYNW
 - **Report Twin** (`scripts/report_twin.py`, `reporty/`, přehrání, ne test): 2018–26 +18,5 % ročně, 2010–17 −1,6 %, 2026 +20,6 %; bez 5 nejlepších dnů v roce od 2018 +4,5 % (S14f −0,9 %).
