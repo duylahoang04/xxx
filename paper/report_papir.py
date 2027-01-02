@@ -107,6 +107,9 @@ def main():
                 stat={"S14f": statistika([t["pct"] for g in G for t in g["s14f"]]), "S43": statistika(s43.ucet_pct[s43.smer != 0]), **{v: statistika([t["pct"] for t in ot if t["verze"] == v]) for v in TW.VERZE}}, backtest=dict(s14f_vyher=konf["win_pct"], s14f_sharpe=konf["sharpe"], s14f_vol=.75, s43_vyher=25.6, s43_R=.25, twin={v: dict(vyher=oc[v]["uspesnost_pct"], bp=oc[v]["ciste_bp"]) for v in TW.VERZE}))
     VEN.write_text(SABLONA.read_text().replace("/*DATA*/null", json.dumps(data, ensure_ascii=False).replace("</", "<\\/")))
     e = (1 + d.ucet_CH_pct / 100).prod() - 1; spatne = [g["den"] for g in G if g["nesedi"]]
+    k = (1 + np.r_[0, d.ucet_CH_pct] / 100).cumprod(); start, vrch = (k[-1] - 1) * 100, (k[-1] - k.max()) * 100  # hranice docs/latka-a-konec.md
+    if start <= -10 or vrch <= -15 or (len(d) >= 250 and start < 0): print(f"KONEC S14f podle pravidla z 2. 1. 2027: od startu {start:+.1f} %, od vrcholu {vrch:+.1f} %, dní {len(d)}.")
+    elif start <= -6: print(f"PAUZA S14f: od startu {start:+.1f} %, udělat rozbor.")
     print(f"Report {VEN}: {len(d)} dní, S14f {e * 100:+.2f} % ({e * UCET:+,.0f} USD), poslední den {d.den.iloc[-1]} {d.ucet_CH_pct.iloc[-1]:+.2f} %." + (f" POZOR, obchody nesedí s deníkem: {spatne}" if spatne else " Obchody sedí s deníkem.")); print(TYM.zprava(ty))
     return data
 

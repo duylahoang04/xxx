@@ -683,3 +683,28 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Kroky:** dotaz na 8 symbolů → kontrola, jak archiv doplňuje mezery → oprava v `paper/s14_papir.py` (hledá 7 dní zpět) a test, který bez opravy padá.
 - **Zamítnuto:** počítat den z ^NDX, protože 23. 12. dal jiné obchody než NQ.
 - **31. 12.:** výpadek trvá druhý den. Prověřeny Dukascopy (odmítá) a HistData (neúplný listopad 2026), ani jeden není spolehlivá náhrada. Další cesta je export minut US100 z MT5.
+
+## 2. 1. 2027: dokument se všemi pravidly (Duy 17:37)
+- Duy chce začít od pravidel. Dokument: https://claude.ai/artifact/NJb1xv7v9KUFvJiFnXZL9J (co platí, kdy je strategie dobrá nebo flop, riziko, FTMO, paper, práce).
+- Zdroje: `CLAUDE.md`, `docs/strazce-dat.md`, předregistrace S14f a N20–N23, `docs/plan-challenge.md`, `docs/risk-plan-challenge.md`, `ai-obchodni-tym/config/pravidla.yaml` (main).
+- Přepočet: při N = 582 a 7 letech dat potřebuje strategie k deflated Sharpe 0,95 Sharpe kolem 1,8. Celou laťku zatím nesplnila žádná.
+- Sedm rozporů čeká na Duye: laťka se píše pro každý test znovu, propad 6 % proti S14f, S14f nemá v paperu konec, výjimky v paperu, 100 obchodů před koupí, termín 6/2027, příkazy do MT5 v `agenti/`.
+
+## 2. 1. 2027: cíl zisku na S14f (S14x, Duy 17:58)
+- Duy: chybí nastavitelný výstup. Pevný cíl zisku jsme na S14f nikdy netestovali (jen posun stopu S14c a běh bez stopu S14d).
+- 16 cílů, výběr 2010–18, kontrola 2019–11/2026. Vybraný cíl 0,75 % ceny 3 z 5, neprošlo. Detail `docs/test-s14x.md`. N 599.
+
+## 2. 1. 2027: Duy rozhodl o rozporech v pravidlech
+- Souhlas se čtyřmi návrhy: jedna pevná laťka, −6 % jen jako pauza, žádné další výjimky v paperu, otázka 100 obchodů před koupí až po zkušebním účtu. Zapsáno v `docs/latka-a-konec.md` a `CLAUDE.md`.
+- Konec S14f nanečisto: návrh spočítaný skriptem `scripts/konec_s14f.py`, Duy ho vybral na kartě 18:13. Hranice podle 1 % případů (jako Twin a Tým) by byla −19 %, tedy až za koncem účtu FTMO, proto je návrh přísnější.
+- Zbývá: konečný termín projektu.
+
+## 2. 1. 2027: mapa cílů po 0,1 % (Duy 18:07)
+- Duy chtěl všechny cíle i po 0,1 %. `scripts/mapa_s14x.py`: 100 cílů v % ceny, 100 v % účtu a 7 denních stopů. Na 16 cílech sedí s testem S14x na 0,0.
+- Je to popis známých dat, nic se z něj nevybírá, proto N zůstává 599. Kdyby se z mapy měl vybrat kandidát, musí se do N započítat všech 1 400 dvojic.
+
+## 2. 1. 2027: robot pro S14f (Duy zrušil „systém nikdy neobchoduje“)
+- Duy v komentáři 18:05: systém má reagovat rychleji než člověk, zadávat obchody a sám nastavit velikost. Podpora v datech: zpoždění vstupu o 1 minutu srazilo Sharpe 2019+ z 1,31 na 1,10 (`docs/zabij-s14f.md`).
+- FTMO algoritmy a EA povoluje ([pravidla](https://ftmo.com/en/faq/which-instruments-can-i-trade-and-what-strategies-am-i-allowed-to-use/), nejvýš 2 000 požadavků denně), ověřeno 2. 1. 2027. Robot posílá jednotky příkazů denně.
+- Zamítnuto: zapnout příkazy v `agenti/` (jen Windows, Duy má Mac; pojistka „jen demo“ nerozezná placenou challenge). Místo toho robot přímo v MT5 ze stejného výpočtu jako indikátor.
+- Testy a omezení v `docs/mt5-robot-navod.md`.

@@ -223,3 +223,7 @@
 {"typ": "otevreni", "dataset": "nq_1m", "zona": "OOS", "strategie": "VD2", "prereg": "docs/velky-den-s14f-prereg.md", "commit": "5a5be0c56c1caf584a124a9c296c1e412883be4e", "uz_videno": true, "cas": "2026-12-23T19:09:47+00:00"}
 {"typ": "otevreni", "dataset": "nq_1m", "zona": "HOLDOUT", "strategie": "VD2", "prereg": "docs/velky-den-s14f-prereg.md", "commit": "5a5be0c56c1caf584a124a9c296c1e412883be4e", "uz_videno": true, "cas": "2026-12-23T19:09:47+00:00"}
 {"typ": "navrh", "strategie": "VD2", "pocet": 2, "duvod": "S14f s poloviční velikostí podle odhadu bota: starší AI a číselný model", "cas": "2026-12-23T19:09:47+00:00"}
+{"typ": "navrh", "strategie": "S14x", "pocet": 16, "duvod": "cíl zisku na S14f, 16 verzí", "cas": "2027-01-02T17:01:16+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "OOS", "strategie": "S14x", "prereg": "docs/test-s14x-vystup-prereg.md", "commit": "1303446f2172a5c67890024fc3eb7e4ebca6419b", "uz_videno": true, "cas": "2027-01-02T17:01:16+00:00"}
+{"typ": "otevreni", "dataset": "nq_1m", "zona": "HOLDOUT", "strategie": "S14x", "prereg": "docs/test-s14x-vystup-prereg.md", "commit": "1303446f2172a5c67890024fc3eb7e4ebca6419b", "uz_videno": true, "cas": "2027-01-02T17:01:17+00:00"}
+{"typ": "vysledek", "strategie": "S14x", "dataset": "nq_1m", "zona": "OOS", "prereg": "docs/test-s14x-vystup-prereg.md", "n": 599, "dni": 1666, "sharpe": 1.103, "latka_nahody": 1.36, "dsr": 0.252, "verdikt": "NEPROŠLO", "cas": "2027-01-02T17:01:17+00:00"}
