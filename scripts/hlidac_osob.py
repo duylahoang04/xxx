@@ -9,7 +9,7 @@ TED = lambda: dt.datetime.now(dt.timezone.utc)
 PRAHA = ZoneInfo("Europe/Prague")
 # Slova zvolená předem podle toho, co trhem hýbalo (cla, Fed, válka, čipy, jednotlivé firmy). Neladila se na pohybech Nasdaqu.
 TEMATA = {
-    "cla a obchod": r"tariffs?\b|\btrade (?:deal|war|agreement|talks)|\bliberation day|export controls?|\bsection (?:122|232|301)\b|adjusting imports",
+    "cla a obchod": r"tariffs?\b|\btrade (?:deal|war|agreement|talks|truce)|\btruce\b|export (?:curbs|restrictions)|rare earths?|\bliberation day|export controls?|\bsection (?:122|232|301)\b|adjusting imports",
     "Fed a sazby": r"\bfed\b(?! up)|federal reserve|interest rates?|rate (?:cut|hike)s?|\bpowell\b|\bwarsh\b|\bfomc\b",
     "válka a ropa": r"cease ?fire|air ?strikes?|\bmissiles?\b|declar\w+ war|strait of hormuz|\boil price|\bopec\b|strategic petroleum",
     "burza": r"stock market|great time to buy|\bnasdaq\b|\bdow\b|\bs&p\b|wall street",
@@ -17,13 +17,14 @@ TEMATA = {
     "rozpočet a daně": r"government shutdown|debt ceiling|corporate tax|tax cuts? bill",
 }
 G = "https://news.google.com/rss/search?hl=en-US&gl=US&ceid=US:en&q="
-AGENTURY = r" - (?:Reuters|Bloomberg(?:\.com)?|CNBC|The Wall Street Journal|WSJ|AP News|Financial Times|Associated Press)$"
+AGENTURY = r" - (?:Reuters|Bloomberg(?:\.com)?|CNBC|The Wall Street Journal|WSJ|AP News|Financial Times|Associated Press|NBC News|BBC)$"
 # (kdo, adresa, filtr): "tema" = jen zprávy s tématem výše, "vse" = všechno, "agentura" = titulek velké agentury se jménem osoby a tématem
 ZDROJE = [
     ("Trump", "https://www.trumpstruth.org/feed", "tema"),
     ("Bílý dům", "https://www.whitehouse.gov/presidential-actions/feed/", "tema"),
     ("Fed: rozhodnutí", "https://www.federalreserve.gov/feeds/press_monetary.xml", "vse"),
     ("Fed: projev", "https://www.federalreserve.gov/feeds/speeches_and_testimony.xml", "vse"),
+    ("Trump v médiích", G + urllib.parse.quote('Trump (tariffs OR truce OR chips OR "export controls" OR Fed OR "rare earth") when:1d'), r"\btrump\b"),
     ("Musk", G + urllib.parse.quote('"Musk" when:1d'), r"\bmusk\b"),
     ("Jensen Huang", G + urllib.parse.quote('"Jensen Huang" when:1d'), r"\bhuang\b"),
     ("Bessent", G + urllib.parse.quote('"Bessent" when:1d'), r"\bbessent\b"),
@@ -55,7 +56,7 @@ def stahni(hodin):
     vse, chyby = [], []
     for kdo, url, filtr in ZDROJE:
         try:
-            q = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; feed-reader)"})
+            q = urllib.request.Request(url.replace("when%3A1d", f"when%3A{max(24, int(hodin) + 1)}h"), headers={"User-Agent": "Mozilla/5.0 (compatible; feed-reader)"})
             vse += cti(kdo, urllib.request.urlopen(q, timeout=30).read(), filtr)
         except Exception as e: chyby.append(f"{kdo}: {type(e).__name__} {e}")
     od = TED() - dt.timedelta(hours=hodin)

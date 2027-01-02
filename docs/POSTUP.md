@@ -652,3 +652,34 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Opraveno:** indikátor po denním stopu mlčí a pošle „DENNÍ STOP“; deník paperu přeskočil den, když bylo jeho datum v poznámce; přechod kontraktu se hledá 29 dní zpět místo 6; pražské časy při změně času.
 - **Ověření:** přehrání 1 937 dnů proti nezávislému výpočtu v Pythonu, shoda 23 199 z 23 244 rozhodnutí. Neshody jsou dny s dírou v datech. V MT5 zatím nezkompilováno.
 - **Zamítnuto:** tvrzení agentů, která kontrolou neprošla, jsou dole v registru.
+
+---
+
+## 24. 12. 2026, 23:00 – druhý roj na slepá místa a indikátor po výpadku Macu
+- **Kroky:** 10 agentů ve dvou vlnách (šance challenge, stíny, podmínky FTMO, bezpečnost, provedení, síla pokusů, rozpory v dokumentech, kam jde práce, indikátor, zdroj zisku) → kontrola v souborech → řádky 28 až 47 v `docs/slepa-mista.md`.
+- **Opraveno:** indikátor počítá zprávy proti poslední oznámené pozici, zavře den i bez dat, opakuje nedoručenou zprávu a drží velikost celý den. Paper nepřijme seanci bez konce. Plán sladěn s kódem (Fed, zpoždění, stop od začátku dne).
+- **Ověření:** běžné dny beze změny (23 199 z 23 244 rozhodnutí), nový test výpadků na 1 921 dnech bez chyby, stará verze v něm neprošla. V MetaEditoru zatím nepřeloženo.
+- **Nepřepočítáno:** co je v registru označené „výpočet agenta“, stojí na jeho simulaci.
+
+---
+
+## 25. 12. 2026, 23:00 – třetí roj, kontrola vlastní opravy
+- **Kroky:** kód se od 24. 12. nezměnil, proto jen 5 agentů na nepokryté oblasti (kontrola PR 90, typ a velikost účtu, čísla v reportech, S43, příprava Free Trialu) → kontrola v souborech → 12 řádků (48 až 59) v `docs/slepa-mista.md`. Na 20 jich poctivě nebylo dost.
+- **Opraveno:** tři chyby indikátoru, jednu z nich zavedla oprava z 24. 12. Test výpadků nově zkouší restart, noc, nedostupný mobil a hodiny napřed. Verze z 24. 12. v něm má 1 669 chyb, nová 0. Běžné dny beze změny.
+- **Nepřepočítáno:** simulace 1-Step a růstu účtu jsou z jednoho výpočtu agenta.
+
+---
+
+## 28. 12. 2026, 22:50 – 1-Step proti 2-Step, nezávislý přepočet
+- **Kroky:** pravidla obou typů z webu FTMO zapsaná v hlavičce skriptu → vlastní simulace z hotové denní řady S14f (20 000 cest, tvar 2010–19 / 2020–26), nic se neladilo.
+- **Výsledek (ODHAD, Sharpe 0,86, jeden pokus):** do roka 1-Step 58 / 46 %, 2-Step 36 / 24 %. Do 3 let 67 / 73 % proti 67 / 75 %. Při Sharpe 0,5 do roka 47 / 30 % proti 25 / 13 %.
+- **Co 1-Step nemá:** poplatek 499 EUR se nevrací, typ Swing neexistuje a na financovaném účtu platí zákaz provádět příkazy 2 minuty kolem velkých zpráv. Bez výhody projde také snáz, takže projití méně dokazuje.
+- **Nepočítáno:** výplaty a zákaz kolem zpráv.
+
+---
+
+## 30. 12. 2026, 22:50 – výpadek minutových dat Yahoo
+- **Co se stalo:** Yahoo večer neposílalo minuty žádných futures, index ^NDX a QQQ ano. Paper za 30. 12. zatím chybí.
+- **Kroky:** dotaz na 8 symbolů → kontrola, jak archiv doplňuje mezery → oprava v `paper/s14_papir.py` (hledá 7 dní zpět) a test, který bez opravy padá.
+- **Zamítnuto:** počítat den z ^NDX, protože 23. 12. dal jiné obchody než NQ.
+- **31. 12.:** výpadek trvá druhý den. Prověřeny Dukascopy (odmítá) a HistData (neúplný listopad 2026), ani jeden není spolehlivá náhrada. Další cesta je export minut US100 z MT5.

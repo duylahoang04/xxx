@@ -31,6 +31,10 @@ int      gCil[12];        // rozhodnutí dne
 double   gHorni = 0, gDolni = 0, gPrumer = 0;
 string   gStav = "";
 int      gPosledni = -1;  // poslední skutečná minuta v načteném dni
+double   gVel = 0;        // velikost platná dnes; od 10:00 NY se do konce dne nemění
+datetime gCekaBod = 0, gCekaOd = 0; // na svíčky se čeká od prvního pokusu, ne od času kontroly (Mac mohl spát)
+datetime gDalsiPokus = 0; // po neúspěšném odeslání se čeká 10 s (limit MT5 je 10 zpráv za minutu)
+bool     gNutnyVcerejsek = true; // vypíná jen test, v datech NQ některé dny chybí
 int      gSpatnyCas = 0;  // kolik sekund po sobě nesedí čas serveru
 
 //--- kalendář ---------------------------------------------------------
@@ -160,7 +164,11 @@ bool PripravHistorii(datetime dnes)
       if(w >= 1 && w <= 5 && !Svatek(d) && !ZkracenyDen(d))
       {
          if(NactiDen(d, radek, MIN) >= 370) { gDen[radek] = d; radek--; }
-         else preskoceno++;
+         else
+         {
+            if(radek == DNU - 1 && gNutnyVcerejsek) { gChyba = "chybí celý den " + TimeToString(d, TIME_DATE) + ", chvíli počkej"; return false; }
+            preskoceno++;
+         }
       }
       d = (datetime)((long)d - 86400);
    }
@@ -191,7 +199,7 @@ int Rozhodni(datetime dnes, int j)
 {
    double pc = gC[DNU - 1][MIN - 1], o0 = gO[DNU][0];
    double suma = 0, vstup = 0; int poz = 0, a = 0; gVysl = 0; gKonec = false;
-   double paka = MathMin(4.0, gPaka * InpVelikost), sl = 0;
+   double paka = MathMin(4.0, gPaka * gVel), sl = 0;
    bool pred = PredZavrenim(dnes), fomc = Fomc(dnes);
    for(int q = 0; q <= j; q++)
    {
@@ -224,13 +232,26 @@ int Rozhodni(datetime dnes, int j)
 
 //--- zprávy -----------------------------------------------------------
 string Klic(string co) { return "S14f_" + _Symbol + "_" + co; }
-void Posli(string text)
+// Paměť přežije restart i pád MT5.
+void Uloz(string co, double v) { GlobalVariableSet(Klic(co), v); GlobalVariablesFlush(); }
+// Vrací false, když zpráva neodešla. Volající pak nic neuloží a za chvíli pošle čerstvou zprávu podle aktuálního stavu.
+bool Posli(string text)
 {
    Print("S14f: ", text);
-   if(!InpPush) return;
+   if(!InpPush) return true;
    if(StringLen(text) > 250) text = StringSubstr(text, 0, 250);
-   if(!SendNotification(text)) Print("S14f: zpráva na mobil se neodeslala, chyba ", GetLastError());
+   if(SendNotification(text)) return true;
+   Print("S14f: zpráva na mobil se neodeslala, zkusím znovu, chyba ", GetLastError());
+   gDalsiPokus = (datetime)((long)TimeGMT() + 10);
+   return false;
 }
+// Poslední pozice oznámená na mobil dnes. Zprávy se počítají proti ní, ne proti kontrole, která mohla vypadnout.
+int Ohlaseno(datetime dnes)
+{
+   long v = (long)GlobalVariableGet(Klic("drzi")) - (long)dnes;
+   return v >= 1 && v <= 3 ? (int)v - 2 : 0;
+}
+void Ohlas(datetime dnes, int po) { Uloz("drzi", (double)((long)dnes + po + 2)); }
 string Praha(datetime utc)
 {
    return TimeToString((datetime)((long)utc + (LetniEU(utc) ? 2 : 1) * 3600), TIME_MINUTES);
@@ -250,7 +271,7 @@ string Smer(int p) { return p > 0 ? "KUP" : "PRODEJ"; }
 string TextZmeny(int pred, int po, double cena, string kdy)
 {
    if(po == 0) return kdy + " ZAVŘI " + Drzim(pred) + " " + _Symbol + " (cena " + DoubleToString(cena, 1) + ")";
-   double paka = MathMin(4.0, gPaka * InpVelikost);
+   double paka = MathMin(4.0, gPaka * gVel);
    double zbyva = InpStopUctu / 100.0 + gVysl * paka; // kolik smí účet dnes ještě ztratit
    string z = pred != 0 ? "ZAVŘI " + Drzim(pred) + " a " : "";
    if(zbyva <= 0 || paka <= 0) return kdy + " " + (pred != 0 ? z + "dnes už neobchoduj" : "dnes už neobchoduj") + " (denní stop)";
@@ -265,9 +286,26 @@ void Krok()
    datetime utc = TimeGMT(), ny = UtcNaNY(utc), dnes = Pulnoc(ny);
    int sek = (int)((long)ny % 86400), w = DenTydne(dnes);
    gStav = "";
+   if((long)utc < (long)gDalsiPokus) { gStav = "Zprávy na mobil se nedaří odeslat, zkouším znovu."; return; }
+   datetime den = Pulnoc((datetime)(long)GlobalVariableGet(Klic("drzi"))); // den poslední oznámené pozice
+   if((long)den < (long)dnes && Ohlaseno(den) != 0)
+   {
+      if(!Posli("ZAVŘI HNED pozici z minulého dne (" + Drzim(Ohlaseno(den)) + " " + _Symbol + " z " + TimeToString(den, TIME_DATE) + "), pokud ji ještě máš. Zavření tehdy nepřišlo.")) return;
+      Ohlas(dnes, 0);
+   }
    if(w == 0 || w == 6) { gStav = "Víkend, neobchoduje se."; return; }
    if(Svatek(dnes)) { gStav = "V USA je svátek, neobchoduje se."; return; }
    if(ZkracenyDen(dnes)) { gStav = "Zkrácený den v USA, neobchoduje se."; return; }
+   gVel = GlobalVariableGet(Klic("velden")) == (double)(long)dnes ? GlobalVariableGet(Klic("vel")) : InpVelikost;
+   // 15:58 NY: zavření dne se hlásí i bez dat a bez spojení
+   if(sek >= 958 * 60)
+   {
+      gStav = "Dnes hotovo.";
+      int drzi = Ohlaseno(dnes);
+      if(drzi == 0) return;
+      if(Posli("ZAVŘI vše teď, konec dne (" + Drzim(drzi) + " " + _Symbol + ")." + (sek > 960 * 60 ? " POZOR, " + IntegerToString(sek / 60 - 958) + " min pozdě!" : ""))) Ohlas(dnes, 0);
+      return;
+   }
    // čas serveru musí odpovídat očekávání, jinak by všechny výpočty byly o hodinu vedle
    if(TerminalInfoInteger(TERMINAL_CONNECTED) && sek > ZAC * 60 && sek < 960 * 60)
    {
@@ -277,7 +315,7 @@ void Krok()
          gSpatnyCas++;
          gStav = "Čas serveru nesedí o " + IntegerToString((int)(rozdil / 60)) + " min (nebo nechodí ceny). Signály stojí.";
          if(gSpatnyCas > 60 && GlobalVariableGet(Klic("cas")) != (double)(long)dnes)
-         { GlobalVariableSet(Klic("cas"), (double)(long)dnes); Posli("S14f: nechodí ceny nebo nesedí čas serveru. Signály stojí, zkontroluj MT5 na počítači."); }
+         { if(Posli("S14f: nechodí ceny nebo nesedí čas serveru. Signály stojí, zkontroluj MT5 na počítači.")) Uloz("cas", (double)(long)dnes); }
          return;
       }
       gSpatnyCas = 0;
@@ -288,59 +326,51 @@ void Krok()
    // 9:55 NY (15:55 Praha): kontrolní zpráva, ať je ticho poznat od výpadku
    if(sek >= 595 * 60 && sek < 600 * 60 && GlobalVariableGet(Klic("kontrola")) != (double)(long)dnes)
    {
-      GlobalVariableSet(Klic("kontrola"), (double)(long)dnes);
       string p = Fomc(dnes) ? " Dnes Fed: v 13:30 NY se zavírá." : (PredZavrenim(dnes) ? " Od " + Praha((datetime)((long)utc + 900 * 60 - sek)) + " žádný nový obchod." : "");
-      Posli(gHist ? "S14f běží, data v pořádku." + p : "S14f: data nejsou připravena: " + gChyba);
+      if(Posli(gHist ? "S14f běží, data v pořádku. Velikost " + DoubleToString(gVel, 4) + ", účet " + DoubleToString(AccountInfoDouble(ACCOUNT_BALANCE), 0) + "." + p : "S14f: data nejsou připravena: " + gChyba)) Uloz("kontrola", (double)(long)dnes);
    }
    if(!gHist) { gStav = "Čekám na data: " + gChyba; return; }
    if(sek < 600 * 60 + 2) { gStav = "Připraveno. První kontrola v 10:00 New Yorku (" + Praha((datetime)((long)utc + 600 * 60 - sek)) + ")."; return; }
 
    int j = MathMin(11, (sek - 2 - 600 * 60) / 1800), T = 600 + 30 * j;
-   if(sek >= 958 * 60) j = 12; // 15:58 NY: zavření dne
-   datetime bod = (datetime)((long)dnes + (j == 12 ? 958 : T) * 60);
+   datetime bod = (datetime)((long)dnes + T * 60);
    if((long)GlobalVariableGet(Klic("bod")) >= (long)bod) { gStav = "Hotovo pro tento čas, čekám na další kontrolu."; return; }
 
-   // po zavření burzy hlas konec dne jen tehdy, když indikátor dnes opravdu běžel
-   if(j == 12 && (long)GlobalVariableGet(Klic("min")) < (long)dnes)
-   { GlobalVariableSet(Klic("bod"), (double)(long)bod); return; }
-
-   int jj = MathMin(j, 11), minut = 600 + 30 * jj - ZAC;
-   int mam = NactiDen(dnes, DNU, minut), stari = sek - (j == 12 ? 958 : T) * 60;
-   bool uplne = mam >= minut - 10 && gPosledni == minut - 1;
+   if(gCekaBod != bod) { gCekaBod = bod; gCekaOd = utc; }
+   int minut = T - ZAC, mam = NactiDen(dnes, DNU, minut), stari = sek - T * 60;
+   // cena novější než čas kontroly = minuta opravdu skončila, i když jdou hodiny počítače napřed
+   bool skoncila = (long)TimeCurrent() - PosunServeru(utc) >= (long)utc - stari;
+   bool uplne = mam >= minut - 10 && gPosledni == minut - 1 && skoncila;
    if(!uplne)
    {
       gStav = "Čekám na dnešní svíčky.";
-      if(stari < 60) return;
-      GlobalVariableSet(Klic("bod"), (double)(long)bod);
-      Posli("S14f: chybí dnešní data (" + IntegerToString(mam) + " z " + IntegerToString(minut) + " minut), tuhle kontrolu vynechávám. Zkontroluj otevřenou pozici.");
+      if((long)utc - (long)gCekaOd < 60) return;
+      if(Posli("S14f: chybí dnešní data (" + IntegerToString(mam) + " z " + IntegerToString(minut) + " minut), tuhle kontrolu vynechávám. Zkontroluj otevřenou pozici.")) Uloz("bod", (double)(long)bod);
       return;
    }
    if(MathAbs(gO[DNU][0] / gC[DNU - 1][MIN - 1] - 1) > 0.10)
-   { GlobalVariableSet(Klic("bod"), (double)(long)bod); Posli("S14f: skok ceny přes 10 %, data vypadají chybně."); return; }
+   { if(Posli("S14f: skok ceny přes 10 %, data vypadají chybně.")) Uloz("bod", (double)(long)bod); return; }
 
-   int po = Rozhodni(dnes, jj), pred = jj > 0 ? gCil[jj - 1] : 0;
+   Uloz("vel", gVel); Uloz("velden", (double)(long)dnes);
+   int po = Rozhodni(dnes, j), pred = Ohlaseno(dnes);
+   bool zmeskana = j > 0 && GlobalVariableGet(Klic("min")) != (double)((long)bod - 1800);
    double cena = gC[DNU][minut - 1];
-   GlobalVariableSet(Klic("bod"), (double)(long)bod);
    string kdy = Praha((datetime)((long)utc - stari));
    string pozde = stari > 120 ? " POZOR, " + IntegerToString(stari / 60) + " min pozdě!" : "";
-   if(j == 12)
-   {
-      if(po != 0) Posli("ZAVŘI vše teď, konec dne (" + Drzim(po) + " " + _Symbol + ")." + pozde);
-      else Print("S14f: konec dne bez pozice");
-      return;
-   }
-   if(gKonec && pred != 0) Posli(kdy + " DENNÍ STOP. Zkontroluj, že je pozice zavřená, jinak ji ZAVŘI. Dnes už neobchoduj, další signály dnes nepřijdou." + pozde);
-   else if(po != pred) Posli(TextZmeny(pred, po, cena, kdy) + pozde);
-   else if(jj > 0 && GlobalVariableGet(Klic("min")) != (double)((long)bod - 1800))
-      Posli("S14f: předchozí kontrolu jsem zmeškal. Teď má být: " + Drzim(po) + ".");
+   bool odeslano = true;
+   if(gKonec && pred != 0) odeslano = Posli(kdy + " DENNÍ STOP. Zkontroluj, že je pozice zavřená, jinak ji ZAVŘI. Dnes už neobchoduj, další signály dnes nepřijdou." + pozde);
+   else if(po != pred) odeslano = Posli(TextZmeny(pred, po, cena, kdy) + (zmeskana && po != 0 && gCil[j - 1] == po ? " Vstup měl být už dřív, kontrola vypadla." : "") + pozde);
+   else if(zmeskana) odeslano = Posli("S14f: předchozí kontrola vypadla, nic se nemění: " + Drzim(po) + ".");
    else Print("S14f: ", kdy, " beze změny, pozice ", po);
-   GlobalVariableSet(Klic("min"), (double)(long)bod);
+   if(!odeslano) return;
+   Ohlas(dnes, po); Uloz("bod", (double)(long)bod); Uloz("min", (double)(long)bod);
 }
 
 void Ukaz()
 {
    string s = "S14f – jen signály, nic neobchoduje\n" + gStav;
-   if(gHist) s += "\nPáka " + DoubleToString(MathMin(4.0, gPaka * InpVelikost), 2) + "×";
+   if(gHist) s += "\nPáka " + DoubleToString(MathMin(4.0, gPaka * gVel), 2) + "×";
+   if(gVel != InpVelikost && gVel > 0) s += "\nNová velikost platí až od zítřka, dnes " + DoubleToString(gVel, 4);
    if(gHorni > 0) s += "\nPoslední kontrola: nákup nad " + DoubleToString(gHorni, 1) + ", prodej pod " + DoubleToString(gDolni, 1);
    Comment(s);
 }

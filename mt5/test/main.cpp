@@ -2,7 +2,7 @@
 datetime NOW=0;double BAL=200000;vector<MqlRates>R;vector<pair<datetime,string>>MSG;int SRV=7200;
 #include "ind.inc"
 int main(int c,char**v){FILE*f=fopen("bars.bin","rb");double b[5];while(fread(b,8,5,f)==5){MqlRates r;r.time=(ll)b[0];r.time+=PosunServeru(r.time);r.open=b[1];r.high=b[2];r.low=b[3];r.close=b[4];R.push_back(r);}
- FILE*o=fopen("out.csv","w"),*m=fopen("msg.txt","w");OnInit();
+ FILE*o=fopen("out.csv","w"),*m=fopen("msg.txt","w");gNutnyVcerejsek=false;OnInit();
  for(datetime d=Datum(2019,1,1);d<=Datum(2026,11,30);d+=86400){int w=DenTydne(d);if(w==0||w==6)continue;
   bool any=false;auto step=[&](datetime ny){datetime u=ny+(LetniUSA(ny+18000)?4:5)*3600;NOW=u;SRV=PosunServeru(u);Krok();};
   gHist=false;gHistDen=0;step(d+594*60);step(d+596*60);
