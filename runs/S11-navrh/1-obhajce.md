@@ -34,3 +34,12 @@ Poctivé shrnutí šance: velikost pozice cílí na 1 % denní směrodatné odch
 5. Průměr po zpoždění 15:31 nebo 15:35 ≤ 0 (výhoda je jen v nedosažitelném fillu).
 6. FTMO MC méně než +10 p. b. nad nulovou výhodou.
 7. Čistý výnos po 2019 výrazně pod IS (slábnutí po zveřejnění) – to by mě přesvědčilo, že je to uzavřená anomálie.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S11|S11]]
+- **Témata:** [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/Permutační test|Permutační test]] · [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]]
+- **Stejný soud:** [[runs/S11-navrh/1-zalobce|S11-navrh: 1-zalobce]] · [[runs/S11-navrh/2-obhajce|S11-navrh: 2-obhajce]] · [[runs/S11-navrh/2-zalobce|S11-navrh: 2-zalobce]] · [[runs/S11-navrh/podklady|S11-navrh: podklady]] · [[runs/S11-navrh/verdikt|S11-navrh: verdikt]]
+- **Zmiňuje:** [[knihovna/karticky/baltussen-2021|Baltussen, Da, Lammers, Martens (2021) – Hedging Demand and Market…]] · [[knihovna/karticky/v2H-intraday-momentum|Vlna 2 – H: Intraday momentum a reverze (4 studie + 1 abstrakt)]] · [[docs/strategie-s11-prereg|S11 předregistrace (ZAMČENO po soudu 18. 12. 2026): momentum…]] · [[docs/test-s10|Test S10: ORB + velký noční gap na NQ – NEPROŠLA (2 ze 6 kritérií)]] · [[journal/chyby|Deník chyb]]
+<!-- /souvisi -->

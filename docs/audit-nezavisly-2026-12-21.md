@@ -54,3 +54,11 @@ Zisk není jen růst Nasdaqu: beta −0,04, alfa t 3,1 (2019+).
 Tři projekty do životopisu pro kvantové firmy, ne strategie. Povrch volatility: ne (S14f opce nepoužívá, historická opční data jsou placená).
 Režimy trhu: zkoušeno jako S25 (HMM), 0/4. Backtester po událostech: částečně, den jde po minutách v čase, plní až další minutu a počítá náklady; chybí bid/ask a skluz.
 Známka B: obsah správný, „Comment LIST“ je sběr kontaktů.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Paper trading|Paper trading]] · [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/Režim trhu|Režim trhu]]
+- **Zmiňuje:** [[docs/test-s14|Test S14: intradenní momentum „pásmo šumu“ na NQ – NEPROŠLA (6 z…]]
+- **Zmiňuje ji:** [[knihovna/neoverene/REGISTR|Registr neověřených zdrojů]]
+<!-- /souvisi -->

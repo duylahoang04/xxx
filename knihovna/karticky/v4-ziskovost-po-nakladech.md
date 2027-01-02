@@ -20,3 +20,10 @@ Hloubka: Quantpedia ×2, Caseiro, Talyxion, Grayscale celé doslova; Bysik & Śl
 2. **Filtr nákladů**: obchodovat jen když očekávaný pohyb > 2× náklady (Bysik) – přenést do každé strategie.
 3. **Žebřík propadu** (Talyxion) přesně sedí na pravidla prop firmy (denní/max ztráta) – použít jako řízení rizika.
 4. **21–23 UTC long** otestovat na našich datech 2021–2026 s maker náklady a permutačním testem (předregistrace: vstup 21:00, výstup 23:00 UTC, jen maker, náklady 4 bps round-trip).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]] · [[Mapa/Pojmy/Permutační test|Permutační test]]
+- **Zmiňuje ji:** [[docs/strategie-s6-denni-trend|Strategie S6 „Denní trend + Duyovo řízení rizika“, předregistrace v1]] · [[mozek/prepis-chatu|Přepis chatu Duy ↔ Claude (projekt mf-millionaire-trading)]]
+<!-- /souvisi -->

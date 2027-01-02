@@ -23,3 +23,9 @@ Jako kritický kvantitativní analytik přináším shrnutí videozáznamu podle
 
 5. **Co autor prodává nebo propaguje:**
    * V tomto videu autor **nic neprodává ani nepropaguje** (00:00 – 01:50).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Monte Carlo|Monte Carlo]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]]
+<!-- /souvisi -->

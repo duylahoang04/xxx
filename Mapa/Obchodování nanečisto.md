@@ -22,3 +22,4 @@ Modely, které teď běží nanečisto, a jejich nastavení. Složka `paper`, 14
 - [[paper/twin_papir.py|twin_papir.py]]: Stín „Twin“ (N23, TikTok @matfinaps) vedle S14f: průlom swingu + ranní momentum na NQ, dvě verze. Jen počítá, neobchoduje. Volá ho paper/s14_papir.py 
 - [[paper/tym_ocekavani.json|tym_ocekavani.json]] (1 kB)
 - [[paper/tym_papir.py|tym_papir.py]]: Stín „Tým“: S14f + Twin průlom (věrná kopie, bez ranní části) + S43 na jednom účtu. Jen skládá výsledky, které už zapsaly ostatní stíny. Neobchoduje.
+- [[paper/ai_velky_den.csv|ai_velky_den.csv]]

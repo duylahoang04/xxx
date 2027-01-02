@@ -344,3 +344,9 @@ NIC KONKRÉTNÍHO + Rozhovor kvantitativního analytika se soukromým traderem o
 * **00:00** – **Zdroj zisku:** Likvidita a cenová diskrepance (price discovery) při znovuotevření trhu po denní údržbě, kdy se hromadí nové informace a dochází k nerovnováze mezi kupujícími a prodávajícími.
 * **00:00** – **Náklady, prop firmy:** Prop firma IQ Capital; poplatek za challenge účet $10 (uvedena reklama na prop firmu).
 * **00:00** – **Co autor prodává:** Prop firma IQ Capital (challenge účty od $1 do $9).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/Order flow|Order flow]]
+<!-- /souvisi -->

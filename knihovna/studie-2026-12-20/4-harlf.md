@@ -52,3 +52,9 @@ Zdroj: /mnt/project-files/studie/2026-12-20/txt/4-harlf.txt (přečteno celé, 5
 
 ## 6) Míra přečtení
 Přečteno 100 % textu (řádky 1–533 včetně všech tabulek 1–4, algoritmů 1–2 a citací). Chybí: přílohy zmiňované v 5.3 („see appendix“) – v textovém souboru nejsou; obrázky 1–3 jen jako popisky; 3 Colab notebooky nestaženy ani nespuštěny. Žádné číslo jsme sami nereprodukovali.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/AI agenti|AI agenti]] · [[Mapa/Pojmy/Zprávy a události|Zprávy a události]] · [[Mapa/Pojmy/Paper trading|Paper trading]]
+<!-- /souvisi -->

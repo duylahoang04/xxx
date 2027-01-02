@@ -36,3 +36,12 @@
 - Korelace s NQ ≥ 0,2.
 - Portfolio nezvedne šanci projít challenge o aspoň 5 p. b.
 - DSR při N = 125 pod ~0,5 se ODHADEM bere jako nepotvrzeno, ne jako zamítnuto.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S20|S20]]
+- **Témata:** [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Asijské trhy|Asijské trhy]] · [[Mapa/Pojmy/Korelace|Korelace]]
+- **Stejný soud:** [[runs/S20-soud/1-zalobce|S20-soud: 1-zalobce]] · [[runs/S20-soud/podklady|S20-soud: podklady]] · [[runs/S20-soud/verdikt|S20-soud: verdikt]]
+- **Zmiňuje:** [[docs/test-s14f-holdout|S14f na zamčeném roce 12/2025–11/2026 (21. 12. 2026) – verdikt:…]] · [[docs/test-s14f|Test S14f: S14 s opraveným vstupem podle studie (21. 12. 2026)]] · [[docs/strategie-s20-prereg|S20 předregistrace: S14f na Nikkei 225 (NKD) v tokijských hodinách…]] · [[docs/test-s19|Test S19: S14 na zlatě na nových datech 2010–2019 (21. 12. 2026) —…]] · [[docs/challenge-do-roka|Jak projít FTMO 2-Step do roka s > 50 % (21. 12. 2026) – ODHAD,…]] · [[docs/test-s14b|Test S14b: „pásmo šumu“ NQ + ES, velikost pro FTMO – NEPROŠLA (7 z…]]
+<!-- /souvisi -->

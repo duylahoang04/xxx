@@ -24,3 +24,9 @@ Ve videu **nejsou** zmíněná žádná konkrétní obchodní pravidla, vstupy, 
 
 ### (5) Co autor prodává nebo propaguje
 * Ve videu **není** zmíněno, že by autor něco prodával nebo propagoval. Naopak kritizuje prodejce kurzů a „trading parazity“ za to, že lidem prodávají sny a naivní představy o snadném zisku (00:00–00:15, 01:10–01:15, 02:00–02:10).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/Stop-loss|Stop-loss]]
+<!-- /souvisi -->

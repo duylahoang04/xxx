@@ -42,3 +42,12 @@ Bez srážky projde S32 v 79,3 %, S14f v 74,1 %. Skutečnost bude nejspíš mezi
 
 ## 5. DAX navíc (jen informace)
 S32 + DAX 1,35, S32 sama 1,36. DAX ani s novou velikostí nepřidává (od 2019 0,30). S32 + S27 za 2019–2025 1,52 proti 1,33 samotné S32; S27 ale sama testem neprošla.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S32|S32]]
+- **Témata:** [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/DAX|DAX]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Zmiňuje:** [[docs/strategie-s32-prereg|S32 předregistrace: S14f s velikostí podle síly dne a směru noci…]] · [[docs/vyvoj-s32-plan|Plán vývoje S32: jak zlepšit S14f, aniž bychom ladili na Nasdaqu…]]
+- **Zmiňuje ji:** [[docs/mapa-casu-s14f|Jak často má S14f kontrolovat trh (2. 1. 2027)]] · [[knihovna/vyzkum/2026-12-22-doplnek-matematika|Doplněk k S14f: co musí umět a jak ho spravedlivě testovat…]] · [[knihovna/vyzkum/2026-12-22-doplnek-oponent|Doplněk k S14f – téma OPONENT (útok + řešení mimo zajeté koleje) –…]] · [[runs/KRONOS-soud/podklady|KRONOS-soud: podklady]]
+<!-- /souvisi -->

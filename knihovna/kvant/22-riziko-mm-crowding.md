@@ -219,3 +219,11 @@ Je to **mechanická spirála z designu protokolu** (pobídka > krytí), nikoli z
 4. Cont & Wagalath, „Fire sales forensics“ (SSRN) a Cont–Wagalath „Running for the exit“ (Math. Finance 2013): formulace endogenního rizika a korelace z fire sales; ověřit dostupnost.
 5. Empirika crowdingu v kryptu: existuje analog Volpati metriky (tok vs signál) pro perpy? Studie podobné Bucci a kol. s daty burz, ne s Ancerno.
 6. Měření „kapitálu MM“ v kryptu (funding rate, basis, hloubka knihy) a vazba na kap. 15.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Korelace|Korelace]] · [[Mapa/Pojmy/Funding a perpetuals|Funding a perpetuals]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/21-trzni-design|21 Regulatorní a tržní design: tick, poplatky, batch aukce]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje ji:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

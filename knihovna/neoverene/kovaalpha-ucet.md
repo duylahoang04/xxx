@@ -432,3 +432,9 @@ Poznámka k ověřování: stránky mdpi.com, preprints.org a SSRN (403) nešly 
 
 **Varovné signály u účtu:** Série „Day X of showing you the best trading strategies“ vybírá hlavně nejlepší čísla z papírů: Sharpe 4,62 a 5,52, úspěšnost 91,52 %, 60/62. Často jsou to výsledky před náklady nebo s nerealistickou exekucí, nebo jen z jednoho roku či trhu. U některých postů chybí název studie nebo autoři (Directional Change, Liu 2025, Ti et al.), takže je nejde rychle ověřit. Když už zdroj uvádí, většinou existuje a hlavní čísla sedí (Kronos, Singha, Aiche et al., Osler, Lucca a Moench, George a Hwang, Zarattini et al.). Prodej kurzů jsem v této skupině přímo neviděl, ale formát „Want to test it yourself?“ láká na sledování. Drawdowny a náklady post zmiňuje jen výjimečně (pozitivně: George a Hwang „before trading costs“, Aiche „before trading costs“).
 
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Velikost pozice|Velikost pozice]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]] · [[Mapa/Pojmy/Permutační test|Permutační test]]
+- **Zmiňuje ji:** [[knihovna/neoverene/REGISTR|Registr neověřených zdrojů]]
+<!-- /souvisi -->

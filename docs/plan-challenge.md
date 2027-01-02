@@ -74,3 +74,11 @@ Velikost se nikdy nezvedá, ani po ztrátě, ani kvůli času.
 
 ## Meze
 Šance stojí na odhadu, že S14f má po zveřejnění a nákladech Sharpe 0,86. Týdenní stop a pauza v číslech nejsou. Model bez výhody by za 3 roky prošel ve 25–46 % případů, takže samotné projití výhodu nedokáže.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14f|S14f]]
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/Paper trading|Paper trading]]
+- **Zmiňuje:** [[docs/risk-plan-challenge|Jak zmenšit riziko propadu a zvednout šanci na FTMO (23. 12. 2026)]] · [[docs/mt5-signaly-navod|Signály S14f na mobil: návod pro Mac (21. 12. 2026)]] · [[docs/zabij-s14f|Pokus zabít S14f na NQ (21. 12. 2026) – diagnostika, žádný výběr…]] · [[docs/slepa-mista|Registr slepých míst]] · [[docs/ftmo-soulad-s14f|Porušuje S14f pravidla FTMO? (21. 12. 2026)]]
+<!-- /souvisi -->

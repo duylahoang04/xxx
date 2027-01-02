@@ -122,3 +122,10 @@ Vynecháno proto, že už je máme: 2605.04004, 2608.03703, 2612.02302, 2612.029
 5. Na čem opravdu stojí rozdíl mezi „funded za rok" a „funded vůbec" – chceme ověřit, zda FTMO 2-Step opravdu nemá časový limit a minimální počet obchodních dnů, a spočítat expected time při σ 0,5–0,7 %.
 6. Většina nalezených prací jsou nerecenzované preprinty nezávislých autorů (několik zjevně s pomocí AI – Shulga to přiznává); čísla ber jako směrová, ne jako fakta, než je zopakujeme sami v našem Labu.
 7. Chybí nám prakticky jakákoli rigorózní studie pro **druhý nekorelovaný zdroj peněz na CFD** z roku 2026; nejblíže je krátký reversal (Radev), který po nákladech není odlišný od nuly. Je to otázka na další výzkum (nejen sizing).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14f|S14f]]
+- **Témata:** [[Mapa/Pojmy/Velikost pozice|Velikost pozice]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]]
+<!-- /souvisi -->

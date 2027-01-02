@@ -54,3 +54,12 @@ Hesla zadávej jen přímo do MT5, nikdy do chatu.
 - Výpadky (`mt5/test/vypadek.cpp`): 1 921 dnů, vynechaná kontrola, spánek Macu, spánek přes noc, restart, nedostupný mobil, hodiny napřed i změna velikosti, 0 chyb. Po úpravách 23. až 25. 12. znovu nepřeloženo v MetaEditoru.
 - Čas serveru se řídí USA ([FTMO](https://ftmo.com/en/blog/trading-updates/trading-update-5-mar-2026/)).
 - Neověřeno: běh na živých cenách FTMO, doručení na mobil.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14f|S14f]]
+- **Témata:** [[Mapa/Pojmy/Zprávy a události|Zprávy a události]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Stop-loss|Stop-loss]]
+- **Zmiňuje:** [[docs/plan-challenge|Plán FTMO challenge se S14f (23. 12. 2026)]]
+- **Zmiňuje ji:** [[Návody/Návody|Návody]] · [[docs/mt5-robot-navod|Robot S14f do MT5: návod pro Mac (2. 1. 2027)]]
+<!-- /souvisi -->

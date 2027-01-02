@@ -54,3 +54,9 @@ Pravidlové strategie (MACD, KDJ+RSI, ZMR, SMA) mají CR −3,2 až +11 %. Auto�
 
 ## 6) Míra přečtení
 Přečteno **celé** (všech 2606 řádků / 38 stran: text, Tab. 1, příloha S1 včetně metrik, ukázkových zpráv a debat). Grafy (Obr. 6–7, S1–S4) jen jako textový extrakt – hodnoty z obrázků neověřeny. Prompty ve studii nejsou. ACM článek: jen abstrakt (OpenAlex), plný text nečten.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/AI agenti|AI agenti]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Zprávy a události|Zprávy a události]]
+<!-- /souvisi -->

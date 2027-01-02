@@ -383,3 +383,9 @@ NIC KONKRÉTNÍHO. Video je týdenní přehled obchodů (S&P CFD/Futures) a meto
 ### Weekly Forex / Futures Analysis 4/16 (hMNFUl5cA2Q)
 NIC KONKRÉTNÍHO + 1 věta o čem je. 
 Video je technickou analýzou trhů (S&P, měnové páry jako EUR, GBP, AUD) pomocí grafů, rezistencí a trendů bez konkrétních ověřitelných obchodních pravidel, číselných výsledků či prodeje produktů.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]]
+<!-- /souvisi -->

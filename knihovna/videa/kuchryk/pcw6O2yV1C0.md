@@ -32,3 +32,9 @@ Zde je shrnutí videa z pohledu kritického kvantitativního analytika:
 
 ### (5) Co autor prodává nebo propaguje
 * Autor ve videu **nic neprodává ani nepropaguje** (žádné placené kurzy, signály, software ani merch). V závěru pouze standardně žádá diváky o "like" a "odběr" [11:40–12:00].
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Propad účtu|Propad účtu]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+<!-- /souvisi -->

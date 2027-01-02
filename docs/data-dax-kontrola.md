@@ -75,3 +75,10 @@ sha256 4f1f012b8f48f0dcb41d9c0f7bac6d22dcee81cb80a935d8ae0d27f9571bffab). Skript
 
 ## 8. Přiznání
 Při hledání výstřelků jsem u 13 jednotlivých minutových skoků (12× 2011–2012, 1× 2015) zobrazil i změnu v následující minutě. Nic jsem z toho nepočítal, sloupec je ze skriptu pryč. Žádná strategie ani zisk počítány nebyly, do N přidat 0.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/DAX|DAX]] · [[Mapa/Pojmy/Korelace|Korelace]]
+- **Zmiňuje ji:** [[docs/strategie-s29-prereg|S29 předregistrace: pásmo šumu (S14f beze změny) na DAX a dalších…]] · [[knihovna/vyzkum/2026-12-22-doplnek-volatilita|Doplněk k S14f – téma VOLATILITA (krátká gamma, expirace, VRP) –…]]
+<!-- /souvisi -->

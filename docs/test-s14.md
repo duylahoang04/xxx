@@ -39,3 +39,12 @@ Roky (čistý Sharpe): 2019 −0,18, 2020 1,13, 2021 0,75, 2022 2,03, 2023 2,56,
 
 Doporučení: neopouštět, ale **nová předregistrace S14b** (soud předem): stejná pravidla, jen velikost pro FTMO bez 6měsíčního okna
 nebo s vyšší cílovou vol, + ES (šíře, druhý trh = silnější důkaz proti náhodě) a nezávislý audit kódu (look-ahead). Až pak holdout.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14|S14]]
+- **Témata:** [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Holdout|Holdout]]
+- **Zmiňuje:** [[docs/strategie-s14-prereg|S14 předregistrace: intradenní momentum „pásmo šumu“ na NQ…]]
+- **Zmiňuje ji:** [[docs/audit-nezavisly-2026-12-21|Nezávislý audit projektu (21. 12. 2026 večer, jiný model než autor)]] · [[docs/strategie-s14b-prereg|S14b předregistrace: „pásmo šumu“ na NQ + ES, velikost pro FTMO…]] · [[docs/strategie-s14c-prereg|S14c předregistrace: S14 + velikost podle síly dne, dny zpráv,…]] · [[runs/ER-zdroj/1-obhajce|ER-zdroj: 1-obhajce]] · [[runs/ER-zdroj/1-zalobce|ER-zdroj: 1-zalobce]]
+<!-- /souvisi -->

@@ -17,3 +17,10 @@ H Vnitrodenní momentum: Gao a kol. 2018, Hull 3016448, AMS abstrakt, Ledger (In
 I Krypto intraday: arXiv 2109.12142, Reading 81745, UCD, arXiv 1902.09253, Brunel momentum
 J Krypto opce a volatilita: arXiv 2010.07402, PMC8418903, VU BATP, Padova (Cianini), UNIGE
 K Win rate a perpetuals: Nousiainen (meta-labeling), arXiv 2612.08107, 2506.08573, 2310.14973, 2402.03953
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Opce|Opce]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Funding a perpetuals|Funding a perpetuals]]
+- **Zmiňuje ji:** [[knihovna/vyzkum/2026-12-18-t3-velikost-pozice|T3: Velikost pozice podle volatility a ochrana před propadem (prop…]]
+<!-- /souvisi -->

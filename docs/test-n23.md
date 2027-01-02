@@ -74,3 +74,12 @@ Plán zamčený předem `docs/test-n23-upravy-prereg.md`, kód `scripts/test_n23
 **Neprošla žádná** (podmínka: Nasdaq ≥ 0,5 a ≥ 1,0, na S&P lepší v obou obdobích). Nejlepší je E: jen zmenší stop, na S&P pomůže v obou obdobích a na Nasdaqu z minusu udělá zhruba nulu. Při dvojnásobných nákladech je ale ve starších letech pořád v minusu.
 Filtry (A, B, C) nepomohly. Původní stop 8 × ATR dělá vysokou úspěšnost, ale velké ztráty, a to byla hlavní slabina ve starších letech.
 Jako doplněk S14f se čtvrtinou rizika: s E Sharpe 0,64 (2010–17) a 1,53 (2018+), samotná S14f 0,67 a 1,35. Tedy dříve nic, od 2018 malý přínos.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/N23|N23]]
+- **Témata:** [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Průraz|Průraz]]
+- **Zmiňuje:** [[docs/test-n23-prereg|N23: předregistrace testu „Twin Continuation“ z TikToku (23. 12.…]] · [[docs/test-n23-trhy-prereg|N23, doplněk: průlom swingu na jiných indexech (23. 12. 2026, po…]] · [[docs/test-n23-upravy-prereg|N23U: předregistrace pěti úprav průlomu swingu (23. 12. 2026, před…]]
+- **Zmiňuje ji:** [[docs/twin-stin|Stín „Twin“: sledování nanečisto vedle S14f (zamčeno 23. 12. 2026)]] · [[knihovna/neoverene/REGISTR|Registr neověřených zdrojů]] · [[paper/README|Paper trading S14 (bod 4 a 5 plánu, 21. 12. 2026)]]
+<!-- /souvisi -->

@@ -30,3 +30,12 @@ f) Obrácený signál < 0, zpoždění > 0, rok se ztrátou > 6 % = konec.
 - Pokud se poprvé „opraví“ prahy (N=16, DSR 0,5, náklad) až po výsledku.
 - Jedno neúspěšné v2 = S13 uzavřena, žádné v3, holdout se neotvírá.
 Realistické očekávání (ODHAD): šance na smysluplné projití ≤ 10–15 %, ne 25 %; převažuje „uzavřít“.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S13v2|S13v2]]
+- **Témata:** [[Mapa/Pojmy/Deflated Sharpe|Deflated Sharpe]] · [[Mapa/Pojmy/Přeučení|Přeučení]] · [[Mapa/Pojmy/Korelace|Korelace]]
+- **Stejný soud:** [[runs/S13v2/1-obhajce|S13v2: 1-obhajce]] · [[runs/S13v2/1-zalobce|S13v2: 1-zalobce]] · [[runs/S13v2/2-obhajce|S13v2: 2-obhajce]] · [[runs/S13v2/podklady|S13v2: podklady]] · [[runs/S13v2/verdikt|S13v2: verdikt]]
+- **Zmiňuje:** [[docs/test-s13|S13 výsledek (18. 12. 2026): převažování jen během seance na ES –…]] · [[docs/test-s12|S12 výsledek (18. 12. 2026): převažování 60/40 na US500 CFD –…]] · [[docs/strategie-s12-prereg|S12 předregistrace (ZAMČENO po soudu 18. 12. 2026): převažování…]]
+<!-- /souvisi -->

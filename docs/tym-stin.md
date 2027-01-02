@@ -27,3 +27,11 @@ Nic se neobchoduje. Kód `paper/tym_papir.py`, podíly a čísla backtestu `pape
 
 **Poctivě:** 250 dnů je málo. Podle backtestu by rok skončil v 90 % případů mezi +5 a +37 %, a ty podklady jsou nejspíš nadsazené. Úspěch v bodu 3 může být i náhoda, proto není povolením obchodovat.
 Do N se nic nepřidává, tříčlenný tým je započtený u Tým 2 (pokus „Tým 3“).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/Tým|Tým]]
+- **Témata:** [[Mapa/Pojmy/Paper trading|Paper trading]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]] · [[Mapa/Pojmy/Průraz|Průraz]]
+- **Zmiňuje:** [[docs/test-tym2|Tým 2: výsledek (23. 12. 2026)]] · [[docs/twin-stin|Stín „Twin“: sledování nanečisto vedle S14f (zamčeno 23. 12. 2026)]] · [[docs/test-s43|Test S43: upravený model vantxr (jen silné dny) – NEPROŠLA, 3 z 5…]]
+<!-- /souvisi -->

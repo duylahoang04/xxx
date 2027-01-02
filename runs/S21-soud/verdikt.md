@@ -8,3 +8,13 @@ Soudce: hlavní relace (obě strany se shodly na většině bodů; přijaty vžd
 3. Filtr vyřadí < 10 % rozhodnutí → „bez efektu“, konec.
 4. k4 tvrdé: šance projít challenge do roka (kandidát z docs/challenge-do-roka.md) ≥ S14f + 10 p. b.
 5. Informace: hrubý Sharpe obou; zdroj peněz „neznámý, ODHAD“; další filtry (VIX, ZN, jen) se nezkouší, dokud se S21 nevyhodnotí.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S21|S21]]
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Stejný soud:** [[runs/S21-soud/podklady|S21-soud: podklady]]
+- **Zmiňuje:** [[docs/challenge-do-roka|Jak projít FTMO 2-Step do roka s > 50 % (21. 12. 2026) – ODHAD,…]]
+- **Zmiňuje ji:** [[docs/strategie-s21-prereg|S21 předregistrace: S14f s potvrzením S&P 500 (ES) – filtr bez…]]
+<!-- /souvisi -->

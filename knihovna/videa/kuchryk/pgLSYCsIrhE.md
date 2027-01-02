@@ -59,3 +59,9 @@ Shrnutí videa z pohledu kvantitativního analytika:
 ### (5) Co autor prodává nebo propaguje
 * **23:05** – Autor (nebo tvůrci kanálu) propaguje sledování svého obsahu („sledujte nás pro více obsahu v rámci profesionálního tradingu“) a vyzývá diváky k interakci v komentářích („napište nám do komentáře, co to bylo“).
 * Žádný konkrétní produkt (placený kurz, software, signály) se ve videu explicitně neprodává, pouze se prezentuje know-how provozovatelů „alternativního fondu“.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/Momentum|Momentum]] · [[Mapa/Pojmy/Průraz|Průraz]]
+<!-- /souvisi -->

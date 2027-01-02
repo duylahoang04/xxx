@@ -35,3 +35,9 @@ Našel jsem jen čtyři známé efekty (pre-FOMC drift, turn-of-the-month, overn
 - Přesné rozdělení Kurov et al.: rok vymizení (2011 vs. 2015), nutno z primárního PDF.
 - Existuje 2020+ studie TOM přímo na NQ/ES futures po nákladech? Nenašel jsem (ne důkaz, že neexistuje).
 - Pro hlubší čtení povolit domény ideas.repec.org, libertystreeteconomics.newyorkfed.org, skidmore.edu.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Swap a držení přes noc|Swap a držení přes noc]]
+<!-- /souvisi -->

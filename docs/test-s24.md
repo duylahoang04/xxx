@@ -19,3 +19,12 @@ Kritéria 1–4: YM 0/4, RTY 0/4. Holdout neotevřen. Strážce: DSR ~0 (N 131).
 Závěr: výhoda S14f je zatím specifická pro Nasdaq. Vysvětlení v souladu se studií (ODHAD): na Nasdaqu jsou největší pákové ETF
 (TQQQ/SQQQ) a nejvíc opční aktivity → nejsilnější vynucený tok ve směru dne. Dow ho má málo, Russell se v 2019+ choval spíš vratně.
 S&P (S14b) byl hrubě kladný, ale slabší. Trh pro S14f = Nasdaq; další indexy jen s jiným mechanismem.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S24|S24]]
+- **Témata:** [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+- **Zmiňuje:** [[docs/strategie-s24-prereg|Předregistrace S24: S14f na Dow (YM) a Russell 2000 (RTY) jako…]]
+- **Zmiňuje ji:** [[runs/S42-soud/1-obhajce|S42-soud: 1-obhajce]] · [[runs/S42-soud/podklady|S42-soud: podklady]]
+<!-- /souvisi -->

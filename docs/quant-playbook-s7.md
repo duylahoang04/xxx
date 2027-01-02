@@ -102,3 +102,11 @@ Hyro nemá časový limit, což nám hraje do karet; hlavní riziko je pravidlo 
 - Cíl portfolia Sharpe 1,5–2 se hledá **skládáním nekorelovaných složek**, ne laděním jedné: $SR_p \approx SR\sqrt{N/(1+(N-1)\rho)}$.
 - Pořadí složek k testu: (1) S7 trend+carry BTC, ETH; (2) stejné pravidlo na SOL a další likvidní perp; (3) indexy (Nasdaq, S&P 500) po vyřešení dat; (4) druhý typ edge: nucený tok (likvidační kaskády, expirace).
 - Korelace mezi složkami se měří na OOS datech a do vzorce se dosazuje průměrná párová korelace.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S7|S7]]
+- **Témata:** [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Funding a perpetuals|Funding a perpetuals]] · [[Mapa/Pojmy/Permutační test|Permutační test]]
+- **Zmiňuje ji:** [[docs/strategie-s7-prereg|S7 předregistrace: trend + carry s cílovou volatilitou, robustní…]]
+<!-- /souvisi -->

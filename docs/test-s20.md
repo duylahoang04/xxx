@@ -21,3 +21,11 @@ Strážce: N = 126, DSR 0,00 → NEPROŠLO. Holdout NKD se neotevírá.
 ## Audit (krátký, vlastní)
 Hrubý výnos kladný, čistý záporný o rozdíl odpovídající nákladům (~0,67 obchodu/den × 2 × 1,5 ticku × páka). Dny rolování vyřazeny,
 0 dnů se dvěma kontrakty. Rozhodnutí jen v minutách s obchodem, σ jen z obchodovaných minut (soud). Bez dalších nálezů.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S20|S20]]
+- **Témata:** [[Mapa/Pojmy/Asijské trhy|Asijské trhy]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]]
+- **Zmiňuje:** [[docs/strategie-s20-prereg|S20 předregistrace: S14f na Nikkei 225 (NKD) v tokijských hodinách…]]
+<!-- /souvisi -->

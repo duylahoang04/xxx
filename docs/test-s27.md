@@ -47,3 +47,12 @@ výsledky `vysledky/s27_rok2026.json`. Motor nejdřív zopakoval celou původní
   (76 nocí v roce 2022, 0 v roce 2024, 6 v roce 2025). Ztrátové měsíce S14f v klidném trhu opravit nemůže.
 - Od 2019 do 11/2026: S14f 1,05, součet 1,16, ztrátových měsíců 34 místo 36 z 95. Celé to stojí na letech 2020 a 2022.
 - Odhad „asi 20 nocí ročně“ byl průměr zkreslený rokem 2022.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S27|S27]]
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]]
+- **Zmiňuje:** [[docs/strategie-s27-prereg|Předregistrace S27: obrat po dni s nízkou gammou dealerů (NQ), 22.…]] · [[docs/strategie-s27-rok2026-prereg|Předregistrace: S27 na roce 12/2025–11/2026, jeden běh beze změny…]]
+- **Zmiňuje ji:** [[docs/navrh-s27-tlak-zajisteni|Návrh S27: „tlak zajištění“ (opční tok), 22. 12. 2026]] · [[docs/slepa-mista|Registr slepých míst]]
+<!-- /souvisi -->

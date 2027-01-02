@@ -36,3 +36,10 @@ To mluví pro HyroTrader (ověřit víkend) a Propr; proti futures firmám s den
 1. **HyroTrader**: jediná, kde je bot i AI výslovně povolen a data burzy sedí 1:1. Napsat podpoře: víkend, denní ztráta ze zůstatku/equity.
 2. Záloha **Propr** (API, víkend povolen; riziko: BVI, neregulovaná).
 3. ES/NQ později přes **Topstep** jen pokud strategie bude intradenní a bot poběží na Duyově PC.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Opce|Opce]]
+- **Zmiňuje:** [[knihovna/v5-manual-nastroju|Manuál nástrojů order flow a option flow (BTC, Nasdaq, S&P 500)]] · [[docs/prop-firmy|Prop firmy pro náš projekt (ověřeno 2026-12-15)]]
+<!-- /souvisi -->

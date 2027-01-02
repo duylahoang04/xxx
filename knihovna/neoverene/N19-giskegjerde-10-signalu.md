@@ -39,3 +39,11 @@ Tvrzení (příspěvek 18. 10. 2026): 58,7 % správných tipů na hodinu dopřed
 
 **Bereme:** (1) test 240 verzí jako vzor poctivosti, (2) kontrolu „učil se model na jiných trzích ve stejných dnech?“ do každého AI testu, (3) výnosy s náklady místo úspěšnosti.
 **Pomůže to k projití challenge?** Přímo ne. Ušetří čas s grafickými obrazci a varuje před AI s podezřele vysokou úspěšností.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Volatilita|Volatilita]]
+- **Zmiňuje:** [[docs/vol-har-kontrola|Předpověď volatility seance NQ (9:30–16:00 NY), jen data do 31. 12.…]]
+- **Zmiňuje ji:** [[knihovna/neoverene/REGISTR|Registr neověřených zdrojů]]
+<!-- /souvisi -->

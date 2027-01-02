@@ -16,3 +16,9 @@ Po extrémním dni (2σ) obchod ve směru: BTC 86 % výher, 49 obchodů, **bez n
 
 ## Závěr I
 Čas dne je silný filtr **volatility**. Hypotéza k testu: „den s abnormálním pohybem" jako zesilovač momentum signálu (souhlasí se Shen 2022: funguje ve dnech vysoké volatility).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Momentum|Momentum]]
+<!-- /souvisi -->

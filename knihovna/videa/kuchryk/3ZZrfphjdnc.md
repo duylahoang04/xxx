@@ -24,3 +24,9 @@ Jako kritický kvantitativní analytik přináším shrnutí obsahu videa na zá
 
 ### (5) Co autor prodává nebo propaguje
 * Autor neprodává žádný konkrétní produkt či kurz, ale **propaguje/vyzývá k interakci a sledování svého profilu** (žádá diváky, aby napsali komentář, zda zkoušeli různé možnosti výstupu a testování, a aby ho sledovali, pokud je zajímají možnosti výstupu, které fungují) [01:20 – 01:44].
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Propad účtu|Propad účtu]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]]
+<!-- /souvisi -->

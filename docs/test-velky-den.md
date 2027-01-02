@@ -32,3 +32,12 @@ Původní čísla jsou ve `vysledky/velky_den_s14f_bez_velikosti.json`: S14f 0,5
 - Nové zadání pro AI na stejných měsících nezkoušet, bylo by to ladění na viděném.
 - Stopa: S14f × číselný model na starších letech, s modelem učeným vždy jen na minulosti. Jen s novou předregistrací a souhlasem Duye.
 - Kdo platí: žádný nový zdroj zisku, jen menší riziko ve dnech, kdy S14f nemá z čeho vydělat.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/VD|VD]]
+- **Témata:** [[Mapa/Pojmy/Stop-loss|Stop-loss]]
+- **Zmiňuje:** [[docs/velky-den-prereg|VD1 „Bude dnes velký den?“: předregistrace (23. 12. 2026, zapsáno…]] · [[docs/velky-den-s14f-prereg|VD2 „S14f s odhady bota“: předregistrace (23. 12. 2026, zapsáno…]] · [[docs/velky-den-dopredu|„Bude dnes velký den?“ dopředu: pravidla předem (23. 12. 2026)]]
+- **Zmiňuje ji:** [[docs/slepa-mista|Registr slepých míst]]
+<!-- /souvisi -->

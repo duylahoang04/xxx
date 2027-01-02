@@ -19,3 +19,9 @@ S přesnou klasifikací: R² na 5 min VPIN 19,7 % vs objem 33 % vs realizovaná 
 
 ## Závěr D
 VPIN nepoužijeme. Filtr rizika = realizovaná volatilita + objem.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Funding a perpetuals|Funding a perpetuals]]
+<!-- /souvisi -->

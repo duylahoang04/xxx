@@ -100,3 +100,11 @@ Náklad tam i zpět = celý spread + komise. Spread: denní medián z 22. 12. (i
 US100 + GER40 stejným dílem: 1,19 od 2019 proti 1,25 samotného US100 (stejná metoda). Další trhy výsledek zhorší.
 **Závěr:** levné je sedm trhů, vydělává s jistotou větší než náhoda jen US100. Nízký spread je podmínka, ne zdroj zisku. Nikkei byl dřív zamítnut s příliš vysokým nákladem (−1,03); se skutečným spreadem je od 2019 na nule, zůstává zamítnutý.
 **Peníze:** S14f na FTMO 2-Step, opatrný Sharpe 0,86: průměr +8,7 tis. USD za 24 měsíců na účet 100k po poplatcích, asi 34,6 tis. USD na strop 400k; 20 % cest v mínusu, první rok medián −0,6 tis. USD (`docs/sim-futures-prop.md`).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Asijské trhy|Asijské trhy]]
+- **Zmiňuje:** [[docs/sim-futures-prop|S14f na futures prop účtech vs. FTMO 2-Step 100k (22. 12. 2026)]]
+- **Zmiňuje ji:** [[docs/slepa-mista|Registr slepých míst]] · [[docs/strategie-s42-prereg|Předregistrace S42: ranní směr podle VWAP na NQ (pravidlo z účtu…]] · [[knihovna/vyzkum/2026-12-22-rok2026-evropa-asie|Rok 2026: Evropa a Asie (GER40, UK100, EuroStoxx, JP225, Hang Seng,…]] · [[runs/S42-soud/1-obhajce|S42-soud: 1-obhajce]] · [[runs/S42-soud/podklady|S42-soud: podklady]]
+<!-- /souvisi -->

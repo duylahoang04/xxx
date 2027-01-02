@@ -20,3 +20,12 @@
 **Názor změnit (pak D), když:**
 - vznikne předem zapsané použití předpovědi (velikost nebo denní limit), u kterého i realistické zlepšení (ne dokonalé) dává ODHAD aspoň 2 body šance na FTMO, nebo
 - bude volný čas bez lepší práce a Duy chce B jako levný výzkum (ODHAD 45 minut výpočtu, příprava navíc), s jedním pokusem a bez slibu užitku.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/Kronos|Kronos]]
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Stejný soud:** [[runs/KRONOS-soud/1-obhajce|KRONOS-soud: 1-obhajce]] · [[runs/KRONOS-soud/1-zalobce|KRONOS-soud: 1-zalobce]] · [[runs/KRONOS-soud/2-zalobce|KRONOS-soud: 2-zalobce]] · [[runs/KRONOS-soud/verdikt|KRONOS-soud: verdikt]]
+- **Zmiňuje:** [[runs/KRONOS-soud/podklady|KRONOS-soud: podklady]]
+<!-- /souvisi -->

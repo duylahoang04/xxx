@@ -44,3 +44,10 @@ Monte Carlo přeházením pořadí obchodů. Vše už děláme (S6–S9, pravidl
   výhoda je křehká. Levné, přidat do enginu jako povinný řádek.
 Pozor: přeházení pořadí obchodů nemění celkový výsledek, jen rozptyl propadu, a ignoruje závislosti mezi
 obchody → u FTMO (denní limit) lepší blokový bootstrap denních výnosů, jak už děláme.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Permutační test|Permutační test]] · [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Přeučení|Přeučení]]
+- **Zmiňuje ji:** [[docs/jak-backtest-lze|Jak backtest lže: kontrolní seznam před každým testem]]
+<!-- /souvisi -->

@@ -197,3 +197,11 @@ Při objemu $\sim10^{-6}$ denního objemu a denním horizontu je nákladem před
 3. Ověřit, jaká je skutečná $\eta$ pro BTCUSDT/ETHUSDT perp (data Binance), tj. zda D&R režim vůbec platí; srovnání s HPRSS vzorcem $2\mu+\alpha$.
 4. Sjednocení D&R a HPRSS: vztah $2\eta\alpha$ k $2\mu$ (Rosenbaum a kol.).
 5. Oficiální poplatkové tabulky Binance/Bybit s datem a kvantifikace vlivu maker rebate na hodnotu fronty.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/DAX|DAX]] · [[Mapa/Pojmy/AI agenti|AI agenti]] · [[Mapa/Pojmy/Market making|Market making]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/20-rl-exekuce-mm|20 RL pro exekuci a market making: kritický pohled]] · [[knihovna/kvant/22-riziko-mm-crowding|22 Riziko a kapitál market makera, crowding, likviditní spirály]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje ji:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

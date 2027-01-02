@@ -21,3 +21,11 @@ Ani jeden ze tří kalendářních/návratových efektů na NQ **nepřežil obdo
 statisticky slušné (t > 2), což odpovídá vzoru „po zveřejnění zmizí“. Nic nedoporučuji testovat dál v této podobě.
 Převažování by stálo za jedno ověření jen s pravým signálem (akcie vs. dluhopisy, ZN futures), až bude studie NBER w33554
 přečtená celá. Efektivní počet pokusů projektu roste o ~15.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Korelace|Korelace]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+- **Zmiňuje:** [[knihovna/vyzkum/2026-12-18-prehled-5-temat|Přehled rešerše 5 témat (18. 12. 2026, 5 agentů quant-researcher,…]]
+- **Zmiňuje ji:** [[docs/strategie-s12-prereg|S12 předregistrace (ZAMČENO po soudu 18. 12. 2026): převažování…]] · [[docs/strategie-s27-prereg|Předregistrace S27: obrat po dni s nízkou gammou dealerů (NQ), 22.…]] · [[journal/chyby|Deník chyb]] · [[knihovna/karticky/nber-w33554-prevazovani|Harvey, Mazzoleni, Melone (2025/2026) – The Unintended Consequences…]] · [[runs/S12-navrh/1-zalobce|S12-navrh: 1-zalobce]]
+<!-- /souvisi -->

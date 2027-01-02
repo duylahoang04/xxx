@@ -32,3 +32,11 @@ Výběr noh proběhl ještě na datech s chybným časem, na opravených datech 
 ## Co jsme se naučili
 - Učebnicový příklad slábnutí: efekt s t 11 ve studii na datech do roku 2019 potom nestačí ani na náklady. Dobrý výsledek na letech, která zná studie, nic nezaručuje.
 - Nápady ze studií ověřovat nejdřív na letech po konci jejich vzorku.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S28|S28]]
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Volatilita|Volatilita]]
+- **Zmiňuje:** [[docs/strategie-s28-prereg|Předregistrace S28: návrat dolaru kolem denních fixingů (EUR/USD,…]]
+<!-- /souvisi -->

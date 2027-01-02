@@ -19,3 +19,11 @@ Výstup: `vysledky/s13v2_souhrn.json`. Holdout (≥ 12/2025) neotevřen.
 Co to znamená: optimalizace okna funguje (WF stabilně volí 9–16 ET, PBO jen těsně nad laťkou), ale hrubý zisk mimo
 výběrové období spadl z 0,93 na 0,36 a náklad (průměr 2,6 bp/den na 1× nominál; tick byl v letech 2010–16 dražší v bp) ho sní.
 Roční výnos 0,8 % při vol 11,6 %. Podle stop pravidla je **S13 uzavřena, žádná v3**. N projektu = 141.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S13v2|S13v2]]
+- **Témata:** [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Přeučení|Přeučení]]
+- **Zmiňuje:** [[docs/strategie-s13v2-prereg|S13 v2 – předregistrace (ZAMČENO 19. 12. 2026 před během)]]
+<!-- /souvisi -->

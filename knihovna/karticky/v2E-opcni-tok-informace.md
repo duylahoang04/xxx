@@ -29,3 +29,9 @@ Výsledek: high−low 24 bp/týden (t 5,0); celé se vydělá **přes noc**. Sil
 
 ## Závěr skupiny E
 Opční tok předpovídá akcie hlavně na **dny až týdny**, ne minuty; indexové opce (nejbližší analogie BTC) informovaný tok nemají (Pan & Poteshman). Pro BTC intraday kandidáti: VWKS a RNS jako **filtr směru dne**, ne vstupní signál.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Opce|Opce]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Swap a držení přes noc|Swap a držení přes noc]]
+<!-- /souvisi -->

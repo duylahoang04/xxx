@@ -8,3 +8,9 @@
 - **Order flow (tab. 12, shrnutí):** dopad nerovnováhy takerů 0,031 bp na p.b. při malé odchylce, 0,094 bp při velké (rozdíl t ~2,7).
 - **Korelace ρ s výnosem BTC:** jen −0,02 až 0,09 → **odchylka nepředpovídá směr ceny**.
 - **Bereme:** (1) ρ jako **filtr režimu**: order flow má větší váhu, když je perp daleko od spotu (H5); (2) arbitráž funding je samostatná strategie, ale po 2022 edge malý a prop firmy hedging spot+perp často zakazují; (3) spread BTC perp ~0,1 bp → slippage malý.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Funding a perpetuals|Funding a perpetuals]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+<!-- /souvisi -->

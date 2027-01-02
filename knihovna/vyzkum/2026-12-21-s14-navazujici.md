@@ -62,3 +62,10 @@ Nedoporučuji: den v týdnu (středa 18 bp, ale t rozdíl vs jiné dny není tes
 2. Přesné bp/obchod Gao a kol. 2018 a Baltussen 2021: ověřit z NBER/webu autora.
 3. Naše S14 už používá VWAP-stop; kontrola, že jde o max(pásmo, VWAP) dle Tab. 2 (ne jen pásmo).
 4. Holdout 12/2025-11/2026 zůstává zamčený.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/VWAP|VWAP]]
+- **Zmiňuje ji:** [[knihovna/vyzkum/2026-12-21-s14-souhrn|Jak zlepšit S14 – souhrn rešerše (21. 12. 2026)]]
+<!-- /souvisi -->

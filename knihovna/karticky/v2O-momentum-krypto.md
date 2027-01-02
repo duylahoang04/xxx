@@ -15,3 +15,10 @@ BTC pravidlo po 2 bps ≈ buy & hold (1,05×), SPA p 0,90–0,99; v holdoutu BTC
 
 ## Doplnění Fieberg 2025 (JFQA)
 Týdenní CTREND funguje i po 30–60 bps, ale je průřezový přes altcoiny. → ne pro BTC intraday.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Momentum|Momentum]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Volatilita|Volatilita]]
+- **Zmiňuje ji:** [[docs/strategie-kr1-prereg|Předregistrace S33: krypto, tři nové zdroje peněz na 10 největších…]]
+<!-- /souvisi -->

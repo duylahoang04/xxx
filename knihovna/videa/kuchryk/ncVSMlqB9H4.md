@@ -18,3 +18,9 @@ Jako kritický kvantitativní analytik přináším přesné shrnutí obsahu vid
 
 5. **Co autor prodává nebo propaguje:**
    * V čase **01:34–01:40** autor propaguje sám sebe a vyzývá diváky k odběru/sledování pro „více tipů ze světa profesionálního tradingu“ (*„pro více tipů ze světa profesionálního tradingu mě nezapomeňte sledovat“*). Žádný konkrétní produkt, kurz ani službu video přímo neprodává.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/Monte Carlo|Monte Carlo]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+<!-- /souvisi -->

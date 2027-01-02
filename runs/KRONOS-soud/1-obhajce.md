@@ -41,3 +41,12 @@ Za asi 45 minut (ODHAD) a 0 Kč zjistíme, jestli doučení přidá něco k log-
 - Doučení zabere víc než půl dne práce nebo bude stát peníze.
 
 **Doporučení soudci:** ano, ale jen jako levný pokus s nízkou prioritou a D s pevnou stopkou. Pokud má Duyův čas nebo čas relace lepší využití, je A obhajitelná, protože očekávaný přínos pro FTMO je malý.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/Kronos|Kronos]]
+- **Témata:** [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Stejný soud:** [[runs/KRONOS-soud/1-zalobce|KRONOS-soud: 1-zalobce]] · [[runs/KRONOS-soud/2-obhajce|KRONOS-soud: 2-obhajce]] · [[runs/KRONOS-soud/2-zalobce|KRONOS-soud: 2-zalobce]] · [[runs/KRONOS-soud/verdikt|KRONOS-soud: verdikt]]
+- **Zmiňuje:** [[docs/test-kronos-volatilita|Test: Kronos jako předpověď volatility Nasdaqu (23. 12. 2026)]] · [[runs/KRONOS-soud/podklady|KRONOS-soud: podklady]] · [[docs/strazce-dat|Strážce dat (od 21. 12. 2026)]] · [[docs/kronos-volatilita-prereg|Kronos na Nasdaqu: umí předpovědět volatilitu lépe než náš HAR?…]] · [[docs/vol-har-kontrola|Předpověď volatility seance NQ (9:30–16:00 NY), jen data do 31. 12.…]]
+<!-- /souvisi -->

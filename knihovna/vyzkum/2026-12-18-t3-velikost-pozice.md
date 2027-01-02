@@ -53,3 +53,11 @@ ořezané volatilitou nezachrání (swing účet = držení přes noc). (4) Odha
 - Stáhnout a přečíst celé: Harvey 2018 (SSRN 3175538) a Cederburg 2020 (PDF repository.arizona.edu v OpenAlexu) pro čísla (Sharpe, tail).
 - Má cílení vol smysl u BTC (leverage effect nepotvrzen v Harveym, krypto není ve vzorku)?
 - Zapsat výsledek do `docs/POSTUP.md` a `knihovna/SEZNAM.md` (hlavní relace).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14f|S14f]]
+- **Témata:** [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]]
+- **Zmiňuje:** [[docs/prop-firmy|Prop firmy pro náš projekt (ověřeno 2026-12-15)]] · [[docs/POSTUP|Postup: co jsme udělali a jak jsme k tomu došli]] · [[knihovna/SEZNAM|Seznam studií (cíl: 100 přečtených celých)]]
+<!-- /souvisi -->

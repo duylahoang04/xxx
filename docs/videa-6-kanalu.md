@@ -64,3 +64,11 @@ Sharpe −0,01, úspěšnost 44,6 % místo tvrzených 60–65 % (`docs/test-s26.
 tedy důsledek opakování, ne síly strategie. První kontrola každého videa: úspěšnost × cíl − neúspěšnost × stop − náklady.
 
 **Doporučení:** zbylých 128 videí nedokončovat. Ze 180 vzešel jeden test a ten neprošel.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Korelace|Korelace]] · [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/AI agenti|AI agenti]]
+- **Zmiňuje:** [[docs/test-s26|Test S26: návrat do value area po neúspěšném průrazu (NQ 1m), 21.…]]
+- **Zmiňuje ji:** [[docs/strategie-s26-prereg|Předregistrace S26: návrat do value area po neúspěšném průrazu (NQ…]]
+<!-- /souvisi -->

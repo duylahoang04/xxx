@@ -17,3 +17,12 @@ Tři signály (obrat × VIX, VIX minus skutečná volatilita, trend 12 měsíců
 Znamená to, že **denní směr velkých amerických indexů regresí s těmito signály nevyděláme**. Neříká to nic o regresi napříč stovkami akcií, kde ji kvanti používají nejčastěji (tu dělá vlákno QUANT RESEARCHER).
 
 Oprava při běhu: první spuštění spadlo na výběru roku v tabulce ještě před jakýmkoli výsledkem, pravidla se neměnila.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/SV2|SV2]]
+- **Témata:** [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+- **Zmiňuje:** [[docs/strategie-sv2-regrese-prereg|Předregistrace SV2: lineární regrese slabých signálů (22. 12. 2026,…]]
+- **Zmiňuje ji:** [[docs/test-sv1-videa|Test SV1: strategie z videí od Duye (22. 12. 2026) – nic neprošlo,…]]
+<!-- /souvisi -->

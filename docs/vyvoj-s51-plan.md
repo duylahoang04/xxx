@@ -21,3 +21,11 @@ Potom teprve předregistrace a jeden test na 2019+. Když nic, končí to bez da
 **Jen popis, ne pokus:** strop s dokonalou znalostí klidného dne (podvod s budoucností) a s odhadem uměle zlepšeným na AUC 0,7 / 0,8 / 0,9. Řekne, jak dobrý by bot musel být.
 
 **Předpověď (ODHAD):** neprojde nic, čistý Sharpe −0,5 až 0,2; s dokonalou znalostí klidu výrazně kladný.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S51|S51]]
+- **Témata:** [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]]
+- **Zmiňuje ji:** [[docs/test-s51|S51: model na klidné dny na Nasdaqu vedle S14f. Neprošlo nic (23.…]]
+<!-- /souvisi -->

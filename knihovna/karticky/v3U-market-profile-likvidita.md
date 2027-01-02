@@ -19,3 +19,10 @@ US seance ~47 % objemu, víkend ~½ objemu pracovního dne; hloubka 1 %: Binance
 ## Kandidáti na nové filtry (k testu, ne přidáno)
 - F12 **Typ dne**: momentum jen ve dnech, kdy cena opustila IB / value area se posouvá (trendový den); ve vyvážených dnech ne. Souhlasí se Shen (funguje ve dnech vysoké aktivity).
 - F13 **Víkend**: o víkendu poloviční velikost nebo neobchodovat (Kaiko; Hansen 2021).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]]
+- **Zmiňuje ji:** [[knihovna/v5-manual-nastroju|Manuál nástrojů order flow a option flow (BTC, Nasdaq, S&P 500)]]
+<!-- /souvisi -->

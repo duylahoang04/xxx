@@ -168,3 +168,8 @@ Plány, zadání testů, výsledky testů, pravidla FTMO a řízení rizika. Slo
 ## audity
 
 - [[docs/audity/audit-s29-s30-2026-12-22|Nezávislý audit S29-GER40 a S30 (22. 12. 2026)]]
+- [[docs/latka-a-konec|Pevná laťka a konec S14f nanečisto (2. 1. 2027)]]
+- [[docs/mapa-casu-s14f|Jak často má S14f kontrolovat trh (2. 1. 2027)]]
+- [[docs/mt5-robot-navod|Robot S14f do MT5: návod pro Mac (2. 1. 2027)]]
+- [[docs/test-s14x-vystup-prereg|S14f s cílem zisku: předregistrace (2. 1. 2027, zamčeno před výpočtem)]]
+- [[docs/test-s14x|Test S14x: cíl zisku na S14f (2. 1. 2027)]]

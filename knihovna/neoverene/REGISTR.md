@@ -243,3 +243,11 @@ Zadání Duye: stáhnout a najít nástroje na obchody politiků a významných 
 - **Nástroje:** `scripts/kdo_nakupuje.py` (AlphaYou, bez klíče, údaje do 21. 12. 2026), [market-trackers](https://github.com/LuxAlgo/market-trackers) (MIT, Kongres, vedení firem, fondy, COT, Fed; hotové
   výpisy Kongresu končí zářím, novější si musí stáhnout sám). Kopie v `/mnt/project-files/sklad/politici-a-insideri/`, market-trackers jsme nespustili.
 - **Pomůže to k projití challenge?** Jako signál pro Nasdaq ne. Jako přehled ano. Trhem hýbou spíš výroky a rozhodnutí (cla, Fed), ty hlídá zpravodajský bot. Do N nic, netestováno.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Zlato|Zlato]] · [[Mapa/Pojmy/Průraz|Průraz]] · [[Mapa/Pojmy/Strojové učení|Strojové učení]]
+- **Zmiňuje:** [[knihovna/neoverene/POSTUP-OVERENI|Postup ověřování neověřených zdrojů (TikTok, jiní uživatelé, jiné AI)]] · [[docs/test-n23|N23: „Twin Continuation“ z TikToku @matfinaps (23. 12. 2026)]] · [[docs/test-n22|N22: „kontext, místo, potvrzení“ z TikToku @tradingelder (23. 12.…]] · [[docs/test-n21|N21: průlom prvních 30 minut na Nasdaqu, reel @thatonequant (23.…]] · [[docs/test-n20|N20 podrobně: test 15 strategií „Vader“ (23. 12. 2026)]] · [[knihovna/neoverene/N19-giskegjerde-10-signalu|N19: TikTok @williamgiskegjerde0, „I tested 10 famous trading…]] · [[docs/audit-nezavisly-2026-12-21|Nezávislý audit projektu (21. 12. 2026 večer, jiný model než autor)]] · [[docs/test-s15|Test S15: IBS a Turnaround Tuesday na NQ (Instagram…]]
+- **Zmiňuje ji:** [[docs/slepa-mista|Registr slepých míst]] · [[docs/strategie-s42-prereg|Předregistrace S42: ranní směr podle VWAP na NQ (pravidlo z účtu…]] · [[journal/chyby|Deník chyb]] · [[runs/S42-soud/1-obhajce|S42-soud: 1-obhajce]] · [[runs/S42-soud/1-zalobce|S42-soud: 1-zalobce]]
+<!-- /souvisi -->

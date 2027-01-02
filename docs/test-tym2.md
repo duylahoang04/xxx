@@ -30,3 +30,12 @@ Mezera, kterou nekryje nikdo, jsou klidné dny. Typ dne je znám až večer.
 **Popis po testu:** tým jen z modelů, které už běží nanečisto (S14f, Twin průlom, S43), má Sharpe 0,76 / 1,70. Do N započten jako 1 pokus. Report: https://claude.ai/artifact/WSDyaKLSWAufs9mEm75ZpH (`scripts/report_tym2.py`). V reportu je jedna velikost sázky pro celou historii (podle 2019+), proto tam S14f v letech 2011–18 vychází 14,9 % a tým 11,9 %.
 
 **Závěr:** směr dává smysl, důkaz to není. Rozhodnout mohou jen nové dny nanečisto.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/Tým|Tým]]
+- **Témata:** [[Mapa/Pojmy/DAX|DAX]] · [[Mapa/Pojmy/Paper trading|Paper trading]]
+- **Zmiňuje:** [[docs/test-tym2-prereg|Tým 2: modely, které si navzájem kryjí mezery (23. 12. 2026,…]]
+- **Zmiňuje ji:** [[docs/tym-stin|Stín „Tým“: S14f + Twin + S43 na jednom účtu nanečisto (zamčeno 23.…]]
+<!-- /souvisi -->

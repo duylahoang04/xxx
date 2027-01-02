@@ -14,3 +14,9 @@ Skew funguje lépe neutrálně k odvětví; týdny.
 
 ## Závěr G
 Skew predikuje **týdny u jednotlivých akcií**, ne intraday BTC. Pro BTC jen kandidát na denní filtr sentimentu (25-delta skew z Deribitu) – k otestování, ne pravidlo.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Opce|Opce]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Volatilita|Volatilita]]
+<!-- /souvisi -->

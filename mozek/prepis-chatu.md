@@ -830,3 +830,10 @@ Ano, umím to. Píšu jeden soubor „mozek“, podle kterého může pokračova
   (S14, S15, S16; Kuchryk jen rozbor). Kuchryk vlákno má čekat.
 - **20. 12.:** chtěl zapsat vše dosud zjištěné do repa i Notionu a vědět, zda jsme dnes udělali pokrok. Odpověď: ano, S14 je první
   kandidát nad laťkou mimo vzorek; další krok S14b.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Order flow|Order flow]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]]
+- **Zmiňuje:** [[docs/prop-firmy|Prop firmy pro náš projekt (ověřeno 2026-12-15)]] · [[docs/ARCHITEKTURA|Architektura: motor (kód) + mozek (Claude)]] · [[docs/strategie-zdroje|Order flow a option flow: co říká výzkum (ověřeno 2026-12-15)]] · [[docs/POSTUP|Postup: co jsme udělali a jak jsme k tomu došli]] · [[docs/nejlepsi-strategie|Nejlepší strategie z order flow a option flow + jak zvednout win rate]] · [[knihovna/nastroje-prakticky|Jak se pracuje s nástroji order flow a option flow (praxe)]] · [[knihovna/karticky/v4-ziskovost-po-nakladech|Vlna 4 (samostudium 16. 12.): Co na BTC vydělává po nákladech a…]] · [[MOZEK|MOZEK]]
+<!-- /souvisi -->

@@ -328,3 +328,11 @@ ID všech pěti ověřena stažením z arxiv.org/pdf (názvy a autoři odpovída
    zdroje o „zobecněném propagátoru“ nečteny.
 4. Test, jak se cross-impact mění na denním horizontu: Tomas et al. varují, že statický model selhává nad ~10 min; chybí studie pro denní data.
 5. Eppsův efekt a asynchronnost: Epps (1979) a Hayashi–Yoshida (2005) odhad kovariance; zde jen **[Z PAMĚTI – ověřit]**.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Strojové učení|Strojové učení]] · [[Mapa/Pojmy/Korelace|Korelace]] · [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/16-rough-volatility|16 Rough volatility a mikrostrukturní základy volatility]] · [[knihovna/kvant/18-signaly-naklady|18 Signály, náklady a rychlost obchodování]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje ji:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

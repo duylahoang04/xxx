@@ -301,3 +301,11 @@ Kritické čtení (moje):
 5. **Ng, Harada, Russell (1999), „Policy invariance under reward transformations“** ověřit potenciálové dampování (3.2).
 6. **Kalibrace dopadu v exekučním RL:** studie, které kalibrují parametr $a$ (Ning) či penalizaci proti reálnému dopadu (Almgren a kol. 2005, kap. 05).
 7. Přečíst Hambly kap. 5 o RL v nestacionárním prostředí, popř. zdroje o testu reality-gap u finančního RL (sim-to-real) s konkrétním kvantifikovaným příkladem.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/AI agenti|AI agenti]] · [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Market making|Market making]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/19-ml-lob-validace|19 Strojové učení na limitní knize: co z publikovaných čísel platí]] · [[knihovna/kvant/21-trzni-design|21 Regulatorní a tržní design: tick, poplatky, batch aukce]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje ji:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

@@ -78,3 +78,10 @@ Po zveřejnění ale zbylo 4,1 bp (t 0,6), po nákladech ~0,7 bp. Navíc nese ri
 ## 9. Co zůstává otevřené
 - Spready US500, US30, JP225, AUS200, EU50 a UK100 na FTMO jsem veřejně nenašel; 0,8 bp u US500 je ODHAD.
 - Úplná verze studie o třetím pátku z roku 2026 (SSRN 403): jestli obsahuje roky 2022+, rozhodla by o K1 zadarmo a bez pokusu na našich datech.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Zprávy a události|Zprávy a události]] · [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Zmiňuje:** [[knihovna/vyzkum/2026-12-22-doplnek-volatilita|Doplněk k S14f – téma VOLATILITA (krátká gamma, expirace, VRP) –…]]
+<!-- /souvisi -->

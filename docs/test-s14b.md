@@ -43,3 +43,12 @@ Reprodukce shodná; look-ahead testem zašumění budoucnosti nenalezen; ES čas
 4. Pro FTMO: bez termínu by to statisticky prošlo, ale trvalo by roky. To neodpovídá cíli projektu.
 
 Pravidla se nepřelaďují. Případné S14c (nákladový model v bp podle skutečného spreadu, gamma filtr) jen jako nová předregistrace.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14b|S14b]]
+- **Témata:** [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Zmiňuje:** [[docs/strategie-s14b-prereg|S14b předregistrace: „pásmo šumu“ na NQ + ES, velikost pro FTMO…]]
+- **Zmiňuje ji:** [[docs/strategie-s14c-prereg|S14c předregistrace: S14 + velikost podle síly dne, dny zpráv,…]] · [[docs/strategie-s19-prereg|S19 předregistrace: S14 na zlatě – test na nových datech 2010–2019…]] · [[runs/S14c-soud/1-obhajce|S14c-soud: 1-obhajce]] · [[runs/S14c-soud/podklady|S14c-soud: podklady]] · [[runs/S19-soud/1-zalobce|S19-soud: 1-zalobce]]
+<!-- /souvisi -->

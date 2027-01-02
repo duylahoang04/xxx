@@ -71,3 +71,12 @@ Rychlejší jsou dva testy provedení:
 - I bez výhody vychází ~4 800 USD za rok, protože ztrátu nese FTMO. Výplata tedy výhodu nedokazuje.
 - Podíl 80 %, výplata od 14. dne: [ftmo.com](https://ftmo.com/en/faq/how-do-i-withdraw-my-profits/). Poplatek se vrací s první výplatou: [ftmo.com](https://ftmo.com/en/faq/ftmo-account/). Pauza 2 dny na výplatu = ODHAD.
 - Pravidlo konzistence se 2-Step netýká: [ftmo.com](https://ftmo.com/en/faq/how-does-your-consistency-rule-work/). Tím padá otevřená otázka v MOZEK.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S30|S30]]
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/Korelace|Korelace]]
+- **Zmiňuje:** [[docs/risk-plan-challenge|Jak zmenšit riziko propadu a zvednout šanci na FTMO (23. 12. 2026)]] · [[docs/risk-management|Risk management projektu (21. 12. 2026, návrh v1)]] · [[docs/ftmo-soulad-s14f|Porušuje S14f pravidla FTMO? (21. 12. 2026)]] · [[journal/chyby|Deník chyb]]
+- **Zmiňuje ji:** [[docs/challenge-2026|Kdyby challenge začala v lednu 2026 (Duy 23. 12. 2026 3:33)]] · [[docs/slepa-mista|Registr slepých míst]] · [[docs/strategie-s30-prereg|S30 předregistrace: „Frankfurt + New York“ – jedno pravidlo na dvou…]] · [[docs/test-s30|Test S30: „Frankfurt + New York“, nový model s pravidly rizika (22.…]] · [[knihovna/vyzkum/2026-12-22-doplnek-matematika|Doplněk k S14f: co musí umět a jak ho spravedlivě testovat…]]
+<!-- /souvisi -->

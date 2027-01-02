@@ -120,3 +120,11 @@ Odraz (fade) v trendovém dni nebo průraz v klidném dni jde proti tomu, co zdr
 
 ### Kontrolní skupina
 T8 = stejné úrovně bez order flow. Když kombinace s order flow nebude lepší než T8, order flow nepřidává nic.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Order flow|Order flow]] · [[Mapa/Pojmy/VWAP|VWAP]] · [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]]
+- **Zmiňuje:** [[knihovna/v5-manual-nastroju|Manuál nástrojů order flow a option flow (BTC, Nasdaq, S&P 500)]] · [[journal/chyby|Deník chyb]] · [[docs/POSTUP|Postup: co jsme udělali a jak jsme k tomu došli]]
+- **Zmiňuje ji:** [[knihovna/kvant/09-statistika-preuceni|09 Statistika backtestů a přeučení]]
+<!-- /souvisi -->

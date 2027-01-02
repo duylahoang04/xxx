@@ -29,3 +29,10 @@ k cíli (strategie, která projde prop challenge).
 - Vysoká úspěšnost s malými zisky → možná skrytý prodej pojištění (chvostové riziko).
 - „Order flow / heatmapa předpoví další pohyb“ → náš test 9 208 kombinací říká, že ne (po nákladech).
 - Čísla bez zdroje a data, kdy platila.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Zmiňuje:** [[knihovna/neoverene/REGISTR|Registr neověřených zdrojů]] · [[MOZEK|MOZEK]] · [[journal/chyby|Deník chyb]]
+<!-- /souvisi -->

@@ -234,3 +234,12 @@ ArXiv ID jsem ověřil přímo (stažení a titul): 1803.06917, 1808.03668, 1705
 4. **Otázka metodiky:** kdo ze studií prakticky používá purge/embargo (López de Prado) na LOB? Hledat „purged cross-validation limit order book“ (zatím žádná studie nenalezena).
 5. **Krypto-LOB ML s náklady**: Fang a kol. (2020) je v kartičce v2B; prověřit, zda existuje reprodukce na BTC/ETH perp s poplatky a financováním.
 6. Prověřit skutečnou normalizaci FI-2010 (kód autorů, Kanniainen) a zda se z-score počítá přes celý dataset včetně testu.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Kniha příkazů|Kniha příkazů]] · [[Mapa/Pojmy/Order flow|Order flow]] · [[Mapa/Pojmy/Strojové učení|Strojové učení]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/18-signaly-naklady|18 Signály, náklady a rychlost obchodování]] · [[knihovna/kvant/20-rl-exekuce-mm|20 RL pro exekuci a market making: kritický pohled]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje:** [[knihovna/kvant/09-statistika-preuceni|09 Statistika backtestů a přeučení]] · [[knihovna/kvant/01-lob-tvorba-ceny|01 Anatomie LOB a mechanismy tvorby ceny]] · [[knihovna/karticky/v2B-lob-ml|Vlna 2 – B: Kniha objednávek a ML (5 studií)]] · [[knihovna/karticky/cont-2014|Cont, Kukanov, Stoikov (2014) – The Price Impact of Order Book Events]]
+- **Zmiňuje ji:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

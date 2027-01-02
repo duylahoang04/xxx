@@ -201,3 +201,11 @@ Jak to poznat příště: chtít roky před 2020, počet zkoušených variant a 
 - **Změna:** stav se ukládá až po odeslání, fronta zrušena. Opravu indikátoru vždy zkouší rozbít ještě někdo jiný než autor.
 
 - 30. 12. 2026 – archiv paperu se ptal Yahoo jen od poslední uložené minuty, takže den doplněný se zpožděním by zůstal pryč. Nyní hledá 7 dní zpět.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/Paper trading|Paper trading]] · [[Mapa/Pojmy/Holdout|Holdout]]
+- **Zmiňuje:** [[knihovna/neoverene/REGISTR|Registr neověřených zdrojů]] · [[docs/rychle-kontroly-nq|4 hrubé kontroly na NQ (18. 12. 2026)]] · [[MOZEK|MOZEK]] · [[docs/ftmo-pravidla-2step-swing|FTMO 2-Step Swing: oficiální pravidla (ověřeno 18. 12. 2026, 22:55…]] · [[docs/test-kr1|KR1: krypto, top 10 mincí (22. 12. 2026)]]
+- **Zmiňuje ji:** [[docs/jak-backtest-lze|Jak backtest lže: kontrolní seznam před každým testem]] · [[docs/pravidla-rizika-s30|Pravidla rizika pro FTMO 2-Step Swing 100k (návrh, 22. 12. 2026)]] · [[docs/strategie-s14c-prereg|S14c předregistrace: S14 + velikost podle síly dne, dny zpráv,…]] · [[docs/strategie-s14d-prereg|S14d předregistrace: D = S14 bez posuvného stopu, A2 = varianta A s…]] · [[docs/strategie-s7-prereg|S7 předregistrace: trend + carry s cílovou volatilitou, robustní…]]
+<!-- /souvisi -->

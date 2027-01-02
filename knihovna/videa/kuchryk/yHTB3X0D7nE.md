@@ -34,3 +34,9 @@ Zde je podrobné shrnutí a analýza videa z pohledu kritického kvantitativníh
 
 ### 5. Co autor prodává nebo propaguje
 * **Nic.** Autor tohoto videa (Václav) nic neprodává ani nepropaguje; naopak celé video je kritickou deskripcí a útokem na praktiky prodejců kurzů (konkrétně Ludvíka Turka a jeho projekt *Live Trading Assistant*), které označuje za klamavý marketing bez ověřitelného track recordu. Vyzývá Ludvíka Turka pouze k transparentní reálné obchodní soutěži u regulovaného brokera (13:50–14:10).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]]
+<!-- /souvisi -->

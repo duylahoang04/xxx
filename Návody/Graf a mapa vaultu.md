@@ -27,3 +27,5 @@ Když se po úpravě od Clauda nic nezmění, restartuj Obsidian.
 
 ## Nové poznámky
 Poznámka, kterou přidáš, se v grafu objeví hned jako samostatná tečka. Na strategie a pojmy se napojí, až napíšeš „aktualizuj mapu“. Samo se to neděje.
+
+Propojení dělá skript `python3 scripts/propoj_mozek.py`. Doplní seznamy složek a na konec každé poznámky napíše „Souvisí“: ke které strategii a tématu patří a na co navazuje. S přepínačem `--kontrola` jen vypíše, co plave. Blok „Souvisí“ ručně neupravuj, skript ho přepisuje. Zamčená zadání testů (prereg) ho nemají, na ně se dostaneš ze strategie nebo z výsledku testu.

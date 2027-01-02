@@ -272,3 +272,11 @@ Nic z toho nebylo testováno.
 4. Specifikace OUCH, SBE a MoldUDP64 (přímé čtení, vč. gap recovery).
 5. Chvostové latence na OS: studie o přerušeních/plánovači (např. práce o jitteru Linuxu s PREEMPT_RT) [Z PAMĚTI – autoři neznámí; dohledat].
 6. Lock-free: Herlihy & Shavit, *The Art of Multiprocessor Programming* (kniha, ne zdarma); volně dostupné články o ABA a hazard pointers (M. Michael 2004) [Z PAMĚTI – ověřit].
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Latence|Latence]] · [[Mapa/Pojmy/Paper trading|Paper trading]] · [[Mapa/Pojmy/Zlato|Zlato]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/11-stochasticky-pocet|11 Stochastický počet a statistický aparát]] · [[knihovna/kvant/13-opce-vol-surface|13 Opce, volatilitní plocha, SABR/SVI a inventářové riziko opčního…]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje ji:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

@@ -17,3 +17,9 @@ Deribit 2021–2025: 25-delta risk reversal (calls IV − puts IV) významný (t
 
 ## Závěr R
 Opce dávají hlavně režim volatility. Jediný náznak směru = risk reversal na denním horizontu (neověřeno).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Opce|Opce]]
+<!-- /souvisi -->

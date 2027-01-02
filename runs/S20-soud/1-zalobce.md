@@ -13,3 +13,11 @@ Povinné úpravy:
 3. Citlivost seance do 15:30 povinně; pokles Sharpe max 0,3, jinak „křehké“; N +1.
 4. Bez konkrétní protistrany nebo DSR ≥ 0,95 (N 126) nanejvýš KANDIDÁT, holdout se neotevře.
 5. Korelace Tokio t s NQ t−1 a t+1; k1 Sharpe ≥ 0,3 v obou polovinách; k5 stejná laťka.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S20|S20]]
+- **Témata:** [[Mapa/Pojmy/Deflated Sharpe|Deflated Sharpe]] · [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/Korelace|Korelace]]
+- **Stejný soud:** [[runs/S20-soud/1-obhajce|S20-soud: 1-obhajce]] · [[runs/S20-soud/podklady|S20-soud: podklady]] · [[runs/S20-soud/verdikt|S20-soud: verdikt]]
+<!-- /souvisi -->

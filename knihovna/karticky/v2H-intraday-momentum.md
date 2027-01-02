@@ -17,3 +17,10 @@ Sharpe 0,5–0,7 po 3 bp poplatku, drawdown −99 %; funguje hlavně před 2017.
 
 ## Závěr H
 1) Kombinace dvou souhlasných signálů = nejsilnější doložený způsob, jak zvednout win rate. 2) BTC krátkodobě spíš vrací (reverze), momentum jen v určitém okně a režimu.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Momentum|Momentum]]
+- **Zmiňuje ji:** [[runs/S11-navrh/1-obhajce|S11-navrh: 1-obhajce]] · [[runs/S11-navrh/podklady|S11-navrh: podklady]]
+<!-- /souvisi -->

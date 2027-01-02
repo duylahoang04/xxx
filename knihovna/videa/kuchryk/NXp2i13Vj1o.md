@@ -29,3 +29,9 @@ Jako kritický kvantitativní analytik zde přináhám detailní přehled inform
 ### (5) Co autor prodává nebo propaguje
 * **Ve videu není zmíněno, že by autor něco konkrétního prodával.** Na konci videa (od 20:35 do konce) pouze vyzývá diváky k interakci: žádá o lajky, sdílení videa a psaní komentářů, aby ověřil, že popsaný problém zažívá většina traderů. 
 * O své vlastní pozici říká, že je aktuálně CEO alternativního krypto-trading fondu (01:35), ale žádný konkrétní produkt, kurz, signály ani knihu v průběhu videa nenabízí ani nepropaguje.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+<!-- /souvisi -->

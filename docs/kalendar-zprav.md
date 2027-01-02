@@ -15,3 +15,11 @@ Soubor `config/kalendar_historie.csv` (sloupce datum, typ, cas_ny), skript `scri
 
 **Záměrně jsme se zatím NEPODÍVALI, jak S14 vydělává ve dny zpráv.** Podle `docs/jak-backtest-lze.md` (body 3 a 10) by každý pohled
 před předregistrací byl skrytý pokus. Použití: S14c předregistrace (velikost / filtr ve dny FOMC, CPI, NFP) → soud → test.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Zprávy a události|Zprávy a události]]
+- **Zmiňuje:** [[docs/jak-backtest-lze|Jak backtest lže: kontrolní seznam před každým testem]]
+- **Zmiňuje ji:** [[docs/strategie-s14c-prereg|S14c předregistrace: S14 + velikost podle síly dne, dny zpráv,…]] · [[runs/S14c-soud/podklady|S14c-soud: podklady]]
+<!-- /souvisi -->

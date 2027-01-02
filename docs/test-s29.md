@@ -27,3 +27,11 @@ DAX: p 0,033, korelace s S14f na NQ 0,09, náklady v bodech po celou historii 0,
 ## Postup a chyby
 První spuštění spadlo na zápisu do strážce dřív, než cokoli vypsalo (jiné jméno při otevření a zápisu); opraveno a spuštěno znovu bez změny pravidel.
 HistData podává pod značkou GRXEUR 15. 6. 2020–3. 12. 2023 Euro Stoxx 50. Odhalila to kontrola proti Yahoo, bez ní by test DAX byl neplatný.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S29|S29]]
+- **Témata:** [[Mapa/Pojmy/DAX|DAX]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]]
+- **Zmiňuje:** [[docs/test-s31|Test S31: DAX a S30 na úplných datech, bez díry 2020–2023 (22. 12.…]]
+<!-- /souvisi -->

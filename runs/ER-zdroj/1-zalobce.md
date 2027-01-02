@@ -37,3 +37,11 @@
 - Test na holdoutu nebo datech překrývajících se s ním.
 
 Doporučení Žalobce: zamítnout jako filtr strategie. Zachovat jen poznatek "ER je skoro nepředvídatelný a slabě se vrací; předpověditelná je hlavně volatilita".
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+- **Stejný soud:** [[runs/ER-zdroj/1-obhajce|ER-zdroj: 1-obhajce]] · [[runs/ER-zdroj/verdikt|ER-zdroj: verdikt]]
+- **Zmiňuje:** [[runs/ER-zdroj/podklady|ER-zdroj: podklady]] · [[docs/test-s14|Test S14: intradenní momentum „pásmo šumu“ na NQ – NEPROŠLA (6 z…]]
+<!-- /souvisi -->

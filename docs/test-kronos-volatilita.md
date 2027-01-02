@@ -38,3 +38,12 @@ Dodatečná diagnostika `scripts/kronos_diagnostika.py` na 40 dnech 1–6/2024 (
 **Teď ne**, jistota 85 % (týká se priority, ne toho, že by doučení nikdy nepomohlo). Ani dokonalá předpověď výkyvů nezvedla S14f průkazně Sharpe (1,21 proti 1,06),
 šanci na FTMO do roka zvedla z 56,5 na 68,5 % (těsně nad šumem). Skutečný model by přidal jen zlomek. Doučení do dneška by vzalo data ke kontrole, čekání ODHAD 350 obchodních dní.
 Vrátit se k tomu, až bude předem zapsané použití, kde už HAR proti σ14 zvedne šanci na FTMO aspoň o 2 body. Simulace FTMO nemá strop páky 4, je jen orientační.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/Kronos|Kronos]]
+- **Témata:** [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]]
+- **Zmiňuje:** [[docs/kronos-volatilita-prereg|Kronos na Nasdaqu: umí předpovědět volatilitu lépe než náš HAR?…]] · [[runs/KRONOS-soud/verdikt|KRONOS-soud: verdikt]]
+- **Zmiňuje ji:** [[docs/velky-den-prereg|VD1 „Bude dnes velký den?“: předregistrace (23. 12. 2026, zapsáno…]] · [[runs/KRONOS-soud/1-obhajce|KRONOS-soud: 1-obhajce]] · [[runs/KRONOS-soud/1-zalobce|KRONOS-soud: 1-zalobce]] · [[runs/KRONOS-soud/podklady|KRONOS-soud: podklady]]
+<!-- /souvisi -->

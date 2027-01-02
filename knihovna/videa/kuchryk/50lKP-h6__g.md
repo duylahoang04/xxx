@@ -23,3 +23,9 @@ Jako kritický kvantitativní analytik shrnuji obsah videa na základě dostupn�
 
 5. **Co autor prodává nebo propaguje:**
    - **00:54** – Autor přímo nic neprodává, ale vyzývá k sledování dalšího dílu („Takže nás sleduj, ať ti neunikne další profesionální trading content.“).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Monte Carlo|Monte Carlo]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+<!-- /souvisi -->

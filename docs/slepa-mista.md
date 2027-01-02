@@ -80,3 +80,12 @@ Kandidáti na revizi: nápady zamítnuté v MOZEK §5.2 bez testu (např. měnov
 - 25. 12. 2026 (roj 5 agentů), menší nálezy: podmínka konce S43 „od 50 obchodů pod nulou“ vypne do 100. obchodu i dobrý model asi ve 23 % (ODHAD) a s ním Tým. „Střední dny kryje S43“ v MOZEK je jen slabá stopa. Krok lotu US100.cash ověřit ve Free Trialu.
 - 25. 12. 2026, zkontrolováno a v pořádku: 100k je rozumná velikost, menší účet šanci nezvedá. S43 nemá pohled do budoucnosti. Čísla v reportech sedí se zdroji.
 - 28. 12. 2026: kód beze změny, roj nepuštěn. Paper zkontrolován: 28. 12. bez signálu souhlasí s nezávislým výpočtem pásma. První výsledek Twin (24. 12., −0,13 %) vznikl bez nočních cen, viz řádek o svátcích (43).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14f|S14f]]
+- **Témata:** [[Mapa/Pojmy/Paper trading|Paper trading]] · [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/AI agenti|AI agenti]]
+- **Zmiňuje:** [[MOZEK|MOZEK]] · [[docs/PLAN|Plán (schváleno 2026-12-15)]] · [[docs/ai-rozhoduje-prereg|AI rozhoduje nanečisto: pravidla předem (21. 12. 2026)]] · [[docs/test-s27|Test S27: obrat po dni se zápornou gammou dealerů (NQ), 22. 12. 2026]] · [[docs/risk-management|Risk management projektu (21. 12. 2026, návrh v1)]] · [[docs/risk-plan-challenge|Jak zmenšit riziko propadu a zvednout šanci na FTMO (23. 12. 2026)]] · [[docs/pravidla-rizika-s30|Pravidla rizika pro FTMO 2-Step Swing 100k (návrh, 22. 12. 2026)]] · [[docs/ftmo-spready|Spready FTMO z internetu (21. 12. 2026, 11:55 SEČ) – ODHAD, ne…]]
+- **Zmiňuje ji:** [[docs/plan-challenge|Plán FTMO challenge se S14f (23. 12. 2026)]] · [[runs/S40-soud/podklady|S40-soud: podklady]]
+<!-- /souvisi -->

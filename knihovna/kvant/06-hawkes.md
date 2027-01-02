@@ -220,3 +220,12 @@ Zadání uvádí; ve fázi čtení jsem se k němu nedostal. Obsah ani čísla n
 5. **Krypto:** primární čtení Çağlar–Güldoğan–Swishchuk (arXiv 2611.20839) a Seuma (2607.27070) místo karty; Mark–Sila–Weber replikace na delším vzorku než dva měsíce 2019, více burz.
 6. **Mnohorozměrný Hawkes pro nákup/prodej a pro BTC perp likvidace** – existují publikované odhady antidiagonálních jader pro krypto? (nenalezeno ve vyhledávání).
 7. Jak se $n$ chová při **změně rozlišení** (agregace do vteřin/minut) – FS 2015 ukazují falešné $n$ při svazkování; jak to ovlivní denní agregaci?
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Hawkesův proces|Hawkesův proces]] · [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Volatilita|Volatilita]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/05-optimalni-exekuce|05 Optimální exekuce a metapříkazy]] · [[knihovna/kvant/07-fronty-priorita|07 Fronty, priorita a stavově závislé modely knihy]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje:** [[knihovna/karticky/v2L-hawkes-likvidace|Vlna 2 – L: Hawkes, likvidační kaskády, Slippage-at-Risk (4…]]
+- **Zmiňuje ji:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

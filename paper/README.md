@@ -46,3 +46,10 @@ Pravidla sledování a kdy se rozhodne: `docs/twin-stin.md`. Zavírá až ve 22:
 ## Velikost „Střed“ (od 23. 12. 2026, Duy 16:16)
 Režim challenge má denní vol **0,75 %** (`k_challenge` 0,8564) a denní stop **−1,5 %** v obou fázích, `docs/risk-plan-challenge.md`. Dřív 1,25 % a −2 %.
 Nový sloupec `CH_k` říká, s jakou velikostí byl den zapsaný. Starší řádky v deníku se nemění, report a souhrn je přepočtou (`ucet_ch`). Základní účet S14f (0,40 %) zůstává.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Paper trading|Paper trading]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+- **Zmiňuje:** [[docs/test-s14f|Test S14f: S14 s opraveným vstupem podle studie (21. 12. 2026)]] · [[docs/test-s14e|Test S14e: risk pravidla jako pojistka na S14 (21. 12. 2026)]] · [[docs/test-s43|Test S43: upravený model vantxr (jen silné dny) – NEPROŠLA, 3 z 5…]] · [[docs/test-n23|N23: „Twin Continuation“ z TikToku @matfinaps (23. 12. 2026)]] · [[docs/twin-stin|Stín „Twin“: sledování nanečisto vedle S14f (zamčeno 23. 12. 2026)]] · [[docs/risk-plan-challenge|Jak zmenšit riziko propadu a zvednout šanci na FTMO (23. 12. 2026)]]
+<!-- /souvisi -->

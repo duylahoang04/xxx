@@ -17,3 +17,12 @@
 - **Definice** průměru v bp/R, sizingu a chybějících minut, plus „vždy long“ a β v 2 σ (SE ≈ 6,36/7,97 ≈ 0,8) jako diagnostika.
 - **DSR s N ≈ 107** uvést předem jako kritérium s prahem a s tím, co se stane po průchodu i neprůchodu.
 - **Holdout** otevřít jednou, jen po splnění kritérií. Je málo silný (~200 obchodů), potvrdí směr, ne Sharpe. ES jako kontrola, ne další pokus, a není nezávislý.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S11|S11]]
+- **Témata:** [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]]
+- **Stejný soud:** [[runs/S11-navrh/1-obhajce|S11-navrh: 1-obhajce]] · [[runs/S11-navrh/1-zalobce|S11-navrh: 1-zalobce]] · [[runs/S11-navrh/2-zalobce|S11-navrh: 2-zalobce]] · [[runs/S11-navrh/podklady|S11-navrh: podklady]] · [[runs/S11-navrh/verdikt|S11-navrh: verdikt]]
+- **Zmiňuje:** [[knihovna/karticky/baltussen-2021|Baltussen, Da, Lammers, Martens (2021) – Hedging Demand and Market…]]
+<!-- /souvisi -->

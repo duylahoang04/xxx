@@ -230,3 +230,11 @@ Rozhodující otázka je tedy **správná specifikace chyby RV a mikrostrukturn�
 5. **Krypto s opravou chyby RV:** přímý odhad $H$ (FTW/Whittle nebo Cont–Das) pro BTC/ETH perp 24/7 vzorky 2020+; zdroje dat zdarma (Binance, Bitstamp), bez nákupu; nejprve ověřit dostupnost tick/1-min dat.
 6. **Skew z krypto opcí:** Deribit – jestli $\psi(\tau)\sim\tau^{H-1/2}$ platí pro BTC (navázat na kap. 13; zkontrolovat kandidáta arXiv 2608.27575).
 7. **Vztah P a Q:** Gatheral et al. přiznali jako budoucí práci; hledat Bayer–Friz–Gatheral a Gatheral–Rosenbaum (2018+) o poměru $H$ z historie a z opcí.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/15-krypto-mikrostruktura|15 Krypto mikrostruktura: perpetuals, likvidace, ADL a cenové…]] · [[knihovna/kvant/17-cross-impact|17 Cross-impact a portfoliová mikrostruktura]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje ji:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

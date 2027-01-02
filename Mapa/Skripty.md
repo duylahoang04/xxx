@@ -132,3 +132,10 @@ Programy, které testy počítají a stahují data. Složka `scripts`, 124 soubo
 - [[scripts/zabij_kr1.py|zabij_kr1.py]]: Pokus o zabití kandidáta KR1 K (trend + likvidace + nové mince), 1/2024–11/2026. Jen kontroly, nic se nevybírá.
 - [[scripts/zabij_s14f.py|zabij_s14f.py]]: Pokus zabít S14f na NQ (diagnostika, žádný výběr varianty → N se nemění). Data 2010–11/2026 (vše už viděné).
 - [[scripts/zabij_s43.py|zabij_s43.py]]: Pokus zabít S43 (diagnostika hotového výsledku na viděných datech 2019–11/2026, nic se nevybírá, N se nemění).
+- [[scripts/jednofaze_1step.py|jednofaze_1step.py]]
+- [[scripts/konec_s14f.py|konec_s14f.py]]
+- [[scripts/mapa_casu_s14f.py|mapa_casu_s14f.py]]
+- [[scripts/mapa_s14x.py|mapa_s14x.py]]
+- [[scripts/propoj_mozek.py|propoj_mozek.py]]
+- [[scripts/report_s14x.py|report_s14x.py]]
+- [[scripts/test_s14x.py|test_s14x.py]]

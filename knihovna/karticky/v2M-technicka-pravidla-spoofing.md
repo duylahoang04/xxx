@@ -15,3 +15,9 @@ Přesnost 0,75, falešné poplachy 35 %. → pravidlo „velké zrušení blízk
 
 ## Závěr M
 1) Klasická TA na BTC mimo vzorek selhává (silný argument pro pre-registraci a OOS test). 2) Kniha může lhát (spoofing) → raději **skutečně provedené obchody (taker flow)** než stojící příkazy.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Přeučení|Přeučení]]
+<!-- /souvisi -->

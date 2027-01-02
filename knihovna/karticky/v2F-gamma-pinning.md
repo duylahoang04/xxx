@@ -18,3 +18,10 @@ Akcie 2017–2021: **nejsilnější reverze ~15 min** (−2,7 %); záporná NGE 
 
 ## Závěr F
 Gamma = **filtr režimu volatility**, ne směr. Kladná gamma → reverze/pinning, záporná → pohyby pokračují (souhlasí s Baltussen 2021). Pro BTC chybí znalost pozic dealerů → jen ODHAD (předpoklad dlouhé cally / krátké puty).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Volatilita|Volatilita]]
+- **Zmiňuje ji:** [[knihovna/kvant/13-opce-vol-surface|13 Opce, volatilitní plocha, SABR/SVI a inventářové riziko opčního…]] · [[runs/S27-soud/podklady|S27-soud: podklady]]
+<!-- /souvisi -->

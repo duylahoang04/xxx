@@ -23,3 +23,10 @@ protože jsme rozptyl neodhadovali z pokusů, ale brali 1/T. Skutečné díry by
 - varianty prohlédnuté na IS se nepočítaly automaticky,
 - `n_historie` šlo snížit a delší vzorek laťku srážel.
 Teď: rozptyl = max(1/T, 0,12 ročně) podle článku, laťka na stejném trhu a zóně je nejméně tak vysoká jako kdykoli dřív, N jen roste. Dřívější verdikty se nemění, nic předtím neprošlo.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Paper trading|Paper trading]] · [[Mapa/Pojmy/Deflated Sharpe|Deflated Sharpe]] · [[Mapa/Pojmy/Holdout|Holdout]]
+- **Zmiňuje ji:** [[runs/KRONOS-soud/1-obhajce|KRONOS-soud: 1-obhajce]] · [[runs/KRONOS-soud/podklady|KRONOS-soud: podklady]] · [[runs/S20-soud/podklady|S20-soud: podklady]] · [[runs/S21-soud/podklady|S21-soud: podklady]] · [[runs/S27-soud/podklady|S27-soud: podklady]]
+<!-- /souvisi -->

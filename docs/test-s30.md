@@ -50,3 +50,11 @@ S30 má nižší Sharpe ve všech 6 srovnáních. Aby vyhrál, musel by mít DAX
 ## Dál
 Stín v paperu (`paper/s30_papir.py`, sloupce v `s30_dny.csv`), S14f zůstává vedle něj. Váhy, hodiny ani okna se nepřelaďují. DAX běží 9:00–17:30 Prahy: kdo je dostupný jen 16–22 h,
 ho ručně obchodovat nemůže, šel by jen automat na účtu, a to je samostatné rozhodnutí Duye.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S30|S30]]
+- **Témata:** [[Mapa/Pojmy/DAX|DAX]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Paper trading|Paper trading]]
+- **Zmiňuje:** [[docs/test-s31|Test S31: DAX a S30 na úplných datech, bez díry 2020–2023 (22. 12.…]] · [[docs/pravidla-rizika-s30|Pravidla rizika pro FTMO 2-Step Swing 100k (návrh, 22. 12. 2026)]] · [[docs/politika-challenge-s30|Politika velikosti sázky pro challenge: závěr (22. 12. 2026)]] · [[docs/audity/audit-s29-s30-2026-12-22|Nezávislý audit S29-GER40 a S30 (22. 12. 2026)]]
+<!-- /souvisi -->

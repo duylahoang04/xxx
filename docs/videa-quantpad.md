@@ -17,3 +17,10 @@ ale metodika je poctivá a sám většinu nápadů zamítá. Nic netestováno.
 2. Kandidát „ORB + velký gap“ na NQ – levný test na datech, která už máme. Předregistrace před během
    (definice gapu v ATR, kvintily jen z tréninku, náklady FTMO US100, holdout poslední rok zamčený).
 3. Pozor: koše s p < 0,05 bez ekonomického příběhu autor sám zahazuje (1 z 20 je náhoda) – stejné pravidlo pro nás.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Order flow|Order flow]] · [[Mapa/Pojmy/Průraz|Průraz]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]]
+- **Zmiňuje ji:** [[docs/strategie-s10-prereg|S10 předregistrace: ORB (open range breakout) jen ve dnech s velkým…]]
+<!-- /souvisi -->

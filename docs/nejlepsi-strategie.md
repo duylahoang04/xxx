@@ -85,3 +85,11 @@ Test na BTC 2021–11/2026 (vlákno „Naučit se nástroje z videí a otestovat
 
 ## 7. Počet a hloubka čtení
 Viz `docs/POSTUP.md` sekce 10. Kartičky: `knihovna/karticky/` (v2A–v2S + 17 samostatných).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Order flow|Order flow]]
+- **Zmiňuje:** [[docs/POSTUP|Postup: co jsme udělali a jak jsme k tomu došli]]
+- **Zmiňuje ji:** [[mozek/prepis-chatu|Přepis chatu Duy ↔ Claude (projekt mf-millionaire-trading)]]
+<!-- /souvisi -->

@@ -254,3 +254,11 @@ Autoři dále tvrdí, že pravidlo je **distribution-free, odolné proti wash tr
 6. **Garcia Seuma část I (EWS) a III**, Chitra (2025) „ADL trilemma": nečteno; cross-venue loop (Binance bez backstopu vs. Hyperliquid) je výslovně nevyřešená otázka. Test předpovědi, že burzy bez backstopu mají vyšší $\lambda$.
 7. **Arxiv 2310.14973 (Reconciling Open Interest with Traded Volume in Perpetual Swaps)** a 2603.09164 (Slippage-at-Risk): nalezeno vyhledáváním, nečteno; relevantní pro kap. 05 a pro slippage v kaskádách.
 8. **Likvidační engine Binance/BitMEX** (mark price, insurance fund, maintenance margin): v této kapitole jen zlomky z He (příloha B) a Campbell; podrobné popisy burz **[Z PAMĚTI – ověřit]** — v dalším cyklu číst oficiální dokumentaci burz.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Funding a perpetuals|Funding a perpetuals]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/14-overeni|14 Ověření kapitol 02–13 proti originálním zdrojům]] · [[knihovna/kvant/16-rough-volatility|16 Rough volatility a mikrostrukturní základy volatility]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje ji:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

@@ -282,3 +282,12 @@ Zároveň: horní odhad $E[\max]$ předpokládá iid normál a nulovou edge; re�
 4. **Purged/CPCV z primárního zdroje:** López de Prado 2018 „The 10 Reasons Most Machine Learning Funds Fail“ (JPM) a Joubert a kol. 2024 „Enhanced Backtesting for Practitioners“ (JPM) – velikost embarga, vzorec cest.
 5. **Sharpe pod autokorelací a tlustými chvosty u krypta:** Lo 2002 „The Statistics of Sharpe Ratios“ (FAJ 58(4)) – ověřit $(1+\tfrac12SR^2)/n$ a opravu na autokorelaci pro denní BTC.
 6. **Empirická replikace:** Hou, Xue, Zhang 2020 „Replicating Anomalies“ (RFS) – kolik anomálií přežije laťku.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Deflated Sharpe|Deflated Sharpe]] · [[Mapa/Pojmy/Přeučení|Přeučení]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/08-latence-hft|08 Fragmentace trhu, latence a HFT závody]] · [[knihovna/kvant/10-rozhodovani-hry|10 Rozhodování, pravděpodobnost a teorie her]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje:** [[knihovna/v7-poznatky-zscored|v7 Poznatky ze série TikTok @zscored (17. 12. 2026)]] · [[knihovna/kvant/01-lob-tvorba-ceny|01 Anatomie LOB a mechanismy tvorby ceny]] · [[knihovna/v6-kombinace|Kombinace nástrojů: katalog a plán testu (16. 12. 2026)]] · [[docs/POSTUP|Postup: co jsme udělali a jak jsme k tomu došli]]
+- **Zmiňuje ji:** [[knihovna/kvant/19-ml-lob-validace|19 Strojové učení na limitní knize: co z publikovaných čísel platí]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

@@ -9,3 +9,9 @@
 - **Výsledek:** obchodníci s volatilitou dominují; směroví informovaní jen u OTM. Bez poplatků, bez backtestu.
 - **⚠️ Data:** podle autorů Deribit API **historii už neposkytuje** → tick data opcí jen placeně (Tardis, CoinAPI). Konflikt s pravidlem 0 Kč.
 - **Bereme:** opční tok = **filtr volatility/režimu**, ne signál směru. To sedí k H1 (gamma režim).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Opce|Opce]] · [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Order flow|Order flow]]
+<!-- /souvisi -->

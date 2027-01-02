@@ -15,3 +15,11 @@
 - Kontrola ve stejné předregistraci: 1 vstup, tercil včerejší realizované vol.
 - Laťky (všechny): OOS 2019–11/2025 čistý Sharpe ≥ 1,51 (dnes 1,21, +0,30); zlepšení v obou půlkách OOS (dnes 0,87 / 1,56); zlepšení i v IS (0,25); zůstane ≥ 60 % dnů; porazí 1vstupovou kontrolu o ≥ 0,10 Sharpe; DSR s N = 142 ne horší než 0,73.
 - Zlepšení Sharpe pod +0,15 = šum, ER se zahodí.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Deflated Sharpe|Deflated Sharpe]] · [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]]
+- **Stejný soud:** [[runs/ER-zdroj/1-zalobce|ER-zdroj: 1-zalobce]] · [[runs/ER-zdroj/verdikt|ER-zdroj: verdikt]]
+- **Zmiňuje:** [[runs/ER-zdroj/podklady|ER-zdroj: podklady]] · [[docs/test-s14|Test S14: intradenní momentum „pásmo šumu“ na NQ – NEPROŠLA (6 z…]]
+<!-- /souvisi -->

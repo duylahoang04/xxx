@@ -15,3 +15,11 @@ Long −0,11, short 0,38; 0,69 obchodu/den.
 
 Oprava vstupu zlatu pomohla (+0,2), ale nestačí: výhoda zlata je malá a náklady (1,5 ticku) ji skoro celou sní. Stejný obraz jako Nikkei
 (hrubě 0,95, čistě záporné). Obě by šly jen s levnějším spreadem než náš model → měření na FTMO Free Trial (XAUUSD, JP225, US100).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S22|S22]]
+- **Témata:** [[Mapa/Pojmy/Zlato|Zlato]] · [[Mapa/Pojmy/Asijské trhy|Asijské trhy]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]]
+- **Zmiňuje:** [[docs/strategie-s22-prereg|S22 předregistrace: S14f (opravený vstup) na zlatě GC (21. 12. 2026)]]
+<!-- /souvisi -->

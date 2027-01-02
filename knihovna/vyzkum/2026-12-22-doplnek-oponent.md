@@ -118,3 +118,11 @@ Sklon z `docs/test-s32.md` a MOZEK §5.2: náklad 0,975 → 0,375 b/stranu = Sha
 - Aspoň jedno projití do 12 měsíců: **~50 % (ODHAD)**. Projekt počítá 57 %, srážka je za slabý poslední rok (9/2025–8/2026 Sharpe 0,15).
 - Že kterákoli strategie „pro klidné dny“ projde zamčeným testem: **~5 % (ODHAD)**. Nezávislá strategie na jiném trhu: ~10–15 % (ODHAD).
 - Co by mě přesvědčilo o opaku: kandidát, který projde testy 1, 2 a 10 na trhu, který jsme neviděli.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14f|S14f]]
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Funding a perpetuals|Funding a perpetuals]]
+- **Zmiňuje:** [[docs/vol-har-kontrola|Předpověď volatility seance NQ (9:30–16:00 NY), jen data do 31. 12.…]] · [[docs/test-s32|Test S32: S14f s velikostí podle síly dne a směru noci (22. 12. 2026)]] · [[docs/politika-challenge-s30|Politika velikosti sázky pro challenge: závěr (22. 12. 2026)]]
+<!-- /souvisi -->

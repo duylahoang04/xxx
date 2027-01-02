@@ -35,3 +35,11 @@ Riziko řízení nic nezachrání, když strategie nemá výhodu: pořadí zůst
 
 ## Další krok
 Přepočítat pravidla blokovým bootstrapem na skutečných denních výnosech S14 (vysledky/s14_dny.csv, bez holdoutu) a vybrat 1 sadu předem (předregistrace, max 3 parametry).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/Velikost pozice|Velikost pozice]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Zmiňuje:** [[knihovna/risk-management/A-velikost-pozice|Velikost pozice a řízení rizika portfolia – studie a použití pro FTMO]] · [[knihovna/risk-management/B-propady-a-stopy|B – Propady, stopy a „cíl dřív než limit“]] · [[knihovna/risk-management/C-pod-fondy|Pod fondy: pravidla pro tradery a použití ve FTMO]] · [[knihovna/risk-management/D-slavni-manazeri|TOP 5: proč právě tito]]
+- **Zmiňuje ji:** [[docs/risk-management|Risk management projektu (21. 12. 2026, návrh v1)]] · [[docs/strategie-s14e-prereg|S14e předregistrace: risk pravidla (překryv) na S14 (21. 12. 2026)]] · [[knihovna/vyzkum/2026-12-21-s14-velikost|S14: co z výzkumu prokazatelně zvedá Sharpe a co jen páku]] · [[runs/S14e-soud/podklady|S14e-soud: podklady]]
+<!-- /souvisi -->

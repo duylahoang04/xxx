@@ -30,3 +30,9 @@ Zde je shrnutí videa formou kritické kvantitativně-analytické zprávy podle 
 
 ### (5) Co autor prodává nebo propaguje
 * **Nic konkrétního neprodává ani nepropaguje.** Video má výhradně varovný/edukativní charakter zaměřený proti „trading parazitům“ a prodejcům kurzů (02:05, 03:55–04:15). Logo společnosti *ClarQ Investments* se objevuje v levém rohu videa (např. 00:00), ale ve videu samotném není zmiňován žádný konkrétní produkt k prodeji.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+<!-- /souvisi -->

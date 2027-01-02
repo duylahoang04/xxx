@@ -20,3 +20,12 @@ R3 v challenge mění porušení na pauzy (pauza = neprojití) → v challenge h
 
 **Rozhodnutí (návrh):** R1 + R2 do paper tradingu a do pravidel pro Free Trial; R3 jen pro financovaný účet. Na projití challenge to
 nic nemění (3 % je pod laťkou náhody) — ta závisí na síle strategie, ne na pojistce.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14e|S14e]]
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Zmiňuje:** [[docs/strategie-s14e-prereg|S14e předregistrace: risk pravidla (překryv) na S14 (21. 12. 2026)]] · [[runs/S14e-soud/verdikt|S14e-soud: verdikt]] · [[runs/S14e-soud/audit-po-testu|S14e-soud: audit-po-testu]]
+- **Zmiňuje ji:** [[docs/risk-management|Risk management projektu (21. 12. 2026, návrh v1)]] · [[paper/README|Paper trading S14 (bod 4 a 5 plánu, 21. 12. 2026)]] · [[runs/S18-soud/podklady|S18-soud: podklady]] · [[runs/S19-soud/podklady|S19-soud: podklady]]
+<!-- /souvisi -->

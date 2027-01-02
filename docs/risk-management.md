@@ -29,3 +29,11 @@ R1 + R2 doporučeno (IS ztráta financovaného účtu 8,9 → 0,5 %, výnos stej
 Předregistrace: max. 3 volné parametry (denní stop, práh snížení, práh pauzy), přepočet blokovým bootstrapem na denních výnosech S14 bez holdoutu.
 Pravidla 2 a 3 přidat do paper tradingu (stínově) a jednou je otestovat jako překryv na S14/A2 s předregistrací (předpověď: nižší FTMO
 pravděpodobnost projití za rok, ale méně porušení; rozhoduje počet porušení limitu 3 % a max. propad).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Paper trading|Paper trading]] · [[Mapa/Pojmy/Velikost pozice|Velikost pozice]]
+- **Zmiňuje:** [[knihovna/risk-management/0-souhrn|Risk management: souhrn a návrh pravidel pro FTMO (21. 12. 2026)]] · [[docs/jak-backtest-lze|Jak backtest lže: kontrolní seznam před každým testem]] · [[docs/test-s14e|Test S14e: risk pravidla jako pojistka na S14 (21. 12. 2026)]]
+- **Zmiňuje ji:** [[docs/pravidla-rizika-s30|Pravidla rizika pro FTMO 2-Step Swing 100k (návrh, 22. 12. 2026)]] · [[docs/slepa-mista|Registr slepých míst]] · [[docs/strategie-s14e-prereg|S14e předregistrace: risk pravidla (překryv) na S14 (21. 12. 2026)]] · [[runs/S14e-soud/podklady|S14e-soud: podklady]]
+<!-- /souvisi -->

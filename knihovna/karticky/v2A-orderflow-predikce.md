@@ -20,3 +20,10 @@ Nasdaq 2014, 10 akcií. Imbalance na nejlepší ceně předpovídá **další ti
 
 ## Závěr A
 Order flow předpovídá jen sekundy až 1–2 min a po nákladech nevydělá. Užitek: časování vstupu limitem + vyhnout se zprávám.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Order flow|Order flow]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Zprávy a události|Zprávy a události]]
+- **Zmiňuje ji:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

@@ -33,3 +33,10 @@ a jde poctivě otestovat na minulosti. Výhra tu znamená lepší šířku než 
 3. MiniBench naostro, kalibrace až po ODHAD 100+ vyřešených otázkách.
 
 **Neověřeno:** výplaty botům a termín pro Market Pulse 27Q1 (stránka zatím neexistuje), zda BLF funguje s jiným modelem a na číselných otázkách.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Zprávy a události|Zprávy a události]] · [[Mapa/Pojmy/Volatilita|Volatilita]]
+- **Zmiňuje:** [[docs/vol-har-kontrola|Předpověď volatility seance NQ (9:30–16:00 NY), jen data do 31. 12.…]]
+<!-- /souvisi -->

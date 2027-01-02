@@ -19,3 +19,9 @@ Jako kritický kvantitativní analytik přináším shrnutí videa podle požado
 
 ### 5. Co autor prodává nebo propaguje
 * **01:54 – 02:03:** Autor propaguje a doporučuje alternativní platformy **MultiCharts** a **RealTest** pro profesionální trading a vyzývá diváky k sledování svého profilu pro více informací ze světa profesionálního tradingu.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Monte Carlo|Monte Carlo]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]]
+<!-- /souvisi -->

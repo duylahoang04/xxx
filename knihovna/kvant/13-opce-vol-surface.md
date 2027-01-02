@@ -161,3 +161,12 @@ Obchodujeme perpetuály, ne opce, a naše objemy jsou zanedbatelné. Použiteln�
 - Hagan 2002 originál pro porovnání (A.65) vs (2.17a); Hagan–Lesniewski–Woodward 2014 „Arbitrage-free SABR“ (nalezeno, nečteno).
 - Inverzní opce (arXiv 2401.00539), kalibrace SABR/SVI na Deribit; autoři a identifikace 2109.02776 a 2112.06807.
 - Studie dealerské pozice na Deribitu s DOOD (OptionMetrics/DeSimone) – primárně ověřit.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Opce|Opce]] · [[Mapa/Pojmy/Volatilita|Volatilita]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/12-nizkolatencni-architektura|12 Architektura nízkolatenčních obchodních systémů]] · [[knihovna/kvant/14-overeni|14 Ověření kapitol 02–13 proti originálním zdrojům]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje:** [[knihovna/karticky/v2F-gamma-pinning|Vlna 2 – F: Dealerská gamma, pinning, konec dne (5 studií)]] · [[knihovna/karticky/v3T-gex-praxe|Vlna 3 – T: GEX v praxi (white papery, testy, kritika)]]
+- **Zmiňuje ji:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

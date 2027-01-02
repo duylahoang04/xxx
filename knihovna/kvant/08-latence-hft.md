@@ -257,3 +257,11 @@ sekundy. Použitelné je jen:
 4. **Brogaard, Hendershott, Riordan (2014) „High-frequency trading and price discovery“ (RFS)** a **Wah (2016)** – latence napříč trhy a price discovery (křížové ověření výsledků o koncentraci a rychlosti).
 5. **Baron a kol. (JFQA 2019) – časopisecká verze**: ověřit rozdíly proti pracovní verzi (Sharpe, koncentrace).
 6. **Budish, Lee, Shim (2022)** – zda burzy FBA zavedou (IEX „speed bump“, Eurex); empirická data o dopadu, studie IEX **[autoři neověřeni]**.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Latence|Latence]] · [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Zprávy a události|Zprávy a události]]
+- **Vedlejší kapitoly:** [[knihovna/kvant/07-fronty-priorita|07 Fronty, priorita a stavově závislé modely knihy]] · [[knihovna/kvant/09-statistika-preuceni|09 Statistika backtestů a přeučení]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+- **Zmiňuje ji:** [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]]
+<!-- /souvisi -->

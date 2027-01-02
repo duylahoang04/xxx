@@ -44,3 +44,11 @@ vstoupit pod vlastním stopem je ale vnitřně rozporné). Plná kritéria (DSR,
 1. Opravit logiku vstupu ve společné funkci (`den_obchody`) a v paper tradingu; S14b–e dědí stejnou chybu.
 2. Opravenou S14 pustit plně podle původních 8 kritérií (bez ladění) a přepočítat N = 121. Dokud neproběhne, platí staré výsledky.
 3. Data nekupovat (Duy).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14|S14]] · [[Mapa/Strategie/S14f|S14f]]
+- **Témata:** [[Mapa/Pojmy/VWAP|VWAP]] · [[Mapa/Pojmy/Stop-loss|Stop-loss]] · [[Mapa/Pojmy/SP500|SP500]]
+- **Zmiňuje ji:** [[docs/strategie-s14f-prereg|S14f předregistrace: S14 s opravenou logikou vstupu podle studie…]] · [[docs/strategie-s14g-prereg|S14g předregistrace: walk-forward S14f – přelaďování po roce jen z…]] · [[runs/S14g-soud/podklady|S14g-soud: podklady]] · [[runs/S14g-soud/verdikt|S14g-soud: verdikt]]
+<!-- /souvisi -->

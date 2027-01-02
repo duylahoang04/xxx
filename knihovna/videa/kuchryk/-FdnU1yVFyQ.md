@@ -19,3 +19,9 @@ Jako kritický kvantitativní analytik přináším shrnutí obsahu videa rozdě
 
 **(5) Co autor prodává nebo propaguje**
 * **00:50 – 01:04:** Autor propaguje/nabízí interaktivní návod na backtesting zdarma výměnou za napsání slova „backtest“ do komentářů.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/Stop-loss|Stop-loss]]
+<!-- /souvisi -->

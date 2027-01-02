@@ -14,3 +14,11 @@ FTMO 2-Step nemá časový limit (`docs/ftmo-pravidla-2step-swing.md`).
 
 **Pozor:** OOS obsahuje silné roky 2022–2024; v letech 2010–2018 byla S14f slabší (Sharpe 0,46). Čísla platí jen, když výhoda vydrží
 (ověří paper trading). Pojistky R1+R2 umožní větší velikost bez rizika porušení; bez nich je 0,75 % hazard (40 % porušení).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14f|S14f]]
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Zmiňuje:** [[docs/ftmo-pravidla-2step-swing|FTMO 2-Step Swing: oficiální pravidla (ověřeno 18. 12. 2026, 22:55…]]
+<!-- /souvisi -->

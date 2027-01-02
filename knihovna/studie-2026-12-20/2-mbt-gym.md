@@ -42,3 +42,9 @@ Zdroj: Jerome, Sánchez-Betancourt, Savani, Herdegen, arXiv 2209.07823v1 (16. 9.
 
 ## 6) Míra přečtení (poctivě)
 Přečteno **celé** (všech 499 řádků: abstrakt, sekce 1–6, kód, tabulky, Obr. 1–3, literatura). Obrázky jen jako text (osy/popisky), ne vizuálně. Matematické odvození A–S a Almgren–Chriss ve studii **není**, tj. nic z nich jsem z ní nemohl převzít. Body označené ODHAD jsou moje úvahy, ne tvrzení autorů.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/AI agenti|AI agenti]] · [[Mapa/Pojmy/Market making|Market making]] · [[Mapa/Pojmy/Latence|Latence]]
+<!-- /souvisi -->

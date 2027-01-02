@@ -101,3 +101,11 @@ Test: T = testováno, N = ne, Z = zamítnuto bez testu. „?“ = zdroj to neuv�
 - **Overnight→intraday mezi indexy:** u akcií hrubý Sharpe 5,52, u futures „mnohem slabší“ ([CXO o Della Corte a kol.](https://www.cxoadvisory.com/technical-trading/overnightintraday-return-reversal-trading/), sekundární zdroj).
 - **Seance komoditních ETF** ([Commodities 2026](https://doi.org/10.3390/commodities5040026), abstrakt): z 207 kombinací zbudou při 2 bp čtyři, žádná průkazná.
 - **Celkové varování:** Radev (SSRN 7772040; 19 CFD, 846 variant) našel po nákladech kladný jen krátkodobý obrat, od nuly ale nerozlišitelný. Serfaty (SSRN 7773300): ze 706 testů přežily Bonferroniho 2 a jinde se zhroutily. Obojí podle rešerší v repu.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S15|S15]]
+- **Témata:** [[Mapa/Pojmy/Swap a držení přes noc|Swap a držení přes noc]] · [[Mapa/Pojmy/Návrat k průměru|Návrat k průměru]] · [[Mapa/Pojmy/Průraz|Průraz]]
+- **Zmiňuje:** [[docs/test-s15|Test S15: IBS a Turnaround Tuesday na NQ (Instagram…]]
+<!-- /souvisi -->

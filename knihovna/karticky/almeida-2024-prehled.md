@@ -20,3 +20,9 @@
 - Białkowski 2020: stop-lossy přežijí max. 35 %
 ## Další čtení (priorita)
 Aslan & Sensoy 2020 · Manahov & Urquhart 2021 · Eross a kol. 2019 · Dyhrberg a kol. 2018 · Akyildirim a kol. 2020 · Hudson & Urquhart 2021
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Volatilita|Volatilita]]
+<!-- /souvisi -->

@@ -23,3 +23,12 @@ Předregistrace `docs/strategie-j1-prereg.md` (zámek bfed6fc, jeden běh, Duy s
 - **Rozdíl proti S14f:** S14f vydělává ve stejných letech, takže zisk nedělá samotný „trend do zavření“, ale její pásmo šumu, stop a Nasdaq. Proč trend do zavření přestal fungovat, nevíme.
 
 **Rozhodnutí:** konec. Žádné ladění, obrácení směru ani další varianty na těchto letech.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/J1|J1]]
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+- **Zmiňuje:** [[docs/strategie-j1-prereg|J1 „šíře trhu“: předregistrace jednoho testu na 2019–3/2026 (23.…]]
+- **Zmiňuje ji:** [[docs/test-s50|S50: nový model na akciích (23. 12. 2026)]]
+<!-- /souvisi -->

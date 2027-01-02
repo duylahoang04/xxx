@@ -25,3 +25,12 @@ Měsíce (plná velikost ze studie): leden 2026 −7,1 % (nejhorší), říjen +
 - Jeden rok má chybu ±1 (interval sahá pod nulu) → je to kontrola, ne důkaz. DSR celé historie se tím nemění.
 - Pro FTMO: za tento rok by challenge při 0,5–0,75 % vol **neprošla ani neporušila** (fáze 1 na +6–7 %), což sedí s odhadem
   „medián 18–21 měsíců“. Holdout je teď použitý; další čistá data = jen paper trading.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14f|S14f]]
+- **Témata:** [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+- **Zmiňuje:** [[docs/strategie-s14f-holdout-prereg|S14f – jednorázový test na zamčeném roce 12/2025–11/2026…]] · [[docs/test-s14f|Test S14f: S14 s opraveným vstupem podle studie (21. 12. 2026)]]
+- **Zmiňuje ji:** [[runs/S20-soud/1-obhajce|S20-soud: 1-obhajce]] · [[runs/S20-soud/podklady|S20-soud: podklady]]
+<!-- /souvisi -->

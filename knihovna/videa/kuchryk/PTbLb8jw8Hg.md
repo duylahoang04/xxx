@@ -30,3 +30,9 @@ Jako kritický kvantitativní analytik přináším přesné shrnutí obsahu vid
 
 ### (5) Co autor prodává nebo propaguje
 * **01:56** – Na konci videa se objevuje nápis „Sleduj pro část 2.“. Autor v samotném videu přímo neprodává žádný placený kurz, produkt ani službu (pouze odkazuje na sledování dalšího dílu).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]]
+<!-- /souvisi -->

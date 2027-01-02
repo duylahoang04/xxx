@@ -22,3 +22,12 @@
 5. Přesně definovat kritérium 2 (minimální rozdíl) a kritérium 3. Zdroj peněz přepsat poctivě jako „nepotvrzen, chyba lidí → slábnutí po zveřejnění“.
 
 **Co by mě přesvědčilo:** walk-forward Sharpe > pevná i > medián náhodného výběru z mřížky ve 2013–2018 i 2019+. Navíc p < 0,10 a DSR přepočtené s poctivým N.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14g|S14g]]
+- **Témata:** [[Mapa/Pojmy/Deflated Sharpe|Deflated Sharpe]] · [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+- **Stejný soud:** [[runs/S14g-soud/1-obhajce|S14g-soud: 1-obhajce]] · [[runs/S14g-soud/podklady|S14g-soud: podklady]] · [[runs/S14g-soud/verdikt|S14g-soud: verdikt]]
+- **Zmiňuje:** [[MOZEK|MOZEK]] · [[docs/test-s14f|Test S14f: S14 s opraveným vstupem podle studie (21. 12. 2026)]]
+<!-- /souvisi -->

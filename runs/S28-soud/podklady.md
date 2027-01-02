@@ -6,3 +6,11 @@
   nohy hrubě JPY-T 2,64 bp (t 2,4), EUR-E 3,20 (2,9), JPY-E 3,85 (3,7), GBP-E 2,21 (2,1); bez filtru hrubě 1,57 / čistě 0,59;
   posun oken −120/−60/+60/+120 min hrubě 0,93/1,58/1,75/0,86; zpoždění 5 min čistě 0,81.
 - Otázka zdroj peněz: kdo je na druhé straně, proč prodělává a proč nemůže přestat?
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S28|S28]]
+- **Stejný soud:** [[runs/S28-soud/1-obhajce|S28-soud: 1-obhajce]] · [[runs/S28-soud/1-zalobce|S28-soud: 1-zalobce]]
+- **Zmiňuje:** [[docs/strategie-s28-prereg|Předregistrace S28: návrat dolaru kolem denních fixingů (EUR/USD,…]] · [[MOZEK|MOZEK]] · [[docs/strazce-dat|Strážce dat (od 21. 12. 2026)]] · [[docs/test-s16|Test S16: zlato (kanál 175 h) a USD/JPY (denní rozsah) z Instagramu…]]
+<!-- /souvisi -->

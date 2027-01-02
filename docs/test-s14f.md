@@ -28,3 +28,12 @@ Prereg `docs/strategie-s14f-prereg.md` (zámek bc248db), kód `scripts/test_s14f
 ## Co jsme změnili
 - Paper trading od 21. 12. 2026 počítá podle S14f (`paper/s14_papir.py`).
 - S14f nahrazuje S14 jako základ pro další varianty.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14f|S14f]]
+- **Témata:** [[Mapa/Pojmy/Holdout|Holdout]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Deflated Sharpe|Deflated Sharpe]]
+- **Zmiňuje:** [[docs/strategie-s14f-prereg|S14f předregistrace: S14 s opravenou logikou vstupu podle studie…]]
+- **Zmiňuje ji:** [[docs/test-s14f-holdout|S14f na zamčeném roce 12/2025–11/2026 (21. 12. 2026) – verdikt:…]] · [[docs/test-s14g|Test S14g: walk-forward S14f (21. 12. 2026) – verdikt: PEVNÁ S14f…]] · [[paper/README|Paper trading S14 (bod 4 a 5 plánu, 21. 12. 2026)]] · [[runs/KRONOS-soud/podklady|KRONOS-soud: podklady]] · [[runs/S14g-soud/1-obhajce|S14g-soud: 1-obhajce]]
+<!-- /souvisi -->

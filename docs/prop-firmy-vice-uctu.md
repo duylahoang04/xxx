@@ -50,3 +50,10 @@ Zdroje: [FTMO FAQ strop](https://ftmo.com/en/faq/does-the-maximum-capital-alloca
 - The5ers: bez limitu, ale účet bez obchodu 30 dní (funded 60) zaniká.
 - Obecně: „bez limitu“ ≠ bez pravidla neaktivity (např. E8 7 dní). S14f obchoduje v ~59 % dnů → neaktivita nehrozí.
 Zdroje: [Phidias](https://phidiaspropfirm.com/education/prop-firm-no-time-limit), [damnpropfirms](https://damnpropfirms.com/best-prop-firms-with-no-time-limit/), [The5ers blog](https://the5ers.com/the5ers-evaluation-rules-mistakes-that-get-you-disqualified/), [TradeTanto](https://tradetanto.com/learn/the-5-ers-rules-explained-a-complete-guide).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]]
+- **Zmiňuje:** [[docs/nasdaq-prop-a-data|Nasdaq: prop firmy a data (rešerše 2026-12-17)]] · [[docs/ftmo-futures-pravidla|FTMO Futures: pravidla důležitá pro S12 (ověřeno 18. 12. 2026,…]]
+<!-- /souvisi -->

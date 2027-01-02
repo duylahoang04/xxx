@@ -18,3 +18,9 @@ Zdroj: arXiv API, 80 nejnovějších v q-fin.RM/TR/PM/ST, čteny jen abstrakty (
 | 2612.13072 | Performance as a Path | porovnávat celé dráhy výkonu strategií, ne jen Sharpe | metodika, nízká priorita |
 
 **Data:** naše NQ 1m končí 2026-11-30, ES/ZN 1h 2026-12-16. Novější data (prosinec) jsou jen placená (Databento, kredit ~100 USD) – bez souhlasu nestahujeme; navíc vše od 12/2025 je zamčený holdout.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/AI agenti|AI agenti]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/SP500|SP500]]
+<!-- /souvisi -->

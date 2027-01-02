@@ -30,3 +30,10 @@ Podmínky: (1) rozdíl +0,13, p 0,21 ne; (2) 2× náklady 0,63 proti 0,59 ano; (
 - Nejlepší cíl 2010–18 je 0,7 % ceny, od roku 2019 dá ale jen 0,97, stejně jako bez cíle. Nejlepší od 2019 je 1,2 %, ve starších letech dal 1,00, méně než bez cíle.
 - V % účtu: nejlepší 0,8 % (2010–18) proti 1,6 % (od 2019). Cíl 0,8 až 0,9 % účtu byl o něco lepší v obou obdobích (1,08 a 1,17; 1,04 a 1,23), bez započtení náhody.
 - Stop: 2010–18 vychází nejlíp nejtěsnější 0,5 %, od roku 2019 naopak nejhůř (0,67 proti 0,97). Nastavení se nepřenáší, stop 1,5 % zůstává.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Patří k:** [[Mapa/Strategie/S14f|S14f]]
+- **Zmiňuje:** [[docs/test-s14x-vystup-prereg|S14f s cílem zisku: předregistrace (2. 1. 2027, zamčeno před výpočtem)]]
+<!-- /souvisi -->

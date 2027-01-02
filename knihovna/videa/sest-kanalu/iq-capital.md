@@ -43,3 +43,9 @@ Kanál patří prop firmě IQ Capital (iqap.io). Prodává challenge od 9 USD a 
 - Matteo Conti VWAP (wm4A6qo0g3I): jde o VWAP odraz, který jsme už zamítli. Navíc risk 80 b. proti zisku 40 b.
 - nlLGlVJGrtw: čísla jsou zmatená (Sharpe 2,2, „Q3 2026“). Prodává software.
 - O4ASr0fh7O8 (Hurst + autokorelace + breakout): je to momentum na NQ, tedy kopie S14f. Backtest bez nákladů a bez OOS.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Průraz|Průraz]] · [[Mapa/Pojmy/Korelace|Korelace]]
+<!-- /souvisi -->

@@ -7,3 +7,11 @@
 6. FTMO chybí: S27 drží až 4× i během seance, kdy běží S14f až 4×. Portfolio nesmí zhoršit šanci na challenge ani porušení denního limitu.
 7. Swap US100 je ~2,6 bp za noc, ne 2,3. Ověřit den trojitého swapu.
 8. Podobné nápady padly (−2σ po 2020, S26 0/5).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S27|S27]]
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Swap a držení přes noc|Swap a držení přes noc]]
+- **Stejný soud:** [[runs/S27-soud/1-obhajce|S27-soud: 1-obhajce]] · [[runs/S27-soud/podklady|S27-soud: podklady]] · [[runs/S27-soud/verdikt|S27-soud: verdikt]]
+<!-- /souvisi -->

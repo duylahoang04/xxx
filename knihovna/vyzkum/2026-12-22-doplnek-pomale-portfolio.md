@@ -107,3 +107,10 @@ Nezávislé potvrzení:
 
 ## 8. Doporučení
 Pomalé portfolio na CFD účtu FTMO uzavřít. Kdyby se někdy obchodovaly futures bez swapu, komoditní faktory (0,37–0,40 hrubě) jsou jediné, co po roce 2015 zbylo, a i to je málo.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/Tým|Tým]]
+- **Témata:** [[Mapa/Pojmy/Swap a držení přes noc|Swap a držení přes noc]] · [[Mapa/Pojmy/Momentum|Momentum]] · [[Mapa/Pojmy/Asijské trhy|Asijské trhy]]
+<!-- /souvisi -->

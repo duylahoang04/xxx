@@ -6,3 +6,9 @@
 - **Výsledek:** jen kvalitativně: kladná GEX tlumí volatilitu a přišpendlí cenu („gamma zdi"), záporná posiluje pohyb. Bez testu, metodika částečně tajná.
 - **Bereme:** způsob výpočtu GEX z taker flow (H1, H4).
 - **Slabiny:** žádná statistika.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]] · [[Mapa/Pojmy/Opce|Opce]]
+<!-- /souvisi -->

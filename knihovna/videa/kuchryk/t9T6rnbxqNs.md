@@ -21,3 +21,9 @@ Jako kritický kvantitativní analytik přináším shrnutí a strukturovaný p�
 
 **(5) Co autor prodává nebo propaguje:**
 * Autor ve videu **nic neprodává ani nepropaguje**. Naopak kritizuje prodejce kurzů a reklamy slibující snadné zisky (00:00 – 01:02).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Monte Carlo|Monte Carlo]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]]
+<!-- /souvisi -->

@@ -36,3 +36,11 @@ Hloubka čtení: **jen abstrakty / výpisy z vyhledávače, žádné PDF jsem ne
 - Swap FTMO u FX párů a komodit: oficiální stránka nedostupná (ftmo.com blokované, FAQ nenačteno; `ftmo.com/en/symbols/` se podle `docs/nasdaq-prop-a-data.md` vykresluje JavaScriptem). Duy musí v MT5 (Specifikace symbolu → Swap Long/Short) nebo u podpory.
 - Nikdo jsem nenašel zdroj pro výkon FX carry 2020–2026: stáhnout úroky z FRED/BIS a spočítat jednoduchý G10 carry z cen zdarma (jen kontrola, ne test).
 - Povolil by Duy přečíst celý text „Pricing Currency Risks“ (J. Finance 2022; PDF pravděpodobně za paywallem, hledat SSRN verzi)?
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Swap a držení přes noc|Swap a držení přes noc]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]]
+- **Zmiňuje:** [[MOZEK|MOZEK]] · [[docs/nasdaq-prop-a-data|Nasdaq: prop firmy a data (rešerše 2026-12-17)]]
+- **Zmiňuje ji:** [[knihovna/vyzkum/2026-12-21-nezavisle-strategie|Strategie nezávislé na S14 (intradenní momentum NQ) – 2026-12-21]]
+<!-- /souvisi -->

@@ -6,3 +6,12 @@ Další díry: zdroj peněz napůl chyba lidí (zveřejněno 1988); swap ~0,12�
 N 120 vs. 150 nesjednoceno; páka zvětšuje víkendový gap.
 Povinné úpravy: (1) nejdřív hotové výsledky NQ – při selhání po 2020 test končí; (2) jednotka swapu + hrubý zisk ≥ 3× náklad; (3) alfa vůči buy & hold, bez 10 nejlepších oken;
 (4) sjednotit N, DSR závazné, korelace jen ve dnech pozice + stresové okno; (5) odhad síly testu.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S18|S18]]
+- **Témata:** [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Swap a držení přes noc|Swap a držení přes noc]] · [[Mapa/Pojmy/Korelace|Korelace]]
+- **Stejný soud:** [[runs/S18-soud/1-obhajce|S18-soud: 1-obhajce]] · [[runs/S18-soud/podklady|S18-soud: podklady]] · [[runs/S18-soud/verdikt|S18-soud: verdikt]]
+- **Zmiňuje:** [[docs/rychle-kontroly-nq|4 hrubé kontroly na NQ (18. 12. 2026)]]
+<!-- /souvisi -->

@@ -35,3 +35,12 @@ OOS 51,8 / 48,9 / 60,3 / 51,1 / 54,0 % (p = 0,10, bez monotonie).
 
 Doporučení: ORB na indexech uzavřít. Pokračovat dalším kandidátem z `docs/kandidati-strategii.md`
 (momentum poslední půlhodiny NQ+ES, Baltussen 2021) se stejným postupem (předregistrace → test → permutace → FTMO MC).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S10|S10]]
+- **Témata:** [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Permutační test|Permutační test]]
+- **Zmiňuje:** [[docs/strategie-s10-prereg|S10 předregistrace: ORB (open range breakout) jen ve dnech s velkým…]]
+- **Zmiňuje ji:** [[docs/strategie-s12-prereg|S12 předregistrace (ZAMČENO po soudu 18. 12. 2026): převažování…]] · [[runs/S11-navrh/1-obhajce|S11-navrh: 1-obhajce]] · [[runs/S11-navrh/1-zalobce|S11-navrh: 1-zalobce]] · [[runs/S11-navrh/2-zalobce|S11-navrh: 2-zalobce]] · [[runs/S11-navrh/podklady|S11-navrh: podklady]]
+<!-- /souvisi -->

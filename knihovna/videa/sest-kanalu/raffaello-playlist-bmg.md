@@ -30,3 +30,9 @@ Ostatní (COT flip, Dr-JiwHJ0FY) nemají přesná pravidla ani důkaz.
 
 ## 4) Marketing / neověřitelné
 Dubaj a auta, „6,5 M pod správou“, „1,55 M zisk“, rozmazané smlouvy, „žádný drawdown“, „prop firmy jsou fake capital“ (protiřečí jeho jiným videím), mentoring „s garancí“. Biografie investorů (Cohen: insider informace) nejsou přenositelné. Závěr: z těchto kanálů nepřišla žádná hotová druhá strategie. Nanejvýš nápad A k vlastnímu testu.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/Korelace|Korelace]]
+<!-- /souvisi -->

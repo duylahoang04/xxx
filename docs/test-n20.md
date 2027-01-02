@@ -41,3 +41,12 @@ Když se vstup účtuje na hraně rozpětí, ačkoli se čeká na závěr svíč
 - Data NQ jsou viděná a S14f na nich vznikla, srovnání jí proto mírně přeje.
 - Netestováno 7: Dominion (kniha příkazů), Nemesis (Wraith bez čísel), Nightfall, Shadow, Phantom, Phantom X, Obsidian (žádné pravidlo).
 - N 358 → 373. Kdyby se s některou pokračovalo, přičíst všech 17 240 nastavení.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/N20|N20]]
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+- **Zmiňuje:** [[docs/test-n20-prereg|N20 podrobně: předregistrace testu všech strategií „Vader“ (23. 12.…]]
+- **Zmiňuje ji:** [[docs/test-tym-prereg|Tým: S14f a modely, které po roce 2020 vydělávají. Předregistrace…]] · [[knihovna/neoverene/REGISTR|Registr neověřených zdrojů]]
+<!-- /souvisi -->

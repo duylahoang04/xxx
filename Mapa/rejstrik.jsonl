@@ -735,3 +735,185 @@
 {"cesta": "vysledky/velky_den_s14f.json", "bajty": 1766, "nazev": "", "strategie": "VD (velký den)"}
 {"cesta": "vysledky/velky_den_s14f_bez_velikosti.json", "bajty": 1765, "nazev": "", "strategie": "VD (velký den)"}
 {"cesta": "vysledky/zabij_s14f.json", "bajty": 964, "nazev": "", "strategie": "S14f"}
+{"cesta": "MF-Millionaire - rozcestnik.md", "bajty": 1182, "nazev": "MF-Millionaire - rozcestnik", "kapitoly": ["8: Kde začít", "17: Další"]}
+{"cesta": "Mapa/Agenti.md", "bajty": 2788, "nazev": "Agenti", "kapitoly": ["15: Všechny soubory"]}
+{"cesta": "Mapa/Cizí knihovny.md", "bajty": 2100, "nazev": "Cizí knihovny", "kapitoly": ["12: mcpt", "21: quant-formulas-trading"]}
+{"cesta": "Mapa/Deník chyb.md", "bajty": 263, "nazev": "Deník chyb", "kapitoly": []}
+{"cesta": "Mapa/Dokumenty.md", "bajty": 17667, "nazev": "Dokumenty", "kapitoly": ["168: audity"]}
+{"cesta": "Mapa/Knihovna.md", "bajty": 18863, "nazev": "Knihovna", "kapitoly": ["25: Kartičky studií", "70: Kvantové kapitoly", "97: Neověřené zdroje", "104: Řízení rizika", "113: Studie AI z 20. 12.", "123: Videa", "166: Rešerše"]}
+{"cesta": "Mapa/Kontroly kódu.md", "bajty": 2987, "nazev": "Kontroly kódu", "kapitoly": []}
+{"cesta": "Mapa/Mapa složek.md", "bajty": 3799, "nazev": "Mapa složek", "kapitoly": ["15: Kam rovnou", "26: Všechny složky"]}
+{"cesta": "Mapa/MetaTrader.md", "bajty": 624, "nazev": "MetaTrader", "kapitoly": ["13: test"]}
+{"cesta": "Mapa/Nastavení.md", "bajty": 405, "nazev": "Nastavení", "kapitoly": []}
+{"cesta": "Mapa/Nevyužité soubory.md", "bajty": 3519, "nazev": "Nevyužité soubory", "kapitoly": ["11: Zařazeno tam, kde můžou pomoct", "32: Archiv: k Nasdaqu a S14f se nehodí", "40: Skryté z hledání a grafu"]}
+{"cesta": "Mapa/Obchodování nanečisto.md", "bajty": 2094, "nazev": "Obchodování nanečisto", "kapitoly": []}
+{"cesta": "Mapa/Pojmy.md", "bajty": 2004, "nazev": "Pojmy", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/AI agenti.md", "bajty": 3583, "nazev": "AI agenti", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Asijské trhy.md", "bajty": 2400, "nazev": "Asijské trhy", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Bitcoin.md", "bajty": 7005, "nazev": "Bitcoin", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/DAX.md", "bajty": 3577, "nazev": "DAX", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Deflated Sharpe.md", "bajty": 4884, "nazev": "Deflated Sharpe", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/FTMO a challenge.md", "bajty": 12966, "nazev": "FTMO a challenge", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Funding a perpetuals.md", "bajty": 2648, "nazev": "Funding a perpetuals", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Gamma a dealeři.md", "bajty": 6319, "nazev": "Gamma a dealeři", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Hawkesův proces.md", "bajty": 1097, "nazev": "Hawkesův proces", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Holdout.md", "bajty": 8819, "nazev": "Holdout", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Kniha příkazů.md", "bajty": 1834, "nazev": "Kniha příkazů", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Korelace.md", "bajty": 4559, "nazev": "Korelace", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Latence.md", "bajty": 2192, "nazev": "Latence", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Market making.md", "bajty": 1627, "nazev": "Market making", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Momentum.md", "bajty": 3883, "nazev": "Momentum", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Monte Carlo.md", "bajty": 2340, "nazev": "Monte Carlo", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Nasdaq.md", "bajty": 10984, "nazev": "Nasdaq", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Náklady a skluz.md", "bajty": 15651, "nazev": "Náklady a skluz", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Návrat k průměru.md", "bajty": 1857, "nazev": "Návrat k průměru", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Opce.md", "bajty": 4096, "nazev": "Opce", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Order flow.md", "bajty": 3819, "nazev": "Order flow", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Paper trading.md", "bajty": 4018, "nazev": "Paper trading", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Permutační test.md", "bajty": 2629, "nazev": "Permutační test", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Prop firmy.md", "bajty": 5860, "nazev": "Prop firmy", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Propad účtu.md", "bajty": 5809, "nazev": "Propad účtu", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Průraz.md", "bajty": 4307, "nazev": "Průraz", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Přeučení.md", "bajty": 3485, "nazev": "Přeučení", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Převažování portfolií.md", "bajty": 1919, "nazev": "Převažování portfolií", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Režim trhu.md", "bajty": 3287, "nazev": "Režim trhu", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/SP500.md", "bajty": 8391, "nazev": "SP500", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Stop-loss.md", "bajty": 8449, "nazev": "Stop-loss", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Strojové učení.md", "bajty": 2703, "nazev": "Strojové učení", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Swap a držení přes noc.md", "bajty": 5214, "nazev": "Swap a držení přes noc", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/VWAP.md", "bajty": 4101, "nazev": "VWAP", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Velikost pozice.md", "bajty": 3536, "nazev": "Velikost pozice", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Volatilita.md", "bajty": 8314, "nazev": "Volatilita", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Zlato.md", "bajty": 3922, "nazev": "Zlato", "kapitoly": []}
+{"cesta": "Mapa/Pojmy/Zprávy a události.md", "bajty": 5195, "nazev": "Zprávy a události", "kapitoly": []}
+{"cesta": "Mapa/Prognózy.md", "bajty": 481, "nazev": "Prognózy", "kapitoly": []}
+{"cesta": "Mapa/Přepis chatu.md", "bajty": 288, "nazev": "Přepis chatu", "kapitoly": []}
+{"cesta": "Mapa/Reporty.md", "bajty": 751, "nazev": "Reporty", "kapitoly": []}
+{"cesta": "Mapa/Sklad dovedností.md", "bajty": 391, "nazev": "Sklad dovedností", "kapitoly": []}
+{"cesta": "Mapa/Skripty.md", "bajty": 22054, "nazev": "Skripty", "kapitoly": []}
+{"cesta": "Mapa/Soudy.md", "bajty": 7347, "nazev": "Soudy", "kapitoly": ["12: ER-zdroj", "19: KRONOS-soud", "28: S11-navrh", "37: S12-navrh", "44: S13v2", "53: S14b-soud", "59: S14c-soud", "66: S14d-soud", "76: S14e-soud", "84: S14g-soud", "91: S18-soud", "98: S19-soud", "106: S20-soud", "113: S21-soud", "118: S27-soud", "125: S28-soud", "131: S33", "150: S40-soud", "155: S42-soud"]}
+{"cesta": "Mapa/Strategie.md", "bajty": 4396, "nazev": "Strategie", "kapitoly": ["16: Běží nanečisto vedle S14f", "24: Otevřené stopy", "37: Starší verze S14", "46: Archiv: neprošlo nebo uzavřeno"]}
+{"cesta": "Mapa/Strategie/J1.md", "bajty": 433, "nazev": "J1", "kapitoly": ["12: Poznámky", "17: Skripty", "21: Data"]}
+{"cesta": "Mapa/Strategie/KR1.md", "bajty": 750, "nazev": "KR1", "kapitoly": ["12: Poznámky", "17: Skripty", "23: Data"]}
+{"cesta": "Mapa/Strategie/Kronos.md", "bajty": 967, "nazev": "Kronos", "kapitoly": ["12: Poznámky", "23: Skripty", "28: Data"]}
+{"cesta": "Mapa/Strategie/N17.md", "bajty": 224, "nazev": "N17", "kapitoly": ["10: Skripty"]}
+{"cesta": "Mapa/Strategie/N20.md", "bajty": 519, "nazev": "N20", "kapitoly": ["10: Poznámky", "15: Skripty", "21: Data"]}
+{"cesta": "Mapa/Strategie/N21.md", "bajty": 366, "nazev": "N21", "kapitoly": ["12: Poznámky", "17: Skripty", "22: Data"]}
+{"cesta": "Mapa/Strategie/N22.md", "bajty": 429, "nazev": "N22", "kapitoly": ["12: Poznámky", "17: Skripty", "22: Data"]}
+{"cesta": "Mapa/Strategie/N23.md", "bajty": 1025, "nazev": "N23", "kapitoly": ["12: Poznámky", "20: Skripty", "32: Data"]}
+{"cesta": "Mapa/Strategie/S10.md", "bajty": 445, "nazev": "S10", "kapitoly": ["12: Poznámky", "17: Skripty", "21: Data"]}
+{"cesta": "Mapa/Strategie/S11.md", "bajty": 778, "nazev": "S11", "kapitoly": ["12: Poznámky", "23: Skripty", "27: Data"]}
+{"cesta": "Mapa/Strategie/S12.md", "bajty": 861, "nazev": "S12", "kapitoly": ["12: Poznámky", "21: Skripty", "27: Data"]}
+{"cesta": "Mapa/Strategie/S13.md", "bajty": 407, "nazev": "S13", "kapitoly": ["12: Poznámky", "17: Skripty", "21: Data"]}
+{"cesta": "Mapa/Strategie/S13v2.md", "bajty": 639, "nazev": "S13v2", "kapitoly": ["12: Poznámky", "23: Skripty", "27: Data"]}
+{"cesta": "Mapa/Strategie/S14.md", "bajty": 882, "nazev": "S14", "kapitoly": ["16: Poznámky", "23: Skripty", "29: Data"]}
+{"cesta": "Mapa/Strategie/S14b.md", "bajty": 806, "nazev": "S14b", "kapitoly": ["16: Poznámky", "24: Skripty", "28: Data"]}
+{"cesta": "Mapa/Strategie/S14c.md", "bajty": 766, "nazev": "S14c", "kapitoly": ["16: Poznámky", "25: Skripty", "29: Data"]}
+{"cesta": "Mapa/Strategie/S14d.md", "bajty": 832, "nazev": "S14d", "kapitoly": ["14: Poznámky", "26: Skripty", "30: Data"]}
+{"cesta": "Mapa/Strategie/S14e.md", "bajty": 728, "nazev": "S14e", "kapitoly": ["14: Poznámky", "24: Skripty", "28: Data"]}
+{"cesta": "Mapa/Strategie/S14f.md", "bajty": 7748, "nazev": "S14f", "kapitoly": ["16: Pravidla", "24: Jak si vede", "38: Riziko a cesta k účtu", "46: Nevyužité podklady, které jí můžou pomoct", "58: Už vyzkoušeno, neopakovat", "66: Všechny soubory S14f", "69: Poznámky", "83: Skripty", "98: Data"]}
+{"cesta": "Mapa/Strategie/S14g.md", "bajty": 705, "nazev": "S14g", "kapitoly": ["14: Poznámky", "23: Skripty", "27: Data"]}
+{"cesta": "Mapa/Strategie/S15.md", "bajty": 688, "nazev": "S15", "kapitoly": ["17: Poznámky", "22: Skripty", "26: Data"]}
+{"cesta": "Mapa/Strategie/S16.md", "bajty": 416, "nazev": "S16", "kapitoly": ["12: Poznámky", "17: Skripty", "21: Data"]}
+{"cesta": "Mapa/Strategie/S17.md", "bajty": 300, "nazev": "S17", "kapitoly": ["10: Poznámky", "14: Skripty", "18: Data"]}
+{"cesta": "Mapa/Strategie/S18.md", "bajty": 362, "nazev": "S18", "kapitoly": ["10: Poznámky"]}
+{"cesta": "Mapa/Strategie/S19.md", "bajty": 654, "nazev": "S19", "kapitoly": ["12: Poznámky", "22: Skripty", "26: Data"]}
+{"cesta": "Mapa/Strategie/S20.md", "bajty": 655, "nazev": "S20", "kapitoly": ["12: Poznámky", "21: Skripty", "25: Data"]}
+{"cesta": "Mapa/Strategie/S21.md", "bajty": 532, "nazev": "S21", "kapitoly": ["12: Poznámky", "19: Skripty", "23: Data"]}
+{"cesta": "Mapa/Strategie/S22.md", "bajty": 439, "nazev": "S22", "kapitoly": ["12: Poznámky", "17: Skripty", "21: Data"]}
+{"cesta": "Mapa/Strategie/S23.md", "bajty": 413, "nazev": "S23", "kapitoly": ["12: Poznámky", "17: Skripty", "21: Data"]}
+{"cesta": "Mapa/Strategie/S24.md", "bajty": 476, "nazev": "S24", "kapitoly": ["12: Poznámky", "17: Skripty", "21: Data"]}
+{"cesta": "Mapa/Strategie/S25.md", "bajty": 347, "nazev": "S25", "kapitoly": ["10: Poznámky", "15: Skripty", "19: Data"]}
+{"cesta": "Mapa/Strategie/S26.md", "bajty": 524, "nazev": "S26", "kapitoly": ["12: Poznámky", "17: Skripty", "21: Data"]}
+{"cesta": "Mapa/Strategie/S27.md", "bajty": 1181, "nazev": "S27", "kapitoly": ["17: Poznámky", "28: Skripty", "34: Data"]}
+{"cesta": "Mapa/Strategie/S28.md", "bajty": 989, "nazev": "S28", "kapitoly": ["17: Poznámky", "25: Skripty", "30: Data"]}
+{"cesta": "Mapa/Strategie/S29.md", "bajty": 469, "nazev": "S29", "kapitoly": ["10: Poznámky", "16: Skripty", "21: Data"]}
+{"cesta": "Mapa/Strategie/S30.md", "bajty": 1172, "nazev": "S30", "kapitoly": ["10: Poznámky", "17: Skripty", "28: Data"]}
+{"cesta": "Mapa/Strategie/S31.md", "bajty": 343, "nazev": "S31", "kapitoly": ["10: Poznámky", "15: Skripty", "19: Data"]}
+{"cesta": "Mapa/Strategie/S32.md", "bajty": 643, "nazev": "S32", "kapitoly": ["10: Poznámky", "16: Skripty", "24: Data"]}
+{"cesta": "Mapa/Strategie/S33.md", "bajty": 1488, "nazev": "S33", "kapitoly": ["16: Poznámky", "38: Skripty", "43: Data"]}
+{"cesta": "Mapa/Strategie/S40.md", "bajty": 663, "nazev": "S40", "kapitoly": ["12: Poznámky", "19: Skripty", "24: Data"]}
+{"cesta": "Mapa/Strategie/S41.md", "bajty": 142, "nazev": "S41", "kapitoly": ["10: Skripty"]}
+{"cesta": "Mapa/Strategie/S42.md", "bajty": 413, "nazev": "S42", "kapitoly": ["10: Poznámky", "18: Skripty"]}
+{"cesta": "Mapa/Strategie/S43.md", "bajty": 639, "nazev": "S43", "kapitoly": ["12: Poznámky", "17: Skripty", "24: Data"]}
+{"cesta": "Mapa/Strategie/S50.md", "bajty": 676, "nazev": "S50", "kapitoly": ["12: Poznámky", "17: Skripty", "25: Data"]}
+{"cesta": "Mapa/Strategie/S51.md", "bajty": 286, "nazev": "S51", "kapitoly": ["10: Poznámky", "15: Skripty", "19: Data"]}
+{"cesta": "Mapa/Strategie/S6.md", "bajty": 166, "nazev": "S6", "kapitoly": ["10: Poznámky"]}
+{"cesta": "Mapa/Strategie/S7.md", "bajty": 206, "nazev": "S7", "kapitoly": ["10: Poznámky"]}
+{"cesta": "Mapa/Strategie/SV1.md", "bajty": 527, "nazev": "SV1", "kapitoly": ["10: Poznámky", "15: Skripty", "20: Data"]}
+{"cesta": "Mapa/Strategie/SV2.md", "bajty": 434, "nazev": "SV2", "kapitoly": ["12: Poznámky", "17: Skripty", "21: Data"]}
+{"cesta": "Mapa/Strategie/Tým.md", "bajty": 1359, "nazev": "Tým", "kapitoly": ["18: Poznámky", "26: Skripty", "37: Data"]}
+{"cesta": "Mapa/Strategie/VD.md", "bajty": 865, "nazev": "VD", "kapitoly": ["10: Poznámky", "17: Skripty", "26: Data"]}
+{"cesta": "Mapa/Studie.md", "bajty": 28039, "nazev": "Studie", "kapitoly": ["14: Momentum a průrazy během dne", "38: Order flow, kniha příkazů a mikrostruktura", "75: Opce, gamma a volatilita", "92: Riziko, velikost pozice a challenge", "116: Metodika testů a přeučení", "127: AI a strojové učení", "145: Kalendář, události a nucené toky", "155: Krypto", "190: Další trhy", "205: Ostatní"]}
+{"cesta": "Mapa/Výsledky.md", "bajty": 8050, "nazev": "Výsledky", "kapitoly": ["143: s14f"]}
+{"cesta": "Mapa/bubliny-knihovna.svg", "bajty": 9375, "nazev": "bubliny-knihovna.svg", "kapitoly": []}
+{"cesta": "Mapa/bubliny.svg", "bajty": 11156, "nazev": "bubliny.svg", "kapitoly": []}
+{"cesta": "Návody/Agenti - spuštění a nastavení.md", "bajty": 449, "nazev": "Agenti: spuštění a nastavení", "kapitoly": []}
+{"cesta": "Návody/Export stránky z Notionu.md", "bajty": 433, "nazev": "Export stránky z Notionu", "kapitoly": []}
+{"cesta": "Návody/Graf a mapa vaultu.md", "bajty": 1442, "nazev": "Graf a mapa vaultu", "kapitoly": ["8: Ovládání grafu", "14: Odstíny", "17: Když zmizí barvy nebo tečky", "22: Kde co najdeš", "28: Nové poznámky"]}
+{"cesta": "Návody/Návody.md", "bajty": 1710, "nazev": "Návody", "kapitoly": ["8: Obchodní agenti", "13: Obsidian", "18: Claude a Notion", "22: Co napsat Claudovi", "32: Návod, který už ve vaultu byl"]}
+{"cesta": "Návody/Plugin Obsidian v Claude Code.md", "bajty": 741, "nazev": "Plugin Obsidian v Claude Code", "kapitoly": []}
+{"cesta": "Návody/Sdílení vaultu přes Obsidian Sync.md", "bajty": 2310, "nazev": "Sdílení vaultu přes Obsidian Sync", "kapitoly": ["8: Pozvat dalšího člověka", "13: Co udělá pozvaný", "24: Cena", "27: Zdarma místo Sync", "33: Nový vzdálený trezor pro jiný vault"]}
+{"cesta": "Návody/Skilly pro agenty.md", "bajty": 418, "nazev": "Skilly pro agenty", "kapitoly": []}
+{"cesta": "Návody/Stažení a aktualizace z GitHubu.md", "bajty": 1057, "nazev": "Stažení a aktualizace z GitHubu", "kapitoly": ["8: Aktualizovat vault MFMP", "14: Stáhnout čistou kopii jinam"]}
+{"cesta": "Návody/Zdroje dat a signály z X.md", "bajty": 620, "nazev": "Zdroje dat a signály z X", "kapitoly": []}
+{"cesta": "agenti/.gitignore", "bajty": 159, "nazev": ".gitignore", "kapitoly": []}
+{"cesta": "agenti/0 Připravit MT5.bat", "bajty": 194, "nazev": "0 Připravit MT5.bat", "kapitoly": []}
+{"cesta": "agenti/1 Spustit teď.bat", "bajty": 176, "nazev": "1 Spustit teď.bat", "kapitoly": []}
+{"cesta": "agenti/2 Zapnout automaticky.bat", "bajty": 416, "nazev": "2 Zapnout automaticky.bat", "kapitoly": []}
+{"cesta": "agenti/3 Vypnout.bat", "bajty": 174, "nazev": "3 Vypnout.bat", "kapitoly": []}
+{"cesta": "agenti/Agenti - návod.md", "bajty": 6959, "nazev": "Pět agentů", "kapitoly": ["16: Spuštění", "24: Příkazy do MT5 (demo)", "32: Denní report i jinam", "35: Jak zadat zdroj dat", "59: Jak zadat strategii", "94: Co čekat"]}
+{"cesta": "agenti/agent_1_data.py", "bajty": 18001, "nazev": "agent_1_data.py", "kapitoly": []}
+{"cesta": "agenti/agent_2_signal.py", "bajty": 12879, "nazev": "agent_2_signal.py", "kapitoly": []}
+{"cesta": "agenti/agent_3_riziko.py", "bajty": 6153, "nazev": "agent_3_riziko.py", "kapitoly": []}
+{"cesta": "agenti/agent_4_exekuce.py", "bajty": 10814, "nazev": "agent_4_exekuce.py", "kapitoly": []}
+{"cesta": "agenti/agent_5_dohled.py", "bajty": 10022, "nazev": "agent_5_dohled.py", "kapitoly": []}
+{"cesta": "agenti/agent_data.py", "bajty": 81, "nazev": "agent_data.py", "kapitoly": []}
+{"cesta": "agenti/agent_obchody.py", "bajty": 81, "nazev": "agent_obchody.py", "kapitoly": []}
+{"cesta": "agenti/mt5_spojeni.py", "bajty": 2326, "nazev": "mt5_spojeni.py", "kapitoly": []}
+{"cesta": "agenti/nastaveni/Exekuce.md", "bajty": 474, "nazev": "Exekuce", "kapitoly": []}
+{"cesta": "agenti/nastaveni/Riziko.md", "bajty": 994, "nazev": "Riziko", "kapitoly": []}
+{"cesta": "agenti/skilly/Skilly.md", "bajty": 854, "nazev": "Skilly pro agenty", "kapitoly": []}
+{"cesta": "agenti/skilly/kontrola-dat/LICENSE", "bajty": 35149, "nazev": "LICENSE", "kapitoly": []}
+{"cesta": "agenti/skilly/kontrola-dat/SKILL.md", "bajty": 1241, "nazev": "Kontrola minutových cen", "kapitoly": []}
+{"cesta": "agenti/skilly/kontrola-dat/scripts/audit_bars.py", "bajty": 13581, "nazev": "audit_bars.py", "kapitoly": []}
+{"cesta": "agenti/skilly/skutecne-naklady/LICENSE", "bajty": 35149, "nazev": "LICENSE", "kapitoly": []}
+{"cesta": "agenti/skilly/skutecne-naklady/SKILL.md", "bajty": 1309, "nazev": "Skutečné náklady obchodů", "kapitoly": []}
+{"cesta": "agenti/skilly/skutecne-naklady/scripts/calibrate_costs.py", "bajty": 7869, "nazev": "calibrate_costs.py", "kapitoly": []}
+{"cesta": "agenti/skilly/test-preuceni/LICENSE", "bajty": 35149, "nazev": "LICENSE", "kapitoly": []}
+{"cesta": "agenti/skilly/test-preuceni/SKILL.md", "bajty": 1233, "nazev": "Test přeučení", "kapitoly": []}
+{"cesta": "agenti/skilly/test-preuceni/scripts/deflated_sharpe.py", "bajty": 7702, "nazev": "deflated_sharpe.py", "kapitoly": []}
+{"cesta": "agenti/skilly/test-preuceni/scripts/haircut.py", "bajty": 4279, "nazev": "haircut.py", "kapitoly": []}
+{"cesta": "agenti/skilly/test-preuceni/scripts/overfit_report.py", "bajty": 6661, "nazev": "overfit_report.py", "kapitoly": []}
+{"cesta": "agenti/skilly/test-preuceni/scripts/pbo_cscv.py", "bajty": 5421, "nazev": "pbo_cscv.py", "kapitoly": []}
+{"cesta": "agenti/skilly/test-preuceni/scripts/purged_kfold.py", "bajty": 4308, "nazev": "purged_kfold.py", "kapitoly": []}
+{"cesta": "agenti/spolecne.py", "bajty": 17694, "nazev": "spolecne.py", "kapitoly": []}
+{"cesta": "agenti/spust.py", "bajty": 2127, "nazev": "spust.py", "kapitoly": []}
+{"cesta": "agenti/strategie/S14f QQQ.md", "bajty": 1141, "nazev": "S14f na QQQ", "kapitoly": []}
+{"cesta": "agenti/strategie/S14f.md", "bajty": 944, "nazev": "S14f (pásmo šumu, Nasdaq)", "kapitoly": []}
+{"cesta": "agenti/strategie/Vzor signály.md", "bajty": 719, "nazev": "Vzor: obchod podle signálů", "kapitoly": []}
+{"cesta": "agenti/strategie/Vzor.md", "bajty": 517, "nazev": "Vzor: průraz první půlhodiny", "kapitoly": []}
+{"cesta": "agenti/zdroje/ceny_mt5.md", "bajty": 522, "nazev": "Ceny přímo z MetaTraderu 5", "kapitoly": []}
+{"cesta": "agenti/zdroje/ceny_nq.md", "bajty": 490, "nazev": "Ceny NQ ze souboru", "kapitoly": []}
+{"cesta": "agenti/zdroje/signaly_rucne.md", "bajty": 595, "nazev": "Signály vložené ručně", "kapitoly": []}
+{"cesta": "agenti/zdroje/vzor_x.md", "bajty": 1173, "nazev": "Vzor: signály z X automaticky", "kapitoly": []}
+{"cesta": "docs/latka-a-konec.md", "bajty": 2444, "nazev": "Pevná laťka a konec S14f nanečisto (2. 1. 2027)", "kapitoly": ["5: Schváleno", "16: Kdy S14f nanečisto končí (Duy vybral na kartě 2. 1. 2027 18:13)"]}
+{"cesta": "docs/mapa-casu-s14f.md", "bajty": 2477, "nazev": "Jak často má S14f kontrolovat trh (2. 1. 2027)", "kapitoly": ["7: Vstup i výstup po k minutách (náklady FTMO, stop −1,5 %, velikost „Střed“)", "22: Vstup po 30 minutách, zavírat se smí častěji", "25: Slabina, kterou mapa ukázala", "28: Kontroly"]}
+{"cesta": "docs/mt5-robot-navod.md", "bajty": 3667, "nazev": "Robot S14f do MT5: návod pro Mac (2. 1. 2027)", "kapitoly": ["5: Zapnutí (jednou)", "15: Každý všední den", "20: Co robot hlídá (Duyova pravidla „Střed“)", "36: Pozor", "42: Pro techniky"]}
+{"cesta": "docs/test-s14x-vystup-prereg.md", "bajty": 2380, "nazev": "S14f s cílem zisku: předregistrace (2. 1. 2027, zamčeno před výpočtem)", "kapitoly": ["7: Zdroj peněz", "10: Pravidlo", "18: Výběr a test"]}
+{"cesta": "docs/test-s14x.md", "bajty": 3017, "nazev": "Test S14x: cíl zisku na S14f (2. 1. 2027)", "kapitoly": ["20: Co z toho plyne", "27: Mapa po 0,1 % a dvojice cíl × stop (dopočet po testu, 2. 1. 2027)"]}
+{"cesta": "mt5/S14f_robot.mq5", "bajty": 27920, "nazev": "S14f_robot.mq5", "kapitoly": []}
+{"cesta": "mt5/robot_cast.mqh", "bajty": 7528, "nazev": "robot_cast.mqh", "kapitoly": []}
+{"cesta": "mt5/vyrob_robota.py", "bajty": 3301, "nazev": "vyrob_robota.py", "kapitoly": []}
+{"cesta": "paper/ai_velky_den.csv", "bajty": 944, "nazev": "ai_velky_den.csv", "kapitoly": []}
+{"cesta": "reporty/s14x.html", "bajty": 20194, "nazev": "s14x.html", "kapitoly": []}
+{"cesta": "scripts/jednofaze_1step.py", "bajty": 2711, "nazev": "jednofaze_1step.py", "kapitoly": []}
+{"cesta": "scripts/konec_s14f.py", "bajty": 2139, "nazev": "konec_s14f.py", "kapitoly": []}
+{"cesta": "scripts/mapa_casu_s14f.py", "bajty": 4336, "nazev": "mapa_casu_s14f.py", "kapitoly": []}
+{"cesta": "scripts/mapa_s14x.py", "bajty": 3156, "nazev": "mapa_s14x.py", "kapitoly": []}
+{"cesta": "scripts/propoj_mozek.py", "bajty": 9900, "nazev": "propoj_mozek.py", "kapitoly": []}
+{"cesta": "scripts/report_s14x.py", "bajty": 2270, "nazev": "report_s14x.py", "kapitoly": []}
+{"cesta": "scripts/test_s14x.py", "bajty": 7479, "nazev": "test_s14x.py", "kapitoly": []}
+{"cesta": "vysledky/s14f_casy.json", "bajty": 6961, "nazev": "s14f_casy.json", "kapitoly": []}
+{"cesta": "vysledky/s14x.json", "bajty": 9457, "nazev": "s14x.json", "kapitoly": []}
+{"cesta": "vysledky/s14x_mapa.json", "bajty": 280295, "nazev": "s14x_mapa.json", "kapitoly": []}

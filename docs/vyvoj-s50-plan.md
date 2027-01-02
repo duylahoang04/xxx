@@ -121,3 +121,11 @@ Laťka: čistě ≥ 0,5; poloviny kladné; společný účet se S14f 50:50 nebo 
 K1 čistě 0,25 (poloviny 0,24 / 0,26), korelace s S14f −0,09, S14f + polovina K1 1,16 → 1,28. Tvar doplňku je správný, samotná výhoda ale příliš slabá (laťka 0,5) a při 2× nákladech mizí (0,03). K2 0,05.
 
 Nákupy manažerů ze SEC (Form 4) nešly stáhnout: SEC cloudu vrací 403 a chce kontaktní e-mail, ten bez Duye neposíláme.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S50|S50]]
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Korelace|Korelace]]
+- **Zmiňuje ji:** [[docs/strategie-j1-prereg|J1 „šíře trhu“: předregistrace jednoho testu na 2019–3/2026 (23.…]] · [[docs/test-s50|S50: nový model na akciích (23. 12. 2026)]]
+<!-- /souvisi -->

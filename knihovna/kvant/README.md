@@ -66,3 +66,10 @@ Od cyklu 4 se arXiv čte doslova (`curl` + `pdftotext`). Zdroje mimo arXiv jsou 
 - `../karticky/cont-2014.md` (OFI, Cont–Kukanov–Stoikov 2014)
 - `../karticky/v2A-orderflow-predikce.md`, `../karticky/v2B-lob-ml.md` (predikce z LOB, DeepLOB)
 - `../v7-poznatky-zscored.md` (neověřená série, zásady 1–16)
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Kniha příkazů|Kniha příkazů]] · [[Mapa/Pojmy/Latence|Latence]] · [[Mapa/Pojmy/Market making|Market making]]
+- **Zmiňuje:** [[knihovna/kvant/01-lob-tvorba-ceny|01 Anatomie LOB a mechanismy tvorby ceny]] · [[knihovna/kvant/02-propagator-pamet|02 Propagátor, dlouhá paměť toku příkazů a efektivita trhu]] · [[knihovna/kvant/03-asymetricka-informace|03 Asymetrická informace a adverse selection]] · [[knihovna/kvant/04-market-making|04 Optimální market making]] · [[knihovna/kvant/05-optimalni-exekuce|05 Optimální exekuce a metapříkazy]] · [[knihovna/kvant/06-hawkes|06 Hawkesovy procesy v toku příkazů]] · [[knihovna/kvant/07-fronty-priorita|07 Fronty, priorita a stavově závislé modely knihy]] · [[knihovna/kvant/08-latence-hft|08 Fragmentace trhu, latence a HFT závody]]
+<!-- /souvisi -->

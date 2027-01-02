@@ -63,3 +63,12 @@ Svíčka 16:00 zakázána (FTMO likviduje 16:10 ET). Vstup večer t−1 zakázá
 7. Výslovný zákaz svíčky 16:00 a vstupu večer t−1 (FTMO Futures).
 8. Nový skript scripts/test_s13v2.py (v1 a vysledky/s13_souhrn.json se nepřepisují); filtr index < 2025-12-01 po převodu na NY; prereg + hash před během.
 9. Výsledek WF hlásit po obdobích 2017–19 / 2020–25; „od 03/2023“ se nepoužívá.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S13v2|S13v2]]
+- **Témata:** [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Deflated Sharpe|Deflated Sharpe]]
+- **Stejný soud:** [[runs/S13v2/1-obhajce|S13v2: 1-obhajce]] · [[runs/S13v2/1-zalobce|S13v2: 1-zalobce]] · [[runs/S13v2/2-obhajce|S13v2: 2-obhajce]] · [[runs/S13v2/2-zalobce|S13v2: 2-zalobce]]
+- **Zmiňuje:** [[runs/S13v2/podklady|S13v2: podklady]] · [[docs/strategie-s13-prereg|S13 předregistrace (ZAMČENO 18. 12. 2026, bez soudu – Duy: šetřit…]] · [[docs/test-s13|S13 výsledek (18. 12. 2026): převažování jen během seance na ES –…]] · [[docs/ftmo-futures-pravidla|FTMO Futures: pravidla důležitá pro S12 (ověřeno 18. 12. 2026,…]] · [[docs/strategie-s13v2-prereg|S13 v2 – předregistrace (ZAMČENO 19. 12. 2026 před během)]] · [[docs/test-s12|S12 výsledek (18. 12. 2026): převažování 60/40 na US500 CFD –…]] · [[docs/rychle-kontroly-nq|4 hrubé kontroly na NQ (18. 12. 2026)]] · [[journal/chyby|Deník chyb]]
+<!-- /souvisi -->

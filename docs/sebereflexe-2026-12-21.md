@@ -21,3 +21,11 @@
    Kandidáti k prověření: drift před Fedem (Lucca & Moench 2015), noc vs. den (Lou, Polk, Skouras 2019), návrat po extrémních dnech.
 3. **Žádné další filtry na S14f** na viděných datech NQ.
 4. **Challenge jako test** (≈540 EUR, ODHAD 55–60 % do roka) až po potvrzení nákladů ve Free Trial; rozhoduje Duy.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]]
+- **Zmiňuje:** [[docs/zabij-s14f|Pokus zabít S14f na NQ (21. 12. 2026) – diagnostika, žádný výběr…]]
+- **Zmiňuje ji:** [[docs/strategie-s26-prereg|Předregistrace S26: návrat do value area po neúspěšném průrazu (NQ…]] · [[runs/S27-soud/podklady|S27-soud: podklady]]
+<!-- /souvisi -->

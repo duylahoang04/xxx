@@ -89,3 +89,11 @@ Zamítnutí komodit pro S14f tedy platí, u ropy a stříbra ještě důrazněji
 ## 8. Co zůstává otevřené
 - Spread NATGAS a mědi, skluz na ropě, den trojnásobného swapu u ropy (MT5 → Specifikace).
 - FTMO zakazuje vstupy *kvůli* plánovaným zprávám, pokud se to vyloží přísně (`…-doplnek-udalosti.md`, kap. 3). Týkalo by se to všech pravidel kolem EIA.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S33|S33]]
+- **Témata:** [[Mapa/Pojmy/Swap a držení přes noc|Swap a držení přes noc]] · [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Zlato|Zlato]]
+- **Zmiňuje:** [[docs/POSTUP|Postup: co jsme udělali a jak jsme k tomu došli]] · [[knihovna/vyzkum/2026-12-22-rok2026-metodika|Rok 2026: co má quant researcher dělat (stav 22. 12. 2026)]]
+<!-- /souvisi -->

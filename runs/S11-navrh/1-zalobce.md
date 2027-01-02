@@ -27,3 +27,12 @@ Jedna varianta bez ladění, předregistrace před testem, permutace znamének (
 5. MC s minutovým MAE. Uvést nejhorší obchod v % účtu. Žádný obchod nesmí přesáhnout 3 % účtu.
 6. Zpoždění 15:35 má t ≥ 1 a zpoždění výstupu o 1 min nic nezmění. Totéž na ES jako nezávislá kontrola.
 7. DSR s N = 107 uvést předem jako kritérium, ne diagnostiku. Předem určit, co se stane po průchodu a po neprůchodu.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S11|S11]]
+- **Témata:** [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/Velikost pozice|Velikost pozice]] · [[Mapa/Pojmy/Deflated Sharpe|Deflated Sharpe]]
+- **Stejný soud:** [[runs/S11-navrh/1-obhajce|S11-navrh: 1-obhajce]] · [[runs/S11-navrh/2-obhajce|S11-navrh: 2-obhajce]] · [[runs/S11-navrh/2-zalobce|S11-navrh: 2-zalobce]] · [[runs/S11-navrh/podklady|S11-navrh: podklady]] · [[runs/S11-navrh/verdikt|S11-navrh: verdikt]]
+- **Zmiňuje:** [[knihovna/karticky/baltussen-2021|Baltussen, Da, Lammers, Martens (2021) – Hedging Demand and Market…]] · [[docs/test-s10|Test S10: ORB + velký noční gap na NQ – NEPROŠLA (2 ze 6 kritérií)]]
+<!-- /souvisi -->

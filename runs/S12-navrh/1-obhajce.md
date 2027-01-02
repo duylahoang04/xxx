@@ -40,3 +40,12 @@ Jediný signál projektu, který replikuje publikovaný efekt s předem danými 
 5. Permutační p ≥ 0,05 (kritérium 6) – navrhuji navíc permutovat i bloky podle týdne měsíce, aby se zachovala kalendářní struktura (jinak test měří spíš tail než signál).
 6. Šance projít FTMO 2-Step v okně 252 dní jen < +10 p. b. oproti nulové výhodě (kritérium 7).
 7. Threshold-only (bez Calendar) čistý Sharpe za 2020–25 < 0,3 – to je diagnostika k doplnění, protože Calendar je mrtvý a nesmí se maskovat průměrem (nyní je v „Jen diagnostika“, prereg ř. 52, ale bez prahu).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S12|S12]]
+- **Témata:** [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Swap a držení přes noc|Swap a držení přes noc]] · [[Mapa/Pojmy/Holdout|Holdout]]
+- **Stejný soud:** [[runs/S12-navrh/1-zalobce|S12-navrh: 1-zalobce]] · [[runs/S12-navrh/podklady|S12-navrh: podklady]] · [[runs/S12-navrh/verdikt|S12-navrh: verdikt]]
+- **Zmiňuje:** [[docs/replikace-nber-prevazovani|Replikace NBER w33554 (převažování 60/40) na ES + ZN – 18. 12. 2026]] · [[docs/strategie-s12-prereg|S12 předregistrace (ZAMČENO po soudu 18. 12. 2026): převažování…]]
+<!-- /souvisi -->

@@ -98,3 +98,10 @@ Web: https://fxify.com/programs/crypto/ · https://fxify.com/faqs/
 2. FTMO: je vlastní AI bot (vlastní pravidla, žádný cizí EA) v souladu s pravidlem o „umělé inteligenci"? Max alokace na osobu?
 3. HyroTrader: počítá se denní ztráta ze zůstatku nebo equity? Co přesně se stane se ziskem nad 5% limitem výplaty?
 4. Propr: přesná úroveň poplatků Hyperliquid, páka BTC 5x nebo 10x?
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Zprávy a události|Zprávy a události]]
+- **Zmiňuje ji:** [[docs/prop-firmy-platformy|Prop firmy × platformy × naše nástroje (16. 12. 2026)]] · [[docs/strategie-s6-denni-trend|Strategie S6 „Denní trend + Duyovo řízení rizika“, předregistrace v1]] · [[docs/strategie-s7-prereg|S7 předregistrace: trend + carry s cílovou volatilitou, robustní…]] · [[knihovna/vyzkum/2026-12-18-t3-velikost-pozice|T3: Velikost pozice podle volatility a ochrana před propadem (prop…]] · [[mozek/prepis-chatu|Přepis chatu Duy ↔ Claude (projekt mf-millionaire-trading)]]
+<!-- /souvisi -->

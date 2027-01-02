@@ -28,3 +28,12 @@
 - Výběr se mění ve více než polovině let.
 - Při 2× nákladech je walk-forward ≤ 0.
 - Směr se liší mezi 2013–2018 a 2019–11/2025.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14g|S14g]]
+- **Témata:** [[Mapa/Pojmy/Režim trhu|Režim trhu]] · [[Mapa/Pojmy/Deflated Sharpe|Deflated Sharpe]] · [[Mapa/Pojmy/Holdout|Holdout]]
+- **Stejný soud:** [[runs/S14g-soud/1-zalobce|S14g-soud: 1-zalobce]] · [[runs/S14g-soud/podklady|S14g-soud: podklady]] · [[runs/S14g-soud/verdikt|S14g-soud: verdikt]]
+- **Zmiňuje:** [[docs/test-s14f|Test S14f: S14 s opraveným vstupem podle studie (21. 12. 2026)]]
+<!-- /souvisi -->

@@ -116,3 +116,11 @@ Nezařazeno do tabulky, ale užitečné: *Knox/Wright „Kalshi and the Rise of 
 
 ## 7. Poznámka k zápisu
 Tento soubor je výstup úkolu; nic jiného v repu jsem nezměnil, nic necommitoval. Do `docs/POSTUP.md` zápis nepřidávám (zadání: neupravovat jiné soubory).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Volatilita|Volatilita]] · [[Mapa/Pojmy/Zprávy a události|Zprávy a události]] · [[Mapa/Pojmy/Gamma a dealeři|Gamma a dealeři]]
+- **Zmiňuje:** [[docs/POSTUP|Postup: co jsme udělali a jak jsme k tomu došli]]
+- **Zmiňuje ji:** [[knihovna/vyzkum/2026-12-22-doplnek-volatilita|Doplněk k S14f – téma VOLATILITA (krátká gamma, expirace, VRP) –…]]
+<!-- /souvisi -->

@@ -364,3 +364,9 @@ porušení ~0–0,5 % (ODHAD z OOS, `docs/ftmo-cas-projiti-s14f.md`). Bez pojist
 - **PR 79** tým modelů, tento MOZEK a obsah **PR 82** (test bota). **PR 81** hlídač bez e-mailů. Všechny tři sloučené 23. 12. ve 21:22.
 - Všechny ostatní z 22. a 23. 12. (55–77) jsou sloučené.
 - Starší otevřené: PR 2 (zpravodajský bot), PR 1 a 13 (staré BTC, lze zavřít).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Kam dál:** [[Mapa/Strategie/S14f|S14f]] · [[Mapa/Strategie|Strategie]] · [[docs/latka-a-konec|Pevná laťka a konec S14f nanečisto (2. 1. 2027)]] · [[docs/plan-challenge|Plán FTMO challenge se S14f (23. 12. 2026)]] · [[docs/risk-plan-challenge|Jak zmenšit riziko propadu a zvednout šanci na FTMO (23. 12. 2026)]] · [[docs/mt5-robot-navod|Robot S14f do MT5: návod pro Mac (2. 1. 2027)]] · [[Mapa/Agenti|Agenti]] · [[docs/POSTUP|Postup: co jsme udělali a jak jsme k tomu došli]] · [[journal/chyby|Deník chyb]]
+<!-- /souvisi -->

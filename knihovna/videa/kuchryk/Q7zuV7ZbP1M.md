@@ -19,3 +19,9 @@ Jako kritický kvantitativní analytik přináším strukturované shrnutí obsa
 
 **(5) Co autor prodává nebo propaguje:**
 *   **02:10 – 02:22:** Autor propaguje sledování svého kanálu (pro více profesionálního trading contentu) a vybízí diváky, aby napsali do komentářů slovo „backtesting“, za což jim pošle návod na backtestování obchodních strategií úplně zdarma.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/Propad účtu|Propad účtu]]
+<!-- /souvisi -->

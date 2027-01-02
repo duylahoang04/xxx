@@ -36,3 +36,9 @@ Našel jsem jednu čerstvou studii, která stojí za kontrolu: NBER w33554 „Th
 - Počet signálních dnů ročně a rozdělení před/po 2020.
 - Zda efekt je na ES/NQ futures, nebo jen na akciovém indexu/ETF.
 - Jestli nahrazení dluhopisového signálu proxy (např. jen trailing výnos NQ) zachová efekt bez dluhopisových dat.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Nasdaq|Nasdaq]] · [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Převažování portfolií|Převažování portfolií]]
+<!-- /souvisi -->

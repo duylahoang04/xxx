@@ -44,3 +44,9 @@ Když chceš začít znovu na novém účtu, změň jen `InpUcet`. Robot si pro 
 - Přeloženo v pravém MetaEditoru 2. 1. 2027: robot i indikátor 0 errors, 0 warnings.
 - Test se zjednodušeným makléřem: 1 921 dnů 2019–11/2026, 1 620 obchodů, nejhorší den −1,50 %, korelace denních výsledků s backtestem 0,98. Poruchy na 258 dnech (restart, odmítnuté příkazy, mobil, cizí a ostrý účet, spánek Macu, ruční zavření, málo marže, limity účtu): 0 chyb.
 - Neověřeno: živý server FTMO, skutečný skluz, doručení na mobil. Dny Fedu jsou jen pro 2027, pro 2028 doplnit.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Patří k:** [[Mapa/Strategie/S14f|S14f]] · [[docs/mt5-signaly-navod|Signály S14f na mobil: návod pro Mac (21. 12. 2026)]] · [[Mapa/Agenti|Agenti]]
+<!-- /souvisi -->

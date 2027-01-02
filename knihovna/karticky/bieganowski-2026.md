@@ -7,3 +7,9 @@
 - **Flash crash 10. 10. 2025:** taker vydělal, maker nabral ztrátovou long pozici („tisíce dolarů" ztráta).
 - **Poplatky:** sazba neuvedena, latence nemodelována (autoři: horní odhad).
 - **Bereme:** (1) na BTC je sekundový order flow edge statisticky nulový; (2) **kill switch při extrémní nerovnováze** pro maker příkazy – riziko nabírání pozice proti pádu.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Order flow|Order flow]]
+<!-- /souvisi -->

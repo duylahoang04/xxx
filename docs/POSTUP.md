@@ -714,3 +714,17 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Výsledek:** po nákladech 2019+ Sharpe po 1 min −0,18, po 5 min 0,46, po 15 min 0,68, po 30 min 0,97. Bez nákladů jsou 1 min (1,31) a 30 min (1,37) skoro stejné, rozhoduje spread. Rychlejší jen zavírání: 0,87 až 0,99, tedy beze změny.
 - **Pozor:** posun 30minutové mřížky o 10/20 minut dává jen 0,59/0,52. S14f je na čas citlivá.
 - **Zamítnuto:** změna frekvence v robotovi. N zůstává 599, nic se nevybíralo.
+
+## 2. 1. 2027 večer: propojení mozku v Obsidianu
+- **Duy:** v mozku je dost informací, které na sebe nenavazují. **Změřeno:** z 440 poznámek mimo Mapu jich 423 nemělo ani jeden odkaz dál, 5 nových nemělo odkaz vůbec žádný. Důvod: poznámky se zmiňují cestou v textu (`docs/…`), a to Obsidian nebere jako odkaz.
+- **Řešení:** `scripts/propoj_mozek.py` bere souvislosti z toho, co poznámky samy zmiňují, a z Mapy od Draga. Nic se nevymýšlí, text poznámek se nemění, přibývá jen blok „Souvisí“.
+- **Zamčené předregistrace** blok nemají, změna souboru by změnila jejich zámek.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S14f|S14f]]
+- **Témata:** [[Mapa/Pojmy/Paper trading|Paper trading]] · [[Mapa/Pojmy/AI agenti|AI agenti]] · [[Mapa/Pojmy/Zlato|Zlato]]
+- **Zmiňuje:** [[docs/PLAN|Plán (schváleno 2026-12-15)]] · [[docs/prop-firmy|Prop firmy pro náš projekt (ověřeno 2026-12-15)]] · [[docs/ARCHITEKTURA|Architektura: motor (kód) + mozek (Claude)]] · [[docs/strategie-zdroje|Order flow a option flow: co říká výzkum (ověřeno 2026-12-15)]] · [[knihovna/README|Knihovna znalostí (mozek projektu)]] · [[knihovna/SEZNAM|Seznam studií (cíl: 100 přečtených celých)]] · [[docs/nejlepsi-strategie|Nejlepší strategie z order flow a option flow + jak zvednout win rate]] · [[knihovna/nastroje-prakticky|Jak se pracuje s nástroji order flow a option flow (praxe)]]
+- **Zmiňuje ji:** [[docs/strategie-s14c-prereg|S14c předregistrace: S14 + velikost podle síly dne, dny zpráv,…]] · [[docs/strategie-s14d-prereg|S14d předregistrace: D = S14 bez posuvného stopu, A2 = varianta A s…]] · [[docs/strategie-s23-prereg|Předregistrace S23: S14f + větší pozice v den reakce na výsledky…]] · [[docs/strategie-s24-prereg|Předregistrace S24: S14f na Dow (YM) a Russell 2000 (RTY) jako…]] · [[docs/strategie-s7-prereg|S7 předregistrace: trend + carry s cílovou volatilitou, robustní…]]
+<!-- /souvisi -->

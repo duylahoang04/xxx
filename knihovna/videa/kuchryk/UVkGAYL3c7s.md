@@ -26,3 +26,9 @@ Video se věnuje podstatě profesionálního tradingu z pohledu kvantitativních
 
 ### (5) Co autor prodává nebo propaguje
 * **01:03 – 01:13:** Autor neprodává žádný konkrétní produkt, ale vyzývá sledující k interakci: *„napište mi to do komentáře a sledujte mě pro více typů ze světa profesionálního tradingu“* (propaguje sám sebe / svůj profil pro získání sledujících).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Propad účtu|Propad účtu]] · [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Monte Carlo|Monte Carlo]]
+<!-- /souvisi -->

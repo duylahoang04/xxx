@@ -10,3 +10,9 @@ Binance perps 2021–2024. Prvních 10 s po každé čtvrthodině je předvídat
 - Bieganowski 2026: BTC strategie na 3 s horší než buy & hold (p 0,75). Potvrzeno.
 - Jeon 2026: příspěvek order flow u BTC kolem makro zpráv **neprokázán** (+0,001); u ETH ve stresu ano.
 - Albers 2021: se standardními poplatky **všechny trhy ztrátové**.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Order flow|Order flow]]
+<!-- /souvisi -->

@@ -49,3 +49,12 @@ Holdout 12/2025–11/2026: jen jedna zmrazená konfigurace, jen při splnění 1
 - Hrubý Sharpe vítěze < 0,5 (pod ním náklady 1,6 bp/den vždy sní zisk).
 - Rozdíl ES vs. NQ zůstane nevysvětlený (např. NQ okno 10:00–16:00 také ~0,2 = nález byl jen první půlhodina/náhoda).
 Doporučení: testovat (levné, vše na zamčených datech), ale počítat s ~25 % šancí na projití (ODHAD) a předem připravit závěr „převažování uzavřeno“.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S13v2|S13v2]]
+- **Témata:** [[Mapa/Pojmy/SP500|SP500]] · [[Mapa/Pojmy/Přeučení|Přeučení]] · [[Mapa/Pojmy/Holdout|Holdout]]
+- **Stejný soud:** [[runs/S13v2/1-zalobce|S13v2: 1-zalobce]] · [[runs/S13v2/2-obhajce|S13v2: 2-obhajce]] · [[runs/S13v2/2-zalobce|S13v2: 2-zalobce]] · [[runs/S13v2/podklady|S13v2: podklady]] · [[runs/S13v2/verdikt|S13v2: verdikt]]
+- **Zmiňuje:** [[docs/test-s12|S12 výsledek (18. 12. 2026): převažování 60/40 na US500 CFD –…]] · [[docs/strategie-s13-prereg|S13 předregistrace (ZAMČENO 18. 12. 2026, bez soudu – Duy: šetřit…]] · [[docs/ftmo-futures-pravidla|FTMO Futures: pravidla důležitá pro S12 (ověřeno 18. 12. 2026,…]]
+<!-- /souvisi -->

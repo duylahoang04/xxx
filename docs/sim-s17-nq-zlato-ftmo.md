@@ -42,3 +42,11 @@ FTMO limit: max. 400 000 USD na obchodníka/strategii (https://ftmo.com/en/faq/h
 2024-07 17 575 · 2024-08 -24 563 · 2024-09 23 346 · 2024-10 11 183 · 2024-11 7 897 · 2024-12 31 009
 2025-01 -7 278 · 2025-02 2 104 · 2025-03 17 329 · 2025-04 43 297 · 2025-05 -3 404 · 2025-06 -17 333
 2025-07 -11 406 · 2025-08 4 293 · 2025-09 -10 645 · 2025-10 54 778 · 2025-11 -1 747
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Strategie:** [[Mapa/Strategie/S17|S17]]
+- **Témata:** [[Mapa/Pojmy/FTMO a challenge|FTMO a challenge]] · [[Mapa/Pojmy/Zlato|Zlato]] · [[Mapa/Pojmy/Nasdaq|Nasdaq]]
+- **Zmiňuje ji:** [[docs/strategie-s19-prereg|S19 předregistrace: S14 na zlatě – test na nových datech 2010–2019…]] · [[runs/S18-soud/podklady|S18-soud: podklady]] · [[runs/S19-soud/podklady|S19-soud: podklady]]
+<!-- /souvisi -->

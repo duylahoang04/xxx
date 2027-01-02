@@ -31,3 +31,9 @@ Jako kritický kvantitativní analytik shrnuji obsah videa podle vašich bodů:
 
 ### (5) Co autor prodává nebo propaguje
 * Ze samotného videa **vyplývá pravý opak**: autor (kritický analytik) nic neprodává, naopak **varuje diváky před nákupem kurzů, obchodních strategií a „AI systémů“** od jiných tvůrců (označuje je za prodejce kurzů, marketing postavený na pseudovědě a „random bullshit“). Vyzývá také k veřejné roční live trading konfrontaci (čas **00:50–01:10**, **07:35–07:45**, **12:10–12:20**).
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Náklady a skluz|Náklady a skluz]] · [[Mapa/Pojmy/Prop firmy|Prop firmy]] · [[Mapa/Pojmy/Strojové učení|Strojové učení]]
+<!-- /souvisi -->

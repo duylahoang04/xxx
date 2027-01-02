@@ -56,3 +56,11 @@ Co si bereme:
 14. **Počítat VŠECHNY pokusy v celém projektu**, ne jen v jednom testu. Dosud: Shen (několik variant), 9 208 kombinací, S5 32, Hull, S6 8 (+1). Deflated Sharpe u dalších strategií počítat s celkovým počtem pokusů. Vedeme si počítadlo v docs/POSTUP.md.
 15. **Šíře:** malá výhoda funguje jen při mnoha nezávislých sázkách. Jedna strategie na BTC = málo sázek. Proto stejná pravidla na více trhů (BTC, ETH, později indexy), ne ladění jednoho grafu.
 16. **ML jen tam, kde nesoupeříme s HFT:** odhad volatility pro velikost pozice, rozpoznání změny režimu, delší horizonty. Žádná predikce dalšího ticku.
+
+<!-- souvisi -->
+---
+## Souvisí
+- **Témata:** [[Mapa/Pojmy/Bitcoin|Bitcoin]] · [[Mapa/Pojmy/Režim trhu|Režim trhu]] · [[Mapa/Pojmy/Velikost pozice|Velikost pozice]]
+- **Zmiňuje:** [[docs/POSTUP|Postup: co jsme udělali a jak jsme k tomu došli]]
+- **Zmiňuje ji:** [[knihovna/kvant/09-statistika-preuceni|09 Statistika backtestů a přeučení]] · [[knihovna/kvant/10-rozhodovani-hry|10 Rozhodování, pravděpodobnost a teorie her]] · [[knihovna/kvant/README|Kvantová znalostní báze („mozek“ – mikrostruktura, HFT,…]] · [[knihovna/neoverene/REGISTR|Registr neověřených zdrojů]] · [[runs/S11-navrh/podklady|S11-navrh: podklady]]
+<!-- /souvisi -->
