@@ -689,3 +689,7 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - Zdroje: `CLAUDE.md`, `docs/strazce-dat.md`, předregistrace S14f a N20–N23, `docs/plan-challenge.md`, `docs/risk-plan-challenge.md`, `ai-obchodni-tym/config/pravidla.yaml` (main).
 - Přepočet: při N = 582 a 7 letech dat potřebuje strategie k deflated Sharpe 0,95 Sharpe kolem 1,8. Celou laťku zatím nesplnila žádná.
 - Sedm rozporů čeká na Duye: laťka se píše pro každý test znovu, propad 6 % proti S14f, S14f nemá v paperu konec, výjimky v paperu, 100 obchodů před koupí, termín 6/2027, příkazy do MT5 v `agenti/`.
+
+## 2. 1. 2027: cíl zisku na S14f (S14x, Duy 17:58)
+- Duy: chybí nastavitelný výstup. Pevný cíl zisku jsme na S14f nikdy netestovali (jen posun stopu S14c a běh bez stopu S14d).
+- 16 cílů, výběr 2010–18, kontrola 2019–11/2026. Vybraný cíl 0,75 % ceny 3 z 5, neprošlo. Detail `docs/test-s14x.md`. N 599.

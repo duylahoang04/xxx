@@ -9,7 +9,7 @@
 ---
 
 ## 0. Stav teď (23. 12. 2026, doplněno 2. 1. 2027): kde se liší od textu níž, platí tohle
-**Kde jsme:** jediná strategie, která po nákladech vydělala i na datech, na kterých se neladila, je **S14f** na Nasdaqu. Nic jiného testem neprošlo, celkem N = 582 pokusů.
+**Kde jsme:** jediná strategie, která po nákladech vydělala i na datech, na kterých se neladila, je **S14f** na Nasdaqu. Nic jiného testem neprošlo, celkem N = 599 pokusů.
 **Co chce Duy (23. 12. 19:47):** nevěří žádnému jednomu modelu, ani S14f. Chce **sadu modelů, které si navzájem kryjí mezery**. Změny trhu bere jako normální věc.
 
 **Nanečisto běží (po–pá 22:17, report https://claude.ai/artifact/JjsuoE12jhoBkEnkKzwcak):**
@@ -51,6 +51,9 @@ Výpočet bez AI (VIX, noční pohyb) 0,70, laťku těsně netrefil, jen stopa. 
 - Příkazy do MT5 nechat vypnuté (`nastaveni/Exekuce.md`, `kam: nanecisto`): pravidlo projektu je, že systém neobchoduje. Kontrola „jen demo“ placenou challenge nezastaví, u FTMO jsou demo všechny účty.
 - Obsidian se s repem nesynchronizuje sám, změny se posílají jako PR.
 - Paper: S14f +1,62 % (3 obchody, stav k 29. 12.), Twin −0,13 %, Tým −0,17 %. Dny 30. a 31. 12. chybí, Yahoo k nim nemá ceny.
+
+**Cíl zisku na S14f (S14x, 2. 1. 2027, `docs/test-s14x.md`):** neprošlo 3 z 5, N = 599. Cíl kolem 1 % dá podobný zisk a klidnější dny (Sharpe od 2019 1,11 proti 0,97, p 0,21 u vybraného 0,75 %), 0,25 % výhodu ničí, 10 % se nepoužije. S14f beze změny, další výstupy na těchto datech nezkoušet.
+**Pravidla na jednom místě:** https://claude.ai/artifact/NJb1xv7v9KUFvJiFnXZL9J, na konci sedm rozporů, které čekají na Duye.
 
 **Čeká na Duye:** rozhodnout, jestli má být repo dál veřejné, a vyměnit staré klíče.
 
