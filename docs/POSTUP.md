@@ -683,3 +683,9 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Kroky:** dotaz na 8 symbolů → kontrola, jak archiv doplňuje mezery → oprava v `paper/s14_papir.py` (hledá 7 dní zpět) a test, který bez opravy padá.
 - **Zamítnuto:** počítat den z ^NDX, protože 23. 12. dal jiné obchody než NQ.
 - **31. 12.:** výpadek trvá druhý den. Prověřeny Dukascopy (odmítá) a HistData (neúplný listopad 2026), ani jeden není spolehlivá náhrada. Další cesta je export minut US100 z MT5.
+
+## 2. 1. 2027: dokument se všemi pravidly (Duy 17:37)
+- Duy chce začít od pravidel. Dokument: https://claude.ai/artifact/NJb1xv7v9KUFvJiFnXZL9J (co platí, kdy je strategie dobrá nebo flop, riziko, FTMO, paper, práce).
+- Zdroje: `CLAUDE.md`, `docs/strazce-dat.md`, předregistrace S14f a N20–N23, `docs/plan-challenge.md`, `docs/risk-plan-challenge.md`, `ai-obchodni-tym/config/pravidla.yaml` (main).
+- Přepočet: při N = 582 a 7 letech dat potřebuje strategie k deflated Sharpe 0,95 Sharpe kolem 1,8. Celou laťku zatím nesplnila žádná.
+- Sedm rozporů čeká na Duye: laťka se píše pro každý test znovu, propad 6 % proti S14f, S14f nemá v paperu konec, výjimky v paperu, 100 obchodů před koupí, termín 6/2027, příkazy do MT5 v `agenti/`.
