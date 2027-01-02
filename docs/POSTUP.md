@@ -708,3 +708,9 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - FTMO algoritmy a EA povoluje ([pravidla](https://ftmo.com/en/faq/which-instruments-can-i-trade-and-what-strategies-am-i-allowed-to-use/), nejvýš 2 000 požadavků denně), ověřeno 2. 1. 2027. Robot posílá jednotky příkazů denně.
 - Zamítnuto: zapnout příkazy v `agenti/` (jen Windows, Duy má Mac; pojistka „jen demo“ nerozezná placenou challenge). Místo toho robot přímo v MT5 ze stejného výpočtu jako indikátor.
 - Testy a omezení v `docs/mt5-robot-navod.md`.
+
+## 2. 1. 2027 večer: jak často má S14f kontrolovat trh
+- **Otázka Duye:** není kontrola po 30 minutách málo? **Kroky:** nejdřív dohledáno, že 15 a 60 minut neprošlo v S32, pak mapa 1–60 minut s posuny začátku (`docs/mapa-casu-s14f.md`).
+- **Výsledek:** po nákladech 2019+ Sharpe po 1 min −0,18, po 5 min 0,46, po 15 min 0,68, po 30 min 0,97. Bez nákladů jsou 1 min (1,31) a 30 min (1,37) skoro stejné, rozhoduje spread. Rychlejší jen zavírání: 0,87 až 0,99, tedy beze změny.
+- **Pozor:** posun 30minutové mřížky o 10/20 minut dává jen 0,59/0,52. S14f je na čas citlivá.
+- **Zamítnuto:** změna frekvence v robotovi. N zůstává 599, nic se nevybíralo.
