@@ -8,7 +8,7 @@
 
 ---
 
-## 0. Stav teď (23. 12. 2026, 21:20): kde se liší od textu níž, platí tohle
+## 0. Stav teď (23. 12. 2026, doplněno 2. 1. 2027): kde se liší od textu níž, platí tohle
 **Kde jsme:** jediná strategie, která po nákladech vydělala i na datech, na kterých se neladila, je **S14f** na Nasdaqu. Nic jiného testem neprošlo, celkem N = 582 pokusů.
 **Co chce Duy (23. 12. 19:47):** nevěří žádnému jednomu modelu, ani S14f. Chce **sadu modelů, které si navzájem kryjí mezery**. Změny trhu bere jako normální věc.
 
@@ -46,6 +46,12 @@ Výpočet bez AI (VIX, noční pohyb) 0,70, laťku těsně netrefil, jen stopa. 
 **Hlídač osob (PR 74 a 81 sloučené):** Trump, Bílý dům, Fed, Musk, Huang, Bessent. Zprávy čte Claude po–pá v 15:12 a 19:12 a Duyovi píše jen důležité. V prosinci hýbe Nvidií kauza kolem jejího šéfa, čekat prudké pohyby Nasdaqu.
 
 **Další kroky:** (1) klidné dny: hledat zdroj zisku, který nepotřebuje předpověď dne; (2) tým S14f + Twin + S43 se sleduje nanečisto jako jeden účet (Duy schválil 23. 12.), podíly neladit; (3) Free Trial FTMO 4.–31. 1. 2027 kvůli skluzu, indikátor MT5 do 3. 1. s `InpVelikost` 0,8564 (`docs/plan-challenge.md`); (4) koupě challenge nejdřív začátkem února a jen po Duyově schválení; (5) bot Metaculus čeká na otevření žádosti o kredit.
+**Novinky 2. 1. 2027:** kamarád (GitHub Dragonyxxer) přidal PR 91: `agenti/` (pět agentů pro Windows), `Mapa/` (poznámky z Obsidianu) a `Návody/`. Sloučeno spolu s PR 89 (hlídač) a 90 (opravy indikátoru).
+- Jeho S14f dává stejné obchody i výsledky jako naše na 517 dnech 2024–11/2026.
+- Příkazy do MT5 nechat vypnuté (`nastaveni/Exekuce.md`, `kam: nanecisto`): pravidlo projektu je, že systém neobchoduje. Kontrola „jen demo“ placenou challenge nezastaví, u FTMO jsou demo všechny účty.
+- Obsidian se s repem nesynchronizuje sám, změny se posílají jako PR.
+- Paper: S14f +1,62 % (3 obchody, stav k 29. 12.), Twin −0,13 %, Tým −0,17 %. Dny 30. a 31. 12. chybí, Yahoo k nim nemá ceny.
+
 **Čeká na Duye:** rozhodnout, jestli má být repo dál veřejné, a vyměnit staré klíče.
 
 ## 1. Kdo je Duy a jak s ním mluvit
