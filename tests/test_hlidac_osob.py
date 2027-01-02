@@ -20,3 +20,8 @@ def test_filtr():
 def test_radek_bez_znacek():
     z = H.cti("Trump", rss("tariffs @someone #12"), "tema")[0]
     assert "@" not in H.radek(z) and "#" not in H.radek(z)
+
+
+def test_primeri_a_cipy_24_12():
+    f = r"\btrump\b"  # dvě velké zprávy, které filtr 24. 12. 2026 minul
+    assert len(H.cti("Trump v médiích", rss("Trump extends China trade truce - Reuters", "Trump will sign sweeping export controls bill despite reservations - NBC News"), f)) == 2
