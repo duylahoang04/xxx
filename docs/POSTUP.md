@@ -720,6 +720,11 @@ studie, šance challenge a kontrola paperu na kopii dat. Výsledek a doporučen�
 - **Řešení:** `scripts/propoj_mozek.py` bere souvislosti z toho, co poznámky samy zmiňují, a z Mapy od Draga. Nic se nevymýšlí, text poznámek se nemění, přibývá jen blok „Souvisí“.
 - **Zamčené předregistrace** blok nemají, změna souboru by změnila jejich zámek.
 
+## 2. 1. 2027 večer: robot i agenti na jednom zkušebním účtu
+- **Duy:** na účtu zdarma je jedno, co na něm běží. Má pravdu, FTMO to nezakazuje. Překážka byla v kódu: agenti při cizím obchodu na stejném trhu nic neotevřou a dvě plné velikosti by zdvojily risk.
+- **Řešení:** nastavení `vedle_robota` v `agenti/nastaveni/Exekuce.md`, každý obchoduje půlku. Zkouška na napodobeném MT5 (`tests/test_agenti_vedle_robota.py`), na živém účtu neověřeno. Výchozí stav je vypnuto.
+- Free Trial trvá 14 dní, opakuje se bez omezení, vždy jeden najednou ([FTMO](https://ftmo.com/en/ftmo-free-trial/), ověřeno 2. 1. 2027).
+
 <!-- souvisi -->
 ---
 ## Souvisí

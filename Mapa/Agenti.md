@@ -9,7 +9,7 @@ Pět programů od Draga, které počítají strategie a umí obchodovat v MetaTr
 
 - **Jak je spustit:** [[Návody/Agenti - spuštění a nastavení|návod]], podrobně [[agenti/Agenti - návod|popis agentů]]
 - **Co počítají:** [[Mapa/Strategie/S14f|S14f]], zápis pravidel je v [[agenti/strategie/S14f|nastavení S14f]]
-- **Druhá cesta:** [[docs/mt5-robot-navod|robot S14f přímo v MetaTraderu]]. Na jednom účtu smí obchodovat vždy jen jeden z nich.
+- **Druhá cesta:** [[docs/mt5-robot-navod|robot S14f přímo v MetaTraderu]]. Na jednom zkušebním účtu můžou běžet oba, každý s poloviční velikostí ([[agenti/nastaveni/Exekuce|jak to nastavit]]).
 - **Limity ztráty:** [[agenti/nastaveni/Riziko|Riziko]], stejné jako v [[docs/risk-plan-challenge|plánu rizika]]
 
 ## Všechny soubory

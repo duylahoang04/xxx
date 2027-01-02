@@ -36,7 +36,7 @@ Když chceš začít znovu na novém účtu, změň jen `InpUcet`. Robot si pro 
 ## Pozor
 - **Robot nemusí zavřít, když Mac spí.** Stop na serveru zůstane, ale zavření ve 21:58 proběhne až po probuzení.
 - FTMO vede i placenou challenge jako demo účet. Chrání tě jen číslo účtu v `InpUcet`, proto tam číslo placeného účtu nepiš, dokud se nerozhodneš.
-- Kamarádovy agenty se zapnutými příkazy na stejný účet nepouštěj, obchody by se zdvojily.
+- Agenti a robot na jednom účtu: jen pro srovnání na zkušebním účtu. V agentech `"vedle_robota": true`, v robotovi `InpVelikost` **0.4282**, tedy každý půlku. Bez toho agenti uvidí cizí obchod a nic neotevřou.
 - Skončení po 250 dnech v mínusu robot sám nehlídá, to se vyhodnotí v deníku.
 
 ## Pro techniky

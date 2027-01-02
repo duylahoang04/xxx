@@ -2,6 +2,7 @@
 import spolecne as S
 
 MAGIC = 14270101  # podle tohohle čísla agenti poznají svoje obchody
+MAGIC_ROBOTA = 140600  # obchody robota mt5/S14f_robot.mq5
 
 
 def pripoj(terminal=""):

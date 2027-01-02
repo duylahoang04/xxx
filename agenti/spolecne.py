@@ -343,7 +343,7 @@ def nacti_exekuci() -> dict:
     if not c.exists():
         return {"kam": "nanecisto"}
     _, z = nacti_zadani(c, None)
-    if set(z) - {"kam", "ucet", "strategie", "symbol", "max_zpozdeni_min", "terminal"}:
+    if set(z) - {"kam", "ucet", "strategie", "symbol", "max_zpozdeni_min", "terminal", "vedle_robota"}:
         raise ChybaZadani("Exekuce má neznámou položku")
     if z.get("kam") not in ("nanecisto", "mt5_demo"):
         raise ChybaZadani("„kam“ může být jen nanecisto nebo mt5_demo")
@@ -354,6 +354,8 @@ def nacti_exekuci() -> dict:
             if not isinstance(z.get(k), str) or not z[k]:
                 raise ChybaZadani(f"chybí „{k}“")
         _cislo(z, "max_zpozdeni_min", 1, 30, True)
+        if type(z.get("vedle_robota", False)) is not bool:
+            raise ChybaZadani("„vedle_robota“ může být jen true nebo false")
         if not isinstance(z.get("terminal", ""), str):
             raise ChybaZadani("„terminal“ musí být text")
     return z
