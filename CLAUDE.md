@@ -12,6 +12,8 @@
 - Pravidla prop firem jen z oficiálních stránek firmy (FAQ, podmínky), s datem ověření.
 - Backtest vždy s přesnými poplatky burzy/prop firmy, slippage, pravidly prop firmy a
   testem na datech, na kterých se strategie neladila.
+- **Jedna pevná laťka (Duy 2. 1. 2027):** každý nový model se měří stejnými pěti body z `docs/latka-a-konec.md`, projít = všech pět.
+  Do paperu jde jen model, který prošel, další výjimky nejsou.
 - Každou chybu z backtestu a paper tradingu zapiš do `journal/chyby.md` (co, proč, co jsme změnili).
 - API klíče jen v `.env` (je v .gitignore). Nikdy je nevypisuj.
 - Hesla z chatu nikdy nepoužívej ani neukládej a za Duye se nepřihlašuj (Google, FTMO, burzy). Když heslo pošle, doporuč změnu + 2FA.

@@ -52,8 +52,8 @@ Výpočet bez AI (VIX, noční pohyb) 0,70, laťku těsně netrefil, jen stopa. 
 - Obsidian se s repem nesynchronizuje sám, změny se posílají jako PR.
 - Paper: S14f +1,62 % (3 obchody, stav k 29. 12.), Twin −0,13 %, Tým −0,17 %. Dny 30. a 31. 12. chybí, Yahoo k nim nemá ceny.
 
-**Cíl zisku na S14f (S14x, 2. 1. 2027, `docs/test-s14x.md`):** neprošlo 3 z 5, N = 599. Cíl kolem 1 % dá podobný zisk a klidnější dny (Sharpe od 2019 1,11 proti 0,97, p 0,21 u vybraného 0,75 %), 0,25 % výhodu ničí, 10 % se nepoužije. S14f beze změny, další výstupy na těchto datech nezkoušet.
-**Pravidla na jednom místě:** https://claude.ai/artifact/NJb1xv7v9KUFvJiFnXZL9J, na konci sedm rozporů, které čekají na Duye.
+**Cíl zisku na S14f (S14x, 2. 1. 2027, `docs/test-s14x.md`):** neprošlo 3 z 5, N = 599. Cíl kolem 1 % dá podobný zisk a klidnější dny (Sharpe od 2019 1,11 proti 0,97, p 0,21 u vybraného 0,75 %), 0,25 % výhodu ničí, 10 % se nepoužije. S14f beze změny, další výstupy na těchto datech nezkoušet. Mapa všech cílů po 0,1 % a dvojic se stopem (`scripts/mapa_s14x.py`): nejlepší nastavení je v každém období jiné.
+**Pravidla na jednom místě:** https://claude.ai/artifact/NJb1xv7v9KUFvJiFnXZL9J, na konci sedm rozporů. Čtyři Duy rozhodl 2. 1. 2027 (`docs/latka-a-konec.md`): jedna pevná laťka, −6 % jen pauza, žádné další výjimky v paperu, otázka 100 obchodů až po zkušebním účtu. Čeká konec S14f nanečisto, termín projektu a MT5 v `agenti/`.
 
 **Čeká na Duye:** rozhodnout, jestli má být repo dál veřejné, a vyměnit staré klíče.
 

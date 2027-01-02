@@ -23,3 +23,10 @@ Podmínky: (1) rozdíl +0,13, p 0,21 ne; (2) 2× náklady 0,63 proti 0,59 ano; (
 3. Cíl 0,25 % výhodu ničí. 5 až 10 % se skoro nikdy nepoužije (jeden obchod od roku 2019).
 4. Moje předpověď, že cíl do 1 % Sharpe sníží, platila jen pro 0,25 % ceny a 0,5 % účtu.
 5. Další výstupy na těchto datech nezkoušet. Cíl +1,5 % účtu vypadá od 2019 nejlíp, ale v letech 2010–18 byl horší než S14f. Nevybírat.
+
+## Mapa po 0,1 % a dvojice cíl × stop (dopočet po testu, 2. 1. 2027)
+`scripts/mapa_s14x.py`, čísla `vysledky/s14x_mapa.json`, N se nemění (nic se nevybírá).
+- V % ceny: cíle 0,1 až 0,4 % Sharpe kazí v obou obdobích, od 0,5 % výš je 2010–18 mezi 0,95 a 1,07 a od 2019 mezi 0,94 a 1,18 (bez cíle 1,03 a 0,97).
+- Nejlepší cíl 2010–18 je 0,7 % ceny, od roku 2019 dá ale jen 0,97, stejně jako bez cíle. Nejlepší od 2019 je 1,2 %, ve starších letech dal 1,00, méně než bez cíle.
+- V % účtu: nejlepší 0,8 % (2010–18) proti 1,6 % (od 2019). Cíl 0,8 až 0,9 % účtu byl o něco lepší v obou obdobích (1,08 a 1,17; 1,04 a 1,23), bez započtení náhody.
+- Stop: 2010–18 vychází nejlíp nejtěsnější 0,5 %, od roku 2019 naopak nejhůř (0,67 proti 0,97). Nastavení se nepřenáší, stop 1,5 % zůstává.
