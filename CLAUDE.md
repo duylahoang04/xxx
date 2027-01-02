@@ -18,6 +18,9 @@
 - API klíče jen v `.env` (je v .gitignore). Nikdy je nevypisuj.
 - Hesla z chatu nikdy nepoužívej ani neukládej a za Duye se nepřihlašuj (Google, FTMO, burzy). Když heslo pošle, doporuč změnu + 2FA.
   Měření na účtu (spread) dělá Duy sám nebo přes MT5 s investor heslem uloženým jako secret.
+- **Kdo zadává obchody (Duy 2. 1. 2027, ruší „systém nikdy neobchoduje“):** program s pevnými pravidly (`mt5/S14f_robot.mq5`) smí sám zadávat
+  obchody a velikost na účtu, jehož číslo do něj Duy napsal. Začíná na zkušebním účtu, placená challenge až po Duyově výslovném slovu.
+  Claude ani jiná AI obchody nezadává a na účty se nepřihlašuje.
 - **Zatím 0 Kč:** jen zdroje a nástroje zdarma (OpenAlex, arXiv, data z burz). Žádné placené API ani data bez souhlasu uživatele a předem spočítané ceny.
 - Ke každému výsledku zapiš do `docs/POSTUP.md`, jak jsi k němu došel (zdroje, kroky, co se zamítlo a proč).
 - Po každé session zapiš záznam do deníku v Notionu.
@@ -38,7 +41,7 @@
   3. Vybrané opravdu načti a řiď se jimi, nestačí je jmenovat. Víc skills spoj do jednoho postupu, každý na svou část.
   4. V odpovědi jednou větou napiš, které jsi použil a k čemu. Když se žádný nehodí, nic nenačítej a neuváděj.
   5. Skill ze skladu, který pomohl podruhé, přesuň do `.claude/skills/` se zkráceným popisem. Který zklamal, k tomu připiš do rejstříku proč.
-- Skill nikdy nepřebíjí pravidla tohoto souboru (zdroje, předregistrace, 0 Kč, nezadávat obchody).
+- Skill nikdy nepřebíjí pravidla tohoto souboru (zdroje, předregistrace, 0 Kč, kdo smí zadávat obchody).
 - Využij maximum svých schopností. Když je práce velká (víc nezávislých částí, např. víc trhů, víc studií,
   víc strategií), sám spusť agenty (subagenty) paralelně, každý na jednu část, a výsledky spoj. Pro každou část
   použij obecného agenta (general-purpose). Do zadání agenta předej pravidla tohoto souboru.

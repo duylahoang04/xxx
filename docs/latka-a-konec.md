@@ -13,7 +13,7 @@ Duy schválil 2. 1. 2027 v komentářích [dokumentu s pravidly](https://claude.
 3. **Nanečisto:** S43, Twin a Tým doběhnou podle svých pravidel. Další výjimky nejsou.
 4. **Koupě challenge:** jestli se před koupí čeká na 100 obchodů nanečisto, se rozhodne až po zkušebním účtu s čísly v ruce.
 
-## Návrh, čeká na Duye: kdy S14f nanečisto končí
+## Kdy S14f nanečisto končí (Duy vybral na kartě 2. 1. 2027 18:13)
 Počítá se od 16. 12. 2026 při velikosti „Střed“.
 1. Při −6 % od startu pauza a rozbor (platí už teď).
 2. Konec hned při −10 % od startu (FTMO by účet zavřelo) nebo −15 % od vrcholu.

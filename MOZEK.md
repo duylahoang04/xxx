@@ -15,7 +15,7 @@
 **Nanečisto běží (po–pá 22:17, report https://claude.ai/artifact/JjsuoE12jhoBkEnkKzwcak):**
 | Model | Od | Kdy se rozhodne |
 |---|---|---|
-| S14f (účet +2,70 % po 22. 12., 3 obchody) | 16. 12. | po 100 obchodech |
+| S14f (účet +2,70 % po 22. 12., 3 obchody) | 16. 12. | konec při −10 % od startu nebo −15 % od vrcholu, pohled po 100 obchodech, po 250 dnech v mínusu konec |
 | S43, upravený vantxr, riziko 0,5 % | 23. 12. | konec při −24,2 R od vrcholu nebo v mínusu po 50 obchodech, hodnocení po 100 |
 | Twin, věrná kopie a verze s malým stopem | 24. 12. | konec při −8,1 % / −6,1 %, hodnocení po 100 obchodech (~9 měsíců), první výsledek 28. 12. |
 | Tým: S14f + Twin (jen průlom) + S43 na jednom účtu, stejné riziko | 24. 12. | `docs/tym-stin.md`: konec při −14,8 %, pohled po 120 dnech, rozhodnutí po 250, první výsledek 28. 12. |
@@ -48,12 +48,13 @@ Výpočet bez AI (VIX, noční pohyb) 0,70, laťku těsně netrefil, jen stopa. 
 **Další kroky:** (1) klidné dny: hledat zdroj zisku, který nepotřebuje předpověď dne; (2) tým S14f + Twin + S43 se sleduje nanečisto jako jeden účet (Duy schválil 23. 12.), podíly neladit; (3) Free Trial FTMO 4.–31. 1. 2027 kvůli skluzu, indikátor MT5 do 3. 1. s `InpVelikost` 0,8564 (`docs/plan-challenge.md`); (4) koupě challenge nejdřív začátkem února a jen po Duyově schválení; (5) bot Metaculus čeká na otevření žádosti o kredit.
 **Novinky 2. 1. 2027:** kamarád (GitHub Dragonyxxer) přidal PR 91: `agenti/` (pět agentů pro Windows), `Mapa/` (poznámky z Obsidianu) a `Návody/`. Sloučeno spolu s PR 89 (hlídač) a 90 (opravy indikátoru).
 - Jeho S14f dává stejné obchody i výsledky jako naše na 517 dnech 2024–11/2026.
-- Příkazy do MT5 nechat vypnuté (`nastaveni/Exekuce.md`, `kam: nanecisto`): pravidlo projektu je, že systém neobchoduje. Kontrola „jen demo“ placenou challenge nezastaví, u FTMO jsou demo všechny účty.
+- Příkazy do MT5 nechat vypnuté (`nastaveni/Exekuce.md`, `kam: nanecisto`), dokud na stejném účtu běží `mt5/S14f_robot.mq5`, jinak by se obchody zdvojily. Kontrola „jen demo“ placenou challenge nezastaví, u FTMO jsou demo všechny účty.
 - Obsidian se s repem nesynchronizuje sám, změny se posílají jako PR.
 - Paper: S14f +1,62 % (3 obchody, stav k 29. 12.), Twin −0,13 %, Tým −0,17 %. Dny 30. a 31. 12. chybí, Yahoo k nim nemá ceny.
 
 **Cíl zisku na S14f (S14x, 2. 1. 2027, `docs/test-s14x.md`):** neprošlo 3 z 5, N = 599. Cíl kolem 1 % dá podobný zisk a klidnější dny (Sharpe od 2019 1,11 proti 0,97, p 0,21 u vybraného 0,75 %), 0,25 % výhodu ničí, 10 % se nepoužije. S14f beze změny, další výstupy na těchto datech nezkoušet. Mapa všech cílů po 0,1 % a dvojic se stopem (`scripts/mapa_s14x.py`): nejlepší nastavení je v každém období jiné.
-**Pravidla na jednom místě:** https://claude.ai/artifact/NJb1xv7v9KUFvJiFnXZL9J, na konci sedm rozporů. Čtyři Duy rozhodl 2. 1. 2027 (`docs/latka-a-konec.md`): jedna pevná laťka, −6 % jen pauza, žádné další výjimky v paperu, otázka 100 obchodů až po zkušebním účtu. Čeká konec S14f nanečisto, termín projektu a MT5 v `agenti/`.
+**Pravidla na jednom místě:** https://claude.ai/artifact/NJb1xv7v9KUFvJiFnXZL9J, na konci sedm rozporů. Čtyři Duy rozhodl 2. 1. 2027 (`docs/latka-a-konec.md`): jedna pevná laťka, −6 % jen pauza, žádné další výjimky v paperu, otázka 100 obchodů až po zkušebním účtu. Konec S14f nanečisto vybral na kartě. Čeká jen termín projektu.
+**Robot (Duy 2. 1. 2027: systém má obchodovat sám):** `mt5/S14f_robot.mq5` zadává obchody, velikost i stop podle S14f a hlídá limity „Střed“. Jen na účtu, jehož číslo je v nastavení, začíná na Free Trial. Návod `docs/mt5-robot-navod.md`, přeložený soubor `/mnt/project-files/mt5/S14f_robot.ex5`. FTMO roboty povoluje. Pravidlo „systém neobchoduje“ je zrušené, AI sama obchody dál nezadává.
 
 **Čeká na Duye:** rozhodnout, jestli má být repo dál veřejné, a vyměnit staré klíče.
 
