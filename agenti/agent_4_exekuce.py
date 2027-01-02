@@ -33,6 +33,9 @@ class Mt5:
         self.ex, self.ted = ex, ted
         self.m = mt5_spojeni.pripoj(ex.get("terminal", ""))
         self.ucet = mt5_spojeni.demo_ucet(self.m, ex["ucet"])
+        self.vedle = ex.get("vedle_robota", False)  # srovnávací zkouška: agenti i robot na jednom účtu, každý půlku
+        if self.vedle and self.ucet.margin_mode != self.m.ACCOUNT_MARGIN_MODE_RETAIL_HEDGING:
+            raise RuntimeError("účet slučuje pozice do jedné, agenti a robot na něm spolu běžet nemůžou")
         self.pamet = S.cti_json(S.DATA / "exekuce.json", {})
         if self.pamet.get("ucet") != ex["ucet"]:
             self.pamet = dict(ucet=ex["ucet"], pokusy={}, pozice={})
@@ -95,14 +98,15 @@ class Mt5:
             raise RuntimeError(f"MT5 nedává cenu nebo hodnotu bodu {symbol}")
         cena = t.ask if smer > 0 else t.bid
         bod = info.trade_tick_value / info.trade_tick_size  # kolik měny účtu udělá 1 bod ceny na 1 lot
-        objem = riz["equity"] * min(d["paka"], riz["max_paka"]) / (cena * bod)
+        cast = 0.5 if self.vedle else 1
+        objem = riz["equity"] * min(d["paka"], riz["max_paka"]) * cast / (cena * bod)
         objem = round(math.floor(min(objem, info.volume_max) / info.volume_step + 1e-9) * info.volume_step, 8)
         if objem < info.volume_min:
             self.pamet["pokusy"][klic] = MAX_POKUSU
             self.zapis(akce="neotevřeno", duvod="účet je na nejmenší objem malý", symbol=symbol, cena_signal=cil["cena"], vysledek="přeskočeno")
             return
         # tvrdý stop přímo u brokera: nejdál tam, kde by došel denní limit; stop strategie, když je blíž
-        dal = riz["zbyva_dnes"] / (objem * bod)
+        dal = riz["zbyva_dnes"] * cast / (objem * bod)
         if s["stop"]:
             dal = min(dal, cena * s["stop"] / 100)
         dal = max(dal, info.trade_stops_level * info.point)
@@ -159,7 +163,8 @@ class Mt5:
                     continue
             zbyva.append(p)
         if cil and cil["smer"] and not zbyva and riz["povoleno"]:
-            if any(p.symbol == ex["symbol"] and p.magic != mt5_spojeni.MAGIC for p in vse):
+            znam = {mt5_spojeni.MAGIC} | ({mt5_spojeni.MAGIC_ROBOTA} if self.vedle else set())
+            if any(p.symbol == ex["symbol"] and p.magic not in znam for p in vse):
                 raise RuntimeError(f"na {ex['symbol']} je cizí pozice, neotvírám")
             self.otevri(cil, s, riz, d)
 
