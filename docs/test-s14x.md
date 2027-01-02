@@ -20,6 +20,6 @@ Podmínky: (1) rozdíl +0,13, p 0,21 ne; (2) 2× náklady 0,63 proti 0,59 ano; (
 ## Co z toho plyne
 1. Obchod, který od roku 2019 dosáhl +1 %, skončil bez cíle v průměru na +1,01 % před náklady. Další čekání tedy v průměru nic nepřidává ani nebere.
 2. Cíl kolem 1 % nechá podobný zisk a uhladí dny: bez 5 nejlepších dnů v roce +0,2 % místo −4,3 % ročně (zčásti proto, že cíl velké dny sám uřízne).
-3. Cíl 0,25 % výhodu ničí. 5 až 10 % se nikdy nepoužije.
+3. Cíl 0,25 % výhodu ničí. 5 až 10 % se skoro nikdy nepoužije (jeden obchod od roku 2019).
 4. Moje předpověď, že cíl do 1 % Sharpe sníží, platila jen pro 0,25 % ceny a 0,5 % účtu.
 5. Další výstupy na těchto datech nezkoušet. Cíl +1,5 % účtu vypadá od 2019 nejlíp, ale v letech 2010–18 byl horší než S14f. Nevybírat.
