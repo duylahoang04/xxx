@@ -1,0 +1,518 @@
+{
+ "oboje_1": {
+  "2010–2018": {
+   "sharpe": -0.05,
+   "posuny": [
+    -0.05
+   ],
+   "bez_nakladu": [
+    1.01
+   ],
+   "rocne": -0.7,
+   "propad": -47.5,
+   "obchodu_rok": 880
+  },
+  "2019–2026": {
+   "sharpe": -0.18,
+   "posuny": [
+    -0.18
+   ],
+   "bez_nakladu": [
+    1.31
+   ],
+   "rocne": -2.2,
+   "propad": -46.9,
+   "obchodu_rok": 835
+  }
+ },
+ "oboje_2": {
+  "2010–2018": {
+   "sharpe": 0.38,
+   "posuny": [
+    0.38
+   ],
+   "bez_nakladu": [
+    1.2
+   ],
+   "rocne": 5.0,
+   "propad": -19.7,
+   "obchodu_rok": 631
+  },
+  "2019–2026": {
+   "sharpe": 0.18,
+   "posuny": [
+    0.18
+   ],
+   "bez_nakladu": [
+    1.28
+   ],
+   "rocne": 2.3,
+   "propad": -36.4,
+   "obchodu_rok": 619
+  }
+ },
+ "oboje_3": {
+  "2010–2018": {
+   "sharpe": 0.4,
+   "posuny": [
+    0.4,
+    0.5,
+    0.3
+   ],
+   "bez_nakladu": [
+    1.1,
+    1.14,
+    0.97
+   ],
+   "rocne": 5.2,
+   "propad": -19.1,
+   "obchodu_rok": 528
+  },
+  "2019–2026": {
+   "sharpe": 0.32,
+   "posuny": [
+    0.32,
+    0.08,
+    -0.13
+   ],
+   "bez_nakladu": [
+    1.27,
+    1.05,
+    0.85
+   ],
+   "rocne": 3.9,
+   "propad": -30.3,
+   "obchodu_rok": 517
+  }
+ },
+ "oboje_5": {
+  "2010–2018": {
+   "sharpe": 0.63,
+   "posuny": [
+    0.63,
+    0.48,
+    0.75
+   ],
+   "bez_nakladu": [
+    1.15,
+    1.01,
+    1.24
+   ],
+   "rocne": 8.3,
+   "propad": -20.2,
+   "obchodu_rok": 424
+  },
+  "2019–2026": {
+   "sharpe": 0.46,
+   "posuny": [
+    0.46,
+    0.17,
+    0.28
+   ],
+   "bez_nakladu": [
+    1.28,
+    0.92,
+    1.07
+   ],
+   "rocne": 5.6,
+   "propad": -24.0,
+   "obchodu_rok": 413
+  }
+ },
+ "oboje_10": {
+  "2010–2018": {
+   "sharpe": 0.96,
+   "posuny": [
+    0.96,
+    0.78,
+    0.54
+   ],
+   "bez_nakladu": [
+    1.35,
+    1.14,
+    0.94
+   ],
+   "rocne": 12.3,
+   "propad": -12.2,
+   "obchodu_rok": 315
+  },
+  "2019–2026": {
+   "sharpe": 0.66,
+   "posuny": [
+    0.66,
+    0.14,
+    0.33
+   ],
+   "bez_nakladu": [
+    1.2,
+    0.72,
+    0.91
+   ],
+   "rocne": 8.0,
+   "propad": -16.3,
+   "obchodu_rok": 314
+  }
+ },
+ "oboje_15": {
+  "2010–2018": {
+   "sharpe": 1.1,
+   "posuny": [
+    1.1,
+    0.83,
+    0.75
+   ],
+   "bez_nakladu": [
+    1.44,
+    1.15,
+    1.07
+   ],
+   "rocne": 14.2,
+   "propad": -16.0,
+   "obchodu_rok": 268
+  },
+  "2019–2026": {
+   "sharpe": 0.68,
+   "posuny": [
+    0.68,
+    0.26,
+    0.83
+   ],
+   "bez_nakladu": [
+    1.19,
+    0.76,
+    1.32
+   ],
+   "rocne": 8.2,
+   "propad": -17.2,
+   "obchodu_rok": 269
+  }
+ },
+ "oboje_20": {
+  "2010–2018": {
+   "sharpe": 1.07,
+   "posuny": [
+    1.07,
+    0.58,
+    0.9
+   ],
+   "bez_nakladu": [
+    1.37,
+    0.88,
+    1.16
+   ],
+   "rocne": 13.7,
+   "propad": -14.0,
+   "obchodu_rok": 240
+  },
+  "2019–2026": {
+   "sharpe": 0.51,
+   "posuny": [
+    0.51,
+    0.54,
+    0.34
+   ],
+   "bez_nakladu": [
+    0.96,
+    1.01,
+    0.78
+   ],
+   "rocne": 6.0,
+   "propad": -22.1,
+   "obchodu_rok": 241
+  }
+ },
+ "oboje_30": {
+  "2010–2018": {
+   "sharpe": 1.03,
+   "posuny": [
+    1.03,
+    0.8,
+    0.85
+   ],
+   "bez_nakladu": [
+    1.3,
+    1.05,
+    1.11
+   ],
+   "rocne": 13.2,
+   "propad": -20.7,
+   "obchodu_rok": 209
+  },
+  "2019–2026": {
+   "sharpe": 0.97,
+   "posuny": [
+    0.97,
+    0.59,
+    0.52
+   ],
+   "bez_nakladu": [
+    1.37,
+    0.97,
+    0.91
+   ],
+   "rocne": 11.4,
+   "propad": -13.3,
+   "obchodu_rok": 209
+  }
+ },
+ "oboje_60": {
+  "2010–2018": {
+   "sharpe": 1.06,
+   "posuny": [
+    1.06,
+    0.43,
+    0.69
+   ],
+   "bez_nakladu": [
+    1.26,
+    0.66,
+    0.87
+   ],
+   "rocne": 13.6,
+   "propad": -18.8,
+   "obchodu_rok": 159
+  },
+  "2019–2026": {
+   "sharpe": 0.97,
+   "posuny": [
+    0.97,
+    0.77,
+    0.39
+   ],
+   "bez_nakladu": [
+    1.27,
+    1.06,
+    0.66
+   ],
+   "rocne": 11.1,
+   "propad": -18.4,
+   "obchodu_rok": 155
+  }
+ },
+ "vystup_1": {
+  "2010–2018": {
+   "sharpe": 0.91,
+   "posuny": [
+    0.91
+   ],
+   "bez_nakladu": [],
+   "rocne": 10.8,
+   "propad": -14.6,
+   "obchodu_rok": 298
+  },
+  "2019–2026": {
+   "sharpe": 0.92,
+   "posuny": [
+    0.92
+   ],
+   "bez_nakladu": [],
+   "rocne": 9.7,
+   "propad": -13.0,
+   "obchodu_rok": 300
+  }
+ },
+ "vystup_2": {
+  "2010–2018": {
+   "sharpe": 0.94,
+   "posuny": [
+    0.94
+   ],
+   "bez_nakladu": [],
+   "rocne": 11.2,
+   "propad": -13.7,
+   "obchodu_rok": 287
+  },
+  "2019–2026": {
+   "sharpe": 0.95,
+   "posuny": [
+    0.95
+   ],
+   "bez_nakladu": [],
+   "rocne": 10.0,
+   "propad": -13.6,
+   "obchodu_rok": 291
+  }
+ },
+ "vystup_3": {
+  "2010–2018": {
+   "sharpe": 0.99,
+   "posuny": [
+    0.99,
+    1.02,
+    0.92
+   ],
+   "bez_nakladu": [],
+   "rocne": 11.9,
+   "propad": -13.8,
+   "obchodu_rok": 277
+  },
+  "2019–2026": {
+   "sharpe": 0.99,
+   "posuny": [
+    0.99,
+    0.95,
+    0.97
+   ],
+   "bez_nakladu": [],
+   "rocne": 10.5,
+   "propad": -14.5,
+   "obchodu_rok": 281
+  }
+ },
+ "vystup_5": {
+  "2010–2018": {
+   "sharpe": 1.01,
+   "posuny": [
+    1.01,
+    0.97,
+    0.86
+   ],
+   "bez_nakladu": [],
+   "rocne": 12.4,
+   "propad": -15.9,
+   "obchodu_rok": 265
+  },
+  "2019–2026": {
+   "sharpe": 0.87,
+   "posuny": [
+    0.87,
+    1.01,
+    1.03
+   ],
+   "bez_nakladu": [],
+   "rocne": 9.4,
+   "propad": -14.1,
+   "obchodu_rok": 270
+  }
+ },
+ "vystup_10": {
+  "2010–2018": {
+   "sharpe": 0.93,
+   "posuny": [
+    0.93,
+    0.93,
+    1.08
+   ],
+   "bez_nakladu": [],
+   "rocne": 11.5,
+   "propad": -16.4,
+   "obchodu_rok": 247
+  },
+  "2019–2026": {
+   "sharpe": 0.92,
+   "posuny": [
+    0.92,
+    1.07,
+    0.97
+   ],
+   "bez_nakladu": [],
+   "rocne": 10.3,
+   "propad": -12.5,
+   "obchodu_rok": 250
+  }
+ },
+ "vystup_15": {
+  "2010–2018": {
+   "sharpe": 1.09,
+   "posuny": [
+    1.09,
+    1.04,
+    0.96
+   ],
+   "bez_nakladu": [],
+   "rocne": 13.6,
+   "propad": -14.8,
+   "obchodu_rok": 232
+  },
+  "2019–2026": {
+   "sharpe": 0.93,
+   "posuny": [
+    0.93,
+    0.92,
+    1.01
+   ],
+   "bez_nakladu": [],
+   "rocne": 10.6,
+   "propad": -16.8,
+   "obchodu_rok": 235
+  }
+ },
+ "vystup_20": {
+  "2010–2018": {
+   "sharpe": 0.98,
+   "posuny": [
+    0.98,
+    1.06,
+    0.95
+   ],
+   "bez_nakladu": [],
+   "rocne": 12.4,
+   "propad": -17.2,
+   "obchodu_rok": 233
+  },
+  "2019–2026": {
+   "sharpe": 0.87,
+   "posuny": [
+    0.87,
+    1.01,
+    0.92
+   ],
+   "bez_nakladu": [],
+   "rocne": 9.9,
+   "propad": -14.5,
+   "obchodu_rok": 236
+  }
+ },
+ "vystup_30": {
+  "2010–2018": {
+   "sharpe": 1.03,
+   "posuny": [
+    1.03,
+    0.97,
+    0.99
+   ],
+   "bez_nakladu": [],
+   "rocne": 13.2,
+   "propad": -20.7,
+   "obchodu_rok": 209
+  },
+  "2019–2026": {
+   "sharpe": 0.97,
+   "posuny": [
+    0.97,
+    1.06,
+    0.85
+   ],
+   "bez_nakladu": [],
+   "rocne": 11.4,
+   "propad": -13.3,
+   "obchodu_rok": 209
+  }
+ },
+ "vystup_60": {
+  "2010–2018": {
+   "sharpe": 1.03,
+   "posuny": [
+    1.03,
+    1.03,
+    1.0
+   ],
+   "bez_nakladu": [],
+   "rocne": 13.2,
+   "propad": -20.7,
+   "obchodu_rok": 209
+  },
+  "2019–2026": {
+   "sharpe": 0.97,
+   "posuny": [
+    0.97,
+    0.77,
+    1.08
+   ],
+   "bez_nakladu": [],
+   "rocne": 11.4,
+   "propad": -13.3,
+   "obchodu_rok": 209
+  }
+ }
+}
